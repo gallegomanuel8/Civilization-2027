@@ -221,12 +221,6 @@
 		</Row>
 		
 		<!-- Minor Civs -->
-		<Row Tag="TXT_KEY_CITYSTATE_SPAIN">
-			<Text>Spain</Text>
-		</Row>
-		<Row Tag="TXT_KEY_CITYSTATE_SPAIN_ADJ">
-			<Text>Spanish</Text>
-		</Row>
 		<Row Tag="TXT_KEY_CITYSTATE_PANAMA">
 			<Text>Panama</Text>
 		</Row>

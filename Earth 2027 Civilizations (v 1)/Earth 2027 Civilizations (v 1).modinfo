@@ -158,7 +158,7 @@
     <File md5="5E851C89D57470EF63819F3474DA8A30" import="1">civs (based on 2014 ones)/art/Leaders/Ali_Khamenei.dds</File>
     <File md5="46F2175EB751BCE0AAD47460EC0CA3E2" import="0">civs (based on 2014 ones)/XML/GameInfo/believes.xml</File>
     <File md5="F21581383508594C12B073C20F66761F" import="0">civs (based on 2014 ones)/XML/GameInfo/religions.xml</File>
-    <File md5="6302785328F26F3AEEA25476AF3ED9C9" import="0">civs (based on 2014 ones)/newtext/MinorCivText.xml</File>
+    <File md5="9ABA1D57F24EEADA68E5F6328A9AE95C" import="0">civs (based on 2014 ones)/newtext/MinorCivText.xml</File>
     <File md5="F0AF3958A02BCED3500AE3EB87DEB8A5" import="0">civs (based on 2014 ones)/Units/WAW_Promotions.xml</File>
     <File md5="4CE7711095601464AE3D7BA42CA6D013" import="1">civs (based on 2014 ones)/XML/Interface/LeagueOverview.lua</File>
     <File md5="073CAAB0A866AF44D78ABCDC9A6B6283" import="1">civs (based on 2014 ones)/XML/Art/EurocopterMk3.xml</File>
@@ -298,11 +298,11 @@
     <File md5="2FF87861C6F97D3DE71A8148E98FD294" import="0">civs (based on 2014 ones)/art/units/uss_nimitz/USS_Nimitz_sref.dds</File>
     <File md5="B982200B8AFDD8E1E5AF0BAB4D2EA25E" import="0">civs (based on 2014 ones)/newtext/BuildingText.xml</File>
     <File md5="F7213E28A8F28FA1993FDF988C6C832C" import="0">civs (based on 2014 ones)/newtext/CivilopediaText.xml</File>
-    <File md5="8A3A69B3484A7C8224220AF06ED981D9" import="0">civs (based on 2014 ones)/newtext/CivText.xml</File>
+    <File md5="7BB5FF85C4AF8F0B946BA76403F725BC" import="0">civs (based on 2014 ones)/newtext/CivText.xml</File>
     <File md5="49AFF677D4AC776C28B7EB62594CD23B" import="0">civs (based on 2014 ones)/newtext/DiploText.xml</File>
     <File md5="F9FE5E36297801A2663ED1384AD97650" import="0">civs (based on 2014 ones)/XML/Buildings/BuildingClasses.xml</File>
     <File md5="968159BE75DFC8C7FF27A97358654121" import="0">civs (based on 2014 ones)/XML/Buildings/ModernBuildings.xml</File>
-    <File md5="6DD71DE1C8D996B3C7DE4B6E17C166F2" import="0">civs (based on 2014 ones)/XML/GameInfo/MinorCivs.xml</File>
+    <File md5="ACCBAFCC041AE5D38A22CE99D3B81845" import="0">civs (based on 2014 ones)/XML/GameInfo/MinorCivs.xml</File>
     <File md5="0572820572389CE8728ADAB4B08265B8" import="0">civs (based on 2014 ones)/XML/Leaders/leader stuff/Diplomacy_Responses.xml</File>
     <File md5="D524C0C231C85BC947A01C64CEA9ED39" import="1">civs (based on 2014 ones)/XML/Leaders/leader stuff/NewLeaderAtlasArt/2021Atlas128.dds</File>
     <File md5="5B26804F74D6849A46D0011C3F7F76AC" import="1">civs (based on 2014 ones)/XML/Leaders/leader stuff/NewLeaderAtlasArt/2021Atlas256.dds</File>
@@ -1316,6 +1316,30 @@
     <File md5="31B81D249B40AD2FD99AE5A77E08635E" import="1">Voltrock assets/Charles de gaulle/ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888_64.dds</File>
     <File md5="A52BF457F74B5B029DBB656444134978" import="1">Voltrock assets/Charles de gaulle/ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888_80.dds</File>
     <File md5="9220B64AB70D782B5DF25420CA5E0869" import="1">Voltrock assets/Charles de gaulle/UnitCharlesdeGaulleClassAircraftCarrier888.xml</File>
+    <File md5="58FE7C997580B26AEB1EF48B3C0B70C9" import="1">Spain (Feijoo)/Art/Feijoo_DOM.dds</File>
+    <File md5="3BB170E436173E744141B6577603678E" import="1">Spain (Feijoo)/Art/Feijoo_Leader.dds</File>
+    <File md5="3DC7DEF3B74C1648D1A59343BF805F46" import="1">Spain (Feijoo)/Art/ModernSpainAtlas128.dds</File>
+    <File md5="DA742400602092C96E530D952CCDD123" import="1">Spain (Feijoo)/Art/ModernSpainAtlas16.dds</File>
+    <File md5="41638F03322E81B5E63A6DAB5CA2C664" import="1">Spain (Feijoo)/Art/ModernSpainAtlas24.dds</File>
+    <File md5="90D51E7DB5D4531C759FF0C498746042" import="1">Spain (Feijoo)/Art/ModernSpainAtlas256.dds</File>
+    <File md5="239ACA36E76510954B505B571FF841D3" import="1">Spain (Feijoo)/Art/ModernSpainAtlas32.dds</File>
+    <File md5="E46BFC60717EF0503864262D4D0B3DBD" import="1">Spain (Feijoo)/Art/ModernSpainAtlas45.dds</File>
+    <File md5="E7FA3E70B2B8964B2A6ACC1831BBB8D3" import="1">Spain (Feijoo)/Art/ModernSpainAtlas48.dds</File>
+    <File md5="D4661EDC45AB149395324016DF07A367" import="1">Spain (Feijoo)/Art/ModernSpainAtlas64.dds</File>
+    <File md5="47E3F4FDC461E1FF9507CF67D4723A6C" import="1">Spain (Feijoo)/Art/ModernSpainAtlas80.dds</File>
+    <File md5="0B3ABB4D5E5CF371A1430D88FE4905D2" import="1">Spain (Feijoo)/Feijoo_Scene.xml</File>
+    <File md5="192D246A7D99E75FED97EF07BB3852A4" import="0">Spain (Feijoo)/IconAtlas.xml</File>
+    <File md5="1C41D6084363A03D6837160B1F284CA9" import="0">Spain (Feijoo)/Civilization.xml</File>
+    <File md5="1D5C1520DA9D3DCF6E2CC7AB53529D0F" import="0">Spain (Feijoo)/Leader.xml</File>
+    <File md5="ADAEC1088189B9EF3FD42A07FF1CEC6A" import="0">Spain (Feijoo)/Trait.xml</File>
+    <File md5="BA45D1E019E132F0E43A7D9133E03950" import="0">Spain (Feijoo)/Text.xml</File>
+    <File md5="9C9CB0BFB75CE7B8A681AE7CCBFF8494" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas256.dds</File>
+    <File md5="BAEDBB6BA19498B1495F7250E7D28AE9" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas128.dds</File>
+    <File md5="7EA29985F6307E0F1C8B3E6DD5B04FF8" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas80.dds</File>
+    <File md5="7967F36D432165582B1C1BCFC88BCFA7" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas64.dds</File>
+    <File md5="DB5B86A185012AA5F9EDB0CCF2D9DC8C" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas45.dds</File>
+    <File md5="A45ACAA568961B44C4755B8AB94B887D" import="0">Spain (Feijoo)/Units.xml</File>
+    <File md5="18F4DF1B66919A1831F83F8029358D2A" import="0">Spain (Feijoo)/UnitText.xml</File>
   </Files>
   <Actions>
     <OnModActivated>
@@ -1511,6 +1535,13 @@
       <UpdateDatabase>DPurdy/Puma/Art/Art_Defines_Unit.xml</UpdateDatabase>
       <UpdateDatabase>civs (based on 2014 ones)/XML/GameInfo/believes.xml</UpdateDatabase>
       <UpdateDatabase>civs (based on 2014 ones)/XML/GameInfo/religions.xml</UpdateDatabase>
+      <UpdateDatabase>Spain (Feijoo)/IconAtlas.xml</UpdateDatabase>
+      <UpdateDatabase>Spain (Feijoo)/Civilization.xml</UpdateDatabase>
+      <UpdateDatabase>Spain (Feijoo)/Leader.xml</UpdateDatabase>
+      <UpdateDatabase>Spain (Feijoo)/Trait.xml</UpdateDatabase>
+      <UpdateDatabase>Spain (Feijoo)/Text.xml</UpdateDatabase>
+      <UpdateDatabase>Spain (Feijoo)/Units.xml</UpdateDatabase>
+      <UpdateDatabase>Spain (Feijoo)/UnitText.xml</UpdateDatabase>
     </OnModActivated>
   </Actions>
   <EntryPoints>

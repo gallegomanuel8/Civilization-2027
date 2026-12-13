@@ -3,10 +3,6 @@
 <GameData>
 	<Language_en_US>
 		<Update>
-			<Where Tag="TXT_KEY_CITYSTATE_JERUSALEM"/>
-			<Set Text="Madrid_"/>
-		</Update>
-		<Update>
 			<Where Tag="TXT_KEY_CITYSTATE_KYZYL"/>
 			<Set Text="Lima_"/>
 		</Update>

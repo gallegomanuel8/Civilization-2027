@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Earth 2027 Civilizations: Espana (Alberto Nunez Feijoo) -->
+<GameData>
+	<Traits>
+		<Row>
+			<Type>TRAIT_MODERN_SPAIN</Type>
+			<Description>TXT_KEY_TRAIT_MODERN_SPAIN</Description>
+			<ShortDescription>TXT_KEY_TRAIT_MODERN_SPAIN_SHORT</ShortDescription>
+			<GoldenAgeTourismModifier>50</GoldenAgeTourismModifier>
+		</Row>
+	</Traits>
+	<Trait_ImprovementYieldChanges>
+		<Row>
+			<TraitType>TRAIT_MODERN_SPAIN</TraitType>
+			<ImprovementType>IMPROVEMENT_PLANTATION</ImprovementType>
+			<YieldType>YIELD_GOLD</YieldType>
+			<Yield>1</Yield>
+		</Row>
+		<Row>
+			<TraitType>TRAIT_MODERN_SPAIN</TraitType>
+			<ImprovementType>IMPROVEMENT_PLANTATION</ImprovementType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>1</Yield>
+		</Row>
+	</Trait_ImprovementYieldChanges>
+</GameData>

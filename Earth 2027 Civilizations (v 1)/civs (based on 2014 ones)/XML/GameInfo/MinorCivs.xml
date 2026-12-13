@@ -83,14 +83,6 @@
 			</Set>
 		</Update>
 		<Update>
-			<Where Type="MINOR_CIV_JERUSALEM"/>
-			<Set>
-				<Description>TXT_KEY_CITYSTATE_SPAIN</Description>
-				<ShortDescription>TXT_KEY_CITYSTATE_SPAIN</ShortDescription>
-				<Adjective>TXT_KEY_CITYSTATE_SPAIN_ADJ</Adjective>
-			</Set>
-		</Update>
-		<Update>
 			<Where Type="MINOR_CIV_KYZYL"/>
 			<Set>
 				<Description>TXT_KEY_CITYSTATE_PERU</Description>
@@ -333,13 +325,11 @@
 		<Delete Type="MINOR_CIV_BUENOS_AIRES"/>
 		<Delete Type="MINOR_CIV_HELSINKI"/>
 		<Delete Type="MINOR_CIV_PRAGUE"/>
+		<!-- Earth 2027: la ciudad-estado Jerusalen (antes "Spain") se elimina; Espana es ahora una civilizacion completa -->
+		<Delete Type="MINOR_CIV_JERUSALEM"/>
 	</MinorCivilizations>
 	<MinorCivilization_CityNames>
 	
-		<Row>
-			<MinorCivType>MINOR_CIV_JERUSALEM</MinorCivType>
-			<CityName>TXT_KEY_CITY_NAME_MADRID1</CityName>
-		</Row>
 		<Row>
 			<MinorCivType>MINOR_CIV_KYZYL</MinorCivType>
 			<CityName>TXT_KEY_CITY_NAME_LIMA</CityName>

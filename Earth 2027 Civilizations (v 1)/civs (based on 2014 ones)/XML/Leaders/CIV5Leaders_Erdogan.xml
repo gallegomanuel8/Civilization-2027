@@ -21,8 +21,8 @@
 			<Forgiveness>4</Forgiveness>
 			<Chattiness>5</Chattiness>
 			<Meanness>5</Meanness>
-			<PortraitIndex>16</PortraitIndex>
-			<IconAtlas>LEADER_ICON_ATLAS_MODERN</IconAtlas>
+			<PortraitIndex>19</PortraitIndex>
+			<IconAtlas>EARTH2027_LEADER_ATLAS</IconAtlas>
 		</Row>
 	</Leaders>
 	<Leader_MajorCivApproachBiases>

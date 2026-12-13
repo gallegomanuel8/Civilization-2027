@@ -3,7 +3,7 @@
 <GameData>
 	<Language_en_US>
 		<Row Tag="TXT_KEY_LEADER_OBAMA">
-			<Text>Joe Biden</Text>
+			<Text>Donald Trump</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_XI">
 			<Text>Xi Jinping</Text>
@@ -12,13 +12,13 @@
 			<Text>Vladimir Putin</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_SHINZO">
-			<Text>Fumio Kishida</Text>
+			<Text>Sanae Takaichi</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_MERKEL">
-			<Text>Angela Merkel</Text>
+			<Text>Friedrich Merz</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_CAMERON">
-			<Text>Boris Johnson</Text>
+			<Text>Andy Burnham</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_HOLLANDE">
 			<Text>Emmanuel Macron</Text>
@@ -27,40 +27,40 @@
 			<Text>Narendra Modi</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_ROUSSEFF">
-			<Text>Jair Bolsonaro</Text>
+			<Text>Luiz Inácio Lula da Silva</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_YUDHOYONO">
-			<Text>Joko Widodo</Text>
+			<Text>Prabowo Subianto</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_ABBOTT">
-			<Text>Scott Morrison</Text>
+			<Text>Anthony Albanese</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_HARPER">
-			<Text>Justin Trudeau</Text>
+			<Text>Mark Carney</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_NIETO">
-			<Text>Andrés Manuel López Obrador</Text>
+			<Text>Claudia Sheinbaum</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_ALSAUD">
 			<Text>Salman bin Abdulaziz</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_ERDOGAN">
-			<Text>Recep Tayyip Erdogan</Text>
+			<Text>Recep Tayyip Erdoğan</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_HUSSAIN">
-			<Text>Imran Khan</Text>
+			<Text>Shehbaz Sharif</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_ROUHANI">
-			<Text>Ali Khamenei</Text>
+			<Text>Mojtaba Khamenei</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_PARK">
-			<Text>Moon Jae-in</Text>
+			<Text>Lee Jae-myung</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_KIM">
 			<Text>Kim Jong-un</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_NETANYAHU">
-			<Text>Naftali Bennett</Text>
+			<Text>Gadi Eisenkot</Text>
 		</Row>
 		<Row Tag="TXT_KEY_LEADER_SISI">
 			<Text>Abdel Fattah el-Sisi</Text>

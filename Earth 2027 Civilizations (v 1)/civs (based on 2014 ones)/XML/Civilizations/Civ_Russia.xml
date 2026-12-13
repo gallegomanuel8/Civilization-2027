@@ -12,7 +12,7 @@
 				<IconAtlas>CIV_COLOR_ATLAS_MODERN</IconAtlas>
 				<AlphaIconAtlas>CIV_COLOR_ATLAS_MODERN</AlphaIconAtlas>
 				<DawnOfManQuote>TXT_KEY_CIV5_EARTH2014_DOM_TEXT</DawnOfManQuote>
-				<DawnOfManImage>Putin_DoM.dds</DawnOfManImage>
+				<DawnOfManImage>Putin_DOM.dds</DawnOfManImage>
 				<DawnOfManAudio/>
 				
 			</Set>

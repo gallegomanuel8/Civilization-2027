@@ -18,7 +18,7 @@
 			<AlphaIconAtlas>CIV_COLOR_ATLAS_MODERN</AlphaIconAtlas>
 			<MapImage>N_Korea_map.dds</MapImage>
 			<DawnOfManQuote>TXT_KEY_CIV5_EARTH2014_DOM_TEXT</DawnOfManQuote>
-			<DawnOfManImage>Kim_DoM.dds</DawnOfManImage>
+			<DawnOfManImage>Kim_DOM.dds</DawnOfManImage>
 			<DawnOfManAudio/>
 			<SoundtrackTag>KOREA</SoundtrackTag>
 		</Row>

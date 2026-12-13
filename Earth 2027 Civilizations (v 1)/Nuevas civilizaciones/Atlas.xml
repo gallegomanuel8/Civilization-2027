@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Earth 2027: nuevas civilizaciones (Ucrania, Sudafrica, Argelia, Palestina) -->
+<GameData>
+	<IconTextureAtlases>
+		<Row><Atlas>NEWCIVS2027_ATLAS</Atlas><IconSize>256</IconSize><Filename>NewCivs2027Atlas256.dds</Filename><IconsPerRow>8</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+		<Row><Atlas>NEWCIVS2027_ATLAS</Atlas><IconSize>128</IconSize><Filename>NewCivs2027Atlas128.dds</Filename><IconsPerRow>8</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+		<Row><Atlas>NEWCIVS2027_ATLAS</Atlas><IconSize>80</IconSize><Filename>NewCivs2027Atlas80.dds</Filename><IconsPerRow>8</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+		<Row><Atlas>NEWCIVS2027_ATLAS</Atlas><IconSize>64</IconSize><Filename>NewCivs2027Atlas64.dds</Filename><IconsPerRow>8</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+		<Row><Atlas>NEWCIVS2027_ATLAS</Atlas><IconSize>48</IconSize><Filename>NewCivs2027Atlas48.dds</Filename><IconsPerRow>8</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+		<Row><Atlas>NEWCIVS2027_ATLAS</Atlas><IconSize>45</IconSize><Filename>NewCivs2027Atlas45.dds</Filename><IconsPerRow>8</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+		<Row><Atlas>NEWCIVS2027_ATLAS</Atlas><IconSize>32</IconSize><Filename>NewCivs2027Atlas32.dds</Filename><IconsPerRow>8</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+		<Row><Atlas>NEWCIVS2027_ATLAS</Atlas><IconSize>24</IconSize><Filename>NewCivs2027Atlas24.dds</Filename><IconsPerRow>8</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+		<Row><Atlas>NEWCIVS2027_ATLAS</Atlas><IconSize>16</IconSize><Filename>NewCivs2027Atlas16.dds</Filename><IconsPerRow>8</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+	</IconTextureAtlases>
+</GameData>

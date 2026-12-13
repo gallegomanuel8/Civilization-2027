@@ -22,8 +22,8 @@
       <Forgiveness>4</Forgiveness>
       <Chattiness>4</Chattiness>
       <Meanness>7</Meanness>
-      <PortraitIndex>15</PortraitIndex>
-      <IconAtlas>2021_LEADER_ATLAS</IconAtlas>
+      <PortraitIndex>21</PortraitIndex>
+      <IconAtlas>EARTH2027_LEADER_ATLAS</IconAtlas>
     </Row>
   </Leaders>
 
@@ -292,79 +292,28 @@
 
   <Language_en_US>
     <Row Tag="TXT_KEY_LEADER_MARIO">
-      <Text>Mario Draghi</Text>
+      <Text>Giorgia Meloni</Text>
     </Row>
     <Row Tag="TXT_KEY_LEADER_MARIO_CAESAR_PEDIA">
-      <Text><!-- Add Civilopedia text here --></Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_FACT_1">
-      <Text>"More haste, less speed." - Augustus Caesar</Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_FACT_2">
-      <Text>"Better a safe commander than a bold." - Augustus Caesar</Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_FACT_3">
-      <Text>"That is done quickly enough which is done well enough." - Augustus Caesar</Text>
+      <Text>Giorgia Meloni</Text>
     </Row>
     <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_HEADING_1">
-      <Text>History</Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_HEADING_2">
-      <Text>Early Life</Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_HEADING_3">
-      <Text>Death of Julius Caesar</Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_HEADING_4">
-      <Text>Antony and Cleopatra</Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_HEADING_5">
-      <Text>Octavius Becomes Augustus</Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_HEADING_6">
-      <Text>Augustus at Home</Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_HEADING_7">
-      <Text>Roman Expansion</Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_HEADING_8">
-      <Text>Judgment of History</Text>
+      <Text>Biography</Text>
     </Row>
     <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_LIVED">
-      <Text>63 BC - 14 AD</Text>
+      <Text>1977 - PRESENT</Text>
     </Row>
     <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_NAME">
-      <Text>Augustus Caesar</Text>
+      <Text>Giorgia Meloni</Text>
     </Row>
     <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_SUBTITLE">
-      <Text>Leader of The Romans</Text>
+      <Text>Leader of the Italian Republic</Text>
     </Row>
     <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_TEXT_1">
-      <Text><!-- Add Civilopedia text here --></Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_TEXT_2">
-      <Text><!-- Add Civilopedia text here --></Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_TEXT_3">
-      <Text><!-- Add Civilopedia text here --></Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_TEXT_4">
-      <Text><!-- Add Civilopedia text here --></Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_TEXT_5">
-      <Text><!-- Add Civilopedia text here --></Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_TEXT_6">
-      <Text><!-- Add Civilopedia text here --></Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_TEXT_7">
-      <Text><!-- Add Civilopedia text here --></Text>
-    </Row>
-    <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_TEXT_8">
-      <Text><!-- Add Civilopedia text here --></Text>
+      <Text>Giorgia Meloni was born in Rome in 1977. Active in right-wing politics from her teens, she became Italy's youngest-ever minister in 2008 and co-founded the Brothers of Italy party in 2012. After winning the 2022 election she became the first woman to serve as Prime Minister of Italy. In 2026 her government became the longest-lasting in the history of the Italian Republic.</Text>
     </Row>
     <Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_TITLES_1">
-      <Text>Princeps</Text>
+      <Text>Prime Minister of Italy</Text>
     </Row>
   </Language_en_US>
 </GameData>

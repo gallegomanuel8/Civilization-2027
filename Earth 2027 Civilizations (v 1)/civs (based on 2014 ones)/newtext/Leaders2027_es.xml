@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Earth 2027: textos en espanol de los lideres actualizados -->
+<GameData>
+	<Language_es_ES>
+		<Row Tag="TXT_KEY_LEADER_OBAMA">
+			<Text>Donald Trump</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_NAME">
+			<Text>Donald Trump</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_TITLES_1">
+			<Text>Presidente de los Estados Unidos</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_SUBTITLE">
+			<Text>Líder de los Estados Unidos de América</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_LIVED">
+			<Text>1946 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_TEXT_1">
+			<Text>Nacido en Nueva York en 1946, Donald Trump hizo carrera en el sector inmobiliario y en la televisión antes de entrar en política. Fue el 45.º presidente de los Estados Unidos entre 2017 y 2021 y volvió a la Casa Blanca en enero de 2025 como 47.º presidente, el segundo en la historia en ejercer dos mandatos no consecutivos. Su segundo mandato se caracteriza por una agenda de «América primero» basada en aranceles, una política migratoria más dura y una visión transaccional de las alianzas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ABBOTT">
+			<Text>Anthony Albanese</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_NAME">
+			<Text>Anthony Albanese</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_TITLES_1">
+			<Text>Primer ministro de Australia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_SUBTITLE">
+			<Text>Líder de la Mancomunidad de Australia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_LIVED">
+			<Text>1963 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_TEXT_1">
+			<Text>Anthony Albanese nació en Sídney en 1963 y fue criado por su madre en una vivienda social. Veterano diputado y ministro laborista, se convirtió en líder del Partido Laborista en 2019 y en primer ministro en mayo de 2022. En mayo de 2025 ganó un segundo mandato con una mayoría más amplia, en una época marcada por el aumento del coste de la vida y la creciente rivalidad estratégica en el Indo-Pacífico.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ROUSSEFF">
+			<Text>Luiz Inácio Lula da Silva</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_NAME">
+			<Text>Luiz Inácio Lula da Silva</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_TITLES_1">
+			<Text>Presidente de Brasil</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_SUBTITLE">
+			<Text>Líder de la República Federativa de Brasil</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_LIVED">
+			<Text>1945 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_TEXT_1">
+			<Text>Nacido en la pobreza en Pernambuco en 1945, Lula trabajó como metalúrgico y llegó a ser líder sindical antes de fundar el Partido de los Trabajadores. Fue presidente de Brasil entre 2003 y 2010 y volvió al cargo en 2023. En octubre de 2026 ganó un histórico cuarto mandato al derrotar a Flávio Bolsonaro en una reñida segunda vuelta tras haber perdido la primera, y comenzará su nuevo mandato en enero de 2027.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HARPER">
+			<Text>Mark Carney</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_NAME">
+			<Text>Mark Carney</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_TITLES_1">
+			<Text>Primer ministro de Canadá</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_SUBTITLE">
+			<Text>Líder de Canadá</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_LIVED">
+			<Text>1965 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_TEXT_1">
+			<Text>Mark Carney nació en Fort Smith (Territorios del Noroeste) en 1965. Economista, fue gobernador del Banco de Canadá durante la crisis financiera de 2008 y después gobernador del Banco de Inglaterra. Ganó el liderazgo del Partido Liberal y se convirtió en primer ministro en marzo de 2025, y llevó a los liberales a la victoria en las elecciones de abril de 2025, centrándose en la solidez económica y la soberanía de Canadá frente a las tensiones con Estados Unidos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_XI">
+			<Text>Xi Jinping</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_NAME">
+			<Text>Xi Jinping</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_TITLES_1">
+			<Text>Secretario general y presidente de China</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_SUBTITLE">
+			<Text>Líder de la República Popular China</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_LIVED">
+			<Text>1953 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_TEXT_1">
+			<Text>Xi Jinping nació en Pekín en 1953, hijo de un veterano revolucionario. Enviado al campo durante la Revolución Cultural, ascendió en el Partido Comunista en Fujian, Zhejiang y Shanghái. Se convirtió en secretario general en 2012 y en presidente en 2013, y en 2023 inició un tercer mandato sin precedentes. Xi ha centralizado el poder, ha lanzado la iniciativa de la Franja y la Ruta y ha buscado un papel más firme para China en el mundo.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_SISI">
+			<Text>Abdel Fattah el-Sisi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SISI_NAME">
+			<Text>Abdel Fattah el-Sisi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SISI_TITLES_1">
+			<Text>Presidente de Egipto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SISI_SUBTITLE">
+			<Text>Líder de la República Árabe de Egipto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SISI_LIVED">
+			<Text>1954 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SISI_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SISI_TEXT_1">
+			<Text>Abdel Fattah el-Sisi nació en El Cairo en 1954 e hizo carrera en el ejército egipcio, donde llegó a dirigir la inteligencia militar y después el Ministerio de Defensa. Encabezó la destitución del presidente Mohamed Morsi en 2013 y fue elegido presidente en 2014, con reelecciones en 2018 y 2023. Su Gobierno se ha centrado en la seguridad y en grandes infraestructuras como la Nueva Capital Administrativa, y ha anunciado que su presidencia terminará en 2030.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HOLLANDE">
+			<Text>Emmanuel Macron</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_NAME">
+			<Text>Emmanuel Macron</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_TITLES_1">
+			<Text>Presidente de Francia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_SUBTITLE">
+			<Text>Líder de la República Francesa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_LIVED">
+			<Text>1977 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_TEXT_1">
+			<Text>Emmanuel Macron nació en Amiens en 1977. Antiguo banquero de inversión y ministro de Economía, fundó su propio movimiento centrista y en 2017 se convirtió en el presidente más joven de la historia de Francia. Reelegido en 2022, ha defendido la integración europea y la «autonomía estratégica», mientras afrontaba profundas divisiones políticas en su país. Su segundo y último mandato termina en 2027.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_MERKEL">
+			<Text>Friedrich Merz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_NAME">
+			<Text>Friedrich Merz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_TITLES_1">
+			<Text>Canciller de Alemania</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_SUBTITLE">
+			<Text>Líder de la República Federal de Alemania</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_LIVED">
+			<Text>1955 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_TEXT_1">
+			<Text>Friedrich Merz nació en Brilon (Renania del Norte-Westfalia) en 1955. Abogado, fue diputado del Parlamento Europeo y del Bundestag antes de dejar la política por la empresa privada en los años 2000. Volvió para dirigir la Unión Demócrata Cristiana en 2022, ganó las elecciones federales de 2025 y se convirtió en canciller en mayo de 2025 al frente de una coalición con los socialdemócratas, con la promesa de reactivar la economía y reforzar la defensa de Alemania.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_SINGH">
+			<Text>Narendra Modi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_NAME">
+			<Text>Narendra Modi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_TITLES_1">
+			<Text>Primer ministro de la India</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_SUBTITLE">
+			<Text>Líder de la República de la India</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_LIVED">
+			<Text>1950 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_TEXT_1">
+			<Text>Narendra Modi nació en Vadnagar (Guyarat) en 1950 y de niño ayudó a su padre a vender té. Miembro durante años de la organización nacionalista hindú RSS, fue ministro principal de Guyarat entre 2001 y 2014. Llevó al BJP a una victoria aplastante en 2014 y desde entonces es primer ministro; en 2024 ganó un tercer mandato. Su Gobierno ha impulsado las infraestructuras, la digitalización y un mayor papel internacional para la India.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_YUDHOYONO">
+			<Text>Prabowo Subianto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_NAME">
+			<Text>Prabowo Subianto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_TITLES_1">
+			<Text>Presidente de Indonesia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_SUBTITLE">
+			<Text>Líder de la República de Indonesia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_LIVED">
+			<Text>1951 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_TEXT_1">
+			<Text>Prabowo Subianto nació en Yakarta en 1951. Antiguo general de las fuerzas especiales, fundó el partido Gerindra y se presentó sin éxito a la presidencia en 2014 y 2019 antes de ser ministro de Defensa con Joko Widodo. Ganó las elecciones de 2024 y asumió el cargo en octubre de 2024 como octavo presidente de Indonesia, con la promesa de combatir la corrupción, ofrecer comidas escolares gratuitas y ampliar la influencia del país en el exterior.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ROUHANI">
+			<Text>Mojtaba Khamenei</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_NAME">
+			<Text>Mojtaba Khamenei</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_TITLES_1">
+			<Text>Líder supremo de Irán</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_SUBTITLE">
+			<Text>Líder de la República Islámica de Irán</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_LIVED">
+			<Text>1969 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_TEXT_1">
+			<Text>Mojtaba Jamenei nació en Mashhad en 1969 y es el segundo hijo del ayatolá Alí Jamenei. Clérigo y profesor en Qom, ejerció durante años una gran influencia entre bastidores en la oficina de su padre y entre la Guardia Revolucionaria. Después de que Alí Jamenei muriera en los primeros ataques de la guerra iniciada en febrero de 2026, la Asamblea de Expertos eligió a Mojtaba como tercer líder supremo de Irán en marzo de 2026.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NETANYAHU">
+			<Text>Gadi Eisenkot</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_NAME">
+			<Text>Gadi Eisenkot</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_TITLES_1">
+			<Text>Primer ministro de Israel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_SUBTITLE">
+			<Text>Líder del Estado de Israel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_LIVED">
+			<Text>1960 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_TEXT_1">
+			<Text>Gadi Eisenkot nació en Tiberíades en 1960. Oficial de infantería de carrera, fue jefe del Estado Mayor de las Fuerzas de Defensa de Israel entre 2015 y 2019. Entró en política en 2022 y formó parte del gabinete de guerra tras los ataques de octubre de 2023, antes de fundar su propio partido, Yashar. Tras las elecciones de octubre de 2026 formó una amplia coalición y se convirtió en primer ministro en diciembre de 2026, poniendo fin al largo mandato de Benjamín Netanyahu.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_SHINZO">
+			<Text>Sanae Takaichi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_NAME">
+			<Text>Sanae Takaichi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_TITLES_1">
+			<Text>Primera ministra de Japón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_SUBTITLE">
+			<Text>Líder de Japón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_LIVED">
+			<Text>1961 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_TEXT_1">
+			<Text>Sanae Takaichi nació en la prefectura de Nara en 1961. Antigua presentadora de televisión, entró en la Cámara de Representantes en 1993 y ocupó varios ministerios, entre ellos el de Asuntos Internos y el de Seguridad Económica. Discípula de Shinzo Abe, ganó el liderazgo del Partido Liberal Democrático y en octubre de 2025 se convirtió en la primera mujer primera ministra de Japón; en 2026 reforzó su posición con una clara victoria electoral.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NIETO">
+			<Text>Claudia Sheinbaum</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_NAME">
+			<Text>Claudia Sheinbaum</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_TITLES_1">
+			<Text>Presidenta de México</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_SUBTITLE">
+			<Text>Líder de los Estados Unidos Mexicanos</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_LIVED">
+			<Text>1962 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_TEXT_1">
+			<Text>Claudia Sheinbaum nació en Ciudad de México en 1962. Física e ingeniera energética, colaboró en los informes del Grupo Intergubernamental de Expertos sobre el Cambio Climático de la ONU antes de entrar en política. Fue jefa de Gobierno de Ciudad de México entre 2018 y 2023 y, como candidata de Morena, ganó las elecciones de 2024 por amplia mayoría. En octubre de 2024 se convirtió en la primera mujer presidenta de México.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_KIM">
+			<Text>Kim Jong-un</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_NAME">
+			<Text>Kim Jong-un</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_TITLES_1">
+			<Text>Líder supremo de Corea del Norte</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_SUBTITLE">
+			<Text>Líder de la República Popular Democrática de Corea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_LIVED">
+			<Text>1984 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_TEXT_1">
+			<Text>Kim Jong-un, nieto del fundador de Corea del Norte, Kim Il-sung, se convirtió en líder supremo tras la muerte de su padre, Kim Jong-il, en diciembre de 2011. Ha consolidado un poder absoluto, ha ampliado los programas nuclear y de misiles del país y ha celebrado cumbres con los líderes de Corea del Sur, Estados Unidos y Rusia. En 2026 estrechó sus lazos con Moscú y con Pekín, y en diciembre realizó una visita de Estado a China.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HUSSAIN">
+			<Text>Shehbaz Sharif</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_NAME">
+			<Text>Shehbaz Sharif</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_TITLES_1">
+			<Text>Primer ministro de Pakistán</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_SUBTITLE">
+			<Text>Líder de la República Islámica de Pakistán</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_LIVED">
+			<Text>1951 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_TEXT_1">
+			<Text>Shehbaz Sharif nació en Lahore en 1951 en una familia de industriales y es el hermano menor del ex primer ministro Nawaz Sharif. Fue tres veces ministro principal del Punyab, donde se ganó fama de gestor enérgico. Se convirtió en primer ministro por primera vez en 2022, después de que Imran Khan fuera destituido en una moción de censura, y volvió al cargo tras las elecciones de 2024 al frente de un Gobierno de coalición.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_PUTIN">
+			<Text>Vladimir Putin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_NAME">
+			<Text>Vladimir Putin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_TITLES_1">
+			<Text>Presidente de Rusia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_SUBTITLE">
+			<Text>Líder de la Federación de Rusia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_LIVED">
+			<Text>1952 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_TEXT_1">
+			<Text>Vladímir Putin nació en Leningrado en 1952 y fue oficial del KGB antes de entrar en política en los años noventa. Llegó a la presidencia en 2000, fue primer ministro entre 2008 y 2012 y desde 2012 vuelve a ser presidente; su última reelección fue en 2024. Su mandato ha concentrado el poder en el Kremlin y, desde 2022, está marcado por la invasión a gran escala de Ucrania y el enfrentamiento con Occidente.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ALSAUD">
+			<Text>Salman bin Abdulaziz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_NAME">
+			<Text>Salman bin Abdulaziz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_TITLES_1">
+			<Text>Rey de Arabia Saudí</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_SUBTITLE">
+			<Text>Custodio de las Dos Sagradas Mezquitas</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_LIVED">
+			<Text>1935 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_TEXT_1">
+			<Text>Salmán bin Abdulaziz Al Saud nació en Riad en 1935 y es uno de los hijos del fundador del reino, Ibn Saud. Fue durante casi cinco décadas gobernador de Riad, a la que convirtió en una metrópolis moderna, y después ministro de Defensa y príncipe heredero. Es rey desde enero de 2015. Su hijo, el príncipe heredero y primer ministro Mohamed bin Salmán, dirige el Gobierno en el día a día y el programa de reformas Visión 2030.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_PARK">
+			<Text>Lee Jae-myung</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_NAME">
+			<Text>Lee Jae-myung</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_TITLES_1">
+			<Text>Presidente de Corea del Sur</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_SUBTITLE">
+			<Text>Líder de la República de Corea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_LIVED">
+			<Text>1963 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_TEXT_1">
+			<Text>Lee Jae-myung nació en una familia humilde en Andong en 1963 y trabajó de niño en fábricas antes de convertirse en abogado de derechos humanos. Fue alcalde de Seongnam y gobernador de la provincia de Gyeonggi, y perdió por poco las elecciones presidenciales de 2022. Tras la destitución del presidente Yoon Suk Yeol por declarar la ley marcial, Lee ganó las elecciones anticipadas de junio de 2025 y se convirtió en presidente.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ERDOGAN">
+			<Text>Recep Tayyip Erdoğan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_NAME">
+			<Text>Recep Tayyip Erdoğan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_TITLES_1">
+			<Text>Presidente de Turquía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_SUBTITLE">
+			<Text>Líder de la República de Turquía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_LIVED">
+			<Text>1954 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_TEXT_1">
+			<Text>Recep Tayyip Erdoğan nació en Estambul en 1954. Fue alcalde de Estambul en los años noventa, cofundó el Partido de la Justicia y el Desarrollo (AKP) y fue primer ministro entre 2003 y 2014. Elegido presidente en 2014, impulsó el paso a un sistema presidencialista y fue reelegido en 2018 y 2023. Bajo su liderazgo, Turquía ha buscado un papel más independiente entre Europa, Rusia y Oriente Próximo.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_CAMERON">
+			<Text>Andy Burnham</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_NAME">
+			<Text>Andy Burnham</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_TITLES_1">
+			<Text>Primer ministro del Reino Unido</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_SUBTITLE">
+			<Text>Líder del Reino Unido de Gran Bretaña e Irlanda del Norte</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_LIVED">
+			<Text>1970 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_TEXT_1">
+			<Text>Andy Burnham nació en Aintree (Merseyside) en 1970. Fue diputado laborista y miembro del Gobierno de Gordon Brown, sobre todo como ministro de Sanidad. En 2017 se convirtió en el primer alcalde electo del Gran Mánchester, donde se ganó el apodo de «rey del Norte». Tras la dimisión de Keir Starmer, Burnham fue elegido líder laborista sin oposición y se convirtió en primer ministro en julio de 2026.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_MARIO">
+			<Text>Giorgia Meloni</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_NAME">
+			<Text>Giorgia Meloni</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_TITLES_1">
+			<Text>Primera ministra de Italia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_SUBTITLE">
+			<Text>Líder de la República Italiana</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_LIVED">
+			<Text>1977 - ACTUALIDAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_HEADING_1">
+			<Text>Biografía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MARIO_TEXT_1">
+			<Text>Giorgia Meloni nació en Roma en 1977. Activa en la política de derechas desde la adolescencia, en 2008 se convirtió en la ministra más joven de la historia de Italia y en 2012 cofundó el partido Hermanos de Italia. Tras ganar las elecciones de 2022 se convirtió en la primera mujer presidenta del Consejo de Ministros de Italia. En 2026 su Gobierno se convirtió en el más duradero de la historia de la República Italiana.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_EARTH2014_DOM_TEXT">
+			<Text>El año 2027 amanece sobre un mundo convulso. La guerra sigue en Ucrania y Oriente Próximo ha sido sacudido por un nuevo conflicto que ha redibujado el equilibrio de poder en la región. Las grandes potencias compiten por la influencia, las guerras comerciales y los aranceles ponen a prueba viejas alianzas y la inteligencia artificial transforma a un ritmo vertiginoso economías, ejércitos y sociedades. El cambio climático trae fenómenos cada vez más extremos, mientras muchas naciones afrontan el envejecimiento de su población y profundas divisiones políticas. Las certezas de las últimas décadas han desaparecido y harán falta nuevas respuestas para asegurar un mañana mejor.[NEWLINE][NEWLINE]Este es un momento decisivo para gobernar una nación. La tarea es difícil, pero la recompensa puede ser enorme. ¿Sabrá guiar a su pueblo a través de estos tiempos turbulentos y ponerlo en el camino de la grandeza? ¿Construirá una civilización capaz de resistir el paso del tiempo?</Text>
+		</Row>
+	</Language_es_ES>
+</GameData>

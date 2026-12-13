@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Earth 2027: nuevas civilizaciones (Ucrania, Sudafrica, Argelia, Palestina) -->
+<GameData>
+	<Traits>
+		<Row><Type>TRAIT_MODERN_UKRAINE</Type><Description>TXT_KEY_TRAIT_MODERN_UKRAINE</Description><ShortDescription>TXT_KEY_TRAIT_MODERN_UKRAINE_SHORT</ShortDescription><FightWellDamaged>1</FightWellDamaged></Row>
+	</Traits>
+	<Trait_ImprovementYieldChanges>
+		<Row><TraitType>TRAIT_MODERN_UKRAINE</TraitType><ImprovementType>IMPROVEMENT_FARM</ImprovementType><YieldType>YIELD_FOOD</YieldType><Yield>1</Yield></Row>
+	</Trait_ImprovementYieldChanges>
+	<Traits>
+		<Row><Type>TRAIT_MODERN_SOUTH_AFRICA</Type><Description>TXT_KEY_TRAIT_MODERN_SOUTH_AFRICA</Description><ShortDescription>TXT_KEY_TRAIT_MODERN_SOUTH_AFRICA_SHORT</ShortDescription><NaturalWonderYieldModifier>100</NaturalWonderYieldModifier><NaturalWonderHappinessModifier>100</NaturalWonderHappinessModifier></Row>
+	</Traits>
+	<Trait_ImprovementYieldChanges>
+		<Row><TraitType>TRAIT_MODERN_SOUTH_AFRICA</TraitType><ImprovementType>IMPROVEMENT_MINE</ImprovementType><YieldType>YIELD_GOLD</YieldType><Yield>1</Yield></Row>
+	</Trait_ImprovementYieldChanges>
+	<Traits>
+		<Row><Type>TRAIT_MODERN_ALGERIA</Type><Description>TXT_KEY_TRAIT_MODERN_ALGERIA</Description><ShortDescription>TXT_KEY_TRAIT_MODERN_ALGERIA_SHORT</ShortDescription></Row>
+	</Traits>
+	<Trait_YieldChangesStrategicResources>
+		<Row><TraitType>TRAIT_MODERN_ALGERIA</TraitType><YieldType>YIELD_PRODUCTION</YieldType><Yield>1</Yield></Row>
+		<Row><TraitType>TRAIT_MODERN_ALGERIA</TraitType><YieldType>YIELD_GOLD</YieldType><Yield>1</Yield></Row>
+	</Trait_YieldChangesStrategicResources>
+	<Traits>
+		<Row><Type>TRAIT_MODERN_PALESTINE</Type><Description>TXT_KEY_TRAIT_MODERN_PALESTINE</Description><ShortDescription>TXT_KEY_TRAIT_MODERN_PALESTINE_SHORT</ShortDescription><PlotCultureCostModifier>-25</PlotCultureCostModifier></Row>
+	</Traits>
+	<Trait_ImprovementYieldChanges>
+		<Row><TraitType>TRAIT_MODERN_PALESTINE</TraitType><ImprovementType>IMPROVEMENT_PLANTATION</ImprovementType><YieldType>YIELD_FAITH</YieldType><Yield>1</Yield></Row>
+		<Row><TraitType>TRAIT_MODERN_PALESTINE</TraitType><ImprovementType>IMPROVEMENT_PLANTATION</ImprovementType><YieldType>YIELD_CULTURE</YieldType><Yield>1</Yield></Row>
+	</Trait_ImprovementYieldChanges>
+</GameData>

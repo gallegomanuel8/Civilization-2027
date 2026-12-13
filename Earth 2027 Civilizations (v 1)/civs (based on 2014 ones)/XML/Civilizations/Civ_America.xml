@@ -13,7 +13,7 @@
 				<AlphaIconAtlas>CIV_COLOR_ATLAS_MODERN</AlphaIconAtlas>
 				<MapImage>America_map.dds</MapImage>
 				<DawnOfManQuote>TXT_KEY_CIV5_EARTH2014_DOM_TEXT</DawnOfManQuote>
-				<DawnOfManImage>Biden_DOM.dds</DawnOfManImage>
+				<DawnOfManImage>Trump_DOM.dds</DawnOfManImage>
 				<DawnOfManAudio/>
 				
 			</Set>

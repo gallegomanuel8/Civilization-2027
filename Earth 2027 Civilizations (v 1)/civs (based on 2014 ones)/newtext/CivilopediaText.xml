@@ -4,29 +4,29 @@
 	<Language_en_US>
 		<!-- Barack Obama -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_NAME">
-			<Text>Barack Obama</Text>
+			<Text>Donald Trump</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_TITLES_1">
-			<Text>President of the United States of America</Text>
+			<Text>President of the United States</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_SUBTITLE">
 			<Text>Leader of the United States of America</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_LIVED">
-			<Text>1961 - PRESENT</Text>
+			<Text>1946 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_TEXT_1">
-			<Text>Born into a middle class family in Hawaii, Barack Obama earned a law degree from Harvard before settling in Chicago.  There, he climbed the ladder of Illinois politics to become one of the state's two US Senators.  Catapulting from relative obscurity with his speech at the 2004 Democratic convention, he launched an underdog campaign to take on Hillary Clinton, wife of former President Bill Clinton, for the 2008 Democratic presidential nomination.  He secured the nomination in an upset and went on to win the presidential election decisively, employing soaring rhetoric laced with promises of hope and change.  This election marked a mile-stone in American history, with Obama becoming the first African-American elected to the presidency.[NEWLINE][NEWLINE]A large Democratic majority was swept into both houses with his election, allowing the first half of his first term to proceed with landmark reforms, most prominently of finance and healthcare.  Healthcare reform, long a dream of the Democratic Party, spiraled into over 10,000 pages of byzantine regulation, prompting a backlash from individuals upset with the new restrictions.  This backlash snowballed into a wave mid-term election that gave the House of Representatives to the Republicans, splitting Congress and stymieing further progressive action.   Obama bounced back from this blow with a strong campaign that netted him re-election but failed to return Congress to the Democrats.   A second term plagued by scandals and discord led to a second wave mid-term election, placing the Senate securely in Republican hands.[NEWLINE][NEWLINE]With Congress united in opposition, Obama faces an uncertain final two years before his time as president expires.  Promising to do as much as he can within the powers of his office, it remains to be seen what more he can accomplish.</Text>
+			<Text>Born in New York City in 1946, Donald Trump built a career in real estate and television before entering politics. He served as the 45th President of the United States from 2017 to 2021 and returned to the White House in January 2025 as the 47th President, becoming the second president in history to serve two non-consecutive terms. His second term has been marked by an assertive 'America First' agenda of tariffs, tighter immigration policy and a transactional approach to alliances.</Text>
 		</Row>
 		<!-- Xi Jinping -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_NAME">
 			<Text>Xi Jinping</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_TITLES_1">
-			<Text>General Secretary of the Central Committee of the Communist Party of China</Text>
+			<Text>General Secretary and President of China</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_SUBTITLE">
 			<Text>Leader of the People's Republic of China</Text>
@@ -35,10 +35,10 @@
 			<Text>1953 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_TEXT_1">
-			<Text>The son of a veteran of the Communist revolution, Xi Jinping slowly worked his way up the ranks of power, serving in a series of positions including governor and vice president before reaching the apex of his career.  As president of the People’s Republic of China, Xi has worked to fight the corruption that bogs down China’s institutions and has sought to implement policies to strengthen China and realize the 'Chinese Dream'.  He has also cracked down on dissent and consolidated power to himself, all the while increasing the belligerence of China towards its neighbors as he attempts to increase China’s influence abroad.</Text>
+			<Text>Xi Jinping was born in Beijing in 1953, the son of a revolutionary veteran. Sent to the countryside during the Cultural Revolution, he rose through the Communist Party in Fujian, Zhejiang and Shanghai. He became General Secretary in 2012 and President in 2013, and in 2023 began an unprecedented third term. Xi has centralised power, launched the Belt and Road Initiative and pursued a more assertive role for China on the world stage.</Text>
 		</Row>
 		<!-- Vladimir Putin -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_NAME">
@@ -54,14 +54,14 @@
 			<Text>1952 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_TEXT_1">
-			<Text>A former officer of the KGB, the Soviet Union’s notorious secret police, Putin served in the Yeltsin administration following the dissolution of the USSR.  When Yeltsin resigned in 1999, Putin assumed position of acting president and began a reign that continues to this day.  Strong economic growth and successful reforms increased his popularity, allowing him to win several elections, although most of these victories were tainted by allegations of voter fraud and harassment of opposition parties.  When term-limited by the Russian Constitution, he had his right-hand man run in his stead, although it was widely assumed he pulled the strings behind the curtain.  Following this interlude, he returned to the presidency in his own right in 2012.  A deteriorating economic situation in this third term has led to a more difficult situation in Russia, compounded by sanctions enacted by many other nations in response to his invasion of Ukraine and annexation of Crimea, which was in response to the pro-Putin government of Ukraine being overthrown by a pro-Western one.  It remains to be seen whether this is the extent of Putin’s ambitions, or if he plans to rule Russia to his dying day and attempt to restore it to imperial greatness.</Text>
+			<Text>Vladimir Putin was born in Leningrad in 1952 and served as a KGB officer before entering politics in the 1990s. He became President in 2000, was Prime Minister from 2008 to 2012, and has been President again since 2012, most recently re-elected in 2024. His rule has centralised power in the Kremlin, and since 2022 it has been defined by the full-scale invasion of Ukraine and confrontation with the West.</Text>
 		</Row>
 		<!-- Shinzo Abe -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_NAME">
-			<Text>Shinzo Abe</Text>
+			<Text>Sanae Takaichi</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_TITLES_1">
 			<Text>Prime Minister of Japan</Text>
@@ -70,17 +70,17 @@
 			<Text>Leader of Japan</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_LIVED">
-			<Text>1954 - PRESENT</Text>
+			<Text>1961 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_TEXT_1">
-			<Text>Coming from a long line of politicians on both sides of his family, including a maternal grandfather who served in the Tojo administration of Imperial Japan, it is not surprising that Shinzo Abe followed in the family trade.  Educated in both Japan and America, Abe worked briefly for Kobe Steel before entering government service.  Abe transitioned from the bureaucracy to the legislature following his father’s death and slowly rose through the leadership positions of his party, the long-reigning Liberal Democratic Party (LDP).  He eventually attained the position of Prime Minister, the youngest in Japanese history, but resigned shortly thereafter due to health reasons.  A few years later his party, following a long decline in popularity, lost power for only the second time in its history.  Abe returned to a leadership position in politics and staged a comeback for his party, returning it to power and himself to the Prime Minister’s position in 2012.  As a generally conservative politician interested in financial reform and increasing nationalism, Abe has provided stable if occasionally controversial leadership.  Whether he will succeed in his vision of strengthening Japan, with its population aging and declining while its neighbors grow stronger, remains the great test of his future.</Text>
+			<Text>Sanae Takaichi was born in Nara Prefecture in 1961. A former television presenter, she entered the House of Representatives in 1993 and held several cabinet posts, including Minister of Internal Affairs and Minister for Economic Security. A protégé of Shinzo Abe, she won the leadership of the Liberal Democratic Party and in October 2025 became Japan's first female Prime Minister, later strengthening her position with a decisive election victory in 2026.</Text>
 		</Row>
 		<!-- Angel Merkel -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_NAME">
-			<Text>Angela Merkel</Text>
+			<Text>Friedrich Merz</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_TITLES_1">
 			<Text>Chancellor of Germany</Text>
@@ -89,36 +89,36 @@
 			<Text>Leader of the Federal Republic of Germany</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_LIVED">
-			<Text>1954 - PRESENT</Text>
+			<Text>1955 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_TEXT_1">
-			<Text>Growing up in East Germany, Angela Merkel earned a degree in Physical Chemistry and worked as a research scientist for several years.  Following the fall of communism in East Germany, Merkel entered politics and won a position in the Bundestag after German reunification, a seat she still holds.  Working her way up the ladder of the Christian Democratic Union party, she was eventually elected its leader following the resignation of former Chancellor Helmut Kohl.  Leading her party to victory in 2005, Merkel became the first woman to serve as Chancellor of Germany.  Her tenure has been fairly successful, providing a stabilizing force for Germany and Europe as financial crises have rocked the continent.  She has served as chairperson of the G8 and worked to bring Europe closer together.  While her administration has not been without scandal, she has managed to weather many storms and seems poised to govern Germany for many years more.</Text>
+			<Text>Friedrich Merz was born in Brilon, North Rhine-Westphalia, in 1955. A lawyer, he was a member of the European Parliament and of the Bundestag before leaving politics for business in the 2000s. He returned to lead the Christian Democratic Union in 2022, won the 2025 federal election and became Chancellor in May 2025 at the head of a coalition with the Social Democrats, promising to revive the economy and strengthen Germany's defence.</Text>
 		</Row>
 		<!-- David Cameron -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_NAME">
-			<Text>David Cameron</Text>
+			<Text>Andy Burnham</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_TITLES_1">
 			<Text>Prime Minister of the United Kingdom</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_SUBTITLE">
-			<Text>Leader of the United Kingdom</Text>
+			<Text>Leader of the United Kingdom of Great Britain and Northern Ireland</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_LIVED">
-			<Text>1966 - PRESENT</Text>
+			<Text>1970 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_TEXT_1">
-			<Text>After earning a degree from Oxford, David Cameron began his political career consecutively working at several different positions within the Conservative party bureaucracy.  Taking a break from politics in the mid 1990s, Cameron worked at a media company for several years.  He unsuccessfully stood for election to Parliament on his first go but was successful the second time around and left the private sector for good.  Rising to become the leader of the opposition in 2005, he charted a more moderate course and steered his party to success in the 2010 elections.  This success, however, was not enough to form a government outright, and so he entered into a coalition government with the much smaller Liberal Democrat party.  Running a coalition government in a time of economic downturn proved a difficult balancing act, but his government was able to enact several reforms.  In what many saw as a surprise turn of events, Cameron’s Conservative party secured a stunning re-election in 2015, picking up enough seats to govern with an outright majority as their nearest rivals fell to various upstart parties emerging out of a climate of discontent in the UK.</Text>
+			<Text>Andy Burnham was born in Aintree, Merseyside, in 1970. He was a Labour MP and served in Gordon Brown's cabinet, notably as Health Secretary. In 2017 he became the first elected Mayor of Greater Manchester, where he earned the nickname 'King of the North'. After Keir Starmer stepped down, Burnham was elected unopposed as Labour leader and became Prime Minister in July 2026.</Text>
 		</Row>
 		<!-- Francois Hollande -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_NAME">
-			<Text>Francois Hollande</Text>
+			<Text>Emmanuel Macron</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_TITLES_1">
 			<Text>President of France</Text>
@@ -127,17 +127,17 @@
 			<Text>Leader of the French Republic</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_LIVED">
-			<Text>1954 - PRESENT</Text>
+			<Text>1977 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_TEXT_1">
-			<Text>Born to a middle class family and educated at some of the finest schools, Francois Hollande decided to dedicate his life to socialist politics.  His long career saw him serve in a variety of offices, including as a member of the National Assembly, as a mayor, and as a member of one of the General Councils of France.  In 2011 he challenged Dominique Strauss-Kahn for the presidential nomination, securing it after Strauss-Kahn dropped out following a sex scandal.  In two rounds of voting Hollande defeated incumbent Nikolas Sarkozy to become President of France.  Hollande and his party then set about implementing a series of sweeping reforms, including raising taxes and expanding government services.  He has also expanded France’s role on the world stage, embarking on an expansive foreign policy that included a successful intervention in Mali to fight Islamic extremists.  Not all of Hollande’s policies have been as successful, leading his approval rating to drop as low as 12% at one point.  Whether he can fully recover and realize his ambitions for France remain to be seen.</Text>
+			<Text>Emmanuel Macron was born in Amiens in 1977. A former investment banker and Minister of the Economy, he founded his own centrist movement and in 2017 became the youngest President in French history. Re-elected in 2022, he has championed European integration and 'strategic autonomy', while facing deep political divisions at home. His second and final term ends in 2027.</Text>
 		</Row>
 		<!-- Manmohan Singh -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_NAME">
-			<Text>Manmohan Singh</Text>
+			<Text>Narendra Modi</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_TITLES_1">
 			<Text>Prime Minister of India</Text>
@@ -146,17 +146,17 @@
 			<Text>Leader of the Republic of India</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_LIVED">
-			<Text>1932 - PRESENT</Text>
+			<Text>1950 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_TEXT_1">
-			<Text>Born in what would become Pakistan, Manmohan Singh migrated to India following the partition that occurred when Britain granted the nation independence.  Achieving a doctorate in economics from Oxford, Singh subsequently held a variety of financial offices in the Indian bureaucracy, eventually rising to become Finance Minister for the nation.  He excelled at this position, implementing numerous reforms that strengthened India’s growth.  Serving as leader of the opposition when his party fell out of favor, Singh became prime minister when his party won back control of parliament in the 2004 elections, the first Sikh to do so in this majority Hindu nation.  Singh’s first term was so successful that he became only the second Indian Prime Minister to be reelected after serving a full term, a feat not achieved since Jawaharlal Nehru, the nation’s first prime minister.  The second term was less successful, plagued by scandals that resulted in his party’s defeat in the 2014 elections.</Text>
+			<Text>Narendra Modi was born in Vadnagar, Gujarat, in 1950, and as a boy helped his father sell tea. A long-time member of the Hindu nationalist RSS, he served as Chief Minister of Gujarat from 2001 to 2014. He led the BJP to a landslide victory in 2014 and has been Prime Minister ever since, winning a third term in 2024. His government has promoted infrastructure, digitalisation and a larger global role for India.</Text>
 		</Row>
 		<!-- Dilma Rousseff -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_NAME">
-			<Text>Dilma Rousseff</Text>
+			<Text>Luiz Inácio Lula da Silva</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_TITLES_1">
 			<Text>President of Brazil</Text>
@@ -165,17 +165,17 @@
 			<Text>Leader of the Federative Republic of Brazil</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_LIVED">
-			<Text>1947 - PRESENT</Text>
+			<Text>1945 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_TEXT_1">
-			<Text>The daughter of an immigrant entrepreneur and a schoolteacher, Dilma Rousseff started down the path of politics during high school when she became involved with the socialists and eventually joined armed resistance to the military dictatorship ruling Brazil at the time.  She was eventually arrested for participating in guerilla activities and served a three year sentence.  After the end of the mandatory two party system in Brazil, Rousseff helped found the Democratic Labor Party (PDT), for years working in various party and small-time political positions before transitioning to the Workers’ Party (PT) and later becoming the national Minister of Energy in the 2000s.  Following her work in that position, in which she launched a program to bring electricity to all of Brazil, she was selected as Chief of Staff for Brazilian President Luiz Lula de Silva.  Rousseff ran to succeed him 2010, winning handily to become the first woman president of Brazil.  She maintained decent popularity throughout her first term, governing from a center-left position and reducing taxes on basic consumer goods.  She won reelection in 2014 in the closes election since 1989, but in 2015 her popularity declined sharply and there were widespread protests following revelations of rampant corruption on the part of the Workers’ Party.</Text>
+			<Text>Born into poverty in Pernambuco in 1945, Lula worked as a metalworker and became a trade union leader before founding the Workers' Party. He was President of Brazil from 2003 to 2010 and returned to office in 2023. In October 2026 he won a historic fourth term, defeating Flávio Bolsonaro in a tight runoff after losing the first round, and will begin his new mandate in January 2027.</Text>
 		</Row>
 		<!-- Susilo Bambang Yudhoyono -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_NAME">
-			<Text>Susilo Bambang Yudhoyono</Text>
+			<Text>Prabowo Subianto</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_TITLES_1">
 			<Text>President of Indonesia</Text>
@@ -184,17 +184,17 @@
 			<Text>Leader of the Republic of Indonesia</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_LIVED">
-			<Text>1949 - PRESENT</Text>
+			<Text>1951 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_TEXT_1">
-			<Text>With a name that translates into English as “Well-Behaved Knight”, it was only appropriate that Susilo Bambang Yudhoyono should dream of entering military service from a young age.  Yudhoyono served a long military career, eventually rising to the rank of general, before entering politics following the resignation of the long-serving, authoritarian president Suhatro.  Serving in the cabinets of two administrations and trying, unsuccessfully, for the vice presidency, Yudhoyono eventually formed a new party and fought his way through the polls to victory in 2004.  He formed a cabinet including ministers from many parties, an attempt to build unity that was unable to ameliorate the many political rivalries in the legislature.  Encouraging free trade with neighboring nations and working for reforms in education and welfare, Yudhoyono led his country well enough to earn reelection in 2008.  Term limited in 2014, he left office yet continues to lead his party.</Text>
+			<Text>Prabowo Subianto was born in Jakarta in 1951. A former special forces general, he founded the Gerindra party and ran unsuccessfully for the presidency in 2014 and 2019 before serving as Minister of Defence under Joko Widodo. He won the 2024 election and took office in October 2024 as Indonesia's eighth president, pledging to fight corruption, provide free school meals and expand Indonesia's influence abroad.</Text>
 		</Row>
 		<!-- Tony Abbott -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_NAME">
-			<Text>Tony Abbott</Text>
+			<Text>Anthony Albanese</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_TITLES_1">
 			<Text>Prime Minister of Australia</Text>
@@ -203,17 +203,17 @@
 			<Text>Leader of the Commonwealth of Australia</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_LIVED">
-			<Text>1957 - PRESENT</Text>
+			<Text>1963 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_TEXT_1">
-			<Text>Born in London before moving to Australia as a child, Tony Abbott has had a varied life.  A Rhodes Scholar who in turns studied to become a priest, worked as a journalist, and acted as a political advisor before beginning his political career, Abbott was first elected to parliament in 1994.  While there he served in several ministerial positions while his party was in power.  When the Liberal Party lost power, he maneuvered his way to become leader of the opposition before leading the Liberals back to power in 2013.  His administration has seen a reduction in tax rates and regulations, a furtherance of free trade, and legislation against illegal immigration.</Text>
+			<Text>Anthony Albanese was born in Sydney in 1963 and raised by a single mother in public housing. A long-serving Labor member of parliament and minister, he became leader of the Australian Labor Party in 2019 and Prime Minister in May 2022. He won a second term with an increased majority in May 2025, governing in a period of cost-of-living pressures and growing strategic competition in the Indo-Pacific.</Text>
 		</Row>
 		<!-- Stephen Harper -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_NAME">
-			<Text>Stephen Harper</Text>
+			<Text>Mark Carney</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_TITLES_1">
 			<Text>Prime Minister of Canada</Text>
@@ -222,17 +222,17 @@
 			<Text>Leader of Canada</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_LIVED">
-			<Text>1959 - PRESENT</Text>
+			<Text>1965 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_TEXT_1">
-			<Text>Raised in Toronto, Stephen Harper moved to Alberta and worked for Imperial Oil for many years.  While earning degrees in economics from the University of Calgary, Harper became involved with the Reform Party of Canada, eventually winning a seat in Parliament in 1993.  Harper rose to prominence in the party but clashed with many of its leaders, eventually resigning in 1997 to join a think tank and embark on political advocacy from outside the system.  Reentering politics in 2002 with his election to the leadership of the Canadian Alliance party, a successor of the Reform party, Harper returned to parliament and assumed position as leader of the opposition.  When the Conservative Party of Canada was formed by a merger of the Canadian Alliance with the Progressive Conservative Party Harper won election to become its first leader.  After the 2006 election gave the Conservatives the most seats in parliament, albeit short of a majority, Harper formed a minority government and became Prime Minister.  In the subsequent elections of 2008 and 2011 the Conservatives gained seats each time, eventually reaching majority status.  The Harper administration has generally governed as a center-right regime, promoting free trade, asserting Canada’s sovereignty in the Arctic, reducing environmental restrictions, and being vigorously involved in foreign policy.</Text>
+			<Text>Mark Carney was born in Fort Smith, Northwest Territories, in 1965. An economist, he served as Governor of the Bank of Canada during the 2008 financial crisis and later as Governor of the Bank of England. He won the Liberal Party leadership and became Prime Minister in March 2025, then led the Liberals to victory in the April 2025 election, focusing on economic resilience and Canada's sovereignty amid tensions with the United States.</Text>
 		</Row>
 		<!-- Enrique Pena Nieto -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_NAME">
-			<Text>Enrique Pena Nieto</Text>
+			<Text>Claudia Sheinbaum</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_TITLES_1">
 			<Text>President of Mexico</Text>
@@ -241,13 +241,13 @@
 			<Text>Leader of the United Mexican States</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_LIVED">
-			<Text>1966 - PRESENT</Text>
+			<Text>1962 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_TEXT_1">
-			<Text>Hailing from a middle class family in central Mexico, Enrique Pena Nieto had political ambitions from a young age.  Earning degrees in law and business administration, Nieto worked briefly in the private sector before serving in various appointed political positions.  In the early 2000s he entered electoral politics, first winning a position in his hometown before going on to win the governorship of the State of Mexico.  Nieto entered office with the ambitious plan to deliver on 608 promises to the people, and while not all of them were achieved he did manage to make great strides in infrastructure and healthcare in the state.  Following his term as governor he ran for president and won, bringing his party, the Institutional Revolutionary Party (PRI), back to power after 12 years in the opposition.  As president, Nieto was able to cooperate with several of the other political parties to implement various educational, financial, and telecommunications reforms.  Nieto has also increased the size of the federal law enforcement divisions in Mexico to try to combat widespread violence perpetrated by the various drug cartels.  Reform of the energy sector, to include ending the government oil monopoly, was also attempted without success due to political opposition.  Nieto has also faced controversy, especially concerning the issue of media influence and the use of force in keeping the peace.</Text>
+			<Text>Claudia Sheinbaum was born in Mexico City in 1962. A physicist and energy engineer, she contributed to the reports of the UN Intergovernmental Panel on Climate Change before entering politics. She served as Mayor of Mexico City from 2018 to 2023 and, as the candidate of the Morena party, won the 2024 election by a landslide. In October 2024 she became the first woman to serve as President of Mexico.</Text>
 		</Row>
 		<!-- Cristina Fernandez de Kirchner -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIRCHNER_NAME">
@@ -289,83 +289,83 @@
 		</Row>
 		<!-- Abdullah bin Abdulaziz al-Saud -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_NAME">
-			<Text>Abdullah bin Abdulaziz al-Saud</Text>
+			<Text>Salman bin Abdulaziz</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_TITLES_1">
 			<Text>King of Saudi Arabia</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_SUBTITLE">
-			<Text>Leader of the Kingdom of Saudi Arabia</Text>
+			<Text>Custodian of the Two Holy Mosques</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_LIVED">
-			<Text>1924 - PRESENT</Text>
+			<Text>1935 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_TEXT_1">
-			<Text>One of the many sons of King Abdulaziz ibn Saud, the founder of modern Saudi Arabia, Abdullah did not ascend to the throne until he was in his 80s.  For the majority of his life Abdullah served in a variety of positions under the administrations of his brothers who preceded him to the throne, including a stint as mayor of Mecca and a long reign as commander of the Saudi National Guard.  Modernizing the guard and maintaining his hold over it combined with a skill at diplomacy helped Abdullah navigate the treacherous family politics that developed among the hundreds of descendants of ibn Saud.  Eventually rising to the position of heir apparent for his brother King Fahd, Abdullah became the regent of the kingdom after Fahd suffered a stroke, serving in this capacity for ten years before achieving the throne in his own right.  As a ruler Abdullah has maintained Arabia’s oppressive Wahhabi Sharia legal code, although he has loosened it slightly in comparison to his predecessors.  Abdullah also sought to expand trade and increase Arabia’s influence in the Middle East.  Abdullah died in 2015, at the age of 90, and the crown passed to his younger half-brother Salman.</Text>
+			<Text>Salman bin Abdulaziz Al Saud was born in Riyadh in 1935, one of the sons of the kingdom's founder, Ibn Saud. He served for almost five decades as Governor of Riyadh, transforming it into a modern metropolis, and later as Minister of Defence and Crown Prince. He became King in January 2015. His son, Crown Prince and Prime Minister Mohammed bin Salman, now leads the day-to-day government and the Vision 2030 reform programme.</Text>
 		</Row>
 		<!-- Recep Tayyip Erdogan -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_NAME">
-			<Text>Recep Tayyip Erdogan</Text>
+			<Text>Recep Tayyip Erdoğan</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_TITLES_1">
-			<Text>Prime Minister of Turkey</Text>
+			<Text>President of Turkey</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_SUBTITLE">
-			<Text>Leader of the Republic of Turkey</Text>
+			<Text>Leader of the Republic of Türkiye</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_LIVED">
 			<Text>1954 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_TEXT_1">
-			<Text>Born in Istandbul, Recep Tayyip Erdogan earned a business degree and played semi-pro association football (soccer) before entering politics.  Erdogan joined an Islamist political party and won election as mayor of Istanbul, proving himself a talented and effective governor.  His party was later proscribed for posing a threat to the secular character of Turkish government, and Erdogan himself was imprisoned after a public reading of a poem which included the line “our mosques are our barracks, the domes our helmets, the minarets our bayonets, and the faithful our soldiers”.  Although the term of imprisonment was short, the punishment included a life-long ban from running for election.  Undeterred, Erdogan started his own political party, which soon won parliamentary elections.  The law banning him from electoral participation was lifted shortly before this victory, allowing him to ride the wave to power and become prime minister.  During his administration, Erdogan has made peace with the Kurds, shepherded his country successfully through economic turmoil, and invested in infrastructure, healthcare, and education.  Erdogan has also consolidated power, started transitioning Turkey from a secular state to a more Islamist one, cracked down on dissent, and watched as several of his political allies were exposed as corrupt.  He has also fostered a revival of Ottoman traditions, leading some to speculate that he has grander schemes than simply presiding as President over Turkey.</Text>
+			<Text>Recep Tayyip Erdoğan was born in Istanbul in 1954. He was Mayor of Istanbul in the 1990s, co-founded the Justice and Development Party (AKP) and served as Prime Minister from 2003 to 2014. Elected President in 2014, he oversaw the change to an executive presidential system and won re-election in 2018 and 2023. Under his leadership Turkey has sought a more independent role between Europe, Russia and the Middle East.</Text>
 		</Row>
 		<!-- Mamnoon Hussain -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_NAME">
-			<Text>Mamnoon Hussain</Text>
+			<Text>Shehbaz Sharif</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_TITLES_1">
-			<Text>President of Pakistan</Text>
+			<Text>Prime Minister of Pakistan</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_SUBTITLE">
 			<Text>Leader of the Islamic Republic of Pakistan</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_LIVED">
-			<Text>1940 - PRESENT</Text>
+			<Text>1951 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_TEXT_1">
-			<Text>Born in what is now India, Mamnoon Hussain’s family moved to Pakistan after the partition of India following independence from the British Empire.  After earning a degree in commerce from the Karachi University he entered the family shoe-making business before striking out on his own with a textile business.  He later became a political activist and joined the Pakistani Muslim League, eventually being appointed the party’s minister of finance by Nawaz Sharif.  Later Hussain served as Governor of Sindh, after which he was elected President of Pakistan with the help of Sharif, who currently serves as the nation’s Prime Minister.</Text>
+			<Text>Shehbaz Sharif was born in Lahore in 1951 into a family of industrialists and is the younger brother of former Prime Minister Nawaz Sharif. He served three terms as Chief Minister of Punjab, earning a reputation as an energetic administrator. He first became Prime Minister in 2022 after Imran Khan was removed by a no-confidence vote, and returned to office after the 2024 election at the head of a coalition government.</Text>
 		</Row>
 		<!-- Hassan Rouhani -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_NAME">
-			<Text>Hassan Rouhani</Text>
+			<Text>Mojtaba Khamenei</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_TITLES_1">
-			<Text>President of Iran</Text>
+			<Text>Supreme Leader of Iran</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_SUBTITLE">
 			<Text>Leader of the Islamic Republic of Iran</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_LIVED">
-			<Text>1948 - PRESENT</Text>
+			<Text>1969 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_TEXT_1">
-			<Text>Born Hassan Fereydun, he changed his name to Rouhani, meaning “Spiritual Cleric”, to reflect his religious devotion.  Educated in religion at the Qom Seminary and in law at the University of Tehran, Rouhani joined the military and simultaneously advocated for revolution.  After revolution came with the overthrow of the last Shah of Iran, Rouhani was elected to parliament.  He served as a member of the Supreme Council of Defense and was also a deputy commander in the Iran-Iraq War.  Winning the presidency in 2013, Rouhani is generally seen as more moderate than his predecessor, Mahmoud Ahmadinejad, although Iran has continued its pursuit of nuclear weapons as well as its support for the Assad dictatorship in Syria and various terrorist groups.  The ultimate power in Iran, of course, rests not with the president but with the Supreme Leader Ali Khomeini, a Muslim cleric whose approval is required both to pass laws and to run for office in the nation, so Rouhani’s exactly level of control over Iran’s policies is difficult to discern.</Text>
+			<Text>Mojtaba Khamenei was born in Mashhad in 1969, the second son of Ayatollah Ali Khamenei. A cleric who taught in Qom, he long held influence behind the scenes in his father's office and among the Revolutionary Guards. After Ali Khamenei was killed in the opening strikes of the war that began in February 2026, the Assembly of Experts chose Mojtaba as Iran's third Supreme Leader in March 2026.</Text>
 		</Row>
 		<!-- Park Geun-hye -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_NAME">
-			<Text>Park Geun-hye</Text>
+			<Text>Lee Jae-myung</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_TITLES_1">
 			<Text>President of South Korea</Text>
@@ -374,36 +374,36 @@
 			<Text>Leader of the Republic of Korea</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_LIVED">
-			<Text>1952 - PRESENT</Text>
+			<Text>1963 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_TEXT_1">
-			<Text>The daughter of a former South Korean dictator, Park Geun-hye suffered tragedy during early adulthood when her mother and some time later father were both assassinated.  Entering politics on her own in the 1990s, Park was elected to parliament in 1998 and rose to party leadership in the early 2000s when her party was weakened and facing several setbacks.  Park assisted her party to a political comeback and was eventually nominated as its candidate for the presidency, which she won following a vigorous and controversial election.  Park became the first woman to lead South Korea as president and has enjoyed relatively high approval ratings.  While governing she has focused on economic liberalization and welfare expansion, as well as deftly handling foreign policy with respect to the North Korean situation, managing to secure the support of such disparate nations as the USA, Russia, and China.</Text>
+			<Text>Lee Jae-myung was born into a poor family in Andong in 1963 and worked in factories as a child before becoming a human rights lawyer. He served as Mayor of Seongnam and Governor of Gyeonggi Province, and narrowly lost the 2022 presidential election. After President Yoon Suk Yeol was removed from office over his declaration of martial law, Lee won the snap election of June 2025 and became President.</Text>
 		</Row>
 		<!-- Kim Jong-un -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_NAME">
 			<Text>Kim Jong-un</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_TITLES_1">
-			<Text>Sumpreme Leader of North Korea</Text>
+			<Text>Supreme Leader of North Korea</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_SUBTITLE">
 			<Text>Leader of the Democratic People's Republic of Korea</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_LIVED">
-			<Text>1983 - PRESENT</Text>
+			<Text>1984 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_TEXT_1">
-			<Text>The son and grandson of the former communist dictators of North Korea, Kim Jong-un has followed in his predecessors’ footsteps.  Living in lavish luxury while oppressing his people, many of who live in squalid poverty, Kim continues the now 67 year reign of authoritarianism in the north half of the divided Korea.  The third son of Kim Jong-il, Jong-un was selected as the designated successor because he was thought of all his siblings to most resemble his father in temperament and will.  How much longer the North Koreans will have to suffer under the rule of the Kims is anyone’s guess.</Text>
+			<Text>Kim Jong-un, the grandson of North Korea's founder Kim Il-sung, became Supreme Leader after the death of his father Kim Jong-il in December 2011. He has consolidated absolute power, expanded the country's nuclear and missile programmes, and held summits with the leaders of South Korea, the United States and Russia. In 2026 he deepened ties with both Moscow and Beijing, paying a state visit to China in December.</Text>
 		</Row>
 		<!-- Benjamin Netanyahu -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_NAME">
-			<Text>Benjamin Netanyahu</Text>
+			<Text>Gadi Eisenkot</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_TITLES_1">
 			<Text>Prime Minister of Israel</Text>
@@ -412,13 +412,13 @@
 			<Text>Leader of the State of Israel</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_LIVED">
-			<Text>1949 - PRESENT</Text>
+			<Text>1960 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_TEXT_1">
-			<Text>Born in Tel Aviv, Benjamin Netanyahu served in the Israeli Defense Force during the Six Day War and the Yom Kippur War and also took part in several special forces missions, during one of which he was shot in the shoulder.  Following his military service, Netanyahu earned a degree from MIT and worked as an economic consultant.  He quit and founded an anti-terror institute following the death of his brother during a hostage rescue mission.  Later he served as Israel’s ambassador to the United Nations, before entering politics as a member of the conservative Likud party.  After achieving leadership of the party, Netanyahu was elected Prime Minister in 1996, becoming the youngest prime minister in Israeli history and the first born in Israel after the foundation of the modern Jewish state.  A series of scandals and a failure to move the Israeli-Palestinian peace process forward led to his defeat in the following election, after which he reentered the private sector.  In the early 2000s he returned to politics to serve as Finance Minister in Ariel Sharon’s administration once Likud had regained power.  While in this position Netanyahu implemented a series of economic reforms that improved the nation’s economic situation.  Disagreements within Likud led to a fracturing of the party, following which Netanyahu regained leadership of the party.  He served as leader of the opposition for three years before once again being elected prime minister.  A hardliner on foreign policy, Netanyahu has promoted a strong defense of the nation, which has helped him retain popularity despite weathering many storms.  Netanyahu in 2015 became only the second prime minister in Israeli history to be elected to the position four times, and he is on his way to becoming the longest serving prime minister the nation has ever had.</Text>
+			<Text>Gadi Eisenkot was born in Tiberias in 1960. A career infantry officer, he served as Chief of the General Staff of the Israel Defense Forces from 2015 to 2019. He entered politics in 2022 and sat in the war cabinet after the attacks of October 2023, before founding his own party, Yashar. After the October 2026 election he formed a broad coalition and became Prime Minister in December 2026, ending Benjamin Netanyahu's long tenure.</Text>
 		</Row>
 		<!-- Adly Mansour -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MANSOUR_NAME">
@@ -453,10 +453,10 @@
 			<Text>1954 - PRESENT</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SISI_HEADING_1">
-			<Text>Background</Text>
+			<Text>Biography</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SISI_TEXT_1">
-			<Text>Born and raised in Cairo, Abdel Fattah el-Sisi entered a long military career which culminated with his promotion to Field Marshal, the highest rank in the army.  Sisi served on the Supreme Council of the Armed Forces during the Egyptian revolution that overthrew the military dictator Hosni Mubarak, later being installed as commander in chief.  After the elected government of Mohammed Morsi’s Muslim Brotherhood lost public support, Sisi staged a coup and ousted the government, installing a military council to serve in the interim between elections.  Seeing his own popularity rising, Sisi resigned from the military and entered politics, winning election to become the President of Egypt.  Sisi’s administration has opposed radical Islam and attempted to promote a more tolerant society in the nation.  Facing a severe economic situation, the Sisi government has cut government spending and reshuffled funds to the widening of the Suez Canal, in the hopes that this investment will pay dividends in the future.  On the foreign policy front, Sisi has strengthened his nation’s relationship with other Arab countries and with Russia, but has seen the relationship with Turkey and the United States decline.  Whether he will be able to rescue his nation from the many troubles that beset it remains to be seen.</Text>
+			<Text>Abdel Fattah el-Sisi was born in Cairo in 1954 and made his career in the Egyptian army, becoming head of military intelligence and later Minister of Defence. He led the removal of President Mohamed Morsi in 2013 and was elected President in 2014, winning re-election in 2018 and 2023. His government has focused on security and large infrastructure projects such as the New Administrative Capital, and he has said his presidency will end in 2030.</Text>
 		</Row>
 		<!-- Goodluck Jonathan -->
 		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_JONATHAN_NAME">
@@ -567,7 +567,7 @@
 		
 		<!-- Dawn of Man -->
 		<Row Tag="TXT_KEY_CIV5_EARTH2014_DOM_TEXT">
-			<Text>The year 2021 dawns on a troubled world.  Crises, both great and small, beset the globe from all corners.  In the west, the lingering effects of economic recession threaten to produce longlasting malaise.  The Middle East is in turmoil, with unrest and even civil war errupting across the region.  Africa continues to struggle with the perennial problems that have plauged the continent.	 The great nations of the East jockey for power, their posturing potentially threatening the tranquility that has nutured their rise.  Across the world many nations face a looming demographic	crisis, with aging and declining populations posing problems never faced before. In addition, the COVID-19 virus and its variants ravage the world, causing death, economic turmoil, and often deepening already existing divides. The assumptions underpinning the successes of the previous century may no longer hold, and new ways of thinking and acting may have to be developed to ensure a better tomorrow.[NEWLINE][NEWLINE]Now is a consequential time to lead a nation.  The task is difficult, but the rewards can be great.  Will you lead your people successfully through these troubled times and put them on a path towards greatness?  Can you build a civilization that will stand the test of time?</Text>
+			<Text>The year 2027 dawns on a world in upheaval. War still rages in Ukraine, and the Middle East has been shaken by a new conflict that has redrawn the balance of power in the region. Great powers compete for influence, trade wars and tariffs strain old alliances, and artificial intelligence is transforming economies, armies and societies at a breathtaking pace. Climate change brings ever more extreme weather, while many nations face ageing populations and deep political divisions. The certainties of the past decades are gone, and new answers will be needed to secure a better tomorrow.[NEWLINE][NEWLINE]Now is a consequential time to lead a nation. The task is difficult, but the rewards can be great. Will you lead your people successfully through these troubled times and put them on a path towards greatness? Can you build a civilization that will stand the test of time?</Text>
 		</Row>
 	</Language_en_US>
 </GameData>

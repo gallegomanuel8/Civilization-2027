@@ -21,8 +21,8 @@
       <IconAtlas>ANIMEITALY_ATLAS</IconAtlas>
       <AlphaIconAtlas>ANIMEITALY_ATLAS</AlphaIconAtlas>
       <MapImage>MapRome512.dds</MapImage>
-      <DawnOfManQuote>TXT_KEY_CIV5_DAWN_MODERN_ITALY_TEXT</DawnOfManQuote>
-      <DawnOfManImage>Draghi_DOM.dds</DawnOfManImage>
+      <DawnOfManQuote>TXT_KEY_CIV5_EARTH2014_DOM_TEXT</DawnOfManQuote>
+      <DawnOfManImage>Meloni_DOM.dds</DawnOfManImage>
       <DawnOfManAudio>AS2D_DOM_SPEECH_MODERN_ITALY</DawnOfManAudio>
       <SoundtrackTag>ROME</SoundtrackTag>
     </Row>

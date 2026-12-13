@@ -187,7 +187,7 @@
 			<XPValueAttack>3</XPValueAttack>
 			<XPValueDefense>3</XPValueDefense>
 			<Conscription>1</Conscription>
-			<UnitArtInfo>ART_DEF_UNIT_PARATROOPER</UnitArtInfo>
+			<UnitArtInfo>ART_DEF_UNIT_ES_BOINAS</UnitArtInfo>
 			<UnitFlagAtlas>WAW_UNIT_FLAG_ATLAS_B</UnitFlagAtlas>
 			<UnitFlagIconOffset>60</UnitFlagIconOffset>
 			<IconAtlas>MODERN_SPAIN_UNIT_ATLAS</IconAtlas>
@@ -486,7 +486,7 @@
 			<XPValueDefense>3</XPValueDefense>
 			<SpecialCargo>SPECIALUNIT_MISSILE</SpecialCargo>
 			<DomainCargo>DOMAIN_AIR</DomainCargo>
-			<UnitArtInfo>ART_DEF_UNIT_SCORPENE_CLASS_SUBMARINE888</UnitArtInfo>
+			<UnitArtInfo>ART_DEF_UNIT_ES_S81</UnitArtInfo>
 			<IconAtlas>MODERN_SPAIN_UNIT_ATLAS</IconAtlas>
 			<PortraitIndex>14</PortraitIndex>
 			<UnitFlagAtlas>WAW_UNIT_FLAG_ATLAS_B</UnitFlagAtlas>

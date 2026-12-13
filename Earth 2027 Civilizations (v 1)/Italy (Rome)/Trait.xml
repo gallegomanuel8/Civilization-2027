@@ -121,7 +121,7 @@
       <Text>+2 [ICON_GOLD] Gold from Great Person Improvements. +1 [ICON_CULTURE] Culture from Plantation improvements.</Text>
     </Row>
     <Row Tag="TXT_KEY_TRAIT_MODERN_ITALY_SHORT">
-      <Text>Super Mario</Text>
+      <Text>Made in Italy</Text>
     </Row>
   </Language_en_US>
 </GameData>

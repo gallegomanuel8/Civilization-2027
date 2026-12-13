@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Earth 2027: iconos de los lideres actualizados -->
+<GameData>
+	<IconTextureAtlases>
+		<Row>
+			<Atlas>EARTH2027_LEADER_ATLAS</Atlas>
+			<IconSize>256</IconSize>
+			<Filename>Leaders2027Atlas256.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>3</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>EARTH2027_LEADER_ATLAS</Atlas>
+			<IconSize>128</IconSize>
+			<Filename>Leaders2027Atlas128.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>3</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>EARTH2027_LEADER_ATLAS</Atlas>
+			<IconSize>80</IconSize>
+			<Filename>Leaders2027Atlas80.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>3</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>EARTH2027_LEADER_ATLAS</Atlas>
+			<IconSize>64</IconSize>
+			<Filename>Leaders2027Atlas64.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>3</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>EARTH2027_LEADER_ATLAS</Atlas>
+			<IconSize>45</IconSize>
+			<Filename>Leaders2027Atlas45.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>3</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>EARTH2027_LEADER_ATLAS</Atlas>
+			<IconSize>32</IconSize>
+			<Filename>Leaders2027Atlas32.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>3</IconsPerColumn>
+		</Row>
+	</IconTextureAtlases>
+</GameData>

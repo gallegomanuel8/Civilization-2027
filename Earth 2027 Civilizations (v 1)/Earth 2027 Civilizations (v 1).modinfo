@@ -45,28 +45,6 @@
     <File md5="92D6156073219E3D0CCDC704B39AB66A" import="1">civs (based on 2014 ones)/art/atlases/LeaderIconsModernAtlas256_New.dds</File>
     <File md5="8840D5B29232FDBCF6AE3071604460A7" import="1">civs (based on 2014 ones)/art/atlases/LeaderIconsModernAtlas64.dds</File>
     <File md5="94162364BBC99A79416C8C5D06302D59" import="1">civs (based on 2014 ones)/art/atlases/LeaderIconsModernAtlas64_New.dds</File>
-    <File md5="443F1934056003626575363D7B5EAD24" import="1">civs (based on 2014 ones)/art/DOM/Abdulaziz_DOM.dds</File>
-    <File md5="29684D9E37B8775BC830056E9B4B4058" import="1">civs (based on 2014 ones)/art/DOM/Bennett_DOM.dds</File>
-    <File md5="7D0C3E57B67B95EC62E5990F8DC9C556" import="1">civs (based on 2014 ones)/art/DOM/Biden_DOM.dds</File>
-    <File md5="DE384EA24913B61401316BFEBD952C0E" import="1">civs (based on 2014 ones)/art/DOM/Bolsonaro_DOM.dds</File>
-    <File md5="6B14B9CFE9FFA14C7D101DBB71FB1537" import="1">civs (based on 2014 ones)/art/DOM/Draghi_DOM.dds</File>
-    <File md5="C1EEDB2152E3DF5265A19E304089D695" import="1">civs (based on 2014 ones)/art/DOM/Erdogan_DoM.dds</File>
-    <File md5="9DFC47C9566D93F9A416951D980C34AE" import="1">civs (based on 2014 ones)/art/DOM/Jae-in_DOM.dds</File>
-    <File md5="261411CAF1F733D948D23F59B97108EC" import="1">civs (based on 2014 ones)/art/DOM/Johnson_DOM.dds</File>
-    <File md5="7A4B34FA8AF237F381F230AB16C4875D" import="1">civs (based on 2014 ones)/art/DOM/Khamenei_DOM.dds</File>
-    <File md5="2F7627A9208A073F1A8E0036C9AAE310" import="1">civs (based on 2014 ones)/art/DOM/Khan_DOM.dds</File>
-    <File md5="7AC18592BC330CA21594E7E743BA32C0" import="1">civs (based on 2014 ones)/art/DOM/Kim_DoM.dds</File>
-    <File md5="F66064B60CC1388F3B2CF0CB53AF31BF" import="1">civs (based on 2014 ones)/art/DOM/Kishida_DOM.dds</File>
-    <File md5="F4DB9360E465E7DA191A40E7E782934C" import="1">civs (based on 2014 ones)/art/DOM/Macron_DOM.dds</File>
-    <File md5="9B520E8D4B61022B6E8833E43537AA54" import="1">civs (based on 2014 ones)/art/DOM/Merkel_DoM.dds</File>
-    <File md5="9BD73948C7462FF301D8EE6E1B82962F" import="1">civs (based on 2014 ones)/art/DOM/Modi_DOM.dds</File>
-    <File md5="8597EE45B7C4AA5DF4E7B9608FA0E4E8" import="1">civs (based on 2014 ones)/art/DOM/Morrison_DOM.dds</File>
-    <File md5="482ED1F067C68E054B5845353C33E6EC" import="1">civs (based on 2014 ones)/art/DOM/Obrador_DOM.dds</File>
-    <File md5="D8024A0FDDB0029B1068DF668343301A" import="1">civs (based on 2014 ones)/art/DOM/Putin_DoM.dds</File>
-    <File md5="3BB32D448F87C9A0F059DD702D26B903" import="1">civs (based on 2014 ones)/art/DOM/Sisi_DoM.dds</File>
-    <File md5="F0DE149278D289D33715BA45D0A34A5D" import="1">civs (based on 2014 ones)/art/DOM/Trudeau_DOM.dds</File>
-    <File md5="431D7DB8EEA4A945041A2F618B50EF03" import="1">civs (based on 2014 ones)/art/DOM/Widodo_DOM.dds</File>
-    <File md5="0A1AC9F3675FF86A482E15168066C425" import="1">civs (based on 2014 ones)/art/DOM/Xi_DoM.dds</File>
     <File md5="9309774C33232FFC6E47E09F56BDD3C5" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_attack_city_to_run.dge</File>
     <File md5="FA9CE373BB700CFCD8F0FA3A955B1E69" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_attack_to_run_graph.dge</File>
     <File md5="BA4F6AEB27527AB47CC284B27C8288A8" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_bombard_defend_loop_graph.dge</File>
@@ -155,7 +133,6 @@
     <File md5="CCEE19B5A0E7AE186838E1A5A0EE0D33" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_tank_mg_2gun.ftsxml</File>
     <File md5="B233D27FC1FA1DB1127E263DC20D30DB" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_mechanized_aim_state_01.fsmxml</File>
     <File md5="75C5BA4CEC139C9EAFA47AE912EAB3EC" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_modern_ship_aim_state_01.fsmxml</File>
-    <File md5="5E851C89D57470EF63819F3474DA8A30" import="1">civs (based on 2014 ones)/art/Leaders/Ali_Khamenei.dds</File>
     <File md5="46F2175EB751BCE0AAD47460EC0CA3E2" import="0">civs (based on 2014 ones)/XML/GameInfo/believes.xml</File>
     <File md5="F21581383508594C12B073C20F66761F" import="0">civs (based on 2014 ones)/XML/GameInfo/religions.xml</File>
     <File md5="9ABA1D57F24EEADA68E5F6328A9AE95C" import="0">civs (based on 2014 ones)/newtext/MinorCivText.xml</File>
@@ -166,27 +143,6 @@
     <File md5="807478E09BC37510BB0D494E159C482F" import="0">civs (based on 2014 ones)/Units/SpecialUnits.xml</File>
     <File md5="6D41F5AC862009ED275B9BAF830F7888" import="0">civs (based on 2014 ones)/Units/Units.xml</File>
     <File md5="6A3627D0CC6815BEC96C3F36254C11A4" import="0">civs (based on 2014 ones)/XML/Interface/Colors.xml</File>
-    <File md5="808478F7F56F94541CF108B6DA6EF8F2" import="1">civs (based on 2014 ones)/art/Leaders/Andres_Manuel_Lopez_Obrador.dds</File>
-    <File md5="AC1E4B7BC30752C147D7F168FB3E1641" import="1">civs (based on 2014 ones)/art/Leaders/Boris_Johnson.dds</File>
-    <File md5="764B347019A0A236A15475D907FDB2D6" import="1">civs (based on 2014 ones)/art/Leaders/Emmanuel_Macron.dds</File>
-    <File md5="78887B52D6084D641A763D47BF829C40" import="1">civs (based on 2014 ones)/art/Leaders/Erdogan.dds</File>
-    <File md5="C358F62204869815B50301DEB32888F4" import="1">civs (based on 2014 ones)/art/Leaders/Fumio_Kishida.dds</File>
-    <File md5="549EC19D6BEC0F9CDC4DFE736EEC37AF" import="1">civs (based on 2014 ones)/art/Leaders/Imran_Khan.dds</File>
-    <File md5="4AA4108EA700655FD45E33F0E4FF4E7E" import="1">civs (based on 2014 ones)/art/Leaders/Jair_Bolsonaro.dds</File>
-    <File md5="0BFF3DF81F556972839BD0603CDF8276" import="1">civs (based on 2014 ones)/art/Leaders/Joe_Biden.dds</File>
-    <File md5="F1C439306686939C4E6A7C721F3B351C" import="1">civs (based on 2014 ones)/art/Leaders/Joko_Widodo.dds</File>
-    <File md5="42B4C07766E5CCB607C6DD57EB592FC9" import="1">civs (based on 2014 ones)/art/Leaders/Justin_Trudeau.dds</File>
-    <File md5="B7443054E7127AF7F3182CA25983D379" import="1">civs (based on 2014 ones)/art/Leaders/Kim.dds</File>
-    <File md5="C6A6B657345C05631C150378B2C6E0BB" import="1">civs (based on 2014 ones)/art/Leaders/Mario_Draghi.dds</File>
-    <File md5="CFB6AB1A805C4E61E0814E36864D52D9" import="1">civs (based on 2014 ones)/art/Leaders/Merkel.dds</File>
-    <File md5="FCC87204843ED516BBC3A963F60A67F2" import="1">civs (based on 2014 ones)/art/Leaders/Moon_Jae-in.dds</File>
-    <File md5="712D954B430592BD180E0CFF2EB8F0C4" import="1">civs (based on 2014 ones)/art/Leaders/Naftali_Bennett.dds</File>
-    <File md5="D11C69EB9F313BF4F1F7DF14A1D9D394" import="1">civs (based on 2014 ones)/art/Leaders/Narendra_Modi.dds</File>
-    <File md5="5F1A11950875289BD270972CFAE29879" import="1">civs (based on 2014 ones)/art/Leaders/Putin.dds</File>
-    <File md5="71E609D878B74650E1E99B0623388541" import="1">civs (based on 2014 ones)/art/Leaders/Salman_bin_Abdulaziz.dds</File>
-    <File md5="D39269C89EBE5874C6450209E71A7E08" import="1">civs (based on 2014 ones)/art/Leaders/Scott_Morrison.dds</File>
-    <File md5="B438E7C79BC49B84689665AA25CD4094" import="1">civs (based on 2014 ones)/art/Leaders/Sisi.dds</File>
-    <File md5="AB7C79BB46C35CCFC8AFC3617A78540E" import="1">civs (based on 2014 ones)/art/Leaders/Xi.dds</File>
     <File md5="7F9A70E1BEF6FF16F4F60580E616D89E" import="1">civs (based on 2014 ones)/art/Maps/America_map.dds</File>
     <File md5="1755B027A75A20CE1FB7146D25F6DB27" import="1">civs (based on 2014 ones)/art/Maps/Argentina_map.dds</File>
     <File md5="2BBDD7ABFF71B4095D98E61A6A82B8E6" import="1">civs (based on 2014 ones)/art/Maps/Australia_map.dds</File>
@@ -297,7 +253,7 @@
     <File md5="ED4A5AB326883371F14E49AA082574D5" import="0">civs (based on 2014 ones)/art/units/uss_nimitz/USS_Nimitz_diff.dds</File>
     <File md5="2FF87861C6F97D3DE71A8148E98FD294" import="0">civs (based on 2014 ones)/art/units/uss_nimitz/USS_Nimitz_sref.dds</File>
     <File md5="B982200B8AFDD8E1E5AF0BAB4D2EA25E" import="0">civs (based on 2014 ones)/newtext/BuildingText.xml</File>
-    <File md5="F7213E28A8F28FA1993FDF988C6C832C" import="0">civs (based on 2014 ones)/newtext/CivilopediaText.xml</File>
+    <File md5="E2A5C48C5D061EA021F6AE412A4BD8DE" import="0">civs (based on 2014 ones)/newtext/CivilopediaText.xml</File>
     <File md5="7BB5FF85C4AF8F0B946BA76403F725BC" import="0">civs (based on 2014 ones)/newtext/CivText.xml</File>
     <File md5="49AFF677D4AC776C28B7EB62594CD23B" import="0">civs (based on 2014 ones)/newtext/DiploText.xml</File>
     <File md5="F9FE5E36297801A2663ED1384AD97650" import="0">civs (based on 2014 ones)/XML/Buildings/BuildingClasses.xml</File>
@@ -311,30 +267,30 @@
     <File md5="D689210A53A6D0A6ACF5CC0780A4D3F1" import="1">civs (based on 2014 ones)/XML/Leaders/leader stuff/NewLeaderAtlasArt/2021Atlas80.dds</File>
     <File md5="8B5823A21E568ABBE54AF46A2D83322E" import="1">civs (based on 2014 ones)/XML/Leaders/leader stuff/2021LeaderAtlas.xml</File>
     <File md5="98CD03AE0A0BE7C785C218852B31F065" import="0">civs (based on 2014 ones)/XML/Leaders/leader stuff/NewTraits.xml</File>
-    <File md5="33302C600432FA4B5B87BF1ABFA4AB0C" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Abbott_Scene.xml</File>
-    <File md5="95280507418D15DE8DA8C676765D73DD" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/AlSaud_Scene.xml</File>
-    <File md5="2FEE4F7578A16A6126F44A4C9FC455EF" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Cameron_Scene.xml</File>
-    <File md5="F6E1548B0EE6245AD6E1CA50CA985122" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Erdogan_Scene.xml</File>
-    <File md5="800D3A58FB03C9112480FF062D259534" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Harper_Scene.xml</File>
-    <File md5="17C909D7A60772F7745D4886752987A0" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Hollande_Scene.xml</File>
-    <File md5="1AAC85E4ACAEDBC0286C97E9F51ECEE4" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Hussain_Scene.xml</File>
-    <File md5="9FDA8AC79E2003CF5FA08D3FD3ADAC3F" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Kim_Scene.xml</File>
-    <File md5="535F88E58ADF586153777E78C8DD958F" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Merkel_Scene.xml</File>
-    <File md5="CCC6C11D13D191DA9FB7E07DBDC8ABDC" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Netanyahu_Scene.xml</File>
-    <File md5="CD963041E6FD7A8E83BC07528C671368" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Nieto_Scene.xml</File>
-    <File md5="DFCEBBCDA7F69C24CBE96616593440C5" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Obama_Scene.xml</File>
-    <File md5="F97B70101CE57CF34334C1BBB4A8C09E" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Park_Scene.xml</File>
-    <File md5="532F14A8942B849C3C68A6D25F652B9E" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Putin_Scene.xml</File>
-    <File md5="09E449B781EDDE2591F5AC83C0541FB3" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Rouhani_Scene.xml</File>
-    <File md5="B253F4E8CC81EEB7319545F8E665C45E" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Rousseff_Scene.xml</File>
-    <File md5="1A3A71E279E797B43DF0C1312DC86469" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Shinzo_Scene.xml</File>
-    <File md5="D0D4081328AFE8BD8912A69912808D56" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Singh_Scene.xml</File>
-    <File md5="E47E94E7A7041D992502D9DD2E5B45DE" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Sisi_Scene.xml</File>
-    <File md5="BA194AF6318DB2397B538415C8B4D70E" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Xi_Scene.xml</File>
-    <File md5="81733B140495DF4FDB7046091CEA22DD" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Yudhoyono_Scene.xml</File>
+    <File md5="997F2058083E025C23F45D6C099956A4" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Abbott_Scene.xml</File>
+    <File md5="23D0C5BDFCCB215C770FCCEB7C03F20A" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/AlSaud_Scene.xml</File>
+    <File md5="71910C33EF8E4F56C2FB609FFA15E39C" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Cameron_Scene.xml</File>
+    <File md5="CEF08879B872008DC386BE3C3C86CC9F" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Erdogan_Scene.xml</File>
+    <File md5="09A4E0CD3D2083AF5429D2174B9CBA39" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Harper_Scene.xml</File>
+    <File md5="8F6483362EDF02D8F88AB8CAABBBF426" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Hollande_Scene.xml</File>
+    <File md5="565A3734D1774581313B0F1EDCAF6563" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Hussain_Scene.xml</File>
+    <File md5="2448838A12B765CE0F8E485A7A015249" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Kim_Scene.xml</File>
+    <File md5="9B3C2271E510FFB7EC2FFCA723149098" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Merkel_Scene.xml</File>
+    <File md5="3B5354EED1CFE08483A4687E85B15D90" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Netanyahu_Scene.xml</File>
+    <File md5="CEDA2EBBCBC0918CAFF860F5EB1F838E" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Nieto_Scene.xml</File>
+    <File md5="8C5ED79A2773A41893DDB7CA25EC11D2" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Obama_Scene.xml</File>
+    <File md5="143027EA42ACE8E8132860892E1294E8" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Park_Scene.xml</File>
+    <File md5="A6EB89190979D99A6BB98AE8A2D1422F" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Putin_Scene.xml</File>
+    <File md5="AC7328C098E884E60832AA5F1A2E82CA" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Rouhani_Scene.xml</File>
+    <File md5="D2ACB658ABA65750F72DA13F15F8F2AD" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Rousseff_Scene.xml</File>
+    <File md5="8AEE60DBE4AD73BB4EC14966B56E6E40" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Shinzo_Scene.xml</File>
+    <File md5="93B10D7C1FE108A85301F3E4E98A2876" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Singh_Scene.xml</File>
+    <File md5="CD1BC46B890492D16D839AA17CCF5D94" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Sisi_Scene.xml</File>
+    <File md5="1C269D023AFC067AD99041EE9ABB3417" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Xi_Scene.xml</File>
+    <File md5="08DB678157C8F6238777F6055130BD1E" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Yudhoyono_Scene.xml</File>
     <File md5="BD53ACA844FB3CCA474D379485B09822" import="0">civs (based on 2014 ones)/newtext/UnitText3.xml</File>
     <File md5="773285BB13A144D3A03B4A69C1CD4633" import="0">civs (based on 2014 ones)/newtext/UnitText2.xml</File>
-    <File md5="56810CB34A6E9433A720E363430C1AAA" import="0">civs (based on 2014 ones)/newtext/LeaderText.xml</File>
+    <File md5="CCE4DE2609F7D3D805C2F7EF0E0A403E" import="0">civs (based on 2014 ones)/newtext/LeaderText.xml</File>
     <File md5="D32372294D678071EE8A06EE17EF5325" import="0">civs (based on 2014 ones)/newtext/Other Languages/ChineseText.xml</File>
     <File md5="D7F55A91D769125E872377CF20F5D3CD" import="0">civs (based on 2014 ones)/newtext/Other Languages/FrenchText.xml</File>
     <File md5="3194EC434313B169AAC62F08E0053418" import="0">civs (based on 2014 ones)/newtext/Other Languages/GermanText.xml</File>
@@ -351,50 +307,50 @@
     <File md5="F7EC863641536BB71619CD0F6B9418E3" import="0">civs (based on 2014 ones)/Units/UnitClasses.xml</File>
     <File md5="74B55B3C96723A68EEDEA8B083D50DBC" import="1">civs (based on 2014 ones)/XML/Art/civ5artdefines_viseffects.xml</File>
     <File md5="033D3F98FCF0085812A36845F076B36D" import="1">civs (based on 2014 ones)/XML/Art/Unit_Art_Defines.xml</File>
-    <File md5="5519826CBA2FE7A4A184505BA1F29397" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_America.xml</File>
-    <File md5="9E1C2AC94BCF5FBE145A3CC17B69942C" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Australia.xml</File>
-    <File md5="ED11DA51B4F127E5B1143E2A310DBBD9" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Brazil.xml</File>
-    <File md5="F596B95332B3715AB2548E23EE6AB414" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Canada.xml</File>
-    <File md5="343D3A48B09647CF8C63967F17E66BE0" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_China.xml</File>
-    <File md5="9CD64B9CC6D1E54436FB875B841BF721" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Egypt.xml</File>
+    <File md5="680ADAA618FB602E6FF8AE287BC006A1" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_America.xml</File>
+    <File md5="2ED84A4FFFB2A2C2A09FF7B580BB3F61" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Australia.xml</File>
+    <File md5="FFED30EAFC7FBBCD4DECD635B1D495B0" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Brazil.xml</File>
+    <File md5="0CDA17C5B3146E3EC38022B264567101" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Canada.xml</File>
+    <File md5="DB77289A25C657619C7B6EDF28B1739B" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_China.xml</File>
+    <File md5="0F93F2D6B4E04A5265E04CDE19E20E79" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Egypt.xml</File>
     <File md5="DF6CA0ECFE670A26511B6DE4BAD7A666" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_France.xml</File>
-    <File md5="5D7448F87289E8548761D9F8D8C2BD7E" import="1">civs (based on 2014 ones)/XML/Civilizations/Civ_Germany.xml</File>
+    <File md5="24CC15EFC5A9A32C5C78A4A4C8984C7B" import="1">civs (based on 2014 ones)/XML/Civilizations/Civ_Germany.xml</File>
     <File md5="29589DC8AF1910F89D811930B583370F" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_India.xml</File>
-    <File md5="024976B5A8CFECB81D432E72249D31E4" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Indonesia.xml</File>
-    <File md5="449788EFCDAC1315BCA9040D45B940B7" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Iran.xml</File>
-    <File md5="73D3917B9854E1A5C9C9C1969FAB9FCF" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Israel.xml</File>
-    <File md5="02340E414A99647B4B6ABB0FE9AF5552" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Japan.xml</File>
-    <File md5="822C051B850FC0DD73B1EBD30B63637B" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Mexico.xml</File>
-    <File md5="88430D5875379ED761369DCBE2CEB61B" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_North_Korea.xml</File>
-    <File md5="3D91D09FDCF8EA626E953ED01448B72D" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Pakistan.xml</File>
-    <File md5="E9DFEF6E3EF2A77A3AF60A0C2907B258" import="1">civs (based on 2014 ones)/XML/Civilizations/Civ_Russia.xml</File>
-    <File md5="E8B97F830935E528A83EAC5D4535AD62" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Saudi_Arabia.xml</File>
-    <File md5="890E9E39DC436E0B0928C96A62B3CEB2" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_South_Korea.xml</File>
-    <File md5="13E1A6A308FF994F04C25EF16E160DCD" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Turkey.xml</File>
-    <File md5="02CBEE42CFD4132EEB56DB537E71C924" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_UK.xml</File>
+    <File md5="1BF6026841B72B2041A99B9A626FD723" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Indonesia.xml</File>
+    <File md5="6D41ACDE40E2825AEB85706F1533490F" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Iran.xml</File>
+    <File md5="3F098AE7B18C917649B473AB4529A36A" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Israel.xml</File>
+    <File md5="493C2B2EA056A278CF07ACB2BC8F9FD8" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Japan.xml</File>
+    <File md5="A661C1D354D913A8388FB4E78AA26F37" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Mexico.xml</File>
+    <File md5="66FD324D5CA19B7896773272DA508D6D" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_North_Korea.xml</File>
+    <File md5="15DB0B64C278A2B195F250CF86243623" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Pakistan.xml</File>
+    <File md5="B2E82A9D0B5FA35B8AC5005D5E840C27" import="1">civs (based on 2014 ones)/XML/Civilizations/Civ_Russia.xml</File>
+    <File md5="7E1145A11F51641F0447065C113691D3" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Saudi_Arabia.xml</File>
+    <File md5="F0D400B56E684F3A1CB5064DB2B10F7C" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_South_Korea.xml</File>
+    <File md5="963CB79BB8EEEB1B09B1F92E3A8CC85D" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Turkey.xml</File>
+    <File md5="EC2C7F4BF9554DE775D0F016415E1941" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_UK.xml</File>
     <File md5="AA014798AC8EAD93310F9AC1BC80AF6F" import="0">civs (based on 2014 ones)/XML/GameInfo/CityDistance.xml</File>
     <File md5="736B737823E179F4A37F2931E060F10B" import="0">civs (based on 2014 ones)/XML/Interface/PlayerColors.xml</File>
-    <File md5="6410C5BEA3E82C29321C9CCB5CA9CEBC" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Abbott.xml</File>
-    <File md5="5535374805666A6CCE61B1B7EFA61B34" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_AlSaud.xml</File>
-    <File md5="8A4AAAF845B93980D270CB33055B33D4" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Cameron.xml</File>
-    <File md5="EC9E1947050422D1BA39300C4FEF7D93" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Erdogan.xml</File>
-    <File md5="9D4D73F9852C6B75974EF7210ACFD0BC" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Harper.xml</File>
-    <File md5="342CA90828E03536B72853686072631A" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Hollande.xml</File>
-    <File md5="2A20FE205A75FDC13BFC6634B8007604" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Hussain.xml</File>
-    <File md5="3296D80CC2D1E873BDEAA93A86F8FF04" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Kim.xml</File>
-    <File md5="95C5712F7BEA962874CB162F97B73921" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Merkel.xml</File>
-    <File md5="91D5A7BD750CE6E63825E39D774766A8" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Netanyahu.xml</File>
-    <File md5="9EDD3D100B400EFD2DB961BEDF23F946" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Nieto.xml</File>
-    <File md5="9C0BE8EECC5F5D3EF88FCABF8B273737" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Obama.xml</File>
-    <File md5="01DB49B62DB75A1C3B834455DBA8AC2E" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Park.xml</File>
-    <File md5="74C84C1878CCA344619E2765A8B1620B" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Rouhani.xml</File>
-    <File md5="67709E956D54FCD3E5957789F01C969C" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Rousseff.xml</File>
-    <File md5="6C3746CC665887061FD2B48DDE86E71E" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Shinzo.xml</File>
-    <File md5="19B9835D1F389848509839A064E5C108" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Singh.xml</File>
-    <File md5="62D5C3AD6B28A92FE54AAABF1195818B" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Yudhoyono.xml</File>
-    <File md5="119326B1EB9E06F5232151DDE2AFB5A2" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Putin.xml</File>
-    <File md5="8373A2FE6A87EEF026A6E35E32914161" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Sisi.xml</File>
-    <File md5="6A96C2911C7EEAF6C71EED43255A0166" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Xi.xml</File>
+    <File md5="40FE0970B3DAEDB8B47F8B0786FBA086" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Abbott.xml</File>
+    <File md5="3EDAA78B4DDA481D8A8364AD969DAECA" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_AlSaud.xml</File>
+    <File md5="C5E5F3C6020706235D06DABDBF833FE3" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Cameron.xml</File>
+    <File md5="A35A1CE0EAD15581C1E795FF5F757833" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Erdogan.xml</File>
+    <File md5="7C223C95C4AB901167DD29729A7D1321" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Harper.xml</File>
+    <File md5="21D46A02A346D02609CD5C0C7FC59C48" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Hollande.xml</File>
+    <File md5="40C2F4F86EAF89724928F9E3BBC11533" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Hussain.xml</File>
+    <File md5="5E28969CCDF24FFE28A005C1CAC0C25C" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Kim.xml</File>
+    <File md5="7A0104448BB0764850C2D1F65E672CCA" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Merkel.xml</File>
+    <File md5="9A7556EE8BB6F3E26CC6F4B18B6196AA" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Netanyahu.xml</File>
+    <File md5="22AB1FB043DD870AD3F8395F6ABCC474" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Nieto.xml</File>
+    <File md5="5A73F56B0D9594C397D0E4EAB9E33233" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Obama.xml</File>
+    <File md5="DC744E6CAC216A6E3A0D93929E578286" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Park.xml</File>
+    <File md5="6A398E9F6F29FCDD436658C8B9571E93" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Rouhani.xml</File>
+    <File md5="6E4E3E7E165D53F97399F27998112926" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Rousseff.xml</File>
+    <File md5="BD192E90F5C42F628B8CD05BBB364102" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Shinzo.xml</File>
+    <File md5="2EF3C2DD48A00554A7BC42F940DAB7F4" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Singh.xml</File>
+    <File md5="3AE2D901A53CC073C836C5297656DA86" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Yudhoyono.xml</File>
+    <File md5="626B797E385583E2E8FA189BAC81C00B" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Putin.xml</File>
+    <File md5="AF14CFCC651BF8FEE2A4C6BCA36AA5D4" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Sisi.xml</File>
+    <File md5="41CFB802A3EACB1E545B7C88252E16D8" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Xi.xml</File>
     <File md5="ED778522069674A37AB3AF8E5F2D7BE0" import="1">cruise missile/Art/TomahawkCM128.dds</File>
     <File md5="E7E2A7F35AFFE2347A51BB2393BB49BE" import="1">cruise missile/Art/TomahawkCM256.dds</File>
     <File md5="1E328E39DC3202956B9D6349666960BF" import="1">cruise missile/Art/TomahawkCM45.dds</File>
@@ -758,10 +714,10 @@
     <File md5="3A167971F27A980DACF54BA12AC2D100" import="0">DPurdy/XML/ROK_GameDefines.sql</File>
     <File md5="9FA57079EB474A3FE71943946FE0B2E4" import="1">DPurdy/XML/Russia_ArtDefinesUnit.xml</File>
     <File md5="93C1A884DAB9ABC7646C4DD0EAC4C4AC" import="1">DPurdy/XML/RUS_Art_defines.xml</File>
-    <File md5="D4ADB9691BDABF82A32B2B55F03EF2F0" import="0">Italy (Rome)/Civilization.xml</File>
-    <File md5="F6A3734E23F556AB449649A03EDC5A27" import="1">Italy (Rome)/Draghi_Scene.xml</File>
-    <File md5="A26E46205F9EA4657CCA9D662F3A8167" import="0">Italy (Rome)/Leader.xml</File>
-    <File md5="7A0EEF482A8C000DC71FFD4EAB9B5A90" import="0">Italy (Rome)/Trait.xml</File>
+    <File md5="21EF3772B2BD1FB17B4A08E368DA129B" import="0">Italy (Rome)/Civilization.xml</File>
+    <File md5="5A9B743D8C70A682E9C142DEABC69A0E" import="1">Italy (Rome)/Draghi_Scene.xml</File>
+    <File md5="6BF84C3A6A1493267DAA023AE530A558" import="0">Italy (Rome)/Leader.xml</File>
+    <File md5="3BA5EC01F6F5E2DFF981D522FA96AA12" import="0">Italy (Rome)/Trait.xml</File>
     <File md5="6E3D685AF7FA6978E42D48C40932E826" import="0">Italy (Rome)/Units.xml</File>
     <File md5="74B55B3C96723A68EEDEA8B083D50DBC" import="0">jet bomber and UAV (2014 civs)/art/civ5artdefines_viseffects.xml</File>
     <File md5="5B811AF5596286D7B6DAD0FE8E8FA53B" import="1">jet bomber and UAV (2014 civs)/art/Drone/edited_fx_triggers_jetfighter.ftsxml</File>
@@ -1318,15 +1274,15 @@
     <File md5="9220B64AB70D782B5DF25420CA5E0869" import="1">Voltrock assets/Charles de gaulle/UnitCharlesdeGaulleClassAircraftCarrier888.xml</File>
     <File md5="58FE7C997580B26AEB1EF48B3C0B70C9" import="1">Spain (Feijoo)/Art/Feijoo_DOM.dds</File>
     <File md5="3BB170E436173E744141B6577603678E" import="1">Spain (Feijoo)/Art/Feijoo_Leader.dds</File>
-    <File md5="3DC7DEF3B74C1648D1A59343BF805F46" import="1">Spain (Feijoo)/Art/ModernSpainAtlas128.dds</File>
-    <File md5="DA742400602092C96E530D952CCDD123" import="1">Spain (Feijoo)/Art/ModernSpainAtlas16.dds</File>
-    <File md5="41638F03322E81B5E63A6DAB5CA2C664" import="1">Spain (Feijoo)/Art/ModernSpainAtlas24.dds</File>
-    <File md5="90D51E7DB5D4531C759FF0C498746042" import="1">Spain (Feijoo)/Art/ModernSpainAtlas256.dds</File>
-    <File md5="239ACA36E76510954B505B571FF841D3" import="1">Spain (Feijoo)/Art/ModernSpainAtlas32.dds</File>
-    <File md5="E46BFC60717EF0503864262D4D0B3DBD" import="1">Spain (Feijoo)/Art/ModernSpainAtlas45.dds</File>
-    <File md5="E7FA3E70B2B8964B2A6ACC1831BBB8D3" import="1">Spain (Feijoo)/Art/ModernSpainAtlas48.dds</File>
-    <File md5="D4661EDC45AB149395324016DF07A367" import="1">Spain (Feijoo)/Art/ModernSpainAtlas64.dds</File>
-    <File md5="47E3F4FDC461E1FF9507CF67D4723A6C" import="1">Spain (Feijoo)/Art/ModernSpainAtlas80.dds</File>
+    <File md5="362CD90400689F0509D6631719CF12E1" import="1">Spain (Feijoo)/Art/ModernSpainAtlas128.dds</File>
+    <File md5="A985FBE16E855AD6A25305B8C17905A8" import="1">Spain (Feijoo)/Art/ModernSpainAtlas16.dds</File>
+    <File md5="27D4D882B3C85D849964C35DA1BC309F" import="1">Spain (Feijoo)/Art/ModernSpainAtlas24.dds</File>
+    <File md5="B18F258C85EE78798384B305D5417C98" import="1">Spain (Feijoo)/Art/ModernSpainAtlas256.dds</File>
+    <File md5="B6402125E797FDFA3436F92C5DCAF0A1" import="1">Spain (Feijoo)/Art/ModernSpainAtlas32.dds</File>
+    <File md5="AF303F1626527FB1B22EB25875FBEEEF" import="1">Spain (Feijoo)/Art/ModernSpainAtlas45.dds</File>
+    <File md5="4113F41FF99B446FFCE9E521AAF78BA3" import="1">Spain (Feijoo)/Art/ModernSpainAtlas48.dds</File>
+    <File md5="004187EDDEA2E82076BDCE922265E1C3" import="1">Spain (Feijoo)/Art/ModernSpainAtlas64.dds</File>
+    <File md5="68D84B4AA4A21917628195BADE5ADF87" import="1">Spain (Feijoo)/Art/ModernSpainAtlas80.dds</File>
     <File md5="0B3ABB4D5E5CF371A1430D88FE4905D2" import="1">Spain (Feijoo)/Feijoo_Scene.xml</File>
     <File md5="192D246A7D99E75FED97EF07BB3852A4" import="0">Spain (Feijoo)/IconAtlas.xml</File>
     <File md5="1C41D6084363A03D6837160B1F284CA9" import="0">Spain (Feijoo)/Civilization.xml</File>
@@ -1338,8 +1294,411 @@
     <File md5="7EA29985F6307E0F1C8B3E6DD5B04FF8" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas80.dds</File>
     <File md5="7967F36D432165582B1C1BCFC88BCFA7" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas64.dds</File>
     <File md5="DB5B86A185012AA5F9EDB0CCF2D9DC8C" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas45.dds</File>
-    <File md5="A45ACAA568961B44C4755B8AB94B887D" import="0">Spain (Feijoo)/Units.xml</File>
+    <File md5="5F61F8D9DECFB2C1E3E888740387078F" import="0">Spain (Feijoo)/Units.xml</File>
     <File md5="18F4DF1B66919A1831F83F8029358D2A" import="0">Spain (Feijoo)/UnitText.xml</File>
+    <File md5="BC8E2A06769401474EFDEAD9A8F5ED70" import="1">civs (based on 2014 ones)/art/Leaders2027/Albanese_DOM.dds</File>
+    <File md5="ACD2106CC7C015AB93A5FDCA7169DF78" import="1">civs (based on 2014 ones)/art/Leaders2027/Albanese_Leader.dds</File>
+    <File md5="159810420B3CFB9D3541979D5DF27F91" import="1">civs (based on 2014 ones)/art/Leaders2027/Burnham_DOM.dds</File>
+    <File md5="2C1883C871EF042660CB43C56A46334E" import="1">civs (based on 2014 ones)/art/Leaders2027/Burnham_Leader.dds</File>
+    <File md5="7B6CC4386BA8801B95004B9CD488F0AE" import="1">civs (based on 2014 ones)/art/Leaders2027/Carney_DOM.dds</File>
+    <File md5="154CF00392F9AA5B13A50349B7E8DA21" import="1">civs (based on 2014 ones)/art/Leaders2027/Carney_Leader.dds</File>
+    <File md5="22A5CDF7199C533B0117DBE7F4176736" import="1">civs (based on 2014 ones)/art/Leaders2027/Eisenkot_DOM.dds</File>
+    <File md5="7B1749CD2869833D3FCCB102B9C1F1EB" import="1">civs (based on 2014 ones)/art/Leaders2027/Eisenkot_Leader.dds</File>
+    <File md5="33B23D467DDAE5308FE09FEB1F6F9843" import="1">civs (based on 2014 ones)/art/Leaders2027/Erdogan_DOM.dds</File>
+    <File md5="79E6B2BA702346E37ADA3B4441DE0368" import="1">civs (based on 2014 ones)/art/Leaders2027/Erdogan_Leader.dds</File>
+    <File md5="8FA120BCF43AFA084B12F0A6E8E421D5" import="1">civs (based on 2014 ones)/art/Leaders2027/Kim_DOM.dds</File>
+    <File md5="A3CCCC1A75D9A3F2B6D76B4626BD3380" import="1">civs (based on 2014 ones)/art/Leaders2027/Kim_Leader.dds</File>
+    <File md5="8F9CB7D57EF73C28155979AB3D4F6D44" import="1">civs (based on 2014 ones)/art/Leaders2027/Leaders2027Atlas128.dds</File>
+    <File md5="383920959E0EC4BBB88A937F8B30972C" import="1">civs (based on 2014 ones)/art/Leaders2027/Leaders2027Atlas256.dds</File>
+    <File md5="63DAAB2EC8A85F1F7D9F9A4C00EB7D50" import="1">civs (based on 2014 ones)/art/Leaders2027/Leaders2027Atlas32.dds</File>
+    <File md5="4FC7D10DEFF39596BE3701D7A1107DCF" import="1">civs (based on 2014 ones)/art/Leaders2027/Leaders2027Atlas45.dds</File>
+    <File md5="0AD6A6DC7DF7EE1999B2362FCCB69248" import="1">civs (based on 2014 ones)/art/Leaders2027/Leaders2027Atlas64.dds</File>
+    <File md5="47E21E5A7A341CA19EBB75219156F103" import="1">civs (based on 2014 ones)/art/Leaders2027/Leaders2027Atlas80.dds</File>
+    <File md5="26F9B52E88AAC3D4D1ADFBD1C16535CB" import="1">civs (based on 2014 ones)/art/Leaders2027/Lee_DOM.dds</File>
+    <File md5="1B9124B68D9A46991D02D1FAFF4E2131" import="1">civs (based on 2014 ones)/art/Leaders2027/Lee_Leader.dds</File>
+    <File md5="F36D780DD4D941595FDB824BC3BC30EB" import="1">civs (based on 2014 ones)/art/Leaders2027/Lula_DOM.dds</File>
+    <File md5="87609CD795CB7A1C83E19359CC9D39BB" import="1">civs (based on 2014 ones)/art/Leaders2027/Lula_Leader.dds</File>
+    <File md5="3313DC63EEC4FB582913B75672E9D03D" import="1">civs (based on 2014 ones)/art/Leaders2027/Macron_DOM.dds</File>
+    <File md5="693E1113C224ECD7E62D5B1A8314F6A1" import="1">civs (based on 2014 ones)/art/Leaders2027/Macron_Leader.dds</File>
+    <File md5="4CFDC9C072457639D32963F69FDD6614" import="1">civs (based on 2014 ones)/art/Leaders2027/Meloni_DOM.dds</File>
+    <File md5="E6820CF1DCA1C7382D154314F0371FDF" import="1">civs (based on 2014 ones)/art/Leaders2027/Meloni_Leader.dds</File>
+    <File md5="BB9D19051F8379301FAB52C89835A39B" import="1">civs (based on 2014 ones)/art/Leaders2027/Merz_DOM.dds</File>
+    <File md5="191C7E878A1A1FCC6540453687BAE3FA" import="1">civs (based on 2014 ones)/art/Leaders2027/Merz_Leader.dds</File>
+    <File md5="7D5D4AA5B17937605B8F57E5EF4BC091" import="1">civs (based on 2014 ones)/art/Leaders2027/Modi_DOM.dds</File>
+    <File md5="8750520B6B653E7A5BB5ADD6516DD6A6" import="1">civs (based on 2014 ones)/art/Leaders2027/Modi_Leader.dds</File>
+    <File md5="6D53021C07C21148A0B7F0FCB75AF2A2" import="1">civs (based on 2014 ones)/art/Leaders2027/Mojtaba_DOM.dds</File>
+    <File md5="BE99138054CF45785F487C51E93B4C51" import="1">civs (based on 2014 ones)/art/Leaders2027/Mojtaba_Leader.dds</File>
+    <File md5="4A3AB14E1359B8A0BFE23879B5B2848C" import="1">civs (based on 2014 ones)/art/Leaders2027/Prabowo_DOM.dds</File>
+    <File md5="310EB106B69F2B6DD15D9E609004BE80" import="1">civs (based on 2014 ones)/art/Leaders2027/Prabowo_Leader.dds</File>
+    <File md5="D645CBA6F8A88172D1EB3762AB2B5E29" import="1">civs (based on 2014 ones)/art/Leaders2027/Putin_DOM.dds</File>
+    <File md5="5012BF2E25DE03464BA98A6E3C999E7E" import="1">civs (based on 2014 ones)/art/Leaders2027/Putin_Leader.dds</File>
+    <File md5="67B8C0DC3BF7764FDB9DAA78032947E2" import="1">civs (based on 2014 ones)/art/Leaders2027/Salman_DOM.dds</File>
+    <File md5="15A33894FE6807E519972230E3AE627C" import="1">civs (based on 2014 ones)/art/Leaders2027/Salman_Leader.dds</File>
+    <File md5="CB368535BB7B7A42C03A257BFA1C82FE" import="1">civs (based on 2014 ones)/art/Leaders2027/Sharif_DOM.dds</File>
+    <File md5="0FDC38D56171AF5A9FF5308DBE5992A3" import="1">civs (based on 2014 ones)/art/Leaders2027/Sharif_Leader.dds</File>
+    <File md5="01AFBEB90389CD276FB8A8177BB9EF8A" import="1">civs (based on 2014 ones)/art/Leaders2027/Sheinbaum_DOM.dds</File>
+    <File md5="5CFE311473AB831441A021F975F8521A" import="1">civs (based on 2014 ones)/art/Leaders2027/Sheinbaum_Leader.dds</File>
+    <File md5="B8E2F745C68FE823E1D74F8AF5AC204A" import="1">civs (based on 2014 ones)/art/Leaders2027/Sisi_DOM.dds</File>
+    <File md5="CE1192553F72294AD1D1EDA813989488" import="1">civs (based on 2014 ones)/art/Leaders2027/Sisi_Leader.dds</File>
+    <File md5="A6D766ACF46CAA73F6FB8A2DD33AA6A6" import="1">civs (based on 2014 ones)/art/Leaders2027/Takaichi_DOM.dds</File>
+    <File md5="CF957AE1A34C94E0D0C50845899C762D" import="1">civs (based on 2014 ones)/art/Leaders2027/Takaichi_Leader.dds</File>
+    <File md5="0A841FA52D9B7DCEA9620ECFE4CA6A51" import="1">civs (based on 2014 ones)/art/Leaders2027/Trump_DOM.dds</File>
+    <File md5="58C125451FC7470F9CFFF8C1405A1C15" import="1">civs (based on 2014 ones)/art/Leaders2027/Trump_Leader.dds</File>
+    <File md5="9B0718C7933008D2FA352EF10A5D4B5A" import="1">civs (based on 2014 ones)/art/Leaders2027/Xi_DOM.dds</File>
+    <File md5="96D9840492248E63103FACA7E1930983" import="1">civs (based on 2014 ones)/art/Leaders2027/Xi_Leader.dds</File>
+    <File md5="01C426052364541BD758C50144A22D27" import="0">civs (based on 2014 ones)/XML/Leaders/leader stuff/Leaders2027Atlas.xml</File>
+    <File md5="382A90A8F3EAF35A1CED92A3822D370B" import="0">civs (based on 2014 ones)/newtext/Leaders2027_es.xml</File>
+    <File md5="FC364957676B2CF1A0FBDE863FE7C911" import="1">Nuevas civilizaciones/Art/Abbas_DOM.dds</File>
+    <File md5="CE99C53D82C6F4C9B763E5341A39BCE3" import="1">Nuevas civilizaciones/Art/Abbas_Leader.dds</File>
+    <File md5="8D2413B40336A915B5FB3B9F1CEB02D0" import="1">Nuevas civilizaciones/Art/Algeria_map.dds</File>
+    <File md5="F998F9F5F9EB6A221214A607E301FDA5" import="1">Nuevas civilizaciones/Art/NewCivs2027Atlas128.dds</File>
+    <File md5="76D956F10FC810E0050A13C3724A1D4C" import="1">Nuevas civilizaciones/Art/NewCivs2027Atlas16.dds</File>
+    <File md5="430BDD96F1AF4422D956F78EA842A197" import="1">Nuevas civilizaciones/Art/NewCivs2027Atlas24.dds</File>
+    <File md5="CFAF514A44283C5B8BB66262081F02F0" import="1">Nuevas civilizaciones/Art/NewCivs2027Atlas256.dds</File>
+    <File md5="2CAD67766C9301E0E800363DB3DB6E17" import="1">Nuevas civilizaciones/Art/NewCivs2027Atlas32.dds</File>
+    <File md5="12A28D242FC0C306FED558E3BD21D686" import="1">Nuevas civilizaciones/Art/NewCivs2027Atlas45.dds</File>
+    <File md5="796CAE532BFED243923830CFA101997D" import="1">Nuevas civilizaciones/Art/NewCivs2027Atlas48.dds</File>
+    <File md5="8DC05E289602DEF21D4E3D08A2A1ADA3" import="1">Nuevas civilizaciones/Art/NewCivs2027Atlas64.dds</File>
+    <File md5="02031878CFBBCCA7E0EEBA4122C5606D" import="1">Nuevas civilizaciones/Art/NewCivs2027Atlas80.dds</File>
+    <File md5="FD86E7950A9D241D846D4667BF5D1FEB" import="1">Nuevas civilizaciones/Art/Palestine_map.dds</File>
+    <File md5="E2EF94B6DA992EAE8C847C33234B842D" import="1">Nuevas civilizaciones/Art/Ramaphosa_DOM.dds</File>
+    <File md5="E329256823FE2D5257BBAD8698480F24" import="1">Nuevas civilizaciones/Art/Ramaphosa_Leader.dds</File>
+    <File md5="5011034F61FF725EB9F96AD2D7FECF8D" import="1">Nuevas civilizaciones/Art/South_Africa_map.dds</File>
+    <File md5="75D73FDE94A06A70620B722E784EB839" import="1">Nuevas civilizaciones/Art/Tebboune_DOM.dds</File>
+    <File md5="DAB82FDB5368A43474FC215FCA9F44ED" import="1">Nuevas civilizaciones/Art/Tebboune_Leader.dds</File>
+    <File md5="25E7A0ACC1BB5E084A9EC98EE73C3EBE" import="1">Nuevas civilizaciones/Art/Ukraine_map.dds</File>
+    <File md5="C61052A56E10E99900AF3802B62E5079" import="1">Nuevas civilizaciones/Art/Zelensky_DOM.dds</File>
+    <File md5="A57489AFCE33A91AD9F1C9DF4A2AD353" import="1">Nuevas civilizaciones/Art/Zelensky_Leader.dds</File>
+    <File md5="A2C76F9BF7A51054F80E4863D28073D9" import="1">Nuevas civilizaciones/Abbas_Scene.xml</File>
+    <File md5="2A1120C8EC6B2ACA67C53FB5E090690A" import="1">Nuevas civilizaciones/Ramaphosa_Scene.xml</File>
+    <File md5="257B545EE36CB785823C90BDDC11F31D" import="1">Nuevas civilizaciones/Tebboune_Scene.xml</File>
+    <File md5="C0C32A439DB90BCD1FCC92D80FFFB362" import="1">Nuevas civilizaciones/Zelensky_Scene.xml</File>
+    <File md5="74CD39EB7DE7E1C352504E87CBAA0615" import="0">Nuevas civilizaciones/Atlas.xml</File>
+    <File md5="B5B5EDCA0C54D7C158861EAB4739051A" import="0">Nuevas civilizaciones/Civilizations.xml</File>
+    <File md5="8910D1F336EA7F6EB5732388C5815520" import="0">Nuevas civilizaciones/Leaders.xml</File>
+    <File md5="B7084CCD1A635E064F76856E8818F799" import="0">Nuevas civilizaciones/Traits.xml</File>
+    <File md5="6967EFABFAB10308D0A4AE43735C6A59" import="0">Nuevas civilizaciones/Text.xml</File>
+    <File md5="43E594E04FDE3C0584B62AE280823947" import="1">Modelos personalizados/ESF100_tex0000000.dds</File>
+    <File md5="F08E876E898AAE1E7EA64122A7516817" import="1">Modelos personalizados/ES_F100.gr2</File>
+    <File md5="F470926BCEBE0FA18D13909FCF6CDC2F" import="1">Modelos personalizados/ES_F100.fxsxml</File>
+    <File md5="C58E6800B77785A4F9097AF029A16AD4" import="1">Modelos personalizados/ESF110.dds</File>
+    <File md5="53C7DE139F36728286CB2B226176F9C5" import="1">Modelos personalizados/ES_F110.gr2</File>
+    <File md5="45FE504F2BC60F2DF6C95B8DC9E14446" import="1">Modelos personalizados/ES_F110.fxsxml</File>
+    <File md5="2D707E94D0E68493C04B7717AE29965E" import="1">Modelos personalizados/ESJCI_tex0000.dds</File>
+    <File md5="B7EF46A6937B09380E56889ACE21F5B7" import="1">Modelos personalizados/ES_JCI.gr2</File>
+    <File md5="B56BB296776DEE9B776D36CF1D3B3062" import="1">Modelos personalizados/ES_JCI.fxsxml</File>
+    <File md5="645838775B31CC0936FA6257E0B853C5" import="1">Modelos personalizados/ESF35B_te.dds</File>
+    <File md5="3F20DF1046B2952166B38BA738F6C207" import="1">Modelos personalizados/ES_F35B.gr2</File>
+    <File md5="74A186C08FE838ACA239A7371B52653D" import="1">Modelos personalizados/ES_F35B.fxsxml</File>
+    <File md5="2E843AAB32E8EC211E4CE8E2B7AD4447" import="1">Modelos personalizados/ESEUROFIGHTER_tex0.dds</File>
+    <File md5="D23732C332A1A24DB6276627B263EB21" import="1">Modelos personalizados/ES_EUROFIGHTER.gr2</File>
+    <File md5="54EE0249480B2711A4AD11436F36BF3F" import="1">Modelos personalizados/ES_EUROFIGHTER.fxsxml</File>
+    <File md5="720F9625906D520E5D592498CB0279ED" import="1">Modelos personalizados/ESHARRIER_te.dds</File>
+    <File md5="7E533DAE03E76A254E543F17BD0B22DA" import="1">Modelos personalizados/ES_HARRIER.gr2</File>
+    <File md5="1178A1AF4B0BD0D59F9AD1AAE36C74FE" import="1">Modelos personalizados/ES_HARRIER.fxsxml</File>
+    <File md5="5B3FE0C44279178877F608279A62C15B" import="1">Modelos personalizados/ESEF18_tex.dds</File>
+    <File md5="3D8B55D301CB7873D018B680B9807B24" import="1">Modelos personalizados/ES_EF18.gr2</File>
+    <File md5="4811C84FB75E327162A371D2B0AB5F27" import="1">Modelos personalizados/ES_EF18.fxsxml</File>
+    <File md5="E429D2628DA4A42E2B96D1C90D2B51D5" import="1">Modelos personalizados/ESLEOPAR.dds</File>
+    <File md5="2A73DDC89E312F45AA43415FF6499C99" import="1">Modelos personalizados/ES_LEOPARDO.gr2</File>
+    <File md5="D8DE599781EB619EB46818B0ED1AE2E7" import="1">Modelos personalizados/ES_LEOPARDO.fxsxml</File>
+    <File md5="07532EB89C81856890B8992E0615F74D" import="1">Modelos personalizados/ESS81_tex0000.dds</File>
+    <File md5="DD08F8F971E2FCF0564AC9F082A87AA3" import="1">Modelos personalizados/ES_S81.gr2</File>
+    <File md5="F218ED41F0FEA2B50E06B3C523F618C1" import="1">Modelos personalizados/ES_S81.fxsxml</File>
+    <File md5="06017416A9F6280726A7645E7A1F64B4" import="1">Modelos personalizados/ESBOINAS_tex0000000000000000.dds</File>
+    <File md5="71A906872AC29A5AD6E8D96E349F6691" import="1">Modelos personalizados/ES_BOINAS.gr2</File>
+    <File md5="105DDCA462139F3069829FBDC7416F99" import="1">Modelos personalizados/ES_BOINAS.fxsxml</File>
+    <File md5="1652C8394017AD482A03697F925C1055" import="1">Modelos personalizados/Leopard2.fxsxml</File>
+    <File md5="0C0C199ACCBEF0604974D82C13605FB1" import="1">Modelos personalizados/Leopard2.gr2</File>
+    <File md5="29C76A1A48414AA06833D30A7D7D8340" import="1">Modelos personalizados/Leopard2.dds</File>
+    <File md5="2D3F6D14846ACBA99703FD7B6C274A51" import="0">Modelos personalizados/CustomArt.xml</File>
+    <File md5="23B37C0BA2F67E46D2B3901CF8189D26" import="1">Earth 2022 import/Art/052d.dds</File>
+    <File md5="94D863879892693B445D2400AE9CC3EE" import="1">Earth 2022 import/Art/052d.fxsxml</File>
+    <File md5="25CC6CD86524994715DA975E38B6D215" import="1">Earth 2022 import/Art/052d.gr2</File>
+    <File md5="8DB672577B2BE2C0629E3BF93AAAFF2C" import="1">Earth 2022 import/Art/2S1GvozdikaAlgeria.dds</File>
+    <File md5="A53934737AA73825BE47C0D6E32EE4CD" import="1">Earth 2022 import/Art/2S1GvozdikaAlgeria.fxsxml</File>
+    <File md5="1D49107C0867089C86D0D0C780E3E563" import="1">Earth 2022 import/Art/2S1GvozdikaAlgeria.gr2</File>
+    <File md5="9D2184A56CCBD4415BDB1416091529E6" import="1">Earth 2022 import/Art/2S1GvozdikaSREF.dds</File>
+    <File md5="691295FB2BA9399EBE6D73138C102EB7" import="1">Earth 2022 import/Art/AASJAPAN.fxsxml</File>
+    <File md5="DEBB5FCF7890BE5F25CE40EC7E77224C" import="1">Earth 2022 import/Art/AASJAPAN.gr2</File>
+    <File md5="D5CECC54EFF038248D4799C466D6D84F" import="1">Earth 2022 import/Art/AAS_diffJAPAN.dds</File>
+    <File md5="76874F0BD47892C8F5A9174A2A446FF1" import="1">Earth 2022 import/Art/AAS_srefJAPAN.dds</File>
+    <File md5="06035EE60A708DD49B7014B61882E465" import="1">Earth 2022 import/Art/AH64Britain.dds</File>
+    <File md5="528FE3FAEB8850E74EA19A3FBFB8310A" import="1">Earth 2022 import/Art/AH64Britain.fxsxml</File>
+    <File md5="F9DC11654293ED515366FCB210CD838A" import="1">Earth 2022 import/Art/AH64Britain.gr2</File>
+    <File md5="4EC4773701A6DED0A475CA24997AA140" import="1">Earth 2022 import/Art/AH64Israel.dds</File>
+    <File md5="9B0D2A1313C6F446C7B4FCA21B347E62" import="1">Earth 2022 import/Art/AH64Israel.fxsxml</File>
+    <File md5="39DF2DDEC6F795103C7E205FF4AFABDE" import="1">Earth 2022 import/Art/AH64Israel.gr2</File>
+    <File md5="CFA017E78D5B9B5838DEA3BA800F69B5" import="1">Earth 2022 import/Art/AH64Japan.dds</File>
+    <File md5="361626A40B01C60AF9CF2FC98BCF7629" import="1">Earth 2022 import/Art/AH64Japan.fxsxml</File>
+    <File md5="6711B1327E59E56C965218D6BCC2EC4B" import="1">Earth 2022 import/Art/AH64Japan.gr2</File>
+    <File md5="437F01A8517E9C02246B21E88B187CD6" import="1">Earth 2022 import/Art/Aqu650_d.dds</File>
+    <File md5="82992D1188428AB6A65AC686B3F60896" import="1">Earth 2022 import/Art/ArleighBurke.fxsxml</File>
+    <File md5="9F39A764688AE77CC32FA9FAC403E9C6" import="1">Earth 2022 import/Art/ArleighBurke.gr2</File>
+    <File md5="16A13F57CA58139BD936A1421A40609A" import="1">Earth 2022 import/Art/ArleighBurke_diff.dds</File>
+    <File md5="5E77EC532942A66643AEE9413445BE2A" import="1">Earth 2022 import/Art/ArleighBurke_diffjapan.dds</File>
+    <File md5="3A9F9AE5B5C6E82D92737B725FD3DFF9" import="1">Earth 2022 import/Art/ArleighBurke_sref.dds</File>
+    <File md5="B6358D0044E40046434926DBE355E831" import="1">Earth 2022 import/Art/ArleighBurkejapan.fxsxml</File>
+    <File md5="A4035E17E4DB9FB085CDA9A94F478B2D" import="1">Earth 2022 import/Art/ArleighBurkejapan.gr2</File>
+    <File md5="653369554996EB46BFD8ACBD4D9C2831" import="1">Earth 2022 import/Art/B-1_Lancer.fxsxml</File>
+    <File md5="577226FD37210747E64A1068ABC1F74C" import="1">Earth 2022 import/Art/B-1_Lancer.gr2</File>
+    <File md5="8FBF360E1F299B1EC93B7BC51D05DA5A" import="1">Earth 2022 import/Art/B-1_Lancer_diff.dds</File>
+    <File md5="2DA92F52DA4E7FD9D233D444F11CECB0" import="1">Earth 2022 import/Art/BMP2Algeria.dds</File>
+    <File md5="107383FE03E8278D74536744E0EC4B33" import="1">Earth 2022 import/Art/BMP2Algeria.fxsxml</File>
+    <File md5="ACBF59B5E8EC02DF1650F590C1660305" import="1">Earth 2022 import/Art/BMP2Algeria.gr2</File>
+    <File md5="6437AEB131888F2EADB1699FEF1711F1" import="1">Earth 2022 import/Art/BMP2India.dds</File>
+    <File md5="5F72CF7845E3CB97EA1B4F6B00C63590" import="1">Earth 2022 import/Art/BMP2India.fxsxml</File>
+    <File md5="D2512A0F65D3F671EE3E705507760370" import="1">Earth 2022 import/Art/BMP2India.gr2</File>
+    <File md5="CD4D99CBAA02668751882805E9365590" import="1">Earth 2022 import/Art/BMP2Iran.dds</File>
+    <File md5="1B033CD60F04D2C8E91CE8F9A02F0163" import="1">Earth 2022 import/Art/BMP2Iran.fxsxml</File>
+    <File md5="0A8D619D57377D82244825DEE8AB5530" import="1">Earth 2022 import/Art/BMP2Iran.gr2</File>
+    <File md5="F3EBA98341A9435A91ECC612703BAB70" import="1">Earth 2022 import/Art/Borei.fxsxml</File>
+    <File md5="C1CC8A7631AF5FC722E699831B632E45" import="1">Earth 2022 import/Art/Borei.gr2</File>
+    <File md5="FE019CE247FE5929B1A6521871B4480D" import="1">Earth 2022 import/Art/Borei_Diffuse.dds</File>
+    <File md5="DA2FE90D1BB858C1DB4BE8A222AAF189" import="1">Earth 2022 import/Art/Borei_Spec.dds</File>
+    <File md5="91493112FB1CA0DC037DA243DED1CF4A" import="1">Earth 2022 import/Art/CobraIran.fxsxml</File>
+    <File md5="CDF4958BBFD03828A077D41DCCADE73B" import="1">Earth 2022 import/Art/CobraIran.gr2</File>
+    <File md5="AB16DE23E23798B2DF3CB9D464C5165C" import="1">Earth 2022 import/Art/E22_Blackhawk.fxsxml</File>
+    <File md5="0DBAEC7E7D08A0D11E21EC916D7D6F69" import="1">Earth 2022 import/Art/E22_Blackhawk.gr2</File>
+    <File md5="0FBEDA9169CBE541B1BD57BA8A0818DB" import="1">Earth 2022 import/Art/E22_ChallengerII.fxsxml</File>
+    <File md5="F5635007FE4502FB70F52F4EFE8C6322" import="1">Earth 2022 import/Art/E22_EurofighterUK.fxsxml</File>
+    <File md5="442DDD229A3CF7DC0D1AB8036130EDD1" import="1">Earth 2022 import/Art/E22_FA-18_diff.dds</File>
+    <File md5="E6C8DC956C54FBBED05F2E59B64EA1F4" import="1">Earth 2022 import/Art/E22_Kuznetsov.gr2</File>
+    <File md5="7D691D7EAED270C3DA5357EE89A29C77" import="1">Earth 2022 import/Art/E22_MiG29Russia.fxsxml</File>
+    <File md5="169283BC5875D27CE218D669FFC3A000" import="1">Earth 2022 import/Art/E22_Rafale.fxsxml</File>
+    <File md5="323CAC112154D45FD2051BBC2A6E5480" import="1">Earth 2022 import/Art/E22_Rafale_diff.dds</File>
+    <File md5="4C406269BF23CBEAE82809D8B38DE52A" import="1">Earth 2022 import/Art/E22_Su-27_sref.dds</File>
+    <File md5="C9598665B7A45BDB6F4F9843128B669D" import="1">Earth 2022 import/Art/E22_Tiger_diff.dds</File>
+    <File md5="353EB1FF68751E6CAAAF052FEA7B87F9" import="1">Earth 2022 import/Art/E22_USS_Nimitz_diff.dds</File>
+    <File md5="DF6DA120472B16898D8DFDA5F3281B6B" import="1">Earth 2022 import/Art/E22_USS_Nimitz_sref.dds</File>
+    <File md5="28A205D2C04C9CA75DC65E59AE94BCB9" import="1">Earth 2022 import/Art/E22_UnitIconsModernAtlas128.dds</File>
+    <File md5="B8ED9BFCC67B786161A0C067AE605553" import="1">Earth 2022 import/Art/E22_UnitIconsModernAtlas256.dds</File>
+    <File md5="97F71B4262C6121ECB91908F709F4C32" import="1">Earth 2022 import/Art/E22_UnitIconsModernAtlas45.dds</File>
+    <File md5="7B6CC079B5F7A4A98E283FB4A1698BC2" import="1">Earth 2022 import/Art/E22_UnitIconsModernAtlas64.dds</File>
+    <File md5="48A793044E6C335AE677411926E81CA6" import="1">Earth 2022 import/Art/E22_UnitIconsModernAtlas80.dds</File>
+    <File md5="8E9BE1519DD51E4435253731CC7E0603" import="1">Earth 2022 import/Art/E22_kuznetsov_diff.dds</File>
+    <File md5="956B4573CE9BE8E2EA58904B4D0E9B01" import="1">Earth 2022 import/Art/E22_kuznetsov_sref.dds</File>
+    <File md5="927F003E2662E68FDB2C58AA7729CF4A" import="1">Earth 2022 import/Art/E22_mangusta_sref.dds</File>
+    <File md5="8ACA13AD071B29D9A0C2FFCC368B5E44" import="1">Earth 2022 import/Art/EurofighterGermany.dds</File>
+    <File md5="E021998BC7F5DC820F236E3CDE5DC4B5" import="1">Earth 2022 import/Art/EurofighterGermany33.fxsxml</File>
+    <File md5="A05AA891564ED0AD5EEEA6C99D54D522" import="1">Earth 2022 import/Art/EurofighterGermany33.gr2</File>
+    <File md5="33C24A6581BF994A4ED9B03BE40AD5FC" import="1">Earth 2022 import/Art/F-35.fxsxml</File>
+    <File md5="5A58EC9A7FD2E30ADF9B93D95E55286A" import="1">Earth 2022 import/Art/F-35.gr2</File>
+    <File md5="50A399C341587BA141CCE86EFF790D21" import="1">Earth 2022 import/Art/F-35_diff.dds</File>
+    <File md5="FC5304437F317BDC4C3F8FF9D3D64182" import="1">Earth 2022 import/Art/F-35_diffisrael.dds</File>
+    <File md5="31BAD8FDEE5E67813C11A71221DC53ED" import="1">Earth 2022 import/Art/F-35_diffjapan.dds</File>
+    <File md5="F29D54CA6EE6D241A983074B9C4C002A" import="1">Earth 2022 import/Art/F-35_israel.fxsxml</File>
+    <File md5="9E24DE753D3D37F7D49CCCE7BB84E58B" import="1">Earth 2022 import/Art/F-35_israel.gr2</File>
+    <File md5="F1821631A2D6FF44E3B46294899F36B4" import="1">Earth 2022 import/Art/F-35_japan.fxsxml</File>
+    <File md5="83D847A300B11B3C58785C8DA15852D9" import="1">Earth 2022 import/Art/F-35_japan.gr2</File>
+    <File md5="9C11FE1E91DEB390669FFDE34251A404" import="1">Earth 2022 import/Art/F-35_sref.dds</File>
+    <File md5="F55EB8695917A83C39D35C86F6FB941D" import="1">Earth 2022 import/Art/F15Arabia.dds</File>
+    <File md5="091460BE66257A1ABDA986A6F0C40BE9" import="1">Earth 2022 import/Art/F15Arabia.fxsxml</File>
+    <File md5="2410FFE09E4EAC8F894521F4E522F1BE" import="1">Earth 2022 import/Art/F15Arabia.gr2</File>
+    <File md5="B15528780ED769202E9124ABF346DFE7" import="1">Earth 2022 import/Art/F15Israel.dds</File>
+    <File md5="76904A14B4EF1C712A811B9B8E922088" import="1">Earth 2022 import/Art/F15Israel.fxsxml</File>
+    <File md5="D0564D21A94B9FAAC4D8DEC0AB06D15E" import="1">Earth 2022 import/Art/F15Israel.gr2</File>
+    <File md5="B57BE0099E3830CA015C28023DA7075C" import="1">Earth 2022 import/Art/F15JASDF.dds</File>
+    <File md5="E2BAFFB69609C484D8A56D7194CAECDC" import="1">Earth 2022 import/Art/F15Japan.fxsxml</File>
+    <File md5="4D0C80D62F68BC9A3D8E9BD2A3ABD77E" import="1">Earth 2022 import/Art/F15Japan.gr2</File>
+    <File md5="B5195B316E326F65A80809077C59BFE7" import="1">Earth 2022 import/Art/F18f.fxsxml</File>
+    <File md5="1BFFED90FA01E4473822E7E3C22DCFBB" import="1">Earth 2022 import/Art/F18f.gr2</File>
+    <File md5="BFD821674C59298A5CFF315A8938343E" import="1">Earth 2022 import/Art/F22.fxsxml</File>
+    <File md5="47D717A1FAB6FED30BFC16A651BB1DA6" import="1">Earth 2022 import/Art/F22.gr2</File>
+    <File md5="760CC687BA2E45342B474C8B90B0330E" import="1">Earth 2022 import/Art/FREMM.fxsxml</File>
+    <File md5="51059D43934DEA8BDBF9E358128D12E7" import="1">Earth 2022 import/Art/FREMM.gr2</File>
+    <File md5="AD0E76A7A19475C07B77EF8F54637C62" import="1">Earth 2022 import/Art/H6K.fxsxml</File>
+    <File md5="EEFB47F3A939B67796007DB3CA823A00" import="1">Earth 2022 import/Art/H6K.gr2</File>
+    <File md5="314334E324853A07310B61783688664C" import="1">Earth 2022 import/Art/J-15.fxsxml</File>
+    <File md5="DD424E5A87E1ED76EEA598B6C850FD13" import="1">Earth 2022 import/Art/J-15.gr2</File>
+    <File md5="5AB90595E43BF466CF1D8E36092C2118" import="1">Earth 2022 import/Art/J15.dds</File>
+    <File md5="CC97BC4882555B2320D6289EA7F22F27" import="1">Earth 2022 import/Art/J16.fxsxml</File>
+    <File md5="D6470A4038152FA8091EDE3CCEE5A511" import="1">Earth 2022 import/Art/J16.gr2</File>
+    <File md5="E769FE2AA6E37A561A850FF3110B1750" import="1">Earth 2022 import/Art/JAS39.fxsxml</File>
+    <File md5="D98CCA8E7E6E387E4A6FCD6180E82297" import="1">Earth 2022 import/Art/JAS39.gr2</File>
+    <File md5="F055A35370DA9F2D77CAB4D85F170CA8" import="1">Earth 2022 import/Art/JAS39gripen_sref.dds</File>
+    <File md5="878A01AC2D86547F5341562B919A5021" import="1">Earth 2022 import/Art/JAS39gripenbrasil.dds</File>
+    <File md5="E17611EB4F9A75AA0C6F2818C934E10B" import="1">Earth 2022 import/Art/JAS39gripensouth.dds</File>
+    <File md5="A2EA2CD4FC526CBA01C247F21C2906BA" import="1">Earth 2022 import/Art/JAS39gripensouth.fxsxml</File>
+    <File md5="A87807085605D3BA118BD4CAEC1C73F5" import="1">Earth 2022 import/Art/JAS39gripensouth.gr2</File>
+    <File md5="62F9189AC27F20A5F212181152F42512" import="1">Earth 2022 import/Art/JetFighter_Generic.fxsxml</File>
+    <File md5="B05D0D1042DDBB6EBCB6C3CE3BF57572" import="1">Earth 2022 import/Art/JetFighter_Generic.gr2</File>
+    <File md5="F875B8E2489EB545B719EB6B854BE5E8" import="1">Earth 2022 import/Art/JetFighter_GenericJapan.dds</File>
+    <File md5="5EA79E149531A4D85E07B0D00D2CBA74" import="1">Earth 2022 import/Art/JetFighter_GenericJapan.fxsxml</File>
+    <File md5="AFE4630B5CEB06EB9B6EDACCA7534B68" import="1">Earth 2022 import/Art/JetFighter_GenericJapan.gr2</File>
+    <File md5="02AF93EDCB46F4C46D9FD304BD440695" import="1">Earth 2022 import/Art/JetFighter_Genericisrael.dds</File>
+    <File md5="A4BEA0A49C7E55A944F7E3B3D7426119" import="1">Earth 2022 import/Art/JetFighter_Genericisrael.fxsxml</File>
+    <File md5="180239F59126D90F72895C685BD9FA93" import="1">Earth 2022 import/Art/JetFighter_Genericisrael.gr2</File>
+    <File md5="01480D723BF9FC2531834700B4AC0666" import="1">Earth 2022 import/Art/JetFighter_Genericturk.dds</File>
+    <File md5="A4E52FE99EBA06DFE2EA881F171B329C" import="1">Earth 2022 import/Art/JetFighter_Genericturk.fxsxml</File>
+    <File md5="B525F6C5FACFAAF92D2F4383522FBAF9" import="1">Earth 2022 import/Art/JetFighter_Genericturk.gr2</File>
+    <File md5="580BB4113AAE67E08964F1665A81B249" import="1">Earth 2022 import/Art/Lafayette.fxsxml</File>
+    <File md5="C304F6DCECC85DB038362C613C9A44EB" import="1">Earth 2022 import/Art/M109Israel.dds</File>
+    <File md5="FBD0AACC6FA7D448C18EE9EEBB36448F" import="1">Earth 2022 import/Art/M109Israel.fxsxml</File>
+    <File md5="923C4332E7588197FC517A12F85D6664" import="1">Earth 2022 import/Art/M109Israel.gr2</File>
+    <File md5="9214B4B2860B69BB89B8E4A2B6E4ABAF" import="1">Earth 2022 import/Art/M109SREF.dds</File>
+    <File md5="67091B8A450D5AA177379D77CB4CA3E1" import="1">Earth 2022 import/Art/M109SaudiArabia.dds</File>
+    <File md5="4CA29184398CE4AF759947FFD6D0F839" import="1">Earth 2022 import/Art/M109SaudiArabia.fxsxml</File>
+    <File md5="ED5CD6F388416DE6DD46E84B16B497FA" import="1">Earth 2022 import/Art/M109SaudiArabia.gr2</File>
+    <File md5="3D8DF45EDBD63CD25EBAAC2D4384C080" import="1">Earth 2022 import/Art/Mi8India.dds</File>
+    <File md5="9B7F72FAF4E8B4E7E9077D0366F2F29D" import="1">Earth 2022 import/Art/Mi8India.fxsxml</File>
+    <File md5="8CEEBAE9EDC0018BFF266633C164D678" import="1">Earth 2022 import/Art/Mi8India.gr2</File>
+    <File md5="A834A5D4767BBD690B91FF2A6EA39EDB" import="1">Earth 2022 import/Art/Mi8Ukraine.dds</File>
+    <File md5="60199A0436053DC057D56D9C56B808CB" import="1">Earth 2022 import/Art/Mi8Ukraine.fxsxml</File>
+    <File md5="2233B7F1D278CFDA8034536B8DF9E8AB" import="1">Earth 2022 import/Art/Mi8Ukraine.gr2</File>
+    <File md5="C26460E0422C9A1A09D1F8751C9EBAB6" import="1">Earth 2022 import/Art/MiG-15tc.dds</File>
+    <File md5="F7698445EA383B3FD76374D4A994C11B" import="1">Earth 2022 import/Art/MiG-15tc.fxsxml</File>
+    <File md5="C75C1D2DE2E58BD518CA1005B5496848" import="1">Earth 2022 import/Art/MiG-15tc.gr2</File>
+    <File md5="0FF2E3BCE1AEE0BEFBA1EB3549F3CB0C" import="1">Earth 2022 import/Art/MiG-15tc_gloss.dds</File>
+    <File md5="B9F73DA4B456982951F9E7D1829DEC3C" import="1">Earth 2022 import/Art/MiG29India.dds</File>
+    <File md5="C33B346375413092E93AEB7F7B351A49" import="1">Earth 2022 import/Art/MiG29India.fxsxml</File>
+    <File md5="4B295FE376A37F2FDBAA6B9DDB51341E" import="1">Earth 2022 import/Art/MiG29India.gr2</File>
+    <File md5="2B6DD2DF3D0BC599CE7ED7C0951734C0" import="1">Earth 2022 import/Art/MiG29Iran.dds</File>
+    <File md5="993D2FA98819DA11F4219ECCD10FAA64" import="1">Earth 2022 import/Art/MiG29Iran.fxsxml</File>
+    <File md5="B9700A6D911290768005C17B4871E611" import="1">Earth 2022 import/Art/MiG29Iran.gr2</File>
+    <File md5="C1FB0A76B99B8D3421A3161072F2FF9B" import="1">Earth 2022 import/Art/MiG29NK.dds</File>
+    <File md5="0A07BA0392F2F740F9A964057D4EF3D9" import="1">Earth 2022 import/Art/MiG29NK.fxsxml</File>
+    <File md5="F9EC870AD192B3F1102102F3D15D7874" import="1">Earth 2022 import/Art/MiG29NK.gr2</File>
+    <File md5="C78A444DDC1BBE3E66C35608CCAB28FA" import="1">Earth 2022 import/Art/MiG29Ukraine.dds</File>
+    <File md5="00B13C18D519E405473AD99574CCDFB1" import="1">Earth 2022 import/Art/MiG29Ukraine.fxsxml</File>
+    <File md5="4E7C55F4387959ECA32304EF1A31C066" import="1">Earth 2022 import/Art/MiG29Ukraine.gr2</File>
+    <File md5="A838072B1A07497D6FC1A6F9E8112D7E" import="1">Earth 2022 import/Art/Mistral.fxsxml</File>
+    <File md5="02DC89087DBCE3425478C514472C5489" import="1">Earth 2022 import/Art/Mistral.gr2</File>
+    <File md5="FD2F22463CDC747A81D0C682C822D40F" import="1">Earth 2022 import/Art/Mistral_sref.dds</File>
+    <File md5="07B7402C184E509C9919789B88234373" import="1">Earth 2022 import/Art/OHIO.fxsxml</File>
+    <File md5="18B20C059BDABAF291F4DF99366A90F6" import="1">Earth 2022 import/Art/OHIO.gr2</File>
+    <File md5="9725F74BE57BA63FB7D3E1EC37AF17AE" import="1">Earth 2022 import/Art/Olifant.fxsxml</File>
+    <File md5="0AD54A462D462881E9156935B1061ECB" import="1">Earth 2022 import/Art/Olifant.gr2</File>
+    <File md5="43F9C94707D8ED30DFE9BFA646825C25" import="1">Earth 2022 import/Art/Olifant_diff.dds</File>
+    <File md5="3DB173C18AACA136ACE15BF60398E320" import="1">Earth 2022 import/Art/Olifant_sref.dds</File>
+    <File md5="6E406BA591EA47FD130EC861C7A10D36" import="1">Earth 2022 import/Art/RafaleEgypt.dds</File>
+    <File md5="7A98020D0D8B742E650DBC8357B7D5A1" import="1">Earth 2022 import/Art/RafaleEgypt.fxsxml</File>
+    <File md5="105E3D5A595AC561D6859E2EEB82D3AE" import="1">Earth 2022 import/Art/RafaleEgypt.gr2</File>
+    <File md5="A86DC32ED745D45568BC41E3655E75C5" import="1">Earth 2022 import/Art/RafaleIndian.dds</File>
+    <File md5="EA083292584966F36B70AFD247CAD49B" import="1">Earth 2022 import/Art/RafaleIndian.fxsxml</File>
+    <File md5="A47994AB298DE876F2850D022D865199" import="1">Earth 2022 import/Art/RafaleIndian.gr2</File>
+    <File md5="DC9EE2CD68CC59BAF0084AADE5D2D4B9" import="1">Earth 2022 import/Art/RolandFrance.dds</File>
+    <File md5="4CA6838B5BEE939D71F9E90C44539645" import="1">Earth 2022 import/Art/RolandFrance.fxsxml</File>
+    <File md5="7C6FA45A98458D474C7FF9ECB225F534" import="1">Earth 2022 import/Art/RolandFrance.gr2</File>
+    <File md5="D8B1D6EF6238F8DD3293CC2322038D0A" import="1">Earth 2022 import/Art/RolandGreenTeamColor.dds</File>
+    <File md5="BFA791B5A9DDCFE177CB50EE9384711A" import="1">Earth 2022 import/Art/RolandGreenTeamColor.fxsxml</File>
+    <File md5="1B7E435594C9FACAAEDE2FD1DF1A4DB0" import="1">Earth 2022 import/Art/RolandGreenTeamColor.gr2</File>
+    <File md5="34E5B32EE44E45093F628C711C6E3433" import="1">Earth 2022 import/Art/RolandSREF.dds</File>
+    <File md5="08255F8928D2FB07DB981037113A051F" import="1">Earth 2022 import/Art/RolandTanTeamColor.dds</File>
+    <File md5="A9BBB0808F36A280616AFE5C96F9DA84" import="1">Earth 2022 import/Art/RolandTanTeamColor.fxsxml</File>
+    <File md5="4E0641A3BD2A253968164A601722C198" import="1">Earth 2022 import/Art/RolandTanTeamColor.gr2</File>
+    <File md5="24386C5632AF69D5789B697B5ACE6627" import="1">Earth 2022 import/Art/Su-27ukr.fxsxml</File>
+    <File md5="A64228A35CCAF58F6E1E97A028DB1AEB" import="1">Earth 2022 import/Art/Su-27ukr.gr2</File>
+    <File md5="2EA57A01F22616D510933FF96AD75DFF" import="1">Earth 2022 import/Art/Su-33.fxsxml</File>
+    <File md5="F2844C96FB9E1A8C6580B77D1767DAAA" import="1">Earth 2022 import/Art/Su-33.gr2</File>
+    <File md5="ADA9E82A1766DF2CFA100F7F9D9F9D7F" import="1">Earth 2022 import/Art/Su-35.fxsxml</File>
+    <File md5="6E2AE52F98D8ED3164704064EF253D1F" import="1">Earth 2022 import/Art/Su-35.gr2</File>
+    <File md5="1358CA599C6050F215D6517B13EB65EB" import="1">Earth 2022 import/Art/Su-35_diff.dds</File>
+    <File md5="59414EC5230A538263C6299A32B687CB" import="1">Earth 2022 import/Art/Su-35_sref.dds</File>
+    <File md5="6365729EA67A7A4218BC009AAC74F9C5" import="1">Earth 2022 import/Art/Su30MKA.fxsxml</File>
+    <File md5="BF3D00BBD80059241EFFC06BE6653A68" import="1">Earth 2022 import/Art/Su30MKA.gr2</File>
+    <File md5="A60539A0DA96D833DF8CDD3A46E8E855" import="1">Earth 2022 import/Art/T129.fxsxml</File>
+    <File md5="EF0B9DC434DAF0DB74B5EEE03CAEFCA6" import="1">Earth 2022 import/Art/T129.gr2</File>
+    <File md5="51259358DEBB5F2700EEA6ED44BC1973" import="1">Earth 2022 import/Art/T72Algeria.fxsxml</File>
+    <File md5="025370308982593A7202F159F326B69A" import="1">Earth 2022 import/Art/T72Algeria.gr2</File>
+    <File md5="DFE33BBDAFDDB5D9FFD301E6397C1651" import="1">Earth 2022 import/Art/T72India.dds</File>
+    <File md5="92978030B6F2E03A878C4E9541875D83" import="1">Earth 2022 import/Art/T72India.fxsxml</File>
+    <File md5="F0EA4B5922B2291E61834F0C7040744D" import="1">Earth 2022 import/Art/T72India.gr2</File>
+    <File md5="6EB5DC19784BBEB824ACE0931180A1D7" import="1">Earth 2022 import/Art/T72Iran.dds</File>
+    <File md5="990DD1CBA0DA8A3DB87A0826BCA0D8C8" import="1">Earth 2022 import/Art/T72Iran.fxsxml</File>
+    <File md5="BB351ADF5E1051EBC19D849FD79DDA7E" import="1">Earth 2022 import/Art/T72Iran.gr2</File>
+    <File md5="380819C6C9F18D4FFED057F8838B64B6" import="1">Earth 2022 import/Art/T72SREF.dds</File>
+    <File md5="F58E9DC183A75D16CC7E7FF064B301E1" import="1">Earth 2022 import/Art/T72UKRAINE.dds</File>
+    <File md5="742D6EBD913CF368F7BAFAF42C88E49C" import="1">Earth 2022 import/Art/T72UKRAINE.fxsxml</File>
+    <File md5="779C0D7C71B16E2EC4CE9DE937752889" import="1">Earth 2022 import/Art/T72UKRAINE.gr2</File>
+    <File md5="D6A87030893DBB1EF3017773DE8263B6" import="1">Earth 2022 import/Art/T72USSR.dds</File>
+    <File md5="B728A29B6B80B29891099715E105A7E6" import="1">Earth 2022 import/Art/T72USSR.fxsxml</File>
+    <File md5="8926B7F40E1CA1BD7FC79A341F2FABBB" import="1">Earth 2022 import/Art/T72USSR.gr2</File>
+    <File md5="FCF22829EE6586A862B5A7EEE41089CB" import="1">Earth 2022 import/Art/T72USSR2.dds</File>
+    <File md5="C0D21ACF807A2477572EE41DF0807236" import="1">Earth 2022 import/Art/T72USSR2.fxsxml</File>
+    <File md5="6DE1BC3C8A96B6B160CC859D432F4520" import="1">Earth 2022 import/Art/T72USSR2.gr2</File>
+    <File md5="8D1098E62760CE6BE6A746BE2AA63723" import="1">Earth 2022 import/Art/T72_Algeria.dds</File>
+    <File md5="380819C6C9F18D4FFED057F8838B64B6" import="1">Earth 2022 import/Art/T72_AlgeriaSREF.dds</File>
+    <File md5="E6E5C1DDD430182FABEE28C94B5E3723" import="1">Earth 2022 import/Art/Tiger_France.gr2</File>
+    <File md5="4CF844510F94303D179E8E4031BA2CB7" import="1">Earth 2022 import/Art/Triomphant.dds</File>
+    <File md5="AAAD241982114520E1B85AF6F60D390D" import="1">Earth 2022 import/Art/Triomphant.fxsxml</File>
+    <File md5="70EDC68E7C714D706D4D967A3FA88B92" import="1">Earth 2022 import/Art/Triomphant.gr2</File>
+    <File md5="2241FFFB63FAB3464425E785609D8EFF" import="1">Earth 2022 import/Art/UnitIconsModernAtlas256part2_128.dds</File>
+    <File md5="49EA5CB792A5A5B9D88C4BB660028DD8" import="1">Earth 2022 import/Art/UnitIconsModernAtlas256part2_256.dds</File>
+    <File md5="AB213309BB5983B46EB0D36042ACAEA7" import="1">Earth 2022 import/Art/UnitIconsModernAtlas256part2_45.dds</File>
+    <File md5="387FC8490CAE3A996AD378BDC08B9363" import="1">Earth 2022 import/Art/UnitIconsModernAtlas256part2_64.dds</File>
+    <File md5="60580D1D4469E2C24EBF622390FE7035" import="1">Earth 2022 import/Art/UnitIconsModernAtlas256part2_80.dds</File>
+    <File md5="00424A023C81F250DCF5A1FEB7E70BA1" import="1">Earth 2022 import/Art/Vanguard.fxsxml</File>
+    <File md5="504EBEA9F4D5F1E3EE9DFEFC74D5C971" import="1">Earth 2022 import/Art/Vanguard.gr2</File>
+    <File md5="5B89E179B8FC0EF35963A8F95BB03690" import="1">Earth 2022 import/Art/blackhawkbrasil.dds</File>
+    <File md5="E5A26CA8A15B735E80226754BA8AFE9A" import="1">Earth 2022 import/Art/blackhawkbrasil.fxsxml</File>
+    <File md5="47E26420314451CEBF5701C145569E38" import="1">Earth 2022 import/Art/blackhawkbrasil.gr2</File>
+    <File md5="2241827D56A772892FDF11496DD071B8" import="1">Earth 2022 import/Art/blackhawkgen.dds</File>
+    <File md5="858C9AF40EBCD2D4E3B507ECF6C42538" import="1">Earth 2022 import/Art/blackhawkisrael.dds</File>
+    <File md5="8E2CDF2FDCE4A7184357AE68A2DFB216" import="1">Earth 2022 import/Art/blackhawkisrael.fxsxml</File>
+    <File md5="E8847D969D592C596413B1CB11B8B0C2" import="1">Earth 2022 import/Art/blackhawkisrael.gr2</File>
+    <File md5="6CCDC4D4ECAF4844756498DEB5CCA507" import="1">Earth 2022 import/Art/blackhawkjapan.dds</File>
+    <File md5="36DA2794B99E5461CBB1040402D1E597" import="1">Earth 2022 import/Art/blackhawkjapan.fxsxml</File>
+    <File md5="D99E1490E9077885D35D385D3CE7D2D2" import="1">Earth 2022 import/Art/blackhawkjapan.gr2</File>
+    <File md5="5B811AF5596286D7B6DAD0FE8E8FA53B" import="1">Earth 2022 import/Art/edited_fx_triggers_jetfighter33.ftsxml</File>
+    <File md5="B348F6856CA1E8EEC65A50B144864491" import="1">Earth 2022 import/Art/f18.dds</File>
+    <File md5="A96C6DBC807423A51939B082AFCFBF2A" import="1">Earth 2022 import/Art/fx_triggers_B-1_Lancer.ftsxml</File>
+    <File md5="55C4B0AF6CD7D217E3BD4F92A9AB12FC" import="1">Earth 2022 import/Art/gunship_128Iran.dds</File>
+    <File md5="9A90AE1D81D082105645A46B23E59466" import="1">Earth 2022 import/Art/h6k_d.dds</File>
+    <File md5="55EEBC2BBB3744F30365DF428A3C64B6" import="1">Earth 2022 import/Art/helicoptergunship_sref.dds</File>
+    <File md5="70141C59E7731E639D392EBF9A5B4BE0" import="1">Earth 2022 import/Art/helicoptergunshipalgeria.dds</File>
+    <File md5="35EBD168B73B2320B30E47883031D86E" import="1">Earth 2022 import/Art/helicoptergunshipalgeria.fxsxml</File>
+    <File md5="C6BF9C2E212892C42CF2547ACCE61EE1" import="1">Earth 2022 import/Art/helicoptergunshipalgeria.gr2</File>
+    <File md5="0EADC7A875E4287140205F7BE75E1CB0" import="1">Earth 2022 import/Art/helicoptergunshipbrasil.dds</File>
+    <File md5="C351BA68A17B0F78520D4F5D0D38934C" import="1">Earth 2022 import/Art/helicoptergunshipbrasil.fxsxml</File>
+    <File md5="B29F7C0362E7664196AF63AD9A3F13BE" import="1">Earth 2022 import/Art/helicoptergunshipbrasil.gr2</File>
+    <File md5="3EF26D1B3314B7F0F08875DA261D73A7" import="1">Earth 2022 import/Art/helicoptergunshipnk.dds</File>
+    <File md5="552FFFED4CE1D5C8F3BF76CDD5EE62B7" import="1">Earth 2022 import/Art/helicoptergunshipnk.fxsxml</File>
+    <File md5="C78FB9ADF661C30E3F98915E177B0DFF" import="1">Earth 2022 import/Art/helicoptergunshipnk.gr2</File>
+    <File md5="186913A9BFE88DC9EBD35E109B2136A1" import="1">Earth 2022 import/Art/helicoptergunshiprussia.dds</File>
+    <File md5="A9FA5A681EC2AE236B01021458CC1C3A" import="1">Earth 2022 import/Art/helicoptergunshiprussia.fxsxml</File>
+    <File md5="80BD1BA344FE549EB4BF9192635BF9FD" import="1">Earth 2022 import/Art/helicoptergunshiprussia.gr2</File>
+    <File md5="D79B6AAA5D1CBD4CFC68A360A98F711E" import="1">Earth 2022 import/Art/helicoptergunshipukraine.dds</File>
+    <File md5="FDD85886F8DA66E6AF5A78DA83F37523" import="1">Earth 2022 import/Art/helicoptergunshipukraine.fxsxml</File>
+    <File md5="2E1E8BADED14E724C3DE2489A1F3D302" import="1">Earth 2022 import/Art/helicoptergunshipukraine.gr2</File>
+    <File md5="744A8E2E5225C2970D20595F153A75AC" import="1">Earth 2022 import/Art/j16.dds</File>
+    <File md5="560040C33A77FD9D02227005F6239949" import="1">Earth 2022 import/Art/jetfighterusa_diff.dds</File>
+    <File md5="D003FDF970D474D092710117077D6FA8" import="1">Earth 2022 import/Art/jetfighterusa_sref.dds</File>
+    <File md5="B7E561CD64ED53B309A2B33C78E60BD4" import="1">Earth 2022 import/Art/lafayette.dds</File>
+    <File md5="0B01D4F403EFDFF8CA0A657C7E3478E5" import="1">Earth 2022 import/Art/lafayette.gr2</File>
+    <File md5="070854BEF6231FF43DB849A53CC29279" import="1">Earth 2022 import/Art/lambert2SG_DiffuseColor.dds</File>
+    <File md5="AD89753D25B88851640B56F1ECA9D0FE" import="1">Earth 2022 import/Art/mangusta_turk.dds</File>
+    <File md5="C7FF0C3E569161386E0DA33A8B5614DB" import="1">Earth 2022 import/Art/modernarmor.fxsxml</File>
+    <File md5="3D611EF885307376961BCACFE70F9EDC" import="1">Earth 2022 import/Art/modernarmor.gr2</File>
+    <File md5="3A2A44BC7FE6D358A210A2DDC39F5D74" import="1">Earth 2022 import/Art/modernarmor_diff.dds</File>
+    <File md5="2A79AF20148495419C26C7EA23067F8C" import="1">Earth 2022 import/Art/modernarmor_sref.dds</File>
+    <File md5="FBBB95048B3234F6E996EFE31B657449" import="1">Earth 2022 import/Art/modernarmorturk.fxsxml</File>
+    <File md5="3DF7C39DEAB015FC52ACBAA65E973482" import="1">Earth 2022 import/Art/modernarmorturk.gr2</File>
+    <File md5="1DDF4D29C312A4B187C0B28D6EB2C3C5" import="1">Earth 2022 import/Art/modernarmorturk_diff.dds</File>
+    <File md5="0D1851C61A8185B9D91053A590088155" import="1">Earth 2022 import/Art/nuclearsubmarine_diff.dds</File>
+    <File md5="BC0AAD5A0D9498AA6FB675619E225FCE" import="1">Earth 2022 import/Art/nuclearsubmarine_dmg_diff.dds</File>
+    <File md5="0BBA4538112F169F870050CD76C7C9DA" import="1">Earth 2022 import/Art/nuclearsubmarine_dmg_sref.dds</File>
+    <File md5="D2D41BD780575DFF0A39334062349DDF" import="1">Earth 2022 import/Art/nuclearsubmarine_sref.dds</File>
+    <File md5="ED076F81B76C8155F4D3E28EE8FED4DD" import="1">Earth 2022 import/Art/soryu.fxsxml</File>
+    <File md5="2227E19888230284C363DB253D0E9EBB" import="1">Earth 2022 import/Art/soryu.gr2</File>
+    <File md5="9C1C3229BD15D33971297B59D375CFF8" import="1">Earth 2022 import/Art/su30algeria.dds</File>
+    <File md5="3F1327553367F32F8C2B1650BD1D926B" import="1">Earth 2022 import/Art/su33.dds</File>
+    <File md5="0B5D621795C5F58FD68D6A8815E41573" import="1">Earth 2022 import/Art/tiger_france.fxsxml</File>
+    <File md5="7BC7E52E9DBEC16C9527FE05006364F9" import="1">Earth 2022 import/Art/tu160.dds</File>
+    <File md5="5C97501E128C35CA7E667D2F261ADAB8" import="1">Earth 2022 import/Art/tu160.fxsxml</File>
+    <File md5="A61C2AD738D90C2B23169C122029C57F" import="1">Earth 2022 import/Art/tu160.gr2</File>
+    <File md5="9424F7D6075CAD2429D47FA10EBCEFD7" import="1">Earth 2022 import/Art/tu160_sref.dds</File>
+    <File md5="4FFC075B52AE57BAEFF51928F735AB34" import="1">Earth 2022 import/Art/type054.fxsxml</File>
+    <File md5="ABA7435EA266E1DDDE1441EEC0779DD0" import="1">Earth 2022 import/Art/type054.gr2</File>
+    <File md5="2BCC5B34693A886A7D0FEE95146D2113" import="1">Earth 2022 import/Art/type094.dds</File>
+    <File md5="8631C231586E19E73C48F5417F5A3D73" import="1">Earth 2022 import/Art/type094.fxsxml</File>
+    <File md5="94F7672B0EEB1E2A8A1B60995249E84D" import="1">Earth 2022 import/Art/type094.gr2</File>
+    <File md5="7651D7893887DF09F68FE0A4D9CB18CB" import="1">Earth 2022 import/Art/type45.dds</File>
+    <File md5="3F79F7DFB4D459D56CBB2A30BF735097" import="1">Earth 2022 import/Art/type45.fxsxml</File>
+    <File md5="27C28A6ECA5D6F8D60D46323A6DA03E9" import="1">Earth 2022 import/Art/type45.gr2</File>
+    <File md5="3F38729E54677D062E9084EC720903CA" import="1">Earth 2022 import/Art/vanguard_diff.dds</File>
+    <File md5="252E6B86AEFCC7009E917A6380EFE8FF" import="0">Earth 2022 import/E22_Art.xml</File>
+    <File md5="6C80D365A7999211D3D7D1CDF3B3A439" import="0">Earth 2022 import/E22_Units.xml</File>
   </Files>
   <Actions>
     <OnModActivated>
@@ -1535,6 +1894,8 @@
       <UpdateDatabase>DPurdy/Puma/Art/Art_Defines_Unit.xml</UpdateDatabase>
       <UpdateDatabase>civs (based on 2014 ones)/XML/GameInfo/believes.xml</UpdateDatabase>
       <UpdateDatabase>civs (based on 2014 ones)/XML/GameInfo/religions.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leader stuff/Leaders2027Atlas.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/newtext/Leaders2027_es.xml</UpdateDatabase>
       <UpdateDatabase>Spain (Feijoo)/IconAtlas.xml</UpdateDatabase>
       <UpdateDatabase>Spain (Feijoo)/Civilization.xml</UpdateDatabase>
       <UpdateDatabase>Spain (Feijoo)/Leader.xml</UpdateDatabase>
@@ -1542,6 +1903,14 @@
       <UpdateDatabase>Spain (Feijoo)/Text.xml</UpdateDatabase>
       <UpdateDatabase>Spain (Feijoo)/Units.xml</UpdateDatabase>
       <UpdateDatabase>Spain (Feijoo)/UnitText.xml</UpdateDatabase>
+      <UpdateDatabase>Nuevas civilizaciones/Atlas.xml</UpdateDatabase>
+      <UpdateDatabase>Nuevas civilizaciones/Civilizations.xml</UpdateDatabase>
+      <UpdateDatabase>Nuevas civilizaciones/Leaders.xml</UpdateDatabase>
+      <UpdateDatabase>Nuevas civilizaciones/Traits.xml</UpdateDatabase>
+      <UpdateDatabase>Nuevas civilizaciones/Text.xml</UpdateDatabase>
+      <UpdateDatabase>Modelos personalizados/CustomArt.xml</UpdateDatabase>
+      <UpdateDatabase>Earth 2022 import/E22_Art.xml</UpdateDatabase>
+      <UpdateDatabase>Earth 2022 import/E22_Units.xml</UpdateDatabase>
     </OnModActivated>
   </Actions>
   <EntryPoints>

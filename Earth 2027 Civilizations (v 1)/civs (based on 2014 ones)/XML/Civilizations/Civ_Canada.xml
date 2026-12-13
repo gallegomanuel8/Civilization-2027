@@ -18,7 +18,7 @@
 			<AlphaIconAtlas>CIV_COLOR_ATLAS_MODERN</AlphaIconAtlas>
 			<MapImage>Canada_map.dds</MapImage>
 			<DawnOfManQuote>TXT_KEY_CIV5_EARTH2014_DOM_TEXT</DawnOfManQuote>
-			<DawnOfManImage>Trudeau_DOM.dds</DawnOfManImage>
+			<DawnOfManImage>Carney_DOM.dds</DawnOfManImage>
 			<DawnOfManAudio/>
 			<SoundtrackTag>ENGLAND</SoundtrackTag>
 		</Row>

@@ -14,7 +14,7 @@
 				<AlphaIconAtlas>CIV_COLOR_ATLAS_MODERN</AlphaIconAtlas>
 				<MapImage>Egypt_map.dds</MapImage>
 				<DawnOfManQuote>TXT_KEY_CIV5_EARTH2014_DOM_TEXT</DawnOfManQuote>
-				<DawnOfManImage>Sisi_DoM.dds</DawnOfManImage>
+				<DawnOfManImage>Sisi_DOM.dds</DawnOfManImage>
 				<DawnOfManAudio/>
 			</Set>
 		</Update>

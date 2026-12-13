@@ -1,0 +1,878 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <Civilizations>
+    <Row>
+      <Type>CIVILIZATION_PK_ITALY</Type>
+      <Description>TXT_KEY_CIV_PK_ITALY_DESC</Description>
+      <Civilopedia></Civilopedia>
+      <CivilopediaTag>TXT_KEY_CIV5_PK_ITALY</CivilopediaTag>
+      <Strategy></Strategy>
+      <Playable>1</Playable>
+      <AIPlayable>1</AIPlayable>
+      <ShortDescription>TXT_KEY_CIV_PK_ITALY_SHORT_DESC</ShortDescription>
+      <Adjective>TXT_KEY_CIV_PK_ITALY_ADJECTIVE</Adjective>
+      <DefaultPlayerColor>PLAYERCOLOR_PK_ITALY</DefaultPlayerColor>
+      <ArtDefineTag>ART_DEF_CIVILIZATION_PK_ITALY</ArtDefineTag>
+      <ArtStyleType>ARTSTYLE_GRECO_ROMAN</ArtStyleType>
+      <ArtStyleSuffix>_MED</ArtStyleSuffix>
+      <ArtStylePrefix>MEDITERRANEAN</ArtStylePrefix>
+      <DerivativeCiv></DerivativeCiv>
+      <PortraitIndex>21</PortraitIndex>
+      <IconAtlas>ANIMEITALY_ATLAS</IconAtlas>
+      <AlphaIconAtlas>ANIMEITALY_ATLAS</AlphaIconAtlas>
+      <MapImage>MapItaly.dds</MapImage>
+      <DawnOfManQuote>TXT_KEY_CIV5_DAWN_PK_ITALY_TEXT</DawnOfManQuote>
+      <DawnOfManImage>DOM_ItaliaHetalia.dds</DawnOfManImage>
+      <DawnOfManAudio>AS2D_DOM_SPEECH_ROME</DawnOfManAudio>
+      <SoundtrackTag>VENICE</SoundtrackTag>
+    </Row>
+  </Civilizations>
+
+  <Civilization_BuildingClassOverrides>
+	<Row>
+	  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+	  <BuildingClassType>BUILDINGCLASS_AQUEDUCT</BuildingClassType>
+	  <BuildingType>BUILDING_PK_AQUA_AUGUSTA</BuildingType>
+	</Row>
+  </Civilization_BuildingClassOverrides>
+  <Civilization_CityNames>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_0</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_1</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_2</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_3</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_4</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_5</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_6</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_7</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_8</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_9</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_10</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_11</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_12</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_13</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_14</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_15</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_16</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_17</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_18</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_19</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_20</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_21</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_22</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_23</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_24</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_25</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_26</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_27</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_28</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_29</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_30</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_31</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_32</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_33</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_34</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_35</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_36</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_37</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_38</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_39</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_40</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_41</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_42</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_43</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_44</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_45</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_46</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_47</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_48</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_49</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_50</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_51</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_52</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_53</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_PK_ITALY_54</CityName>
+    </Row>
+  </Civilization_CityNames>
+  <!-- Civilization_DisableTechs -->
+  <Civilization_FreeBuildingClasses>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <BuildingClassType>BUILDINGCLASS_PALACE</BuildingClassType>
+    </Row>
+  </Civilization_FreeBuildingClasses>
+  <Civilization_FreeTechs>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <TechType>TECH_AGRICULTURE</TechType>
+    </Row>
+  </Civilization_FreeTechs>
+  <Civilization_FreeUnits>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <UnitClassType>UNITCLASS_SETTLER</UnitClassType>
+      <UnitAIType>UNITAI_SETTLE</UnitAIType>
+      <Count>1</Count>
+    </Row>
+  </Civilization_FreeUnits>
+  <Civilization_Leaders>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <LeaderheadType>LEADER_PK_ITALY_HETALIA</LeaderheadType>
+    </Row>
+  </Civilization_Leaders>
+  <Civilization_Religions>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <ReligionType>RELIGION_CHRISTIANITY</ReligionType>
+    </Row>
+  </Civilization_Religions>
+  <Civilization_SpyNames>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_PK_ITALY_0</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_PK_ITALY_1</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_PK_ITALY_2</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_PK_ITALY_3</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_PK_ITALY_4</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_PK_ITALY_5</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_PK_ITALY_6</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_PK_ITALY_7</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_PK_ITALY_8</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_PK_ITALY_9</SpyName>
+    </Row>
+  </Civilization_SpyNames>
+  <Civilization_UnitClassOverrides>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_WARRIOR</UnitClassType>
+		  <UnitType>UNIT_PK_ETRUSCAN_WARRIOR</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_MODERN_BATTLESHIP</UnitClassType>
+		  <UnitType>UNIT_PK_CAZZO_MUSSOLINI</UnitType>
+	  </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <UnitClassType>UNITCLASS_CATAPULT</UnitClassType>
+      <UnitType>UNIT_ROMAN_BALLISTA</UnitType>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <UnitClassType>UNITCLASS_SWORDSMAN</UnitClassType>
+      <UnitType>UNIT_ROMAN_LEGION</UnitType>
+    </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_TRIREME</UnitClassType>
+		  <UnitType>UNIT_BYZANTINE_DROMON</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_HORSEMAN</UnitClassType>
+		  <UnitType>UNIT_BYZANTINE_CATAPHRACT</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_GALLEASS</UnitClassType>
+		  <UnitType>UNIT_VENETIAN_GALLEASS</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_GREAT_WAR_INFANTRY</UnitClassType>
+		  <UnitType>UNIT_PK_CARCANO_M1891</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_CV33</UnitClassType>
+		  <UnitType>UNIT_CV33</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_WWI_TANK</UnitClassType>
+		  <UnitType>UNIT_SEMOVENTE_7518</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_TANK</UnitClassType>
+		  <UnitType>UNIT_P40ANZIO</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_MARINE</UnitClassType>
+		  <UnitType>UNIT_PK_LADECIMA</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_DREADNOUGHT</UnitClassType>
+		  <UnitType>UNIT_PK_VITTORIO_VENETO</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_BATTLESHIP</UnitClassType>
+		  <UnitType>UNIT_PK_ITCONTEDI_CAVOURCLASS</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_CARRIER</UnitClassType>
+		  <UnitType>UNIT_PK_AQUILA_CLASS</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_CRUISER</UnitClassType>
+		  <UnitType>UNIT_PK_ITZARA_CLASS</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_DESTROYER</UnitClassType>
+		  <UnitType>UNIT_PK_MAESTRALE_CLASS</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_SUBMARINE</UnitClassType>
+		  <UnitType>UNIT_PK_GUGLIIELMO_MARCONI</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_MODERN_CARRIER</UnitClassType>
+		  <UnitType>UNIT_PK_AQUILA_DUE</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_MISSILE_CRUISER</UnitClassType>
+		  <UnitType>UNIT_PK_ITZARA_DUE</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_MODERN_DESTROYER</UnitClassType>
+		  <UnitType>UNIT_PK_MAESTRALE_DUE</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_NUCLEAR_SUBMARINE</UnitClassType>
+		  <UnitType>UNIT_PK_GUGLIIELMO_MARCONIDUE</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+		  <UnitClassType>UNITCLASS_SUPERCARRIER</UnitClassType>
+		  <UnitType>UNIT_PK_AQUILA_TRE</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_WARRIOR</UnitClassType>
+		  <UnitType>UNIT_PK_ETRUSCAN_WARRIOR</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_CATAPULT</UnitClassType>
+		  <UnitType>UNIT_ROMAN_BALLISTA</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_SWORDSMAN</UnitClassType>
+		  <UnitType>UNIT_ROMAN_LEGION</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_TRIREME</UnitClassType>
+		  <UnitType>UNIT_BYZANTINE_DROMON</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_HORSEMAN</UnitClassType>
+		  <UnitType>UNIT_BYZANTINE_CATAPHRACT</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_GALLEASS</UnitClassType>
+		  <UnitType>UNIT_VENETIAN_GALLEASS</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_GREAT_WAR_INFANTRY</UnitClassType>
+		  <UnitType>UNIT_PK_CARCANO_M1891</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_MARINE</UnitClassType>
+		  <UnitType>UNIT_PK_LADECIMA</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_DREADNOUGHT</UnitClassType>
+		  <UnitType>UNIT_PK_VITTORIO_VENETO</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_BATTLESHIP</UnitClassType>
+		  <UnitType>UNIT_PK_ITCONTEDI_CAVOURCLASS</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_CARRIER</UnitClassType>
+		  <UnitType>UNIT_PK_AQUILA_CLASS</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_CRUISER</UnitClassType>
+		  <UnitType>UNIT_PK_ITZARA_CLASS</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_DESTROYER</UnitClassType>
+		  <UnitType>UNIT_PK_MAESTRALE_CLASS</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_SUBMARINE</UnitClassType>
+		  <UnitType>UNIT_PK_GUGLIIELMO_MARCONI</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_MODERN_BATTLESHIP</UnitClassType>
+		  <UnitType>UNIT_PK_CAZZO_MUSSOLINI</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_MODERN_CARRIER</UnitClassType>
+		  <UnitType>UNIT_PK_AQUILA_DUE</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_MISSILE_CRUISER</UnitClassType>
+		  <UnitType>UNIT_PK_ITZARA_DUE</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_MODERN_DESTROYER</UnitClassType>
+		  <UnitType>UNIT_PK_MAESTRALE_DUE</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_NUCLEAR_SUBMARINE</UnitClassType>
+		  <UnitType>UNIT_PK_GUGLIIELMO_MARCONIDUE</UnitType>
+	  </Row>
+	  <Row>
+		  <CivilizationType>CIVILIZATION_ANZIO</CivilizationType>
+		  <UnitClassType>UNITCLASS_SUPERCARRIER</UnitClassType>
+		  <UnitType>UNIT_PK_AQUILA_TRE</UnitType>
+	  </Row>
+  </Civilization_UnitClassOverrides>
+  <Civilization_Start_Along_Ocean>
+    <Row>
+      <CivilizationType>CIVILIZATION_PK_ITALY</CivilizationType>
+      <StartAlongOcean>1</StartAlongOcean>
+    </Row> 
+  </Civilization_Start_Along_Ocean>
+  <!-- Civilization_Start_Along_River -->
+  <!-- Civilization_Start_Region_Priority -->
+  <!-- Civilization_Start_Region_Avoid -->
+  <!-- Civilization_Start_Place_First_Along_Ocean -->
+
+  <PlayerColors>
+    <Row>
+      <Type>PLAYERCOLOR_PK_ITALY</Type>
+      <PrimaryColor>COLOR_PLAYER_PK_ITALY_ICON</PrimaryColor>
+      <SecondaryColor>COLOR_PLAYER_PK_ITALY_BACKGROUND</SecondaryColor>
+      <TextColor>COLOR_PLAYER_WHITE_TEXT</TextColor>
+    </Row>
+  </PlayerColors>
+  <Colors>
+    <Row>
+      <Type>COLOR_PLAYER_PK_ITALY_ICON</Type>
+      <Red>1</Red>
+      <Green>0.705</Green>
+      <Blue>0</Blue>
+      <Alpha>1</Alpha>
+    </Row>
+  </Colors>
+  <Colors>
+    <Row>
+      <Type>COLOR_PLAYER_PK_ITALY_BACKGROUND</Type>
+	  <Red>0.062</Red>
+	  <Green>0.4</Green>
+	  <Blue>0.082</Blue>
+	  <Alpha>1</Alpha>
+    </Row>
+  </Colors>
+
+	<Language_en_US>
+		<Row Tag="TXT_KEY_CIV_PK_ITALY_DESC">
+			<Text>Italian Empire</Text>
+			<Gender>neuter:an</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_FACTOID_HEADING">
+			<Text>Italian Factoid</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_FACTOID_TEXT">
+			<Text>
+				<!-- Add Civilopedia text here -->
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_HEADING_10">
+			<Text>Deus Vault! God Wills It!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_HEADING_2">
+			<Text>Climate and Terrain</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_HEADING_3">
+			<Text>Prehistory and antiquity</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_HEADING_4">
+			<Text>Ancient Rome</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_HEADING_5">
+			<Text>Middle Ages</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_HEADING_6">
+			<Text>Early Modern</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_HEADING_7">
+			<Text>Unification</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_HEADING_8">
+			<Text>World Wars</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_HEADING_9">
+			<Text>Post World Wars</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_TEXT_1">
+			<Text>Italy --Italian: Italia (iˈtaːlja)--, officially the Italian Republic --Italian: Repubblica Italiana (reˈpubblika itaˈljaːna)--, is a European country consisting of a peninsula delimited by the Alps and surrounded by several islands. Italy is located in south-central Europe, and it is also considered a part of western Europe. A unitary parliamentary republic with its capital in Rome, the country covers a total area of 301,340 km2 (116,350 sq mi) and shares land borders with France, Switzerland, Austria, Slovenia, and the enclaved microstates of Vatican City and San Marino. Italy has a territorial exclave in Switzerland (Campione) and a maritime exclave in Tunisian waters (Lampedusa). With around 60 million inhabitants, Italy is the third-most populous member state of the European Union.[NEWLINE][NEWLINE]Due to its central geographic location in Southern Europe and the Mediterranean, Italy has historically been home to myriad peoples and cultures. In addition to the various ancient peoples dispersed throughout what is now modern-day Italy, the most predominant being the Indo-European Italic peoples who gave the peninsula its name, beginning from the classical era, Phoenicians and Carthaginians founded colonies mostly in insular Italy, Greeks established settlements in the so-called Magna Graecia of Southern Italy, while Etruscans and Celts inhabited central and northern Italy respectively. An Italic tribe known as the Latins formed the Roman Kingdom in the 8th century BC, which eventually became a republic with a government of the Senate and the People. The Roman Republic initially conquered and assimilated its neighbours on the Italian peninsula, eventually expanding and conquering parts of Europe, North Africa and Asia. By the first century BC, the Roman Empire emerged as the dominant power in the Mediterranean Basin and became a leading cultural, political and religious centre, inaugurating the Pax Romana, a period of more than 200 years during which Italy's law, technology, economy, art, and literature developed. Italy remained the homeland of the Romans and the metropole of the empire, whose legacy can also be observed in the global distribution of culture, governments, Christianity and the Latin script.[NEWLINE][NEWLINE]During the Early Middle Ages, Italy endured the fall of the Western Roman Empire and barbarian invasions, but by the 11th century numerous rival city-states and maritime republics, mainly in the northern and central regions of Italy, rose to great prosperity through trade, commerce and banking, laying the groundwork for modern capitalism. These mostly independent statelets served as Europe's main trading hubs with Asia and the Near East, often enjoying a greater degree of democracy than the larger feudal monarchies that were consolidating throughout Europe; however, part of central Italy was under the control of the theocratic Papal States, while Southern Italy remained largely feudal until the 19th century, partially as a result of a succession of Byzantine, Arab, Norman, Angevin, Aragonese and other foreign conquests of the region. The Renaissance began in Italy and spread to the rest of Europe, bringing a renewed interest in humanism, science, exploration and art. Italian culture flourished, producing famous scholars, artists and polymaths. During the Middle Ages, Italian explorers discovered new routes to the Far East and the New World, helping to usher in the European Age of Discovery. Nevertheless, Italy's commercial and political power significantly waned with the opening of trade routes that bypassed the Mediterranean. Centuries of rivalry and infighting between the Italian city-states, such as the Italian Wars of the 15th and 16th centuries, left Italy fragmented and several Italian states were conquered and further divided by multiple European powers over the centuries.[NEWLINE][NEWLINE]By the mid-19th century, rising Italian nationalism and calls for independence from foreign control led to a period of revolutionary political upheaval. After centuries of foreign domination and political division, Italy was almost entirely unified in 1861, establishing the Kingdom of Italy as a great power. From the late 19th century to the early 20th century, Italy rapidly industrialised, namely in the north, and acquired a colonial empire, while the south remained largely impoverished and excluded from industrialisation, fuelling a large and influential diaspora. Despite being one of the four main allied powers in World War I, Italy entered a period of economic crisis and social turmoil, leading to the rise of the Italian fascist dictatorship in 1922. Participation in World War II on the Axis side ended in military defeat, economic destruction and the Italian Civil War. Following the liberation of Italy the country abolished their monarchy, established a democratic Republic and enjoyed a prolonged economic boom, becoming a highly developed country.[NEWLINE][NEWLINE]Today, Italy is considered to be one of the world's most culturally and economically advanced countries, with the world's eighth-largest economy by nominal GDP (third in the Eurozone), sixth-largest national wealth and third-largest central bank gold reserve. It ranks very highly in life expectancy, quality of life, healthcare, and education. The country plays a prominent role in regional and global economic, military, cultural and diplomatic affairs; it is both a regional power and a great power, and is ranked the world's eighth most-powerful military. Italy is a founding and leading member of the European Union and a member of numerous international institutions, including the UN, NATO, the OECD, the OSCE, the WTO, the G7, the G20, the Union for the Mediterranean, the Council of Europe, Uniting for Consensus, the Schengen Area and many more. The country has long been a global centre of art, music, literature, philosophy, science and technology, and fashion, and has greatly influenced and contributed to diverse fields including cinema, cuisine, sports, jurisprudence, banking and business. As a reflection of its cultural wealth, Italy is home to the world's largest number of World Heritage Sites (55), and is the fifth-most visited country.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_TEXT_10">
+			<Text>In March 2020, Conte's government imposed a national quarantine, as a measure to limit the spread of the coronavirus pandemic in the country. The measures, despite being widely approved by the public opinion, were also described as the largest suppression of constitutional rights in the history of the republic. Later that month, Italy became one of the countries with the highest total number of deaths in the worldwide coronavirus pandemic.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_TEXT_2">
+			<Text>Because of the great longitudinal extension of the peninsula and the mostly mountainous internal conformation, the climate of Italy is highly diverse. In most of the inland northern and central regions, the climate ranges from humid subtropical to humid continental and oceanic. In particular, the climate of the Po valley geographical region is mostly continental, with harsh winters and hot summers.[NEWLINE][NEWLINE]The coastal areas of Liguria, Tuscany and most of the South generally fit the Mediterranean climate stereotype (Köppen climate classification Csa). Conditions on peninsular coastal areas can be very different from the interior's higher ground and valleys, particularly during the winter months when the higher altitudes tend to be cold, wet, and often snowy. The coastal regions have mild winters and warm and generally dry summers, although lowland valleys can be quite hot in summer. Average winter temperatures vary from 0 °C (32 °F) on the Alps to 12 °C (54 °F) in Sicily, so average summer temperatures range from 20 °C (68 °F) to over 25 °C (77 °F). Winters can vary widely across the country with lingering cold, foggy and snowy periods in the north and milder, sunnier conditions in the south. Summers can be hot and humid across the country, particularly in the south while northern and central areas can experience occasional strong thunderstorms from spring to autumn.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_TEXT_3">
+			<Text>Thousands of Paleolithic-era artifacts have been recovered from Monte Poggiolo and dated to around 850,000 years before the present, making them the oldest evidence of first hominins habitation in the peninsula. Excavations throughout Italy revealed a Neanderthal presence dating back to the Palaeolithic period some 200,000 years ago, while modern Humans appeared about 40,000 years ago at Riparo Mochi. Archaeological sites from this period include Addaura cave, Altamura, Ceprano, and Gravina in Puglia.[NEWLINE][NEWLINE]The Ancient peoples of pre-Roman Italy – such as the Umbrians, the Latins (from which the Romans emerged), Volsci, Oscans, Samnites, Sabines, the Celts, the Ligures, the Veneti and many others – were Indo-European peoples, most of them specifically of the Italic group. The main historic peoples of possible non-Indo-European or pre-Indo-European heritage include the Etruscans of central and northern Italy, the Elymians and the Sicani in Sicily, and the prehistoric Sardinians, who gave birth to the Nuragic civilisation. Other ancient populations being of undetermined language families and of possible non-Indo-European origin include the Rhaetian people and Cammuni, known for their rock carvings in Valcamonica, the largest collections of prehistoric petroglyphs in the world. A well-preserved natural mummy known as Ötzi the Iceman, determined to be 5,000 years old (between 3400 and 3100 BCE, Copper Age), was discovered in the Similaun glacier of South Tyrol in 1991.[NEWLINE][NEWLINE]The first foreign colonizers were the Phoenicians, who initially established colonies and founded various emporiums on the coasts of Sicily and Sardinia. Some of these soon became small urban centres and were developed parallel to the Greek colonies; among the main centres there were the cities of Motya, Zyz (modern Palermo), Soluntum in Sicily and Nora, Sulci, and Tharros in Sardinia.[NEWLINE][NEWLINE]Between the 17th and the 11th centuries BC Mycenaean Greeks established contacts with Italy and in the 8th and 7th centuries BC a number of Greek colonies were established all along the coast of Sicily and the southern part of the Italian Peninsula, that became known as Magna Graecia. The Greek colonization placed the Italic peoples in contact with democratic government forms and with elevated artistic and cultural expressions.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_TEXT_4">
+			<Text>Rome, a settlement around a ford on the river Tiber in central Italy conventionally founded in 753 BC, was ruled for a period of 244 years by a monarchical system, initially with sovereigns of Latin and Sabine origin, later by Etruscan kings. The tradition handed down seven kings: Romulus, Numa Pompilius, Tullus Hostilius, Ancus Marcius, Tarquinius Priscus, Servius Tullius and Tarquinius Superbus. In 509 BC, the Romans expelled the last king from their city, favouring a government of the Senate and the People (SPQR) and establishing an oligarchic republic.[NEWLINE][NEWLINE]The Italian Peninsula, named Italia, was consolidated into a single entity during the Roman expansion and conquest of new lands at the expense of the other Italic tribes, Etruscans, Celts, and Greeks. A permanent association with most of the local tribes and cities was formed, and Rome began the conquest of Western Europe, Northern Africa and the Middle East. In the wake of Julius Caesar's rise and death in the first century BC, Rome grew over the course of centuries into a massive empire stretching from Britain to the borders of Persia, and engulfing the whole Mediterranean basin, in which Greek and Roman and many other cultures merged into a unique civilisation. The long and triumphant reign of the first emperor, Augustus, began a golden age of peace and prosperity. Italy remained the metropole of the empire, and as the homeland of the Romans and the territory of the capital, maintained a special status which made it "not a province, but the Domina (ruler) of the provinces". More than two centuries of stability followed, during which Italy was referred to as the rectrix mundi (queen of the world) and omnium terrarum parens (motherland of all lands).[NEWLINE][NEWLINE]The Roman Empire was among the most powerful economic, cultural, political and military forces in the world of its time, and it was one of the largest empires in world history. At its height under Trajan, it covered 5 million square kilometres. The Roman legacy has deeply influenced the Western civilisation, shaping most of the modern world; among the many legacies of Roman dominance are the widespread use of the Romance languages derived from Latin, the numerical system, the modern Western alphabet and calendar, and the emergence of Christianity as a major world religion. The Indo-Roman trade relations, beginning around the 1st century BCE, testifies to extensive Roman trade in far away regions; many reminders of the commercial trade between the Indian subcontinent and Italy have been found, such as the ivory statuette Pompeii Lakshmi from the ruins of Pompeii.[NEWLINE][NEWLINE]In a slow decline since the third century AD, the Empire split in two in 395 AD. The Western Empire, under the pressure of the barbarian invasions, eventually dissolved in 476 AD when its last emperor, Romulus Augustulus, was deposed by the Germanic chief Odoacer. The Eastern half of the Empire survived for another thousand years.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_TEXT_5">
+			<Text>After the fall of the Western Roman Empire, Italy fell under the power of Odoacer's kingdom, and, later, was seized by the Ostrogoths, followed in the 6th century by a brief reconquest under Byzantine Emperor Justinian. The invasion of another Germanic tribe, the Lombards, late in the same century, reduced the Byzantine presence to the rump realm of the Exarchate of Ravenna and started the end of political unity of the peninsula for the next 1,300 years. Invasions of the peninsula caused a chaotic succession of barbarian kingdoms and the so-called "dark ages". The Lombard kingdom was subsequently absorbed into the Frankish Empire by Charlemagne in the late 8th century. The Franks also helped the formation of the Papal States in central Italy. Until the 13th century, Italian politics was dominated by the relations between the Holy Roman Emperors and the Papacy, with most of the Italian city-states siding with the former (Ghibellines) or with the latter (Guelphs) from momentary convenience.[NEWLINE][NEWLINE]The Germanic Emperor and the Roman Pontiff became the universal powers of medieval Europe. However, the conflict for the investiture controversy (a conflict over two radically different views of whether secular authorities such as kings, counts, or dukes, had any legitimate role in appointments to ecclesiastical offices) and the clash between Guelphs and Ghibellines led to the end of the Imperial-feudal system in the north of Italy where city-states gained independence. It was during this chaotic era that Italian towns saw the rise of a peculiar institution, the medieval commune. Given the power vacuum caused by extreme territorial fragmentation and the struggle between the Empire and the Holy See, local communities sought autonomous ways to maintain law and order. The investiture controversy was finally resolved by the Concordat of Worms. In 1176 a league of city-states, the Lombard League, defeated the German emperor Frederick Barbarossa at the Battle of Legnano, thus ensuring effective independence for most of northern and central Italian cities.[NEWLINE][NEWLINE]Italian city-states such as Milan, Florence and Venice played a crucial innovative role in financial development, devising the main instruments and practices of banking and the emergence of new forms of social and economic organization. In coastal and southern areas, the maritime republics grew to eventually dominate the Mediterranean and monopolise trade routes to the Orient. They were independent thalassocratic city-states, though most of them originated from territories once belonging to the Byzantine Empire. All these cities during the time of their independence had similar systems of government in which the merchant class had considerable power. Although in practice these were oligarchical, and bore little resemblance to a modern democracy, the relative political freedom they afforded was conducive to academic and artistic advancement. The four best known maritime republics were Venice, Genoa, Pisa and Amalfi; the others were Ancona, Gaeta, Noli, and Ragusa. Each of the maritime republics had dominion over different overseas lands, including many Mediterranean islands (especially Sardinia and Corsica), lands on the Adriatic, Aegean, and Black Sea (Crimea), and commercial colonies in the Near East and in North Africa. Venice maintained enormous tracts of land in Greece, Cyprus, Istria and Dalmatia until as late as the mid-17th century.[NEWLINE][NEWLINE]Venice and Genoa were Europe's main gateway to trade with the East, and a producer of fine glass, while Florence was a capital of silk, wool, banks and jewellery. The wealth such business brought to Italy meant that large public and private artistic projects could be commissioned. The republics were heavily involved in the Crusades, providing support and transport, but most especially taking advantage of the political and trading opportunities resulting from these wars. Italy first felt huge economic changes in Europe which led to the commercial revolution: the Republic of Venice was able to defeat the Byzantine Empire and finance the voyages of Marco Polo to Asia; the first universities were formed in Italian cities, and scholars such as Thomas Aquinas obtained international fame; Frederick of Sicily made Italy the political-cultural centre of a reign that temporarily included the Holy Roman Empire and the Kingdom of Jerusalem; capitalism and banking families emerged in Florence, where Dante and Giotto were active around 1300. In the south, Sicily had become an Islamic emirate in the 9th century, thriving until the Italo-Normans conquered it in the late 11th century together with most of the Lombard and Byzantine principalities of southern Italy. Through a complex series of events, southern Italy developed as a unified kingdom, first under the House of Hohenstaufen, then under the Capetian House of Anjou and, from the 15th century, the House of Aragon. In Sardinia, the former Byzantine provinces became independent states known in Italian as Judicates, although some parts of the island fell under Genoese or Pisan rule until the eventual Aragonese annexation in the 15th century. The Black Death pandemic of 1348 left its mark on Italy by killing perhaps one third of the population. However, the recovery from the plague led to a resurgence of cities, trade and economy which allowed the bloom of Humanism and Renaissance, that later spread to Europe.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_TEXT_6">
+			<Text>Italy was the birthplace and heart of the Renaissance during the 1400s and 1500s. The Italian Renaissance marked the transition from the medieval period to the modern age as Europe recovered, economically and culturally, from the crises of the Late Middle Ages and entered the Early Modern Period. The Italian polities were now regional states effectively ruled by Princes, de facto monarchs in control of trade and administration, and their courts became major centres of Arts and Sciences. The Italian princedoms represented a first form of modern states as opposed to feudal monarchies and multinational empires. The princedoms were led by political dynasties and merchant families such as the Medici in Florence, the Visconti and Sforza in the Duchy of Milan, the Doria in the Republic of Genoa, the Mocenigo and Barbarigo in the Republic of Venice, the Este in Ferrara, and the Gonzaga in Mantua. The Renaissance was therefore a result of the great wealth accumulated by Italian merchant cities combined with the patronage of its dominant families. Italian Renaissance exercised a dominant influence on subsequent European painting and sculpture for centuries afterwards, with artists such as Leonardo da Vinci, Brunelleschi, Botticelli, Michelangelo, Raphael, Giotto, Donatello, and Titian, and architects such as Filippo Brunelleschi, Leon Battista Alberti, Andrea Palladio, and Donato Bramante.[NEWLINE][NEWLINE]Following the conclusion of the western schism in favor of Rome at the Council of Constance (1415–1417), the new Pope Martin V returned to the Papal States after a three years-long journey that touched many Italian cities and restored Italy as the sole centre of Western Christianity. During the course of this voyage, the Medici Bank was made the official credit institution of the Papacy and several significant ties were established between the Church and the new political dynasties of the peninsula. The Popes' status as elective monarchs turned the conclaves and consistories of the Renaissance into political battles between the courts of Italy for primacy in the peninsula and access to the immense resources of the Catholic Church. In 1439, Pope Eugenius IV and the Byzantine Emperor John VIII Palaiologos signed a reconciliation agreement between the Catholic Church and the Orthodox Church at the Council of Florence hosted by Cosimo the old de Medici. In 1453, Italian forces under Giovanni Giustiniani were sent by Pope Nicholas V to defend the Walls of Constantinople but the decisive battle was lost to the more advanced Turkish army equipped with cannons, and Byzantium fell to Sultan Mehmed II.[NEWLINE][NEWLINE]The fall of Constantinople by the Turks led to the migration of Greek scholars and texts to Italy, fueling the rediscovery of Greco-Roman Humanism. Humanist rulers such as Federico da Montefeltro and Pope Pius II worked to establish ideal cities where man is the measure of all things, and therefore founded Urbino and Pienza respectively. Pico della Mirandola wrote the Oration on the Dignity of Man, considered the manifesto of Renaissance Humanism, in which he stressed the importance of free will in human beings. The humanist historian Leonardo Bruni was the first to divide human history in three periods: Antiquity, Middle Ages and Modernity. The second consequence of the Fall of Constantinople was the beginning of the Age of Discovery.[NEWLINE][NEWLINE]Italian explorers and navigators from the dominant maritime republics, eager to find an alternative route to the Indies in order to bypass the Ottoman Empire, offered their services to monarchs of Atlantic countries and played a key role in ushering the Age of Discovery and the European colonization of the Americas. The most notable among them were: Christopher Columbus, colonizer in the name of Spain, who is credited with discovering the New World and the opening of the Americas for conquest and settlement by Europeans; John Cabot, sailing for England, who was the first European to set foot in "New Found Land" and explore parts of the North American continent in 1497; Amerigo Vespucci, sailing for Portugal, who first demonstrated in about 1501 that the New World (in particular Brazil) was not Asia as initially conjectured, but a fourth continent previously unknown to people of the Old World (America is named after him); and Giovanni da Verrazzano, at the service of France, renowned as the first European to explore the Atlantic coast of North America between Florida and New Brunswick in 1524;[NEWLINE][NEWLINE]Following the fall of Constantinople, the wars in Lombardy came to an end and a defensive alliance known as Italic League was formed between Venice, Naples, Florence, Milan, and the Papacy. Lorenzo the Magnificent de Medici was the greatest Florentine patron of the Renaissance and supporter of the Italic League. He notably avoided the collapse of the League in the aftermath of the Pazzi Conspiracy and during the aborted invasion of Italy by the Turks. However, the military campaign of Charles VIII of France in Italy caused the end of the Italic League and initiated the Italian Wars between the Valois and the Habsburgs. During the High Renaissance of the 1500s, Italy was therefore both the main European battleground and the cultural-economic centre of the continent. Popes such as Julius II (1503–1513) fought for the control of Italy against foreign monarchs, others such as Paul III (1534–1549) preferred to mediate between the European powers in order to secure peace in Italy. In the middle of this conflict, the Medici popes Leo X (1513–1521) and Clement VII (1523–1534) opposed the Protestant reformation and advanced the interests of their family. The end of the wars ultimately left northern Italy indirectly subject to the Austrian Habsburgs and Southern Italy under direct Spanish Habsburg rule.[NEWLINE][NEWLINE]The Papacy remained independent and launched the Counter-reformation. Key events of the period include: the Council of Trent (1545–1563); the excommunication of Elizabeth I (1570) and the Battle of Lepanto (1571), both occurring during the pontificate of Pius V; the construction of the Gregorian observatory, the adoption of the Gregorian calendar, and the Jesuit China mission of Matteo Ricci under Pope Gregory XIII; the French Wars of Religion; the Long Turkish War and the execution of Giordano Bruno in 1600, under Pope Clement VIII; the birth of the Lyncean Academy of the Papal States, of which the main figure was Galileo Galilei (later put on trial); the final phases of the Thirty Years' War (1618–1648) during the pontificates of Urban VIII and Innocent X; and the formation of the last Holy League by Innocent XI during the Great Turkish War.[NEWLINE][NEWLINE]The Italian economy declined during the 1600s and 1700s, as the peninsula was excluded from the rising Atlantic slave trade. Following the European wars of succession of the 18th century, the south passed to a cadet branch of the Spanish Bourbons and the North fell under the influence of the Habsburg-Lorraine of Austria. During the Coalition Wars, northern-central Italy was reorganised by Napoleon in a number of Sister Republics of France and later as a Kingdom of Italy in personal union with the French Empire. The southern half of the peninsula was administered by Joachim Murat, Napoleon's brother-in-law, who was crowned as King of Naples. The 1814 Congress of Vienna restored the situation of the late 18th century, but the ideals of the French Revolution could not be eradicated, and soon re-surfaced during the political upheavals that characterised the first part of the 19th century.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_TEXT_7">
+			<Text>The birth of the Kingdom of Italy was the result of efforts by Italian nationalists and monarchists loyal to the House of Savoy to establish a united kingdom encompassing the entire Italian Peninsula. Following the Congress of Vienna in 1815, the political and social Italian unification movement, or Risorgimento, emerged to unite Italy consolidating the different states of the peninsula and liberate it from foreign control. A prominent radical figure was the patriotic journalist Giuseppe Mazzini, member of the secret revolutionary society Carbonari and founder of the influential political movement Young Italy in the early 1830s, who favoured a unitary republic and advocated a broad nationalist movement. His prolific output of propaganda helped the unification movement stay active.[NEWLINE][NEWLINE]The most famous member of Young Italy was the revolutionary and general Giuseppe Garibaldi, renowned for his extremely loyal followers, who led the Italian republican drive for unification in Southern Italy. However, the Northern Italy monarchy of the House of Savoy in the Kingdom of Sardinia, whose government was led by Camillo Benso, Count of Cavour, also had ambitions of establishing a united Italian state. In the context of the 1848 liberal revolutions that swept through Europe, an unsuccessful first war of independence was declared on Austria. In 1855, the Kingdom of Sardinia became an ally of Britain and France in the Crimean War, giving Cavour's diplomacy legitimacy in the eyes of the great powers. The Kingdom of Sardinia again attacked the Austrian Empire in the Second Italian War of Independence of 1859, with the aid of France, resulting in liberating Lombardy.[NEWLINE][NEWLINE]In 1860–1861, Garibaldi led the drive for unification in Naples and Sicily (the Expedition of the Thousand), while the House of Savoy troops occupied the central territories of the Italian peninsula, except Rome and part of Papal States. Teano was the site of the famous meeting of 26 October 1860 between Giuseppe Garibaldi and Victor Emmanuel II, last King of Sardinia, in which Garibaldi shook Victor Emanuel's hand and hailed him as King of Italy; thus, Garibaldi sacrificed republican hopes for the sake of Italian unity under a monarchy. Cavour agreed to include Garibaldi's Southern Italy allowing it to join the union with the Kingdom of Sardinia in 1860. This allowed the Sardinian government to declare a united Italian kingdom on 17 March 1861. Victor Emmanuel II then became the first king of a united Italy, and the capital was moved from Turin to Florence.[NEWLINE][NEWLINE]In 1866, Victor Emmanuel II allied with Prussia during the Austro-Prussian War, waging the Third Italian War of Independence which allowed Italy to annexe Venetia. Finally, in 1870, as France abandoned its garrisons in Rome during the disastrous Franco-Prussian War to keep the large Prussian Army at bay, the Italians rushed to fill the power gap by taking over the Papal States. Italian unification was completed and shortly afterward Italy's capital was moved to Rome. Victor Emmanuel, Garibaldi, Cavour and Mazzini have been referred as Italy's Four Fathers of the Fatherland.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_TEXT_8">
+			<Text>
+				The new Kingdom of Italy obtained Great Power status. The Constitutional Law of the Kingdom of Sardinia the Albertine Statute of 1848, was extended to the whole Kingdom of Italy in 1861, and provided for basic freedoms of the new State, but electoral laws excluded the non-propertied and uneducated classes from voting. The government of the new kingdom took place in a framework of parliamentary constitutional monarchy dominated by liberal forces. As Northern Italy quickly industrialised, the South and rural areas of the North remained underdeveloped and overpopulated, forcing millions of people to migrate abroad and fuelling a large and influential diaspora. The Italian Socialist Party constantly increased in strength, challenging the traditional liberal and conservative establishment.[NEWLINE][NEWLINE]Starting from the last two decades of the 19th century, Italy developed into a colonial power by forcing under its rule Eritrea and Somalia in East Africa, Tripolitania and Cyrenaica in North Africa (later unified in the colony of Libya) and the Dodecanese islands. From 2 November 1899 to 7 September 1901, Italy also participated as part of the Eight-Nation Alliance forces during the Boxer Rebellion in China; on 7 September 1901, a concession in Tientsin was ceded to the country, and on 7 June 1902, the concession was taken into Italian possession and administered by a consul. In 1913, male universal suffrage was adopted. The pre-war period dominated by Giovanni Giolitti, Prime Minister five times between 1892 and 1921, was characterized by the economic, industrial and political-cultural modernization of Italian society.[NEWLINE][NEWLINE]Italy, nominally allied with the German Empire and the Empire of Austria-Hungary in the Triple Alliance, in 1915 joined the Allies into World War I with a promise of substantial territorial gains, that included western Inner Carniola, former Austrian Littoral, Dalmatia as well as parts of the Ottoman Empire. The country gave a fundamental contribution to the victory of the conflict as one of the "Big Four" top Allied powers. The war was initially inconclusive, as the Italian army got stuck in a long attrition war in the Alps, making little progress and suffering very heavy losses. However, the reorganization of the army and the conscription of the so-called '99 Boys (Ragazzi del '99, all males born in 1899 who were turning 18) led to more effective Italian victories in major battles, such as on Monte Grappa and in a series of battles on the Piave river. Eventually, in October 1918, the Italians launched a massive offensive, culminating in the victory of Vittorio Veneto. The Italian victory marked the end of the war on the Italian Front, secured the dissolution of the Austro-Hungarian Empire and was chiefly instrumental in ending the First World War less than two weeks later.[NEWLINE][NEWLINE]During the war, more than 650,000 Italian soldiers and as many civilians died and the kingdom went to the brink of bankruptcy. Under the Peace Treaties of Saint-Germain, Rapallo and Rome, Italy gained a permanent seat in the League of Nations's executive council and obtained most of the promised territories, but not Dalmatia (except Zara), allowing nationalists to define the victory as "mutilated". Moreover, Italy annexed the Hungarian harbour of Fiume, that was not part of territories promised at London but had been occupied after the end of the war by Gabriele D'Annunzio.[NEWLINE][NEWLINE][NEWLINE][NEWLINE]Fascist regime --- Italian Fascism, Fascist Italy (1922–1943), and Military history of Italy during World War II.[NEWLINE][NEWLINE]The socialist agitations that followed the devastation of the Great War, inspired by the Russian Revolution, led to counter-revolution and repression throughout Italy. The liberal establishment, fearing a Soviet-style revolution, started to endorse the small National Fascist Party, led by Benito Mussolini. In October 1922 the Blackshirts of the National Fascist Party attempted a coup named the "March on Rome" which failed but at the last minute, King Victor Emmanuel III refused to proclaim a state of siege and appointed Mussolini prime minister. Over the next few years, Mussolini banned all political parties and curtailed personal liberties, thus forming a dictatorship. These actions attracted international attention and eventually inspired similar dictatorships such as Nazi Germany and Francoist Spain.[NEWLINE][NEWLINE]In 1935, Mussolini invaded Ethiopia and founded the Italian East Africa, resulting in an international alienation and leading to Italy's withdrawal from the League of Nations; Italy allied with Nazi Germany and the Empire of Japan and strongly supported Francisco Franco in the Spanish civil war. In 1939, Italy annexed Albania, a de facto protectorate for decades. Italy entered World War II on 10 June 1940. After initially advancing in British Somaliland, Egypt, the Balkans and eastern fronts, the Italians were defeated in East Africa, Soviet Union and North Africa.[NEWLINE][NEWLINE]The Armistice of Villa Giusti, which ended fighting between Italy and Austria-Hungary at the end of World War I, resulted in Italian annexation of neighbouring parts of Yugoslavia. During the interwar period, the fascist Italian government undertook a campaign of Italianisation in the areas it annexed, which suppressed Slavic language, schools, political parties, and cultural institutions. During World War II, Italian war crimes included extrajudicial killings and ethnic cleansing by deportation of about 25,000 people, mainly Jews, Croats, and Slovenians, to the Italian concentration camps, such as Rab, Gonars, Monigo, Renicci di Anghiari and elsewhere. In Italy and Yugoslavia, unlike in Germany, few war crimes were prosecuted. Yugoslav Partisans perpetrated their own crimes during and after the war, including the foibe killings. Meanwhile, about 250,000 Italians and anti-communist Slavs fled to Italy in the Istrian exodus.[NEWLINE][NEWLINE]An Allied invasion of Sicily began in July 1943, leading to the collapse of the Fascist regime and the fall of Mussolini on 25 July. Mussolini was deposed and arrested by order of King Victor Emmanuel III in co-operation with the majority of the members of the Grand Council of Fascism, which passed a motion of no confidence. On 8 September, Italy signed the Armistice of Cassibile, ending its war with the Allies. The Germans helped by the Italian fascists shortly succeeded in taking control of northern and central Italy. The country remained a battlefield for the rest of the war, as the Allies were slowly moving up from the south.[NEWLINE][NEWLINE]In the north, the Germans set up the Italian Social Republic (RSI), a Nazi puppet state with Mussolini installed as leader after he was rescued by German paratroopers. Some Italian troops in the south were organized into the Italian Co-belligerent Army, which fought alongside the Allies for the rest of the war, while other Italian troops, loyal to Mussolini and his RSI, continued to fight alongside the Germans in the National Republican Army. As result, the country descended into civil war. Also, the post-armistice period saw the rise of a large anti-fascist resistance movement, the Resistenza, which fought a guerilla war against the German and RSI forces. In late April 1945, with total defeat looming, Mussolini attempted to escape north, but was captured and summarily executed near Lake Como by Italian partisans. His body was then taken to Milan, where it was hung upside down at a service station for public viewing and to provide confirmation of his demise. Hostilities ended on 29 April 1945, when the German forces in Italy surrendered. Nearly half a million Italians (including civilians) died in the conflict, and the Italian economy had been all but destroyed; per capita income in 1944 was at its lowest point since the beginning of the 20th century.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_TEXT_9">
+			<Text>Italy became a republic after a referendum held on 2 June 1946, a day celebrated since as Republic Day. This was also the first time that Italian women were entitled to vote.Victor Emmanuel III's son, Umberto II, was forced to abdicate and exiled. The Republican Constitution was approved on 1 January 1948. Under the Treaty of Peace with Italy of 1947, most of the Julian March was lost to Yugoslavia and, later, the Free Territory of Trieste was divided between the two states. Italy also lost all of its colonial possessions, formally ending the Italian Empire. In 1950, Italian Somaliland was made a United Nations Trust Territory under Italian administration until 1 July 1960.[NEWLINE][NEWLINE]Fears of a possible Communist takeover (especially in the United States) proved crucial for the first universal suffrage electoral outcome on 18 April 1948, when the Christian Democrats, under the leadership of Alcide De Gasperi, obtained a landslide victory. Consequently, in 1949 Italy became a member of NATO. The Marshall Plan helped to revive the Italian economy which, until the late 1960s, enjoyed a period of sustained economic growth commonly called the "Economic Miracle". In 1957, Italy was a founding member of the European Economic Community (EEC), which became the European Union (EU) in 1993.[NEWLINE][NEWLINE]From the late 1960s until the early 1980s, the country experienced the Years of Lead, a period characterised by economic crisis (especially after the 1973 oil crisis), widespread social conflicts and terrorist massacres carried out by opposing extremist groups, with the alleged involvement of US and Soviet intelligence. The Years of Lead culminated in the assassination of the Christian Democrat leader Aldo Moro in 1978 and the Bologna railway station massacre in 1980, where 85 people died.[NEWLINE][NEWLINE]In the 1980s, for the first time since 1945, two governments were led by non-Christian-Democrat premiers: one republican (Giovanni Spadolini) and one socialist (Bettino Craxi); the Christian Democrats remained, however, the main government party. During Craxi's government, the economy recovered and Italy became the world's fifth largest industrial nation, after it gained the entry into the Group of Seven in the 1970s. However, as a result of his spending policies, the Italian national debt skyrocketed during the Craxi era, soon passing 100% of the country's GDP.[NEWLINE][NEWLINE]Italy faced several terror attacks between 1992–93 perpetrated by the Sicilian Mafia as a consequence of several life sentences pronounced during the "Maxi Trial", and of the new anti-mafia measures launched by the government. In 1992, two major dynamite attacks killed the judges Giovanni Falcone (23 May in the Capaci bombing) and Paolo Borsellino (19 July in the Via D'Amelio bombing). One year later (May–July 1993), tourist spots were attacked, such as the Via dei Georgofili in Florence, Via Palestro in Milan, and the Piazza San Giovanni in Laterano and Via San Teodoro in Rome, leaving 10 dead and 93 injured and causing severe damage to cultural heritage such as the Uffizi Gallery. The Catholic Church openly condemned the Mafia, and two churches were bombed and an anti-Mafia priest shot dead in Rome. Also in the early 1990s, Italy faced significant challenges, as voters – disenchanted with political paralysis, massive public debt and the extensive corruption system (known as Tangentopoli) uncovered by the Clean Hands (Mani Pulite) investigation – demanded radical reforms. The scandals involved all major parties, but especially those in the government coalition: the Christian Democrats, who ruled for almost 50 years, underwent a severe crisis and eventually disbanded, splitting up into several factions. The Communists reorganised as a social-democratic force. During the 1990s and the 2000s, centre-right (dominated by media magnate Silvio Berlusconi) and centre-left coalitions (led by university professor Romano Prodi) alternately governed the country.Amidst the Great Recession, Berlusconi resigned in 2011, and his conservative government was replaced by the technocratic cabinet of Mario Monti. Following the 2013 general election, the Vice-Secretary of the Democratic Party Enrico Letta formed a new government at the head of a right-left Grand coalition. In 2014, challenged by the new Secretary of the PD Matteo Renzi, Letta resigned and was replaced by Renzi. The new government started important constitutional reforms such as the abolition of the Senate and a new electoral law. On 4 December the constitutional reform was rejected in a referendum and Renzi resigned; the Foreign Affairs Minister Paolo Gentiloni was appointed new Prime Minister.[NEWLINE][NEWLINE]In the European migrant crisis of the 2010s, Italy was the entry point and leading destination for most asylum seekers entering the EU. From 2013 to 2018, the country took in over 700,000 migrants and refugees, mainly from sub-Saharan Africa, which caused great strain on the public purse and a surge in the support for far-right or eurosceptic political parties. The 2018 general election was characterized by a strong showing of the Five Star Movement and the League and the university professor Giuseppe Conte became the Prime Minister at the head of a populist coalition between these two parties. However, after only fourteen months the League withdrew its support to Conte, who formed a new unprecedented government coalition between the Five Star Movement and the centre-left.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PK_ITALY_TITLE">
+			<Text>Italy</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_PK_ITALY_SHORT_DESC">
+			<Text>Italy</Text>
+			<Gender>neuter:an</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_PK_ITALY_ADJECTIVE">
+			<Text>Italian</Text>
+			<Gender>neuter:an</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAWN_PK_ITALY_TEXT">
+			<Text>Buongiorno Northern Italy, A Viva L'italia! Great Grandson of the Mighty Roman Empire! May Heaven shine upon your Eternal City, Roma! You are the leader of the Italian people, who of which are decendance from the Mighty Romans and surviving the western empire's fall to being conquored by the Byzantines then by the Holy Roman Empire to being torn apart by their neighboring nations and finally unification in 1861 AD. ...the Italian people are proven survivers of this world. Surrounded by many enemies fighting to control the rich lands of the Italian peninsula and its strategic geography, Italians were subject to centuries of bloody wars, conquests, and colonialization where they would not govern themselves for another 1375 years after the fall of the Western Roman Empire. Once unified, it was a fierce struggle to compete with rival nations through territorial clashes to economic crisies as well as two devistaing world wars that would weaken the nation until the 21st century. {NEWLINE][NEWLINE]Oh L'Italia! Your people call upon you once more to rise up and lead them to glory! Bring them wealth and power, and give them dominion over their foes and rivals like the Roman did! Will you answer their call, Li Duce? Will you build a civilization that will stand the test of time?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_0">
+			<Text>Roma</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_1">
+			<Text>Venezia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_2">
+			<Text>Napoli</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_3">
+			<Text>Florenzia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_4">
+			<Text>Palermo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_5">
+			<Text>Bolognia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_6">
+			<Text>Bari</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_7">
+			<Text>Catania</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_8">
+			<Text>Verona</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_9">
+			<Text>Reggio Emilia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_10">
+			<Text>Torino</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_11">
+			<Text>L’Aquila</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_12">
+			<Text>Ravenna</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_13">
+			<Text>Reggio Calabria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_14">
+			<Text>Anzio</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_15">
+			<Text>Padua</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_16">
+			<Text>Trieste</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_17">
+			<Text>Brescia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_18">
+			<Text>Taranto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_19">
+			<Text>Parma</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_20">
+			<Text>Prato</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_21">
+			<Text>Modena</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_22">
+			<Text>Perugia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_23">
+			<Text>Livorno</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_24">
+			<Text>Cagliari</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_25">
+			<Text>Foggia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_26">
+			<Text>Rimini</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_27">
+			<Text>Salerno</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_28">
+			<Text>Ferrara</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_29">
+			<Text>Sassari</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_30">
+			<Text>Latina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_31">
+			<Text>Monza</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_32">
+			<Text>Bergamo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_33">
+			<Text>Trento</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_34">
+			<Text>Zara</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_35">
+			<Text>Pola</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_36">
+			<Text>Old Corfinium</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_37">
+			<Text>Old Treveri</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_38">
+			<Text>Old Sirmium</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_39">
+			<Text>Old Augustadorum</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_40">
+			<Text>Old Bagacum</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_41">
+			<Text>Old Lauriacum</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_42">
+			<Text>Old Teurnia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_43">
+			<Text>Old Curia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_44">
+			<Text>Old Fregellae</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_45">
+			<Text>Old Alba Fucens</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_46">
+			<Text>Old Sora</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_47">
+			<Text>Old Interrama</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_48">
+			<Text>Old Suessa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_49">
+			<Text>Old Saticula</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_50">
+			<Text>Old Luceria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_51">
+			<Text>Old Arminium</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_52">
+			<Text>Old Sena Gallica</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_53">
+			<Text>Old Castrum Novum</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PK_ITALY_54">
+			<Text>Old Hadria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PK_ITALY_0">
+			<Text>Isabella</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PK_ITALY_1">
+			<Text>Stefania</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PK_ITALY_2">
+			<Text>Estorgio</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PK_ITALY_3">
+			<Text>Luigi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PK_ITALY_4">
+			<Text>Luna</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PK_ITALY_5">
+			<Text>Leonardo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PK_ITALY_6">
+			<Text>Giovanni</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PK_ITALY_7">
+			<Text>Luca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PK_ITALY_8">
+			<Text>Donatello</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PK_ITALY_9">
+			<Text>Emilia</Text>
+			<Gender>feminine</Gender>
+		</Row>
+	</Language_en_US>
+</GameData>

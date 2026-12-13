@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 4/23/2022 6:26:20 PM -->
+<GameData>
+	<Language_en_US>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_JERUSALEM"/>
+			<Set Text="Madrid_"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_KYZYL"/>
+			<Set Text="Lima_"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_GENEVA"/>
+			<Set Text="Santiago"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_UR"/>
+			<Set Text="Buenos Aires"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_GENOA"/>
+			<Set Text="Oslo_"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_VALLETTA"/>
+			<Set Text="Stockholm_"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_BRATISLAVA"/>
+			<Set Text="Copenhagen_"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_ANTWERP"/>
+			<Set Text="Amsterdam_"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_TYRE"/>
+			<Set Text="Lisbon_"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_BRUSSELS"/>
+			<Set Text="Warsaw_"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_BUCHAREST"/>
+			<Set Text="Athens_"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_MELBOURNE"/>
+			<Set Text="Algiers"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_MOMBASA"/>
+			<Set Text="Abidjan"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_BYBLOS"/>
+			<Set Text="Tripoli"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_IFE"/>
+			<Set Text="Abuja"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_MBANZA_KONGO"/>
+			<Set Text="Kinshasa"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_MILAN"/>
+			<Set Text="Luanda"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_ZANZIBAR"/>
+			<Set Text="Addis_Ababa"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_MOGADISHU"/>
+			<Set Text="Aden_"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_LHASA"/>
+			<Set Text="Baghdad_"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_SIDON"/>
+			<Set Text="Ulaanbaatar_"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_SINGAPORE"/>
+			<Set Text="Bangkok_"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_HONG_KONG"/>
+			<Set Text="Taipei_"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_BUDAPEST"/>
+			<Set Text="Prague"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_SYDNEY"/>
+			<Set Text="Port Moresby"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_FLORENCE"/>
+			<Set Text="Dublin_"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CITYSTATE_WITTENBERG"/>
+			<Set Text="Helsinki"/>
+		</Update>
+		
+
+		<!--<Row Tag="TXT_KEY_CITY_NAME_MADRID1">
+			<Text>Madrid_</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_LIMA">
+			<Text>Lima</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SANTIAGO">
+			<Text>Santiago_</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_OSLO1">
+			<Text>Oslo_</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_STOCKHOLM1">
+			<Text>Stockholm_</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_COPENHAGEN1">
+			<Text>Copenhagen_</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_AMSTERDAM1">
+			<Text>Amsterdam_</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_LISBON1">
+			<Text>Lisbon_</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_WARSAW1">
+			<Text>Warsaw_</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ATHENS1">
+			<Text>Athens_</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ALGIERS">
+			<Text>Algiers</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ABIDJAN">
+			<Text>Abidjan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KINSHASA">
+			<Text>Kinshasa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_LUANDA">
+			<Text>Luanda</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ADDIS_ABABA1">
+			<Text>Addis_Ababa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ADEN1">
+			<Text>Aden_</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BAGHDAD1">
+			<Text>Baghdad_</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ULAANBAATAR1">
+			<Text>Ulaanbaatar_</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BANGKOK1">
+			<Text>Bangkok_</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TAIPEI1">
+			<Text>Taipei_</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DUBLIN1">
+			<Text>Dublin_</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ABUJA">
+			<Text>Abuja</Text>
+		</Row>-->
+	</Language_en_US>
+</GameData>

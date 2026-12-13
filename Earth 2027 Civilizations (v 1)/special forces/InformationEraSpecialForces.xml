@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 11/4/2017 4:43:31 PM -->
+<GameData>
+
+	<UnitClasses>
+		
+		<Row>
+			<Type>UNITCLASS_SPECIALFORCES</Type>
+			<Description>TXT_KEY_UNIT_SPECIALFORCES</Description>
+			<DefaultUnit>UNIT_SPECIALFORCES</DefaultUnit>
+		</Row>
+		
+	</UnitClasses>
+
+	<Units>
+		
+		<Row>
+			<Class>UNITCLASS_SPECIALFORCES</Class>
+			<Type>UNIT_SPECIALFORCES</Type>
+			<PrereqTech>TECH_ADVANCED_BALLISTICS</PrereqTech>
+			<Combat>85</Combat>
+			<Cost>600</Cost>
+			<Moves>2</Moves>
+			<CombatClass>UNITCOMBAT_GUN</CombatClass>
+			<Domain>DOMAIN_LAND</Domain>
+			<DefaultUnitAI>UNITAI_PARADROP</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_SPECIALFORCES</Description>
+			<Civilopedia>TXT_KEY_CIV5_SPECIALFORCES_TEXT</Civilopedia>
+			<Strategy>TXT_KEY_UNIT_SPECIALFORCES_STRATEGY</Strategy>
+			<Help>TXT_KEY_UNIT_HELP_SPECIALFORCES</Help>
+			<MilitarySupport>true</MilitarySupport>
+			<MilitaryProduction>true</MilitaryProduction>
+			<Pillage>true</Pillage>
+			<IgnoreBuildingDefense>true</IgnoreBuildingDefense>
+			<AdvancedStartCost>40</AdvancedStartCost>
+			<XPValueAttack>3</XPValueAttack>
+			<XPValueDefense>3</XPValueDefense>
+			<Conscription>1</Conscription>
+			<UnitArtInfo>ART_DEF_UNIT_PARATROOPER</UnitArtInfo>
+			<UnitFlagAtlas>WAW_UNIT_FLAG_ATLAS_B</UnitFlagAtlas>
+			<UnitFlagIconOffset>60</UnitFlagIconOffset>
+			<IconAtlas>UNIT_ATLAS_2</IconAtlas>
+			<PortraitIndex>14</PortraitIndex>
+		</Row>
+
+		<Update>
+			<Where Type="UNIT_MARINE" />
+			<Set ObsoleteTech="TECH_ADVANCED_BALLISTICS" />
+		</Update>
+		
+		<Update>
+			<Where Type="UNIT_PARATROOPER" />
+			<Set ObsoleteTech="TECH_ADVANCED_BALLISTICS" />
+		</Update>
+		
+	</Units>
+
+	<Unit_ClassUpgrades>
+		
+		<Row>
+			
+			<UnitType>UNIT_MARINE</UnitType>
+			<UnitClassType>UNITCLASS_SPECIALFORCES</UnitClassType>
+		</Row>
+
+		<Delete UnitType="UNIT_PARATROOPER"/>
+		
+		<Row>
+			<UnitType>UNIT_PARATROOPER</UnitType>
+			<UnitClassType>UNITCLASS_SPECIALFORCES</UnitClassType>
+		</Row>
+		
+	</Unit_ClassUpgrades>
+
+	<UnitPromotions>
+		<Row>
+			<Type>PROMOTION_AIRBORNE</Type>
+			<Description>TXT_KEY_PROMOTION_AIRBORNE</Description>
+			<Help>TXT_KEY_PROMOTION_AIRBORNE_HELP</Help>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<LostWithUpgrade>true</LostWithUpgrade>
+			<DropRange>18</DropRange>
+			<PortraitIndex>58</PortraitIndex>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PEDIA_PROMOTION_AIRBORNE</PediaEntry>
+		</Row>
+
+	</UnitPromotions>
+
+	<UnitPromotions>
+
+		<Update>
+			<Where Type="PROMOTION_PARADROP" />
+			<Set LostWithUpgrade="true" />
+		</Update>
+	</UnitPromotions>
+
+	<Unit_FreePromotions>
+		<Row>
+			<UnitType>UNIT_SPECIALFORCES</UnitType>
+			<PromotionType>PROMOTION_AMPHIBIOUS</PromotionType>
+		</Row>
+
+		<Row>
+			<UnitType>UNIT_SPECIALFORCES</UnitType>
+			<PromotionType>PROMOTION_AIRBORNE</PromotionType>
+		</Row>
+
+		<Row>
+			<UnitType>UNIT_SPECIALFORCES</UnitType>
+			<PromotionType>PROMOTION_DEFENSIVE_EMBARKATION</PromotionType>
+		</Row>
+
+		<Row>
+			<UnitType>UNIT_SPECIALFORCES</UnitType>
+			<PromotionType>PROMOTION_IGNORE_TERRAIN_COST</PromotionType>
+		</Row>
+
+		<Row>
+			<UnitType>UNIT_SPECIALFORCES</UnitType>
+			<PromotionType>PROMOTION_FREE_PILLAGE_MOVES</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_SPECIALFORCES</UnitType>
+			<PromotionType>PROMOTION_INVISIBLE_SUBMARINE</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_SPECIALFORCES</UnitType>
+			<PromotionType>PROMOTION_GAIN_EXPERIENCE</PromotionType>
+		</Row>
+
+	</Unit_FreePromotions>
+
+	<Unit_AITypes>
+		
+		<Row>
+			<UnitType>UNIT_SPECIALFORCES</UnitType>
+			<UnitAIType>UNITAI_ATTACK</UnitAIType>
+		</Row>
+		
+		<Row>
+			<UnitType>UNIT_SPECIALFORCES</UnitType>
+			<UnitAIType>UNITAI_DEFENSE</UnitAIType>
+		</Row>
+		
+		<Row>
+			<UnitType>UNIT_SPECIALFORCES</UnitType>
+			<UnitAIType>UNITAI_PARADROP</UnitAIType>
+		</Row>
+
+		<Row>
+			<UnitType>UNIT_SPECIALFORCES</UnitType>
+			<UnitAIType>UNITAI_EXPLORE</UnitAIType>
+		</Row>
+		
+	</Unit_AITypes>
+	
+	<Unit_Flavors>
+		
+		<Row>
+			<UnitType>UNIT_SPECIALFORCES</UnitType>
+			<FlavorType>FLAVOR_OFFENSE</FlavorType>
+			<Flavor>20</Flavor>
+		</Row>
+		
+		<Row>
+			<UnitType>UNIT_SPECIALFORCES</UnitType>
+			<FlavorType>FLAVOR_DEFENSE</FlavorType>
+			<Flavor>4</Flavor>
+		</Row>
+		
+		<Row>
+			<UnitType>UNIT_SPECIALFORCES</UnitType>
+			<FlavorType>FLAVOR_RECON</FlavorType>
+			<Flavor>16</Flavor>
+		</Row>
+		
+	</Unit_Flavors>
+
+	<Language_en_US>
+		<Row Tag="TXT_KEY_PROMOTION_AIRBORNE">
+			<Text>Airborne</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_AIRBORNE_HELP">
+			<Text>May paradrop up to 18 tiles away.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PEDIA_PROMOTION_AIRBORNE">
+			<Text>May paradrop up to 18 tiles away.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SPECIALFORCES">
+			<Text>Special Forces</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_SPECIALFORCES">
+			<Text>Information Era infantry units suited for unconventional warfare. Unable to capture cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SPECIALFORCES_STRATEGY">
+			<Text>An Information Era upgrade for the Paratrooper and Marine that combines the unique abilities of both together with added mobility. Special Forces can be used in a variety of ways on or behind the frontlines.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_FW_SPEC_FORCES_TEXT">
+			<Text>
+				Special forces and special operations forces are military units trained to conduct special operations. NATO defines special operations as "military activities conducted by specially designated, organized, trained, and equipped forces, manned with selected personnel, using unconventional tactics, techniques, and modes of employment".
+
+				Special forces emerged in the early 20th century, with a significant growth in the field during the Second World War, when "every major army involved in the fighting" created formations devoted to special operations behind enemy lines.
+
+				Throughout the latter half of the 20th century and into the 21st century, special forces have come to higher prominence, as governments have found objectives can sometimes be better achieved by a small team of anonymous specialists than a larger and much more politically controversial conventional deployment.
+			</Text>
+		</Row>
+
+	</Language_en_US>
+	
+  
+</GameData>

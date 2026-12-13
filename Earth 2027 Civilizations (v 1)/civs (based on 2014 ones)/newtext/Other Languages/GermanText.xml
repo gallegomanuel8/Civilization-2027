@@ -1,0 +1,2485 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 3/1/2014 5:28:13 PM -->
+<GameData>
+	<Language_DE_DE>
+		<!-- BuildingText -->
+		<!-- New Buildings -->
+		<Row Tag="TXT_KEY_BUILDING_DISTRIBUTION_NETWORK">
+			<Text>Distribution Network</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_DISTRIBUTION_NETWORK_HELP">
+			<Text>The Distribution Network provides +10 [ICON_FOOD] Food, allowing your city to grow to new heights.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_MECHANIZED_FACTORY">
+			<Text>Mechanized Factory</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_MECHANIZED_FACTORY_HELP">
+			<Text>The Mechanized Factory provides your city with +10 [ICON_PRODUCTION] Production.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_VR_TRAINING">
+			<Text>VR Training Facility</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_VR_TRAINING_HELP">
+			<Text>+15 XP for all Units.[NEWLINE][NEWLINE]City must have a Military Academy.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_VR_ARCADE">
+			<Text>VR Arcade</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_VR_ARCADE_HELP">
+			<Text>Make your people forget their worries and their cares with immersive virtual reality.  Provides +4 [ICON_HAPPINESS_1] Happiness.[NEWLINE][NEWLINE]City must have a Stadium.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_FUSION_PLANT">
+			<Text>Fusion Plant</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_FUSION_PLANT_HELP">
+			<Text>Near limitless power allows for near limitless production.  This building provides +100% [ICON_PRODUCTION] Prodcution, but comes at a steep cost.  Requires 1 [ICON_RES_URANIUM] Uranium.[NEWLINE][NEWLINE]City must have a Mechanized Factory.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NANO_SPACE_FACTORY">
+			<Text>Nanobot Spaceship Factory</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NANO_SPACE_FACTORY_HELP">
+			<Text>+150% [ICON_PRODUCTION] Prodcution when building Spaceship Parts in this City.[NEWLINE][NEWLINE]Must have a Spaceship Factory in all cities.  The cost goes up the more cities there are in the empire.  City must have a Mechanized Factory.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_SYNAGOGUE">
+			<Text>Synagogue</Text>
+		</Row>
+		<!-- Unique Buildings -->
+		<Row Tag="TXT_KEY_BUILDING_HOCKEY_RINK_DESC">
+			<Text>Hockey Rink</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_HOCKEY_RINK_HELP">
+			<Text>Replaces the Stadium.  Cannot provide more [ICON_HAPPINESS_1] Happiness than there are [ICON_CITIZEN] Citizens in a city.  City must have a zoo.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_RESORT">
+			<Text>Resort</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_RESORT_HELP">
+			<Text>Replaces the Hotel.  100% of the [ICON_CULTURE] Culture from World Wonders, Natural Wonders, and Improvements (Landmarks, Moai, Chateau) is added to the [ICON_TOURISM] Tourism output of the city. [ICON_TOURISM] Tourism output from Great Works +50%.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ROYAL_EXHIBITION_BUILDING">
+			<Text>Royal Exhibition Building</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ROYAL_EXHIBITION_BUILDING_HELP">
+			<Text>Replaces the Musicians' Guild.  Provides 3 [ICON_GREAT_PEOPLE] Great Person Points (GPP) towards a Great Musician. Add up to three specialists to this building to gain [ICON_CULTURE] Culture and increase the rate of Great Musician acquisition (3 [ICON_CULTURE] Culture and 3 [ICON_GREAT_PEOPLE] GPP per specialist).</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ROYAL_FLYING_DOCTOR">
+			<Text>Royal Flying Doctor</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ROYAL_FLYING_DOCTOR_HELP">
+			<Text>Replaces the Medical Lab.  Provides +1 [ICON_HAPPINESS_1] Happiness.  25% of [ICON_FOOD] Food is carried over after a new [ICON_CITIZEN] Citizen is born (effect stacks with Aqueduct).  Costs no maintenance.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_MADRASA">
+			<Text>Madrasa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_MADRASA_HELP">
+			<Text>Replaces the Temple.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_PEOPLES_BARRACKS">
+			<Text>People's Barracks</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_PEOPLES_BARRACKS_HELP">
+			<Text>Replaces the Barracks.  +50% [ICON_PRODUCTION] Production when building Gunpowder Units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_MOSSAD">
+			<Text>Mossad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_MOSSAD_HELP">
+			<Text>Replaces the National Intelligence Agency.  Provides two additional spies and levels up all your existing spies.  Also provides a 25% reduction in enemy spy effectiveness.  Must have a Police Station in all cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_OKUL">
+			<Text>Okul</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_OKUL_HELP">
+			<Text>Replaces the Public School.  +1 [ICON_SCIENCE] Science for every 2 [ICON_CITIZEN] Citizens in this City.[NEWLINE][NEWLINE]City must have a University.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NATURE_RESERVE">
+			<Text>Nature Reserve</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NATURE_RESERVE_HELP">
+			<Text>Replaces the Zoo.  Maintenance-Free.  It cannot provide more [ICON_HAPPINESS_1] Happiness than there are [ICON_CITIZEN] Citizens in a city.  City must have a Colosseum.</Text>
+		</Row>
+		<!-- League Projects -->
+		<Row Tag="TXT_KEY_BUILDING_IMF">
+			<Text>International Monetary Fund</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_IMF_HELP">
+			<Text>+2 [ICON_GOLD] Gold from every Bank.  Wonder provides +8 [ICON_GOLD] Gold in the city in which it is built and provides 2 [ICON_GREAT_PEOPLE] Great Person Points (GPP) towards a Great Merchant.  May only be built collaboratively through the World Congress.</Text>
+		</Row>
+		<!-- CivilopediaText -->
+		<!-- Barack Obama -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_NAME">
+			<Text>Barack Obama</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_TITLES_1">
+			<Text>President of the United States of America</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_SUBTITLE">
+			<Text>Leader of the United States of America</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_LIVED">
+			<Text>1961 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_TEXT_1">
+			<Text>President of the United States of America</Text>
+		</Row>
+		<!-- Xi Jinping -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_NAME">
+			<Text>Xi Jinping</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_TITLES_1">
+			<Text>General Secretary of the Central Committee of the Communist Party of China</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_SUBTITLE">
+			<Text>Leader of the People's Republic of China</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_LIVED">
+			<Text>1953 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Vladimir Putin -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_NAME">
+			<Text>Vladimir Putin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_TITLES_1">
+			<Text>President of Russia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_SUBTITLE">
+			<Text>Leader of the Russian Federation</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_LIVED">
+			<Text>1952 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Shinzo Abe -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_NAME">
+			<Text>Shinzo Abe</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_TITLES_1">
+			<Text>Prime Minister of Japan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_SUBTITLE">
+			<Text>Leader of Japan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_LIVED">
+			<Text>1954 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Angel Merkel -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_NAME">
+			<Text>Angela Merkel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_TITLES_1">
+			<Text>Chancellor of Germany</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_SUBTITLE">
+			<Text>Leader of the Federal Republic of Germany</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_LIVED">
+			<Text>1954 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- David Cameron -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_NAME">
+			<Text>David Cameron</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_TITLES_1">
+			<Text>Prime Minister of the United Kingdom</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_SUBTITLE">
+			<Text>Leader of the United Kingdom</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_LIVED">
+			<Text>1966 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Francois Hollande -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_NAME">
+			<Text>Francois Hollande</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_TITLES_1">
+			<Text>President of France</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_SUBTITLE">
+			<Text>Leader of the French Republic</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_LIVED">
+			<Text>1954 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Manmohan Singh -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_NAME">
+			<Text>Manmohan Singh</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_TITLES_1">
+			<Text>Prime Minister of India</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_SUBTITLE">
+			<Text>Leader of the Republic of India</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_LIVED">
+			<Text>1932 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Dilma Rousseff -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_NAME">
+			<Text>Dilma Rousseff</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_TITLES_1">
+			<Text>President of Brazil</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_SUBTITLE">
+			<Text>Leader of the Federative Republic of Brazil</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_LIVED">
+			<Text>1947 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Susilo Bambang Yudhoyono -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_NAME">
+			<Text>Susilo Bambang Yudhoyono</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_TITLES_1">
+			<Text>President of Indonesia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_SUBTITLE">
+			<Text>Leader of the Republic of Indonesia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_LIVED">
+			<Text>1949 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Tony Abbott -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_NAME">
+			<Text>Tony Abbott</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_TITLES_1">
+			<Text>Prime Minister of Australia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_SUBTITLE">
+			<Text>Leader of the Commonwealth of Australia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_LIVED">
+			<Text>1957 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Stephen Harper -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_NAME">
+			<Text>Stephen Harper</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_TITLES_1">
+			<Text>Prime Minister of Canada</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_SUBTITLE">
+			<Text>Leader of Canada</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_LIVED">
+			<Text>1959 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Enrique Pena Nieto -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_NAME">
+			<Text>Enrique Pena Nieto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_TITLES_1">
+			<Text>President of Mexico</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_SUBTITLE">
+			<Text>Leader of the United Mexican States</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_LIVED">
+			<Text>1966 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Cristina Fernandez de Kirchner -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIRCHNER_NAME">
+			<Text>Cristina Fernandez de Kirchner</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIRCHNER_TITLES_1">
+			<Text>President of Argentina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIRCHNER_SUBTITLE">
+			<Text>Leader of the Argentine Republic</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIRCHNER_LIVED">
+			<Text>1953 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIRCHNER_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIRCHNER_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Jacob Zuma -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ZUMA_NAME">
+			<Text>Jacob Zuma</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ZUMA_TITLES_1">
+			<Text>President of South Africa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ZUMA_SUBTITLE">
+			<Text>Leader of the Republic of South Africa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ZUMA_LIVED">
+			<Text>1942 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ZUMA_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ZUMA_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Abdullah bin Abdulaziz al-Saud -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_NAME">
+			<Text>Abdullah bin Abdulaziz al-Saud</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_TITLES_1">
+			<Text>King of Saudi Arabia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_SUBTITLE">
+			<Text>Leader of the Kingdom of Saudi Arabia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_LIVED">
+			<Text>1924 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Recep Tayyip Erdogan -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_NAME">
+			<Text>Recep Tayyip Erdogan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_TITLES_1">
+			<Text>Prime Minister of Turkey</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_SUBTITLE">
+			<Text>Leader of the Republic of Turkey</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_LIVED">
+			<Text>1954 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Mamnoon Hussain -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_NAME">
+			<Text>Mamnoon Hussain</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_TITLES_1">
+			<Text>President of Pakistan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_SUBTITLE">
+			<Text>Leader of the Islamic Republic of Pakistan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_LIVED">
+			<Text>1940 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Hassan Rouhani -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_NAME">
+			<Text>Hassan Rouhani</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_TITLES_1">
+			<Text>President of Iran</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_SUBTITLE">
+			<Text>Leader of the Islamic Republic of Iran</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_LIVED">
+			<Text>1948 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Park Geun-hye -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_NAME">
+			<Text>Park Geun-hye</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_TITLES_1">
+			<Text>President of South Korea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_SUBTITLE">
+			<Text>Leader of the Republic of Korea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_LIVED">
+			<Text>1952 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Kim Jong-un -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_NAME">
+			<Text>Kim Jong-un</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_TITLES_1">
+			<Text>Sumpreme Leader of North Korea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_SUBTITLE">
+			<Text>Leader of the Democratic People's Republic of Korea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_LIVED">
+			<Text>1983 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Benjamin Netanyahu -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_NAME">
+			<Text>Benjamin Netanyahu</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_TITLES_1">
+			<Text>Prime Minister of Israel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_SUBTITLE">
+			<Text>Leader of the State of Israel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_LIVED">
+			<Text>1949 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Adly Mansour -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MANSOUR_NAME">
+			<Text>Adly Mahmoud Mansour</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MANSOUR_TITLES_1">
+			<Text>President of Egypt (Acting)</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MANSOUR_SUBTITLE">
+			<Text>Leader of the Arab Republic of Egypt</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MANSOUR_LIVED">
+			<Text>1945 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MANSOUR_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MANSOUR_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Goodluck Jonathan -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_JONATHAN_NAME">
+			<Text>Goodluck Jonathan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_JONATHAN_TITLES_1">
+			<Text>President of Nigeria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_JONATHAN_SUBTITLE">
+			<Text>Leader of the Federal Republic of Nigeria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_JONATHAN_LIVED">
+			<Text>1957 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_JONATHAN_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_JONATHAN_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+
+		<!-- Australia -->
+		<Row Tag="TXT_KEY_CIV5_AUSTRALIA_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_AUSTRALIA_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Canada -->
+		<Row Tag="TXT_KEY_CIV5_CANADA_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_CANADA_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Mexico -->
+		<Row Tag="TXT_KEY_CIV5_MEXICO_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_MEXICO_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Argentina -->
+		<Row Tag="TXT_KEY_CIV5_ARGENTINA_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_ARGENTINA_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- South Africa -->
+		<Row Tag="TXT_KEY_CIV5_SOUTH_AFRICA_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_SOUTH_AFRICA_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Turkey -->
+		<Row Tag="TXT_KEY_CIV5_TURKEY_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_TURKEY_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Pakistan -->
+		<Row Tag="TXT_KEY_CIV5_PAKISTAN_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PAKISTAN_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- North Korea -->
+		<Row Tag="TXT_KEY_CIV5_NORTH_KOREA_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_NORTH_KOREA_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Israel -->
+		<Row Tag="TXT_KEY_CIV5_ISRAEL_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_ISRAEL_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Nigeria -->
+		<Row Tag="TXT_KEY_CIV5_NIGERIA_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_NIGERIA_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+
+		<!-- Technologies -->
+		<Row Tag="TXT_KEY_TECH_DRONE_WARFARE_DESC">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_COMMERCIAL_LOGISTICS_DESC">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GMO_CROPS_DESC">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_CLONING_DESC">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_AUTOMATION_DESC">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_VIRTUAL_REALITY_DESC">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_AQUACULTURE_DESC">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_MISSILE_DEFENSE_DESC">
+			<Text>TBD</Text>
+		</Row>
+
+		<!-- Projects -->
+		<Row Tag="TXT_KEY_PROJECT_SDI_PEDIA">
+			<Text>SDI Pedia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROJECT_SDI_STRATEGY">
+			<Text>Complete the SDI project to help protect your civilization from nuclear attacks.</Text>
+		</Row>
+
+		<!-- Buildings -->
+		<Row Tag="TXT_KEY_BUILDING_DISTRIBUTION_NETWORK_PEDIA">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_DISTRIBUTION_NETWORK_STRATEGY">
+			<Text>Build a Distribution Network in cities that you want to see grow faster/further.  Provides +10 [ICON_FOOD] Food.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_MECHANIZED_FACTORY_PEDIA">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_MECHANIZED_FACTORY_STRATEGY">
+			<Text>Build a Mechanized Factory in cities that need a production boost.  Provides +10 [ICON_PRODUCTION] Production.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_VR_TRAINING_PEDIA">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_VR_TRAINING_STRATEGY">
+			<Text>An Information-Age barracks building that provides +15XP to units produced in the city in which it is constructed.  A must-have for military-minded civilizations.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_VR_ARCADE_PEDIA">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_VR_ARCADE_STRATEGY">
+			<Text>An Information-Age happiness building that provides +4 [ICON_HAPPINESS_1] Happiness.  Useful for keeping large cities content.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_FUSION_PLANT_PEDIA">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_FUSION_PLANT_STRATEGY">
+			<Text>The most expensive building in the game, the Fusion Plant provides a massive (+100%) boost to production in the city in which it is built.  This building is only cost-effective if constructed in cities that are already significantly productive.  The Fusion Plant is a must-have for any civilization that wishes to pursue building the expensive Spaceship Parts required for the Scientific Victory.  It is also useful for any civilizations that wish to ramp up military production.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NANO_SPACE_FACTORY_PEDIA">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NANO_SPACE_FACTORY_STRATEGY">
+			<Text>An important National Wonder for a civilization that is seeking a Scientific Victory.  This wonder is especially useful for small civilizations that otherwise might lack the productive capability to keep pace with their larger competitors.  The Nanobot Spaceship Factory provides a massive (+150%) production boost when constructing Spaceship Parts in the city in which it is built.  A civilization must have a Spaceship Factory in every city before it can construct a Nanobot Spaceship Factory.  The Nanobot Spaceship Factory also requires a Mechanized Factory in the city in which it is built.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_SYNAGOGUE_PEDIA">
+			<Text>The synagogue serves as a place of prayer and study for the followers of the Jewish faith.  Synagogues vary greatly in design, but have a few features in common: the ark, where a copy of the Torah is kept; the reader's platform, from which the Torah is read to the congregation; the eternal lamp, a reminder of the menorah that once stood in the Temple in Jerusalem; and the pulpit, from which prayers and sermons are recited.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_SYNAGOGUE_STRATEGY">
+			<Text>Can only be built in cities following a religion with the Synagogues belief. Construct this building by purchasing it with [ICON_PEACE] Faith</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_BUILDINGS_IMF_TEXT">
+			<Text>IMF Civilopedia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_IMF_QUOTE">
+			<Text>[NEWLINE][TAB][TAB]"When a government is dependent upon bankers for money, they and not the leaders of the government control the situation, since the hand that gives is above the hand that takes."[NEWLINE][TAB][TAB] - Napoleon Bonaparte[NEWLINE][TAB]</Text>
+		</Row>
+
+		<!-- Units -->
+		<Row Tag="TXT_KEY_UNIT_JET_BOMBER_PEDIA">
+			<Text>The Boeing B-52 Stratofortress is a long-range, subsonic, jet-powered strategic bomber. The B-52 was designed and built by Boeing, which has continued to provide support and upgrades. It has been operated by the United States Air Force (USAF) since the 1950s. The bomber carries up to 70,000 pounds (32,000 kg) of weapons.[4] Beginning with the successful contract bid in June 1946, the B-52 design evolved from a straight-wing aircraft powered by six turboprop engines to the final prototype YB-52 with eight turbojet engines and swept wings. The B-52 took its maiden flight in April 1952. Built to carry nuclear weapons for Cold War-era deterrence missions, the B-52 Stratofortress replaced the Convair B-36. Although a veteran of several wars, the Stratofortress has dropped only conventional munitions in combat. Its Stratofortress name is rarely used outside of official contexts; it has been referred to by Air Force personnel as the BUFF (Big Ugly Fat/Flying Fucker/Fellow). The B-52 has been in active service with the USAF since 1955. As of 2012, 85 remain in service with 9 in reserve. The bombers flew under the Strategic Air Command (SAC) until it was disestablished in 1992 and its aircraft absorbed into the Air Combat Command (ACC); in 2010 all B-52 Stratofortresses were transferred from the ACC to the new Air Force Global Strike Command (AFGSC). Superior performance at high subsonic speeds and relatively low operating costs have kept the B-52 in service despite the advent of later aircraft, including the cancelled Mach 3 North American XB-70 Valkyrie, the variable-geometry Rockwell B-1B Lancer, and the stealth Northrop Grumman B-2 Spirit. The B-52 marked its 50th anniversary of continuous service with its original operator in 2005 and after being upgraded between 2013 and 2015 it will serve into the 2040s</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_JET_BOMBER_STRATEGY">
+			<Text>The B-52 Stratofortress is an air unit. It is effective against ground targets, less so against naval targets, and it's quite vulnerable to enemy aircraft. The Bomber can be based on a player-owned city. It can move from base to base and perform missions within its range of "18." Use Bombers to attack enemy units and cities. When possible, send in fighters first to "use up" the enemy's anti-aircraft defenses for that turn. See the rules on Aircraft for more information.</Text>
+		</Row>
+
+		<!-- Improvements -->
+		<Row Tag="TXT_KEY_CIV5_IMPROVEMENTS_DEEP_MINE_TEXT">
+			<Text>The Deep Mine can be built on all resources that the regular Mine can improve and provides +1 [ICON_PRODUCTION] Production more than the regular Mine.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_IMPROVEMENTS_AQUAFARM_TEXT">
+			<Text>The Aquafarm can be built on any empty coastal tile in your territory and provides +1 [ICON_FOOD] Food when built.  It is built using the Work Boat, which is consumed during construction, and costs 100 [ICON_GOLD] Gold to build.</Text>
+		</Row>
+
+		<!-- Minor Civs -->
+		<Row Tag="TXT_KEY_CIV5_ROME_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_REYKJAVIK_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_MADRID_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_BAGHDAD_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_SANTIAGO_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_LIMA_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_CARACAS_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_HAVANA_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_TAIPEI_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PORT_MORESBY_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_SUVA_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_TRIPOLI_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_KHARTOUM_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_RABAT_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAKAR_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAR_ES_SALAAM_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_NAIROBI_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_LUANDA_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_KINSHASA_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_ULAANBAATAR_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_QUITO_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_SANTA_CRUZ_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<!--<Row Tag="TXT_KEY_CIV5_WARSAW_TEXT">
+			<Text>TBD</Text>
+		</Row>-->
+		<Row Tag="TXT_KEY_CIV5_BANGKOK_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_MAPUTO_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_CAIRO_TEXT">
+			<Text>TBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_LAGOS_TEXT">
+			<Text>TBD</Text>
+		</Row>
+
+
+		<!-- Dawn of Man -->
+		<Row Tag="TXT_KEY_CIV5_EARTH2014_DOM_TEXT">
+			<Text>The year 2014 dawns on a troubled world.  Crises, both great and small, beset the globe from all corners.  In the west, the lingering effects of economic recession threaten to produce longlasting malaise.  The Middle East is in turmoil, with unrest and even civil war errupting across the region.  Africa continues to struggle with the perennial problems that have plauged the continent.	 The great nations of the East jockey for power, their posturing potentially threatening the tranquility that has nutured their rise.  Across the world many nations face a looming demographic	crisis, with aging and declining populations posing problems never faced before.  The assumptions underpinning the successes of the previous century may no longer hold, and new ways of thinking and acting may have to be developed to ensure a better tomorrow.[NEWLINE][NEWLINE]Now is a consequential time to lead a nation.  The task is difficult, but the rewards can be great.  Will you lead your people successfully through these troubled times and put them on a path towards greatness?  Can you build a civilization that will stand the test of time?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAWN_ARGENTINA_TEXT">
+			<Text>The year 2014 dawns on a troubled world.  Crises, both great and small, beset the globe from all corners.  In the west, the lingering effects of economic recession threaten to produce longlasting malaise.  The Middle East is in turmoil, with unrest and even civil war errupting across the region.  Africa continues to struggle with the perennial problems that have plauged the continent.	 The great nations of the East jockey for power, their posturing potentially threatening the tranquility that has nutured their rise.  Across the world many nations face a looming demographic	crisis, with aging and declining populations posing problems never faced before.  The assumptions underpinning the successes of the previous century may no longer hold, and new ways of thinking and acting may have to be developed to ensure a better tomorrow.[NEWLINE][NEWLINE]Now is a consequential time to lead a nation.  The task is difficult, but the rewards can be great.  Will you lead your people successfully through these troubled times and put them on a path towards greatness?  Can you build a civilization that will stand the test of time?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAWN_AUSTRALIA_TEXT">
+			<Text>The year 2014 dawns on a troubled world.  Crises, both great and small, beset the globe from all corners.  In the west, the lingering effects of economic recession threaten to produce longlasting malaise.  The Middle East is in turmoil, with unrest and even civil war errupting across the region.  Africa continues to struggle with the perennial problems that have plauged the continent.	 The great nations of the East jockey for power, their posturing potentially threatening the tranquility that has nutured their rise.  Across the world many nations face a looming demographic	crisis, with aging and declining populations posing problems never faced before.  The assumptions underpinning the successes of the previous century may no longer hold, and new ways of thinking and acting may have to be developed to ensure a better tomorrow.[NEWLINE][NEWLINE]Now is a consequential time to lead a nation.  The task is difficult, but the rewards can be great.  Will you lead your people successfully through these troubled times and put them on a path towards greatness?  Can you build a civilization that will stand the test of time?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAWN_CANADA_TEXT">
+			<Text>The year 2014 dawns on a troubled world.  Crises, both great and small, beset the globe from all corners.  In the west, the lingering effects of economic recession threaten to produce longlasting malaise.  The Middle East is in turmoil, with unrest and even civil war errupting across the region.  Africa continues to struggle with the perennial problems that have plauged the continent.	 The great nations of the East jockey for power, their posturing potentially threatening the tranquility that has nutured their rise.  Across the world many nations face a looming demographic	crisis, with aging and declining populations posing problems never faced before.  The assumptions underpinning the successes of the previous century may no longer hold, and new ways of thinking and acting may have to be developed to ensure a better tomorrow.[NEWLINE][NEWLINE]Now is a consequential time to lead a nation.  The task is difficult, but the rewards can be great.  Will you lead your people successfully through these troubled times and put them on a path towards greatness?  Can you build a civilization that will stand the test of time?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAWN_ISRAEL_TEXT">
+			<Text>The year 2014 dawns on a troubled world.  Crises, both great and small, beset the globe from all corners.  In the west, the lingering effects of economic recession threaten to produce longlasting malaise.  The Middle East is in turmoil, with unrest and even civil war errupting across the region.  Africa continues to struggle with the perennial problems that have plauged the continent.	 The great nations of the East jockey for power, their posturing potentially threatening the tranquility that has nutured their rise.  Across the world many nations face a looming demographic	crisis, with aging and declining populations posing problems never faced before.  The assumptions underpinning the successes of the previous century may no longer hold, and new ways of thinking and acting may have to be developed to ensure a better tomorrow.[NEWLINE][NEWLINE]Now is a consequential time to lead a nation.  The task is difficult, but the rewards can be great.  Will you lead your people successfully through these troubled times and put them on a path towards greatness?  Can you build a civilization that will stand the test of time?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAWN_MEXICO_TEXT">
+			<Text>The year 2014 dawns on a troubled world.  Crises, both great and small, beset the globe from all corners.  In the west, the lingering effects of economic recession threaten to produce longlasting malaise.  The Middle East is in turmoil, with unrest and even civil war errupting across the region.  Africa continues to struggle with the perennial problems that have plauged the continent.	 The great nations of the East jockey for power, their posturing potentially threatening the tranquility that has nutured their rise.  Across the world many nations face a looming demographic	crisis, with aging and declining populations posing problems never faced before.  The assumptions underpinning the successes of the previous century may no longer hold, and new ways of thinking and acting may have to be developed to ensure a better tomorrow.[NEWLINE][NEWLINE]Now is a consequential time to lead a nation.  The task is difficult, but the rewards can be great.  Will you lead your people successfully through these troubled times and put them on a path towards greatness?  Can you build a civilization that will stand the test of time?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAWN_NIGERIA_TEXT">
+			<Text>The year 2014 dawns on a troubled world.  Crises, both great and small, beset the globe from all corners.  In the west, the lingering effects of economic recession threaten to produce longlasting malaise.  The Middle East is in turmoil, with unrest and even civil war errupting across the region.  Africa continues to struggle with the perennial problems that have plauged the continent.	 The great nations of the East jockey for power, their posturing potentially threatening the tranquility that has nutured their rise.  Across the world many nations face a looming demographic	crisis, with aging and declining populations posing problems never faced before.  The assumptions underpinning the successes of the previous century may no longer hold, and new ways of thinking and acting may have to be developed to ensure a better tomorrow.[NEWLINE][NEWLINE]Now is a consequential time to lead a nation.  The task is difficult, but the rewards can be great.  Will you lead your people successfully through these troubled times and put them on a path towards greatness?  Can you build a civilization that will stand the test of time?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAWN_NORTH_KOREA_TEXT">
+			<Text>The year 2014 dawns on a troubled world.  Crises, both great and small, beset the globe from all corners.  In the west, the lingering effects of economic recession threaten to produce longlasting malaise.  The Middle East is in turmoil, with unrest and even civil war errupting across the region.  Africa continues to struggle with the perennial problems that have plauged the continent.	 The great nations of the East jockey for power, their posturing potentially threatening the tranquility that has nutured their rise.  Across the world many nations face a looming demographic	crisis, with aging and declining populations posing problems never faced before.  The assumptions underpinning the successes of the previous century may no longer hold, and new ways of thinking and acting may have to be developed to ensure a better tomorrow.[NEWLINE][NEWLINE]Now is a consequential time to lead a nation.  The task is difficult, but the rewards can be great.  Will you lead your people successfully through these troubled times and put them on a path towards greatness?  Can you build a civilization that will stand the test of time?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAWN_PAKISTAN_TEXT">
+			<Text>The year 2014 dawns on a troubled world.  Crises, both great and small, beset the globe from all corners.  In the west, the lingering effects of economic recession threaten to produce longlasting malaise.  The Middle East is in turmoil, with unrest and even civil war errupting across the region.  Africa continues to struggle with the perennial problems that have plauged the continent.	 The great nations of the East jockey for power, their posturing potentially threatening the tranquility that has nutured their rise.  Across the world many nations face a looming demographic	crisis, with aging and declining populations posing problems never faced before.  The assumptions underpinning the successes of the previous century may no longer hold, and new ways of thinking and acting may have to be developed to ensure a better tomorrow.[NEWLINE][NEWLINE]Now is a consequential time to lead a nation.  The task is difficult, but the rewards can be great.  Will you lead your people successfully through these troubled times and put them on a path towards greatness?  Can you build a civilization that will stand the test of time?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAWN_SOUTH_AFRICA_TEXT">
+			<Text>The year 2014 dawns on a troubled world.  Crises, both great and small, beset the globe from all corners.  In the west, the lingering effects of economic recession threaten to produce longlasting malaise.  The Middle East is in turmoil, with unrest and even civil war errupting across the region.  Africa continues to struggle with the perennial problems that have plauged the continent.	 The great nations of the East jockey for power, their posturing potentially threatening the tranquility that has nutured their rise.  Across the world many nations face a looming demographic	crisis, with aging and declining populations posing problems never faced before.  The assumptions underpinning the successes of the previous century may no longer hold, and new ways of thinking and acting may have to be developed to ensure a better tomorrow.[NEWLINE][NEWLINE]Now is a consequential time to lead a nation.  The task is difficult, but the rewards can be great.  Will you lead your people successfully through these troubled times and put them on a path towards greatness?  Can you build a civilization that will stand the test of time?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAWN_TURKEY_TEXT">
+			<Text>The year 2014 dawns on a troubled world.  Crises, both great and small, beset the globe from all corners.  In the west, the lingering effects of economic recession threaten to produce longlasting malaise.  The Middle East is in turmoil, with unrest and even civil war errupting across the region.  Africa continues to struggle with the perennial problems that have plauged the continent.	 The great nations of the East jockey for power, their posturing potentially threatening the tranquility that has nutured their rise.  Across the world many nations face a looming demographic	crisis, with aging and declining populations posing problems never faced before.  The assumptions underpinning the successes of the previous century may no longer hold, and new ways of thinking and acting may have to be developed to ensure a better tomorrow.[NEWLINE][NEWLINE]Now is a consequential time to lead a nation.  The task is difficult, but the rewards can be great.  Will you lead your people successfully through these troubled times and put them on a path towards greatness?  Can you build a civilization that will stand the test of time?</Text>
+		</Row>
+		<!-- CivText -->
+		<!-- Civ Names -->
+		<Row Tag="TXT_KEY_CIV_USA_DESC">
+			<Text>United States of America</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_USA_SHORT_DESC">
+			<Text>America</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_USA_ADJECTIVE">
+			<Text>American</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_CHINA_DESC">
+			<Text>People's Republic of China</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_CHINA_SHORT_DESC">
+			<Text>China</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_CHINA_ADJECTIVE">
+			<Text>Chinese</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_RUSSIA_DESC">
+			<Text>Russian Federation</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_RUSSIA_SHORT_DESC">
+			<Text>Russia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_RUSSIA_ADJECTIVE">
+			<Text>Russian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_JAPAN_DESC">
+			<Text>Japan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_JAPAN_SHORT_DESC">
+			<Text>Japan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_JAPAN_ADJECTIVE">
+			<Text>Japanese</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_GERMANY_DESC">
+			<Text>Federal Republic of Germany</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_GERMANY_SHORT_DESC">
+			<Text>Germany</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_GERMANY_ADJECTIVE">
+			<Text>German</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_UK_DESC">
+			<Text>United Kingdom</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_UK_SHORT_DESC">
+			<Text>United Kingdom</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_UK_ADJECTIVE">
+			<Text>UK</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_FRANCE_DESC">
+			<Text>French Republic</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_FRANCE_SHORT_DESC">
+			<Text>France</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_FRANCE_ADJECTIVE">
+			<Text>French</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_INDIA_DESC">
+			<Text>Republic of India</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_INDIA_SHORT_DESC">
+			<Text>India</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_INDIA_ADJECTIVE">
+			<Text>Indian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_BRAZIL_DESC">
+			<Text>Federative Republic of Brazil</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_BRAZIL_SHORT_DESC">
+			<Text>Brazil</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_BRAZIL_ADJECTIVE">
+			<Text>Brazilian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_INDONESIA_DESC">
+			<Text>Republic of Indonesia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_INDONESIA_SHORT_DESC">
+			<Text>Indonesia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_INDONESIA_ADJECTIVE">
+			<Text>Indonesian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_AUSTRALIA_DESC">
+			<Text>Commonwealth of Australia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_AUSTRALIA_SHORT_DESC">
+			<Text>Australia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_AUSTRALIA_ADJECTIVE">
+			<Text>Australian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_CANADA_DESC">
+			<Text>Canada</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_CANADA_SHORT_DESC">
+			<Text>Canada</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_CANADA_ADJECTIVE">
+			<Text>Canadian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MEXICO_DESC">
+			<Text>United Mexican States</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MEXICO_SHORT_DESC">
+			<Text>Mexico</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MEXICO_ADJECTIVE">
+			<Text>Mexican</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_ARGENTINA_DESC">
+			<Text>Argentine Republic</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_ARGENTINA_SHORT_DESC">
+			<Text>Argentina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_ARGENTINA_ADJECTIVE">
+			<Text>Argentine</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_SOUTH_AFRICA_DESC">
+			<Text>Republic of South Africa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_SOUTH_AFRICA_SHORT_DESC">
+			<Text>South Africa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_SOUTH_AFRICA_ADJECTIVE">
+			<Text>South African</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_SAUDI_ARABIA_DESC">
+			<Text>Kingdom of Saudi Arabia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_SAUDI_ARABIA_SHORT_DESC">
+			<Text>Saudi Arabia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_SAUDI_ARABIA_ADJECTIVE">
+			<Text>Saudi Arabian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_TURKEY_DESC">
+			<Text>Republic of Turkey</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_TURKEY_SHORT_DESC">
+			<Text>Turkey</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_TURKEY_ADJECTIVE">
+			<Text>Turkish</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_PAKISTAN_DESC">
+			<Text>Islamic Republic of Pakistan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_PAKISTAN_SHORT_DESC">
+			<Text>Pakistan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_PAKISTAN_ADJECTIVE">
+			<Text>Pakistani</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_IRAN_DESC">
+			<Text>Islamic Republic of Iran</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_IRAN_SHORT_DESC">
+			<Text>Iran</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_IRAN_ADJECTIVE">
+			<Text>Iranian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_S_KOREA_DESC">
+			<Text>Republic of Korea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_S_KOREA_SHORT_DESC">
+			<Text>South Korea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_S_KOREA_ADJECTIVE">
+			<Text>South Korean</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NORTH_KOREA_DESC">
+			<Text>Democratic People's Republic of Korea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NORTH_KOREA_SHORT_DESC">
+			<Text>North Korea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NORTH_KOREA_ADJECTIVE">
+			<Text>North Korean</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_ISRAEL_DESC">
+			<Text>State of Israel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_ISRAEL_SHORT_DESC">
+			<Text>Israel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_ISRAEL_ADJECTIVE">
+			<Text>Israeli</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_EGYPT_DESC">
+			<Text>Arab Republic of Egypt</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_EGYPT_SHORT_DESC">
+			<Text>Egypt</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_EGYPT_ADJECTIVE">
+			<Text>Egyptian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NIGERIA_DESC">
+			<Text>Federal Republic of Nigeria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NIGERIA_SHORT_DESC">
+			<Text>Nigeria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NIGERIA_ADJECTIVE">
+			<Text>Nigerian</Text>
+		</Row>
+		<!-- Minor Civs -->
+		<Row Tag="TXT_KEY_CITYSTATE_ROME">
+			<Text>Rome</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_ROME_ADJ">
+			<Text>Roman</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_REYKJAVIK">
+			<Text>Reykjavik</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_REYKJAVIK_ADJ">
+			<Text>Reykjavik</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_MADRID">
+			<Text>Madrid</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_MADRID_ADJ">
+			<Text>Madrid</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_BAGHDAD">
+			<Text>Baghdad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_BAGHDAD_ADJ">
+			<Text>Baghdad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SANTIAGO">
+			<Text>Santiago</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SANTIAGO_ADJ">
+			<Text>Santiago</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_LIMA">
+			<Text>Lima</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_LIMA_ADJ">
+			<Text>Lima</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_CARACAS">
+			<Text>Caracas</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_CARACAS_ADJ">
+			<Text>Caracas</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_HAVANA">
+			<Text>Havana</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_HAVANA_ADJ">
+			<Text>Havana</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_TAIPEI">
+			<Text>Taipei</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_TAIPEI_ADJ">
+			<Text>Taipei</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_PORT_MORESBY">
+			<Text>Port Moresby</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_PORT_MORESBY_ADJ">
+			<Text>Port Moresby</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SUVA">
+			<Text>Suva</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SUVA_ADJ">
+			<Text>Suva</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_TRIPOLI">
+			<Text>Tripoli</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_TRIPOLI_ADJ">
+			<Text>Tripoli</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_KHARTOUM">
+			<Text>Khartoum</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_KHARTOUM_ADJ">
+			<Text>Khartoum</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_RABAT">
+			<Text>Rabat</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_RABAT_ADJ">
+			<Text>Rabat</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_DAKAR">
+			<Text>Dakar</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_DAKAR_ADJ">
+			<Text>Dakar</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_DAR_ES_SALAAM">
+			<Text>Dar es Salaam</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_DAR_ES_SALAAM_ADJ">
+			<Text>Dar es Salaam</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_NAIROBI">
+			<Text>Nairobi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_NAIROBI_ADJ">
+			<Text>Nairobi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_LUANDA">
+			<Text>Luanda</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_LUANDA_ADJ">
+			<Text>Luanda</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_KINSHASA">
+			<Text>Kinshasa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_KINSHASA_ADJ">
+			<Text>Kinshasa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_ULAANBAATAR">
+			<Text>Ulaanbaatar</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_ULAANBAATAR_ADJ">
+			<Text>Ulaanbaatar</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_QUITO">
+			<Text>Quito</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_QUITO_ADJ">
+			<Text>Quito</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SANTA_CRUZ">
+			<Text>Santa Cruz de la Sierra</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SANTA_CRUZ_ADJ">
+			<Text>Santa Cruz</Text>
+		</Row>
+		<!--<Row Tag="TXT_KEY_CITYSTATE_WARSAW">
+			<Text>Warsaw</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_WARSAW_ADJ">
+			<Text>Warsaw</Text>
+		</Row>-->
+		<Row Tag="TXT_KEY_CITYSTATE_BANGKOK">
+			<Text>Bangkok</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_BANGKOK_ADJ">
+			<Text>Bangkok</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_MAPUTO">
+			<Text>Maputo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_MAPUTO_ADJ">
+			<Text>Maputo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_CAIRO">
+			<Text>Cairo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_CAIRO_ADJ">
+			<Text>Cairo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_LAGOS">
+			<Text>Lagos</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_LAGOS_ADJ">
+			<Text>Lagos</Text>
+		</Row>
+		<!-- City Names -->
+		<!-- Australia -->
+		<Row Tag="TXT_KEY_CITY_NAME_CANBERRA">
+			<Text>Canberra</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SYDNEY">
+			<Text>Sydney</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MELBOURNE">
+			<Text>Melbourne</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BRISBANE">
+			<Text>Brisbane</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PERTH">
+			<Text>Perth</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ADELAIDE">
+			<Text>Adelaide</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_HOBART">
+			<Text>Hobart</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DARWIN">
+			<Text>Darwin</Text>
+		</Row>
+		<!--<Row Tag="TXT_KEY_CITY_NAME_NEWCASTLE">
+			<Text>Newcastle</Text>
+		</Row>-->
+		<Row Tag="TXT_KEY_CITY_NAME_CAIRNS">
+			<Text>Cairns</Text>
+		</Row>
+		<!-- Canada -->
+		<Row Tag="TXT_KEY_CITY_NAME_OTTAWA">
+			<Text>Ottawa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TORONTO">
+			<Text>Toronto</Text>
+		</Row>
+		<!-- 
+		<Row Tag="TXT_KEY_CITY_NAME_MONTREAL">
+			<Text>Montreal</Text>
+		</Row> -->
+		<Row Tag="TXT_KEY_CITY_NAME_VANCOUVER">
+			<Text>Vancouver</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_CALGARY">
+			<Text>Calgary</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_EDMONTON">
+			<Text>Edmonton</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MISSISSAUGA">
+			<Text>Mississauga</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_WINNIPEG">
+			<Text>Winnipeg</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BRAMPTON">
+			<Text>Brampton</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_HALIFAX">
+			<Text>Halifax</Text>
+		</Row>
+		<!-- Mexico -->
+		<Row Tag="TXT_KEY_CITY_NAME_MEXICO_CITY">
+			<Text>Mexico City</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TIJUANA">
+			<Text>Tijuana</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_GUADALAJARA">
+			<Text>Guadalajara</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PUEBLA">
+			<Text>Puebla</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ZAPOPAN">
+			<Text>Zapopan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_JUAREZ">
+			<Text>Juarez</Text>
+		</Row>
+		<!--<Row Tag="TXT_KEY_CITY_NAME_ECATEPEC">
+			<Text>Ecatepec</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_LEON">
+			<Text>Leon</Text>
+		</Row> -->
+		<Row Tag="TXT_KEY_CITY_NAME_MONTERREY">
+			<Text>Monterrey</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NEZAHUALCOYOTL">
+			<Text>Nezahualcoyotl</Text>
+		</Row>
+		<!-- Argentina -->
+		<!-- <Row Tag="TXT_KEY_CITY_NAME_BUENOS_AIRES">
+			<Text>Buenos Aires</Text>
+		</Row> -->
+		<Row Tag="TXT_KEY_CITY_NAME_SALTA">
+			<Text>Salta</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ROSARIA">
+			<Text>Rosaria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MENDOZA">
+			<Text>Mendoza</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_LA_PLATA">
+			<Text>La Plata</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SAN_MIGUEL">
+			<Text>San Miguel de Tucuman</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MAR_DEL_PLATA">
+			<Text>Mar del Plata</Text>
+		</Row>
+		<!--<Row Tag="TXT_KEY_CITY_NAME_SANTA_FE">
+			<Text>Santa Fe</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SAN_JUAN">
+			<Text>San Juan</Text>
+		</Row>-->
+		<Row Tag="TXT_KEY_CITY_NAME_RESISTENCIA">
+			<Text>Resistencia</Text>
+		</Row>
+		<!-- South Africa -->
+		<Row Tag="TXT_KEY_CITY_NAME_PRETORIA">
+			<Text>Pretoria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_CAPE_TOWN">
+			<Text>Cape Town</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_JOHANNESBURG">
+			<Text>Johannesburg</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SOWETO">
+			<Text>Soweto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DURBAN">
+			<Text>Durban</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TEMBISA">
+			<Text>Tembisa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KATLEHONG">
+			<Text>Katlehong</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_UMLAZI">
+			<Text>Umlazi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SOSHANGUVE">
+			<Text>Soshanguve</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KHAYELITSHA">
+			<Text>Khayelitsha</Text>
+		</Row>
+		<!-- Pakistan -->
+		<Row Tag="TXT_KEY_CITY_NAME_ISLAMABAD">
+			<Text>Islamabad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_FAISALABAD">
+			<Text>Faisalabad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_RAWALPINDI">
+			<Text>Rawalpindi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MULTAN">
+			<Text>Multan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_GUJRANWALA">
+			<Text>Gujranwala</Text>
+		</Row>
+		<!-- <Row Tag="TXT_KEY_CITY_NAME_HYDERABAD">
+			<Text>Hyderabad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PESHAWAR">
+			<Text>Peshawar</Text>
+		</Row>-->
+		<Row Tag="TXT_KEY_CITY_NAME_QUETTA">
+			<Text>Quetta</Text>
+		</Row>
+		<!-- North Korea -->
+		<Row Tag="TXT_KEY_CITY_NAME_CHONGJIN">
+			<Text>Chongjin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NAMPHO">
+			<Text>Nampho</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_WONSAN">
+			<Text>Wonsan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SINUIJU">
+			<Text>Sinuiju</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TANCHON">
+			<Text>Tanchon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KAECHON">
+			<Text>Kaechon</Text>
+		</Row>
+		<!--<Row Tag="TXT_KEY_CITY_NAME_KAESONG">
+			<Text>Kaesong</Text>
+		</Row>-->
+		<Row Tag="TXT_KEY_CITY_NAME_SARIWON">
+			<Text>Sariwon</Text>
+		</Row>
+		<!-- Turkey -->
+		<Row Tag="TXT_KEY_CITY_NAME_MERSIN">
+			<Text>Mersin</Text>
+		</Row>
+		<!-- Israel -->
+		<Row Tag="TXT_KEY_CITY_NAME_JERUSALEM">
+			<Text>Jerusalem</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TEL_AVIV">
+			<Text>Tel Aviv</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_HAIFA">
+			<Text>Haifa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_RISHON_LEZION">
+			<Text>Rishon LeZion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ASHDOD">
+			<Text>Ashdod</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PETAH_TIKVAH">
+			<Text>Petah Tikvah</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BEERSHEBA">
+			<Text>Beersheba</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NETANYA">
+			<Text>Netanya</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_HOLON">
+			<Text>Holon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BNEI_BRAK">
+			<Text>Bnei Brak</Text>
+		</Row>
+		<!-- Nigeria -->
+		<Row Tag="TXT_KEY_CITY_NAME_ABUJA">
+			<Text>Abuja</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_LAGOS">
+			<Text>Lagos</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KANO">
+			<Text>Kano</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_IBADAN">
+			<Text>Ibadan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KADUNA">
+			<Text>Kaduna</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PORT_HARCOURT">
+			<Text>Port Harcourt</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BENIN_CITY">
+			<Text>Benin City</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MAIDUGURI">
+			<Text>Maiduguri</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ZARIA">
+			<Text>Zaria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ONITSHA">
+			<Text>Onitsha</Text>
+		</Row>
+		<!-- Spy Names -->
+		<!-- Australia -->
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_0">
+			<Text>Oliver</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_1">
+			<Text>Amelia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_2">
+			<Text>Lucas</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_3">
+			<Text>Lily</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_4">
+			<Text>Ethan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_5">
+			<Text>Isabella</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_6">
+			<Text>Thomas</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_7">
+			<Text>Emily</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_8">
+			<Text>Noah</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_9">
+			<Text>Chloe</Text>
+		</Row>
+		<!-- Canada -->
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_0">
+			<Text>William</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_1">
+			<Text>Mia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_2">
+			<Text>Jacob</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_3">
+			<Text>Sophia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_4">
+			<Text>Liam</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_5">
+			<Text>Olivia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_6">
+			<Text>Nathan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_7">
+			<Text>Emma</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_8">
+			<Text>Noah</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_9">
+			<Text>Emilie</Text>
+		</Row>
+		<!-- Mexico -->
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_0">
+			<Text>Santiago</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_1">
+			<Text>Sofia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_2">
+			<Text>Diego</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_3">
+			<Text>Ximena</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_4">
+			<Text>Sebastian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_5">
+			<Text>Camila</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_6">
+			<Text>Leonardo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_7">
+			<Text>Isabella</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_8">
+			<Text>Emiliano</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_9">
+			<Text>Valentina</Text>
+		</Row>
+		<!-- Argentina -->
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_0">
+			<Text>Juan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_1">
+			<Text>Sofia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_2">
+			<Text>Benjamin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_3">
+			<Text>Mia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_4">
+			<Text>Santiago</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_5">
+			<Text>Martina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_6">
+			<Text>Thiago</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_7">
+			<Text>Valentina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_8">
+			<Text>Lucas</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_9">
+			<Text>Maria</Text>
+		</Row>
+		<!-- South Africa -->
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_0">
+			<Text>Baruti</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_1">
+			<Text>Lerato</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_2">
+			<Text>Kefentse</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_3">
+			<Text>Dikeledi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_4">
+			<Text>Tau</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_5">
+			<Text>Mpho</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_6">
+			<Text>Paki</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_7">
+			<Text>Dominick</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_8">
+			<Text>Jewel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_9">
+			<Text>Lesedi</Text>
+		</Row>
+		<!-- Turkey -->
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_0">
+			<Text>Yusef</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_1">
+			<Text>Zeynep</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_2">
+			<Text>Mustafa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_3">
+			<Text>Elif</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_4">
+			<Text>Berat</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_5">
+			<Text>Ecrin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_6">
+			<Text>Emir</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_7">
+			<Text>Yagmur</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_8">
+			<Text>Mehmet</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_9">
+			<Text>Nisanur</Text>
+		</Row>
+		<!-- Pakistan -->
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_0">
+			<Text>Mohammad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_1">
+			<Text>Fatima</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_2">
+			<Text>Ali</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_3">
+			<Text>Fozia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_4">
+			<Text>Hussain</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_5">
+			<Text>Sadia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_6">
+			<Text>Omar</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_7">
+			<Text>Sobia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_8">
+			<Text>Bilal</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_9">
+			<Text>Nadia</Text>
+		</Row>
+		<!-- North Korea -->
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_0">
+			<Text>Min-jun</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_1">
+			<Text>Seo-yeon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_2">
+			<Text>Ji-hu</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_3">
+			<Text>Min-seo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_4">
+			<Text>Ji-hoon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_5">
+			<Text>Seo-hyeon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_6">
+			<Text>Jun-seo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_7">
+			<Text>Ji-woo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_8">
+			<Text>Hyun-woo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_9">
+			<Text>Seo-yun</Text>
+		</Row>
+		<!-- Israel -->
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_0">
+			<Text>Noam</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_1">
+			<Text>Noa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_2">
+			<Text>Ariel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_3">
+			<Text>Shira</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_4">
+			<Text>Yonatan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_5">
+			<Text>Yael</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_6">
+			<Text>Yosef</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_7">
+			<Text>Tamar</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_8">
+			<Text>Moshe</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_9">
+			<Text>Maya</Text>
+		</Row>
+		<!-- Nigeria -->
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_0">
+			<Text>Abassi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_1">
+			<Text>Binah</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_2">
+			<Text>Gowon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_3">
+			<Text>Hazika</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_4">
+			<Text>Kosoko</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_5">
+			<Text>Lina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_6">
+			<Text>Madu</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_7">
+			<Text>Nnenia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_8">
+			<Text>Oluwa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_9">
+			<Text>Urbi</Text>
+		</Row>
+		<!-- DiploText -->
+		<Row Tag="TXT_KEY_LEADER_OBAMA_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_OBAMA_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_XI_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_XI_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_PUTIN_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_PUTIN_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_SHINZO_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_SHINZO_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_MERKEL_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_MERKEL_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_CAMERON_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_CAMERON_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HOLLANDE_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HOLLANDE_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_SINGH_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_SINGH_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ROUSSEFF_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ROUSSEFF_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_YUDHOYONO_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_YUDHOYONO_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ABBOTT_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ABBOTT_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HARPER_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HARPER_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NIETO_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NIETO_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_KIRCHNER_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_KIRCHNER_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ZUMA_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ZUMA_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ALSAUD_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ALSAUD_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ERDOGAN_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ERDOGAN_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HUSSAIN_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HUSSAIN_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ROUHANI_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ROUHANI_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_PARK_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_PARK_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_KIM_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_KIM_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NETANYAHU_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NETANYAHU_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_MANSOUR_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_MANSOUR_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_JONATHAN_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_JONATHAN_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<!-- LeaderText -->
+		<Row Tag="TXT_KEY_LEADER_OBAMA">
+			<Text>Barack Obama</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_XI">
+			<Text>Xi Jinping</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_PUTIN">
+			<Text>Vladimir Putin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_SHINZO">
+			<Text>Shinzo Abe</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_MERKEL">
+			<Text>Angela Merkel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_CAMERON">
+			<Text>David Cameron</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HOLLANDE">
+			<Text>François Hollande</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_SINGH">
+			<Text>Manmohan Singh</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ROUSSEFF">
+			<Text>Dilma Rousseff</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_YUDHOYONO">
+			<Text>Susilo Bambang Yudhoyono</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ABBOTT">
+			<Text>Tony Abbott</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HARPER">
+			<Text>Stephen Harper</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NIETO">
+			<Text>Enrique Peña Nieto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_KIRCHNER">
+			<Text>Cristina Fernández de Kirchner</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ZUMA">
+			<Text>Jacob Zuma</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ALSAUD">
+			<Text>Abdullah bin Abdulaziz al-Saud</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ERDOGAN">
+			<Text>Recep Tayyip Erdogan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HUSSAIN">
+			<Text>Mamnoon Hussain</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ROUHANI">
+			<Text>Hassan Rouhani</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_PARK">
+			<Text>Park Geun-hye</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_KIM">
+			<Text>Kim Jong-un</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NETANYAHU">
+			<Text>Benjamin Netanyahu</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_MANSOUR">
+			<Text>Adly Mansour</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_JONATHAN">
+			<Text>Goodluck Jonathan</Text>
+		</Row>
+		<!-- LeagueText -->
+		<Row Tag="TXT_KEY_RESOLUTION_IMF">
+			<Text>International Monetary Fund</Text>
+		</Row>
+		<Row Tag="TXT_KEY_RESOLUTION_IMF_HELP">
+			<Text>Begins the International Monetary Fund project. Once underway, Civilizations can contribute [ICON_PRODUCTION] Production towards its completion by selecting it in the city production list. When complete, Civilizations receive bonuses based on how much they contributed.[NEWLINE][NEWLINE][ICON_TROPHY_GOLD]: {TXT_KEY_LEAGUE_PROJECT_REWARD_IMF_3_HELP}[NEWLINE][ICON_TROPHY_SILVER]: {TXT_KEY_LEAGUE_PROJECT_REWARD_IMF_2_HELP}[NEWLINE][ICON_TROPHY_BRONZE]: {TXT_KEY_LEAGUE_PROJECT_REWARD_IMF_1_HELP}[NEWLINE][NEWLINE]Available once any Civilization discovers Globalization.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEAGUE_PROJECT_IMF">
+			<Text>International Monetary Fund</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEAGUE_PROJECT_IMF_SPLASH">
+			<Text>Bankers, economists, and world leaders have worked together to create an international organization tasked "to foster global monetary cooperation, secure financial stability, facilitate international trade, promote high employment and sustainable economic growth, and reduce poverty around the world."</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEAGUE_PROJECT_REWARD_IMF_1">
+			<Text>Contributed Funds</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEAGUE_PROJECT_REWARD_IMF_1_HELP">
+			<Text>+3 [ICON_HAPPINESS_1] Happiness.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEAGUE_PROJECT_REWARD_IMF_2">
+			<Text>Economic Expertise</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEAGUE_PROJECT_REWARD_IMF_2_HELP">
+			<Text>Free Great Merchant</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEAGUE_PROJECT_REWARD_IMF_3">
+			<Text>Headquarters</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEAGUE_PROJECT_REWARD_IMF_3_HELP">
+			<Text>International Monetary Fund wonder appears in [ICON_CAPITAL] Capital.({TXT_KEY_BUILDING_IMF_HELP})</Text>
+		</Row>
+		<!-- ObjectText -->
+		<!-- Improvements -->
+		<Row Tag="TXT_KEY_BUILD_DEEP_MINE">
+			<Text>Construct a [LINK=IMPROVEMENT_DEEP_MINE]Deep Mine[\LINK]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_IMPROVEMENT_DEEP_MINE">
+			<Text>Deep Mine</Text>
+		</Row>
+		<Row Tag="TXT_KEY_IMPROVEMENT_DEEP_MINE_HELP">
+			<Text>The Deep Mine can be built on all resources that the regular Mine can improve and provides +1 [ICON_PRODUCTION] Production more than the regular Mine.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILD_AQUAFARM">
+			<Text>Construct an [LINK=IMPROVEMENT_AQUAFARM]Aquafarm[\LINK]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_IMPROVEMENT_AQUAFARM">
+			<Text>Aquafarm</Text>
+		</Row>
+		<Row Tag="TXT_KEY_IMPROVEMENT_AQUAFARM_HELP">
+			<Text>Costs 100 [ICON_GOLD] Gold.  Work Boat is consumed.</Text>
+		</Row>
+		<!-- Projects -->
+		<Row Tag="TXT_KEY_PROJECT_SDI">
+			<Text>SDI</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROJECT_SDI_HELP">
+			<Text>50% chance of intercepting Nuclear Missiles</Text>
+		</Row>
+		<!-- Processes -->
+		<Row Tag="TXT_KEY_PROCESS_IMF">
+			<Text>International Monetary Fund</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROCESS_IMF_HELP">
+			<Text>Contribute this city's [ICON_PRODUCTION] Production towards the International Monetary Fund project.</Text>
+		</Row>
+		<!-- Policies -->
+		<Update>
+			<Where Tag="TXT_KEY_POLICY_TRADE_UNIONS_HELP"/>
+			<Set Text="[COLOR_POSITIVE_TEXT]Mercenary Army[ENDCOLOR][NEWLINE]Allows the purchasing of Landsknechts and Foreign Legion infantry units, depending on the era."/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_POLICY_COLLECTIVE_RULE_HELP"/>
+			<Set Text="[COLOR_POSITIVE_TEXT]Collective Rule[ENDCOLOR][NEWLINE][ICON_STRENGTH] Combat Strength of Cities increased by 10%."/>
+		</Update>
+		<!-- PromotionText -->
+		<Row Tag="TXT_KEY_PROMOTION_STEALTH">
+			<Text>Stealth</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_STEALTH_HELP">
+			<Text>Almost immune to interception damage</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_CONSCRIPTS">
+			<Text>Conscripts</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_CONSCRIPTS_HELP">
+			<Text>-20% [ICON_STRENGTH] Combat Strength</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ATATURK">
+			<Text>Ataturk's Legacy</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ATATURK_HELP">
+			<Text>+15% [ICON_STRENGTH] Combat Strength when fighting in friendly territory.  +15% [ICON_STRENGTH] Combat Strength vs Cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_HILL_DISCIPLINE">
+			<Text>Mountain Discipline</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_HILL_DISCIPLINE_HELP">
+			<Text>+15% [ICON_STRENGTH] Combat Strength when fighting in hills.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_CLOSE_ANTI_TANK">
+			<Text>Close-Quarters Anti-Tank</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_CLOSE_ANTI_TANK_HELP">
+			<Text>+33% [ICON_STRENGTH] Combat Strength when attacking Tanks and Modern Armor.</Text>
+		</Row>
+		<!-- TechText -->
+		<Update>
+			<Where Tag="TXT_KEY_TECH_NUCLEAR_FUSION_HELP"/>
+			<Set>
+				<Text>Allows you to build the [COLOR_POSITIVE_TEXT]Fusion Plant[ENDCOLOR], a powerful production building.</Text>
+			</Set>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_TECH_NANOTECHNOLOGY_HELP"/>
+			<Set>
+				<Text>Allows you to build the [COLOR_POSITIVE_TEXT]Sub-Orbital Jump Squad[ENDCOLOR], and the [COLOR_POSITIVE_TEXT]SS Stasis Chamber[ENDCOLOR], one of the Spaceship parts necessary to win a [COLOR_POSITIVE_TEXT]Science Victory[ENDCOLOR].  Also allows for the construction of the [COLOR_POSITIVE_TEXT]Nanobot Spaceship Factory[ENDCOLOR] National Wonder.</Text>
+			</Set>
+		</Update>
+		<!-- New Techs -->
+		<Row Tag="TXT_KEY_TECH_DRONE_WARFARE_TITLE">
+			<Text>Drone Warfare</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_DRONE_WARFARE_HELP">
+			<Text>Allows you to build the [COLOR_POSITIVE_TEXT]UAV[ENDCOLOR], a late-game scouting unit that can also attack enemies from afar.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_DRONE_WARFARE_QUOTE">
+			<Text>[NEWLINE][TAB][TAB]"To (us), a drone strike seems to have very little risk and very little pain.  At the receiving end, it feels like war.  (We) have got to understand that.  If we were to use our technological capabilities carelessly...then we should not be upset when someone responds with their equivalent, which is a suicide bomb..."[NEWLINE][TAB][TAB] - Gen. Stanley McChrystal[NEWLINE][TAB]</Text>
+			<!-- Elided: the United State; Americans; I don't think we do, but there's always the danger that you will; in Central Park, because that's what they can respond with.-->
+		</Row>
+		<Row Tag="TXT_KEY_TECH_COMMERCIAL_LOGISTICS_TITLE">
+			<Text>Commercial Logistics</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_COMMERCIAL_LOGISTICS_HELP">
+			<Text>Allows for the construction of the [COLOR_POSITIVE_TEXT]Distribution Network[ENDCOLOR], a building which increases the [ICON_FOOD] growth rate of Cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_COMMERCIAL_LOGISTICS_QUOTE">
+			<Text>[NEWLINE][TAB][TAB]"We're all working together; that's the secret."[NEWLINE][TAB][TAB] - Sam Walton[NEWLINE][TAB]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GMO_CROPS_TITLE">
+			<Text>GM Crops</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GMO_CROPS_HELP">
+			<Text>[COLOR_POSITIVE_TEXT]Farms[ENDCOLOR] and [COLOR_POSITIVE_TEXT]Plantations[ENDCOLOR] produce +1 [ICON_FOOD] Food.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_GMO_CROPS_QUOTE">
+			<Text>[NEWLINE][TAB][TAB]"There are no miracles in agricultural production."[NEWLINE][TAB][TAB] - Norman Borlaug[NEWLINE][TAB]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_CLONING_TITLE">
+			<Text>Cloning</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_CLONING_HELP">
+			<Text>[COLOR_POSITIVE_TEXT]Pastures[ENDCOLOR] produce +1 [ICON_FOOD] Food and [COLOR_POSITIVE_TEXT]Camps[ENDCOLOR] produce +1 [ICON_GOLD] Gold.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_CLONING_QUOTE">
+			<Text>[NEWLINE][TAB][TAB]"Cloning is great.  If God made the original, then making copies should be fine."[NEWLINE][TAB][TAB] - Douglas Coupland[NEWLINE][TAB]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_AUTOMATION_TITLE">
+			<Text>Automation</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_AUTOMATION_HELP">
+			<Text>Allows for the construction of the [COLOR_POSITIVE_TEXT]Mechanized Factory[ENDCOLOR], a building which provides a significant amount of [ICON_PRODUCTION] Production for a City.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_AUTOMATION_QUOTE">
+			<Text>[NEWLINE][TAB][TAB]"The first rule of any technology used in a business is that automation applied to an efficient operation will magnify the efficiency.  The second is that automation applied to an inefficient operation will magnify the inefficiency."[NEWLINE][TAB][TAB] - Bill Gates[NEWLINE][TAB]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_VIRTUAL_REALITY_TITLE">
+			<Text>Virtual Reality</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_VIRTUAL_REALITY_HELP">
+			<Text>Allows for the construction of the [COLOR_POSITIVE_TEXT]VR Training Facility[ENDCOLOR], a building which gives all your military Units an experience boost.  Also allows for the construction of the [COLOR_POSITIVE_TEXT]VR Academy[ENDCOLOR], a late-game happiness building.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_VIRTUAL_REALITY_QUOTE">
+			<Text>[NEWLINE][TAB][TAB]"Reality is merely an illusion, albeit a very persistent one."[NEWLINE][TAB][TAB] - Albert Einstein[NEWLINE][TAB]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_AQUACULTURE_TITLE">
+			<Text>Aquaculture</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_AQUACULTURE_HELP">
+			<Text>Allows for the construction of the [COLOR_POSITIVE_TEXT]Aquafarm[ENDCOLOR] improvement, which can be built on any coastal tile.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_AQUACULTURE_QUOTE">
+			<Text>[NEWLINE][TAB][TAB]"Many men go fishing all of their lives without knowing that it is not fish that they are after."[NEWLINE][TAB][TAB] - Henry David Thoreau[NEWLINE][TAB]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_MISSILE_DEFENSE_TITLE">
+			<Text>Missile Defense</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_MISSILE_DEFENSE_HELP">
+			<Text>Allows you to create the [COLOR_POSITIVE_TEXT]SDI[ENDCOLOR] project, which has a 50% chance of intercepting nuclear missiles.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TECH_MISSILE_DEFENSE_QUOTE">
+			<Text>[NEWLINE][TAB][TAB]"The problem in defense is how far you can go without destroying from within what you are trying to defend from without."[NEWLINE][TAB][TAB] - Dwight Eisenhower[NEWLINE][TAB]</Text>
+		</Row>
+		<!-- TraitText -->
+		<Row Tag="TXT_KEY_TRAIT_AMERICAN_EXCEPTIONALISM_SHORT">
+			<Text>American Exceptionalism</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_AMERICAN_EXCEPTIONALISM">
+			<Text>All land military units have +1 sight.  Each culture building produces +1 [ICON_CULTURE] Culture.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_AUSTRALIA_SHORT">
+			<Text>Wealth of the Outback</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_AUSTRALIA">
+			<Text>Strategic resources yield +1 [ICON_GOLD] Gold.  Resource diversity grants 50% more [ICON_GOLD] Gold for Australia in Trade Routes.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_CHINA_SHORT">
+			<Text>Chinese Dream</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_CHINA">
+			<Text>+10% [ICON_PRODUCTION] Production towards any building that already exists in the [ICON_CAPITAL] Capital.  Receives +2 [ICON_GOLD] Gold for each Trade Route with a different civ or City-State. The Trade Route owners receive +1 [ICON_GOLD] Gold for each Trade Route sent to China.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_CANADA_SHORT">
+			<Text>Northern Hospitality</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_CANADA">
+			<Text>Golden Ages last 50% longer.  When declaring friendship, Canada and their friend gain a +10% boost to Great Person generation.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_MEXICO_SHORT">
+			<Text>Mexican Industry</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_MEXICO">
+			<Text>Workers build improvements 50% faster.  Improvement maintenance costs 50% less [ICON_GOLD] Gold.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_ARGENTINA_SHORT">
+			<Text>Breadbasket of the South</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_ARGENTINA">
+			<Text>Pastures and plantations yield +2 [ICON_FOOD] Food.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_SOUTH_AFRICA_SHORT">
+			<Text>Unity in Diversity</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_SOUTH_AFRICA">
+			<Text>City-State [ICON_INFLUENCE] Influence degrades 25% slower and recovers 50% faster.  [ICON_FOOD] Food, [ICON_CULTURE] Culture, and [ICON_PEACE] Faith from friendly City-States increased by 25%.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_TURKEY_SHORT">
+			<Text>Ataturk's Legacy</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_TURKEY">
+			<Text>Combat bonus (+15%) for armor and gunpowder units when fighting in friendly territory or attacking cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_PAKISTAN_SHORT">
+			<Text>Faith, Unity, Discipline</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_PAKISTAN">
+			<Text>+1 [ICON_PEACE] Faith for all specialists.  Infantry-type units have +15% [ICON_STRENGTH] Combat Strength when fighting in hills.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_NORTH_KOREA_SHORT">
+			<Text>Glorious People's Army</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_NORTH_KOREA">
+			<Text>All land units cost 50% less upkeep.  All land units have 20% less combat strength.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_ISRAEL_SHORT">
+			<Text>Warriors of Zion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_ISRAEL">
+			<Text>Combat bonus (+25%) when fighting a civilization with more cities than Israel.  Survives even after losing its last city.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_NIGERIA_SHORT">
+			<Text>The Giant of Africa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_NIGERIA">
+			<Text>Oil and aluminum resources are doubled.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_EGYPT_SHORT">
+			<Text>Children of the Nile</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_EGYPT">
+			<Text>Each city produces +1 [ICON_CULTURE] Culture.  Each plot that yields at least 3 [ICON_FOOD] Food will produce +1 extra [ICON_FOOD] Food.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_GERMANY_SHORT">
+			<Text>German Efficiency</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_GERMANY">
+			<Text>Pay 25% less for land unit maintenance.  Each plot that yields at least 3 [ICON_PRODUCTION] Production will produce +1 extra [ICON_PRODUCTION] Production.</Text>
+		</Row>
+		<!-- UnitText -->
+		<Update>
+			<Where Tag="TXT_KEY_UNIT_XCOM_SQUAD"/>
+			<Set Text="Sub-Orbital Jump Squad"/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_UNIT_XCOM_SQUAD_STRATEGY"/>
+			<Set Text="When starting the turn in friendly territory this squad can be dropped up to 40 tiles away. Deploy these units into areas where the danger level is out of this world."/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_CIV5_XCOM_SQUAD_TEXT"/>
+			<Set Text="The development of sub-orbital space flight allows for the rapid deployment of elite troops to anywhere in the world in matter of minutes.  The enemy won't know what hit them."/>
+		</Update>
+		<Row Tag="TXT_KEY_UNIT_UAV">
+			<Text>UAV</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_UAV">
+			<Text>UAV, a modern recon and ranged unit</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_JET_BOMBER">
+			<Text>Jet Bomber</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_JET_BOMBER">
+			<Text>A long-range Jet-Bomber, starts with the "Bombardment I" and "Air Siege I" Promotion.</Text>
+		</Row>
+		<!-- Modern Armor Replacements -->
+		<Row Tag="TXT_KEY_UNIT_M1A1">
+			<Text>M1A1</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_M1A1">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]Only America, Egypt, and Saudi Arabia may build it.  This Unit is stronger (and more expensive) than the Modern Armor, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_T90">
+			<Text>T-90</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_T90">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]Only Russia and India may build it.  This Unit is cheaper to build than the Modern Armor, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_LEOPARD2">
+			<Text>Leopard 2</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_LEOPARD2">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]Only Germany, Canada, Indonesia, and Turkey may build it.  This Unit starts with Blitz, unlike the Modern Armor, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_LECLERC">
+			<Text>Leclerc</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_LECLERC">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]Only France may build it.  This Unit starts with Sneak Attack, unlike the Modern Armor, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_CHALLENGER2">
+			<Text>Challenger 2</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_CHALLENGER2">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]Only the United Kingdom may build it.  This Unit receives defensive bonuses, unlike the Modern Armor, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MERKAVA">
+			<Text>Merkava</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MERKAVA">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]Only Israel may build it.  This Unit starts with Cover 1, unlike the Modern Armor, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_T55">
+			<Text>T-55</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_T55">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]Only North Korea, Iran, and Nigeria may build it.  This Unit is substantially cheaper and somewhat weaker than the Modern Armor, which it replaces.  This unit does not require aluminum to build.</Text>
+		</Row>
+		<!-- Mech Infantry Replacements -->
+		<Row Tag="TXT_KEY_UNIT_BRADLEY">
+			<Text>M2 Bradley</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_BRADLEY">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]Only America and Saudi Arabia may build it.  This Unit has an additional attack bonus against Tanks and Modern Armor compared to the Mechanized Infantry, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MARDER">
+			<Text>Marder</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MARDER">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]Only Germany, Indonesia, and Argentina may build it.  This Unit is cheaper to build than the Mechanized Infantry, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_BMP2">
+			<Text>BMP-2</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_BMP2">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]Only Russia, Iran, and India may build it.  This Unit starts with the Amphibious promotion, unlike the Mechanized Infantry, which it replaces.</Text>
+		</Row>
+		<!-- Jet Fighter Replacements -->
+		<Row Tag="TXT_KEY_UNIT_MIG29">
+			<Text>MiG-29</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MIG29">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Only Russia, Iran, India, and North Korea may build it.  This Unit is cheaper to build than the Jet Fighter, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_EUROFIGHTER">
+			<Text>Eurofighter Typhoon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_EUROFIGHTER">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Only Germany, the UK, and Saudi Arabia may build it.  This Unit starts with Interception I, unlike the Jet Fighter which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_F15">
+			<Text>F-15</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_F15">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Only the US, Israel, Japan, and South Korea may build it.  This Unit starts with Dogfighting I, unlike the Jet Fighter which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_RAFALE">
+			<Text>Rafale</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_RAFALE">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Only France may build it.  This Unit starts with Interception I, unlike the Jet Fighter which it replaces.</Text>
+		</Row>
+		<!-- Helicopter Gunship Replacements -->
+		<Row Tag="TXT_KEY_UNIT_MI8">
+			<Text>Mil Mi-8</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MI8">
+			<Text>Unit specializing in fighting Modern Armor and Tanks.  It is capable of hovering over mountains, but takes damage if ending its turn on one.[NEWLINE][NEWLINE]Only China, Mexico, Argentina, Iran, North Korea, and Nigeria may build it.  This unit is cheaper to build than the Helicopter Gunship, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_AH64">
+			<Text>AH-64 Apache</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_AH64">
+			<Text>Unit specializing in fighting Modern Armor and Tanks.  It is capable of hovering over mountains, but takes damage if ending its turn on one.[NEWLINE][NEWLINE]Only America, Japan, the UK, Saudi Arabia, South Korea, Israel, and Egypt may build it.  This unit is stronger than the Helicopter Gunship, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_EUROCOPTER">
+			<Text>Eurocopter Tiger</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_EUROCOPTER">
+			<Text>Unit specializing in fighting Modern Armor and Tanks.  It is capable of hovering over mountains, but takes damage if ending its turn on one.[NEWLINE][NEWLINE]Only Germany, France, and Australia may build it.  This unit starts with the Sentry promotion, unlike the Helicopter Gunship which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MI24">
+			<Text>Mil Mi-24</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MI24">
+			<Text>Unit specializing in fighting Modern Armor and Tanks.  It is capable of hovering over mountains, but takes damage if ending its turn on one.[NEWLINE][NEWLINE]Only Russia, India, Brazil, Indonesia, Pakistan, and Iran may build it.  This unit has greater movement than the Helicopter Gunship, which it replaces.</Text>
+		</Row>
+		<!-- Nuclear Submarine Replacements -->
+		<Row Tag="TXT_KEY_UNIT_LOS_ANGELES">
+			<Text>Los Angeles</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_LOS_ANGELES">
+			<Text>Invisible to all Units except Destroyers, Missile Cruisers, and other Submarines, or until it attacks or is adjacent to another Unit.  Can carry 2 Missiles, and is specialized in attacking Naval Units.[NEWLINE][NEWLINE]Only America may build it.  This unit has a stronger Ranged Attack and is more expensive to build than the Nuclear Submarine which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ASTUTE">
+			<Text>Astute</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ASTUTE">
+			<Text>Invisible to all Units except Destroyers, Missile Cruisers, and other Submarines, or until it attacks or is adjacent to another Unit.  Can carry 2 Missiles, and is specialized in attacking Naval Units.[NEWLINE][NEWLINE]Only the UK may build it.  This unit has greater movement than the Nuclear Submarine which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_AKULA">
+			<Text>Akula</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_AKULA">
+			<Text>Invisible to all Units except Destroyers, Missile Cruisers, and other Submarines, or until it attacks or is adjacent to another Unit.  Can carry 2 Missiles, and is specialized in attacking Naval Units.[NEWLINE][NEWLINE]Only Russia and India may build it.  This unit has a stronger defense than the Nuclear Submarine which it replaces.</Text>
+		</Row>
+		<!-- Religion Text -->
+		<Row Tag="TXT_KEY_BELIEF_DIVINE_COVENANT_SHORT">
+			<Text>Divine Covenant</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BELIEF_DIVINE_COVENANT">
+			<Text>Constables produce +2 [ICON_HAPPINESS_1] Happiness.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BELIEF_SYNAGOGUES_SHORT">
+			<Text>Synagogues</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BELIEF_SYNAGOGUES">
+			<Text>Use [ICON_PEACE] Faith to purchase Synagogues (+1 [ICON_PEACE] Faith, +1 [ICON_CULTURE] Culture, +1 [ICON_HAPPINESS_1] Happiness, 1 Great Work of Writing slot)</Text>
+		</Row>
+	</Language_DE_DE>
+</GameData>

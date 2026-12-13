@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GameData>
+	
+  <ArtDefine_UnitInfos>
+    <Row>
+      <Type>ART_DEF_UNIT_F22_RAPTOR22</Type>
+      <DamageStates>1</DamageStates>
+      <Formation>FighterWing</Formation>
+    </Row>
+  </ArtDefine_UnitInfos>
+  <ArtDefine_UnitInfoMemberInfos>
+    <Row>
+      <UnitInfoType>ART_DEF_UNIT_F22_RAPTOR22</UnitInfoType>
+      <UnitMemberInfoType>ART_DEF_UNIT_MEMBER_JETFIGHTER</UnitMemberInfoType>
+      <NumMembers>2</NumMembers>
+    </Row>
+  </ArtDefine_UnitInfoMemberInfos>
+  <UnitGameplay2DScripts>
+    <Row>
+      <UnitType>UNIT_F22_RAPTOR22</UnitType>
+      <SelectionSound>AS2D_SELECT_JET_FIGHTER</SelectionSound>
+      <FirstSelectionSound>AS2D_BIRTH_JET_FIGHTER</FirstSelectionSound>
+    </Row>
+  </UnitGameplay2DScripts>
+  <IconTextureAtlases>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_F22_RAPTOR22</Atlas>
+      <IconSize>256</IconSize>
+      <Filename>ICON_UNIT_F22_RAPTOR_256.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_F22_RAPTOR22</Atlas>
+      <IconSize>128</IconSize>
+      <Filename>ICON_UNIT_F22_RAPTOR_128.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_F22_RAPTOR22</Atlas>
+      <IconSize>80</IconSize>
+      <Filename>ICON_UNIT_F22_RAPTOR_80.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_F22_RAPTOR22</Atlas>
+      <IconSize>64</IconSize>
+      <Filename>ICON_UNIT_F22_RAPTOR_64.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_F22_RAPTOR22</Atlas>
+      <IconSize>45</IconSize>
+      <Filename>ICON_UNIT_F22_RAPTOR_45.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+  </IconTextureAtlases>
+ 
+</GameData>
+

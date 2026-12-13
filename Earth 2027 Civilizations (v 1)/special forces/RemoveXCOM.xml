@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 11/4/2017 8:20:20 PM -->
+<GameData>
+	<Units>
+		<Delete Type="UNIT_XCOM_SQUAD" />
+	</Units>
+
+	<!-- Remove any entries that reference the mech in Units.	-->
+	<UnitClasses>
+		<Delete Type="UNITCLASS_XCOM_SQUAD" />
+	</UnitClasses>
+
+	<Unit_AITypes>
+		<Delete UnitType="UNIT_XCOM_SQUAD" />
+	</Unit_AITypes>
+
+	<Unit_FreePromotions>
+		<Delete UnitType="UNIT_XCOM_SQUAD" />
+	</Unit_FreePromotions>
+
+	<Unit_Flavors>
+		<Delete UnitType="UNIT_XCOM_SQUAD" />
+	</Unit_Flavors>
+
+	<Unit_ResourceQuantityREquirements>
+		<Delete UnitType="UNIT_XCOM_SQUAD" />
+	</Unit_ResourceQuantityREquirements>
+
+	<UnitGameplay2DScripts>
+		<Delete UnitType="UNIT_XCOM_SQUAD" />
+	</UnitGameplay2DScripts>
+	<Language_en_US>
+		<Update>
+			<Set Text="Allows you to build the [COLOR_POSITIVE_TEXT]SS Stasis Chamber[ENDCOLOR], one of the Spaceship parts necessary to win a [COLOR_POSITIVE_TEXT]Science Victory[ENDCOLOR]."/>
+			<Where Tag="TXT_KEY_TECH_NANOTECHNOLOGY_HELP"/>
+		</Update>
+	</Language_en_US>
+</GameData>

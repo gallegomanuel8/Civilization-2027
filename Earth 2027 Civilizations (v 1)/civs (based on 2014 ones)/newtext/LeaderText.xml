@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 9/21/2013 9:00:08 PM -->
+<GameData>
+	<Language_en_US>
+		<Row Tag="TXT_KEY_LEADER_OBAMA">
+			<Text>Joe Biden</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_XI">
+			<Text>Xi Jinping</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_PUTIN">
+			<Text>Vladimir Putin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_SHINZO">
+			<Text>Fumio Kishida</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_MERKEL">
+			<Text>Angela Merkel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_CAMERON">
+			<Text>Boris Johnson</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HOLLANDE">
+			<Text>Emmanuel Macron</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_SINGH">
+			<Text>Narendra Modi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ROUSSEFF">
+			<Text>Jair Bolsonaro</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_YUDHOYONO">
+			<Text>Joko Widodo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ABBOTT">
+			<Text>Scott Morrison</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HARPER">
+			<Text>Justin Trudeau</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NIETO">
+			<Text>Andrés Manuel López Obrador</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ALSAUD">
+			<Text>Salman bin Abdulaziz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ERDOGAN">
+			<Text>Recep Tayyip Erdogan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HUSSAIN">
+			<Text>Imran Khan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ROUHANI">
+			<Text>Ali Khamenei</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_PARK">
+			<Text>Moon Jae-in</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_KIM">
+			<Text>Kim Jong-un</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NETANYAHU">
+			<Text>Naftali Bennett</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_SISI">
+			<Text>Abdel Fattah el-Sisi</Text>
+		</Row>
+
+	</Language_en_US>  
+</GameData>

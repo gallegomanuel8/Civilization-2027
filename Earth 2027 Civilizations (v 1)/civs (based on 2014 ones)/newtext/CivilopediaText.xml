@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 9/21/2013 4:52:19 PM -->
+<GameData>
+	<Language_en_US>
+		<!-- Barack Obama -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_NAME">
+			<Text>Barack Obama</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_TITLES_1">
+			<Text>President of the United States of America</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_SUBTITLE">
+			<Text>Leader of the United States of America</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_LIVED">
+			<Text>1961 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_OBAMA_TEXT_1">
+			<Text>Born into a middle class family in Hawaii, Barack Obama earned a law degree from Harvard before settling in Chicago.  There, he climbed the ladder of Illinois politics to become one of the state's two US Senators.  Catapulting from relative obscurity with his speech at the 2004 Democratic convention, he launched an underdog campaign to take on Hillary Clinton, wife of former President Bill Clinton, for the 2008 Democratic presidential nomination.  He secured the nomination in an upset and went on to win the presidential election decisively, employing soaring rhetoric laced with promises of hope and change.  This election marked a mile-stone in American history, with Obama becoming the first African-American elected to the presidency.[NEWLINE][NEWLINE]A large Democratic majority was swept into both houses with his election, allowing the first half of his first term to proceed with landmark reforms, most prominently of finance and healthcare.  Healthcare reform, long a dream of the Democratic Party, spiraled into over 10,000 pages of byzantine regulation, prompting a backlash from individuals upset with the new restrictions.  This backlash snowballed into a wave mid-term election that gave the House of Representatives to the Republicans, splitting Congress and stymieing further progressive action.   Obama bounced back from this blow with a strong campaign that netted him re-election but failed to return Congress to the Democrats.   A second term plagued by scandals and discord led to a second wave mid-term election, placing the Senate securely in Republican hands.[NEWLINE][NEWLINE]With Congress united in opposition, Obama faces an uncertain final two years before his time as president expires.  Promising to do as much as he can within the powers of his office, it remains to be seen what more he can accomplish.</Text>
+		</Row>
+		<!-- Xi Jinping -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_NAME">
+			<Text>Xi Jinping</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_TITLES_1">
+			<Text>General Secretary of the Central Committee of the Communist Party of China</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_SUBTITLE">
+			<Text>Leader of the People's Republic of China</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_LIVED">
+			<Text>1953 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_XI_TEXT_1">
+			<Text>The son of a veteran of the Communist revolution, Xi Jinping slowly worked his way up the ranks of power, serving in a series of positions including governor and vice president before reaching the apex of his career.  As president of the People’s Republic of China, Xi has worked to fight the corruption that bogs down China’s institutions and has sought to implement policies to strengthen China and realize the 'Chinese Dream'.  He has also cracked down on dissent and consolidated power to himself, all the while increasing the belligerence of China towards its neighbors as he attempts to increase China’s influence abroad.</Text>
+		</Row>
+		<!-- Vladimir Putin -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_NAME">
+			<Text>Vladimir Putin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_TITLES_1">
+			<Text>President of Russia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_SUBTITLE">
+			<Text>Leader of the Russian Federation</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_LIVED">
+			<Text>1952 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PUTIN_TEXT_1">
+			<Text>A former officer of the KGB, the Soviet Union’s notorious secret police, Putin served in the Yeltsin administration following the dissolution of the USSR.  When Yeltsin resigned in 1999, Putin assumed position of acting president and began a reign that continues to this day.  Strong economic growth and successful reforms increased his popularity, allowing him to win several elections, although most of these victories were tainted by allegations of voter fraud and harassment of opposition parties.  When term-limited by the Russian Constitution, he had his right-hand man run in his stead, although it was widely assumed he pulled the strings behind the curtain.  Following this interlude, he returned to the presidency in his own right in 2012.  A deteriorating economic situation in this third term has led to a more difficult situation in Russia, compounded by sanctions enacted by many other nations in response to his invasion of Ukraine and annexation of Crimea, which was in response to the pro-Putin government of Ukraine being overthrown by a pro-Western one.  It remains to be seen whether this is the extent of Putin’s ambitions, or if he plans to rule Russia to his dying day and attempt to restore it to imperial greatness.</Text>
+		</Row>
+		<!-- Shinzo Abe -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_NAME">
+			<Text>Shinzo Abe</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_TITLES_1">
+			<Text>Prime Minister of Japan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_SUBTITLE">
+			<Text>Leader of Japan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_LIVED">
+			<Text>1954 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SHINZO_TEXT_1">
+			<Text>Coming from a long line of politicians on both sides of his family, including a maternal grandfather who served in the Tojo administration of Imperial Japan, it is not surprising that Shinzo Abe followed in the family trade.  Educated in both Japan and America, Abe worked briefly for Kobe Steel before entering government service.  Abe transitioned from the bureaucracy to the legislature following his father’s death and slowly rose through the leadership positions of his party, the long-reigning Liberal Democratic Party (LDP).  He eventually attained the position of Prime Minister, the youngest in Japanese history, but resigned shortly thereafter due to health reasons.  A few years later his party, following a long decline in popularity, lost power for only the second time in its history.  Abe returned to a leadership position in politics and staged a comeback for his party, returning it to power and himself to the Prime Minister’s position in 2012.  As a generally conservative politician interested in financial reform and increasing nationalism, Abe has provided stable if occasionally controversial leadership.  Whether he will succeed in his vision of strengthening Japan, with its population aging and declining while its neighbors grow stronger, remains the great test of his future.</Text>
+		</Row>
+		<!-- Angel Merkel -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_NAME">
+			<Text>Angela Merkel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_TITLES_1">
+			<Text>Chancellor of Germany</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_SUBTITLE">
+			<Text>Leader of the Federal Republic of Germany</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_LIVED">
+			<Text>1954 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MERKEL_TEXT_1">
+			<Text>Growing up in East Germany, Angela Merkel earned a degree in Physical Chemistry and worked as a research scientist for several years.  Following the fall of communism in East Germany, Merkel entered politics and won a position in the Bundestag after German reunification, a seat she still holds.  Working her way up the ladder of the Christian Democratic Union party, she was eventually elected its leader following the resignation of former Chancellor Helmut Kohl.  Leading her party to victory in 2005, Merkel became the first woman to serve as Chancellor of Germany.  Her tenure has been fairly successful, providing a stabilizing force for Germany and Europe as financial crises have rocked the continent.  She has served as chairperson of the G8 and worked to bring Europe closer together.  While her administration has not been without scandal, she has managed to weather many storms and seems poised to govern Germany for many years more.</Text>
+		</Row>
+		<!-- David Cameron -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_NAME">
+			<Text>David Cameron</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_TITLES_1">
+			<Text>Prime Minister of the United Kingdom</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_SUBTITLE">
+			<Text>Leader of the United Kingdom</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_LIVED">
+			<Text>1966 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_CAMERON_TEXT_1">
+			<Text>After earning a degree from Oxford, David Cameron began his political career consecutively working at several different positions within the Conservative party bureaucracy.  Taking a break from politics in the mid 1990s, Cameron worked at a media company for several years.  He unsuccessfully stood for election to Parliament on his first go but was successful the second time around and left the private sector for good.  Rising to become the leader of the opposition in 2005, he charted a more moderate course and steered his party to success in the 2010 elections.  This success, however, was not enough to form a government outright, and so he entered into a coalition government with the much smaller Liberal Democrat party.  Running a coalition government in a time of economic downturn proved a difficult balancing act, but his government was able to enact several reforms.  In what many saw as a surprise turn of events, Cameron’s Conservative party secured a stunning re-election in 2015, picking up enough seats to govern with an outright majority as their nearest rivals fell to various upstart parties emerging out of a climate of discontent in the UK.</Text>
+		</Row>
+		<!-- Francois Hollande -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_NAME">
+			<Text>Francois Hollande</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_TITLES_1">
+			<Text>President of France</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_SUBTITLE">
+			<Text>Leader of the French Republic</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_LIVED">
+			<Text>1954 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HOLLANDE_TEXT_1">
+			<Text>Born to a middle class family and educated at some of the finest schools, Francois Hollande decided to dedicate his life to socialist politics.  His long career saw him serve in a variety of offices, including as a member of the National Assembly, as a mayor, and as a member of one of the General Councils of France.  In 2011 he challenged Dominique Strauss-Kahn for the presidential nomination, securing it after Strauss-Kahn dropped out following a sex scandal.  In two rounds of voting Hollande defeated incumbent Nikolas Sarkozy to become President of France.  Hollande and his party then set about implementing a series of sweeping reforms, including raising taxes and expanding government services.  He has also expanded France’s role on the world stage, embarking on an expansive foreign policy that included a successful intervention in Mali to fight Islamic extremists.  Not all of Hollande’s policies have been as successful, leading his approval rating to drop as low as 12% at one point.  Whether he can fully recover and realize his ambitions for France remain to be seen.</Text>
+		</Row>
+		<!-- Manmohan Singh -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_NAME">
+			<Text>Manmohan Singh</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_TITLES_1">
+			<Text>Prime Minister of India</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_SUBTITLE">
+			<Text>Leader of the Republic of India</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_LIVED">
+			<Text>1932 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SINGH_TEXT_1">
+			<Text>Born in what would become Pakistan, Manmohan Singh migrated to India following the partition that occurred when Britain granted the nation independence.  Achieving a doctorate in economics from Oxford, Singh subsequently held a variety of financial offices in the Indian bureaucracy, eventually rising to become Finance Minister for the nation.  He excelled at this position, implementing numerous reforms that strengthened India’s growth.  Serving as leader of the opposition when his party fell out of favor, Singh became prime minister when his party won back control of parliament in the 2004 elections, the first Sikh to do so in this majority Hindu nation.  Singh’s first term was so successful that he became only the second Indian Prime Minister to be reelected after serving a full term, a feat not achieved since Jawaharlal Nehru, the nation’s first prime minister.  The second term was less successful, plagued by scandals that resulted in his party’s defeat in the 2014 elections.</Text>
+		</Row>
+		<!-- Dilma Rousseff -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_NAME">
+			<Text>Dilma Rousseff</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_TITLES_1">
+			<Text>President of Brazil</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_SUBTITLE">
+			<Text>Leader of the Federative Republic of Brazil</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_LIVED">
+			<Text>1947 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF_TEXT_1">
+			<Text>The daughter of an immigrant entrepreneur and a schoolteacher, Dilma Rousseff started down the path of politics during high school when she became involved with the socialists and eventually joined armed resistance to the military dictatorship ruling Brazil at the time.  She was eventually arrested for participating in guerilla activities and served a three year sentence.  After the end of the mandatory two party system in Brazil, Rousseff helped found the Democratic Labor Party (PDT), for years working in various party and small-time political positions before transitioning to the Workers’ Party (PT) and later becoming the national Minister of Energy in the 2000s.  Following her work in that position, in which she launched a program to bring electricity to all of Brazil, she was selected as Chief of Staff for Brazilian President Luiz Lula de Silva.  Rousseff ran to succeed him 2010, winning handily to become the first woman president of Brazil.  She maintained decent popularity throughout her first term, governing from a center-left position and reducing taxes on basic consumer goods.  She won reelection in 2014 in the closes election since 1989, but in 2015 her popularity declined sharply and there were widespread protests following revelations of rampant corruption on the part of the Workers’ Party.</Text>
+		</Row>
+		<!-- Susilo Bambang Yudhoyono -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_NAME">
+			<Text>Susilo Bambang Yudhoyono</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_TITLES_1">
+			<Text>President of Indonesia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_SUBTITLE">
+			<Text>Leader of the Republic of Indonesia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_LIVED">
+			<Text>1949 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_YUDHOYONO_TEXT_1">
+			<Text>With a name that translates into English as “Well-Behaved Knight”, it was only appropriate that Susilo Bambang Yudhoyono should dream of entering military service from a young age.  Yudhoyono served a long military career, eventually rising to the rank of general, before entering politics following the resignation of the long-serving, authoritarian president Suhatro.  Serving in the cabinets of two administrations and trying, unsuccessfully, for the vice presidency, Yudhoyono eventually formed a new party and fought his way through the polls to victory in 2004.  He formed a cabinet including ministers from many parties, an attempt to build unity that was unable to ameliorate the many political rivalries in the legislature.  Encouraging free trade with neighboring nations and working for reforms in education and welfare, Yudhoyono led his country well enough to earn reelection in 2008.  Term limited in 2014, he left office yet continues to lead his party.</Text>
+		</Row>
+		<!-- Tony Abbott -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_NAME">
+			<Text>Tony Abbott</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_TITLES_1">
+			<Text>Prime Minister of Australia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_SUBTITLE">
+			<Text>Leader of the Commonwealth of Australia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_LIVED">
+			<Text>1957 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ABBOTT_TEXT_1">
+			<Text>Born in London before moving to Australia as a child, Tony Abbott has had a varied life.  A Rhodes Scholar who in turns studied to become a priest, worked as a journalist, and acted as a political advisor before beginning his political career, Abbott was first elected to parliament in 1994.  While there he served in several ministerial positions while his party was in power.  When the Liberal Party lost power, he maneuvered his way to become leader of the opposition before leading the Liberals back to power in 2013.  His administration has seen a reduction in tax rates and regulations, a furtherance of free trade, and legislation against illegal immigration.</Text>
+		</Row>
+		<!-- Stephen Harper -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_NAME">
+			<Text>Stephen Harper</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_TITLES_1">
+			<Text>Prime Minister of Canada</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_SUBTITLE">
+			<Text>Leader of Canada</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_LIVED">
+			<Text>1959 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HARPER_TEXT_1">
+			<Text>Raised in Toronto, Stephen Harper moved to Alberta and worked for Imperial Oil for many years.  While earning degrees in economics from the University of Calgary, Harper became involved with the Reform Party of Canada, eventually winning a seat in Parliament in 1993.  Harper rose to prominence in the party but clashed with many of its leaders, eventually resigning in 1997 to join a think tank and embark on political advocacy from outside the system.  Reentering politics in 2002 with his election to the leadership of the Canadian Alliance party, a successor of the Reform party, Harper returned to parliament and assumed position as leader of the opposition.  When the Conservative Party of Canada was formed by a merger of the Canadian Alliance with the Progressive Conservative Party Harper won election to become its first leader.  After the 2006 election gave the Conservatives the most seats in parliament, albeit short of a majority, Harper formed a minority government and became Prime Minister.  In the subsequent elections of 2008 and 2011 the Conservatives gained seats each time, eventually reaching majority status.  The Harper administration has generally governed as a center-right regime, promoting free trade, asserting Canada’s sovereignty in the Arctic, reducing environmental restrictions, and being vigorously involved in foreign policy.</Text>
+		</Row>
+		<!-- Enrique Pena Nieto -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_NAME">
+			<Text>Enrique Pena Nieto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_TITLES_1">
+			<Text>President of Mexico</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_SUBTITLE">
+			<Text>Leader of the United Mexican States</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_LIVED">
+			<Text>1966 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NIETO_TEXT_1">
+			<Text>Hailing from a middle class family in central Mexico, Enrique Pena Nieto had political ambitions from a young age.  Earning degrees in law and business administration, Nieto worked briefly in the private sector before serving in various appointed political positions.  In the early 2000s he entered electoral politics, first winning a position in his hometown before going on to win the governorship of the State of Mexico.  Nieto entered office with the ambitious plan to deliver on 608 promises to the people, and while not all of them were achieved he did manage to make great strides in infrastructure and healthcare in the state.  Following his term as governor he ran for president and won, bringing his party, the Institutional Revolutionary Party (PRI), back to power after 12 years in the opposition.  As president, Nieto was able to cooperate with several of the other political parties to implement various educational, financial, and telecommunications reforms.  Nieto has also increased the size of the federal law enforcement divisions in Mexico to try to combat widespread violence perpetrated by the various drug cartels.  Reform of the energy sector, to include ending the government oil monopoly, was also attempted without success due to political opposition.  Nieto has also faced controversy, especially concerning the issue of media influence and the use of force in keeping the peace.</Text>
+		</Row>
+		<!-- Cristina Fernandez de Kirchner -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIRCHNER_NAME">
+			<Text>Cristina Fernandez de Kirchner</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIRCHNER_TITLES_1">
+			<Text>President of Argentina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIRCHNER_SUBTITLE">
+			<Text>Leader of the Argentine Republic</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIRCHNER_LIVED">
+			<Text>1953 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIRCHNER_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIRCHNER_TEXT_1">
+			<Text>Cristina Fernandez de Kirchner grew up in the Buenos Aires province and was active in the Peronist Youth, but after the coup that deposed Isabel Peron she and her husband, Nestor Kirchner, moved south to the Santa Cruz province, where they both practiced as lawyers for a time.  Both Cristina and Nestor entered politics, with Cristina winning election to the Senate of Argentina in the 1990s and helping her husband win the Presidency in the early 2000s.  Cristina herself was elected to succeed Nestor in 2007, becoming the first woman to be elected President of Argentina.  In her first term Cristina worked towards debt reduction, expanded welfare, increased taxes, and strengthened foreign ties.  She was handily reelected in 2011.  Her second term has seen further tax increases, increased protectionism, an increase in police powers under the banner of anti-terrorism, and significant economic troubles.</Text>
+		</Row>
+		<!-- Jacob Zuma -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ZUMA_NAME">
+			<Text>Jacob Zuma</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ZUMA_TITLES_1">
+			<Text>President of South Africa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ZUMA_SUBTITLE">
+			<Text>Leader of the Republic of South Africa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ZUMA_LIVED">
+			<Text>1942 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ZUMA_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ZUMA_TEXT_1">
+			<Text>Growing up in poverty following the early death of his father, Jacob Zuma received no formal schooling.  He joined the African National Congress (ANC) at age 17 and began to agitate for the end of apartheid.  After the ANC was banned in 1961, Zuma joined the local communist party and was later arrested and sentenced to 10 years in prison on Robben Island, where Nelson Mandela and other ANC members were also imprisoned.  After release he left South Africa and worked for both the ANC and the communists in their underground activities, rising to leadership positions in both.  When the ban on the ANC was rescinded in 1990, Zuma returned to South Africa, left the communist party, and worked to build the ANC in his home province.  After the ANC won the government in 1994, Zuma was elected as party chair.  Five years later he became Deputy President of South Africa, a position he held for six years.  Following a brief hiatus, Zuma ran in the ANC primary for president and won decisively, guaranteeing his election to the highest office in a nation that has only elected the ANC since democratic elections were instituted.  Despite many controversies, including government corruption and his promiscuous lifestyle in a country ravaged by AIDS, Zuma has managed to maintain power and win reelection in 2014.  Zuma has declared that the ANC will rule South Africa until the end of time.</Text>
+		</Row>
+		<!-- Abdullah bin Abdulaziz al-Saud -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_NAME">
+			<Text>Abdullah bin Abdulaziz al-Saud</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_TITLES_1">
+			<Text>King of Saudi Arabia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_SUBTITLE">
+			<Text>Leader of the Kingdom of Saudi Arabia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_LIVED">
+			<Text>1924 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ALSAUD_TEXT_1">
+			<Text>One of the many sons of King Abdulaziz ibn Saud, the founder of modern Saudi Arabia, Abdullah did not ascend to the throne until he was in his 80s.  For the majority of his life Abdullah served in a variety of positions under the administrations of his brothers who preceded him to the throne, including a stint as mayor of Mecca and a long reign as commander of the Saudi National Guard.  Modernizing the guard and maintaining his hold over it combined with a skill at diplomacy helped Abdullah navigate the treacherous family politics that developed among the hundreds of descendants of ibn Saud.  Eventually rising to the position of heir apparent for his brother King Fahd, Abdullah became the regent of the kingdom after Fahd suffered a stroke, serving in this capacity for ten years before achieving the throne in his own right.  As a ruler Abdullah has maintained Arabia’s oppressive Wahhabi Sharia legal code, although he has loosened it slightly in comparison to his predecessors.  Abdullah also sought to expand trade and increase Arabia’s influence in the Middle East.  Abdullah died in 2015, at the age of 90, and the crown passed to his younger half-brother Salman.</Text>
+		</Row>
+		<!-- Recep Tayyip Erdogan -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_NAME">
+			<Text>Recep Tayyip Erdogan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_TITLES_1">
+			<Text>Prime Minister of Turkey</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_SUBTITLE">
+			<Text>Leader of the Republic of Turkey</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_LIVED">
+			<Text>1954 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ERDOGAN_TEXT_1">
+			<Text>Born in Istandbul, Recep Tayyip Erdogan earned a business degree and played semi-pro association football (soccer) before entering politics.  Erdogan joined an Islamist political party and won election as mayor of Istanbul, proving himself a talented and effective governor.  His party was later proscribed for posing a threat to the secular character of Turkish government, and Erdogan himself was imprisoned after a public reading of a poem which included the line “our mosques are our barracks, the domes our helmets, the minarets our bayonets, and the faithful our soldiers”.  Although the term of imprisonment was short, the punishment included a life-long ban from running for election.  Undeterred, Erdogan started his own political party, which soon won parliamentary elections.  The law banning him from electoral participation was lifted shortly before this victory, allowing him to ride the wave to power and become prime minister.  During his administration, Erdogan has made peace with the Kurds, shepherded his country successfully through economic turmoil, and invested in infrastructure, healthcare, and education.  Erdogan has also consolidated power, started transitioning Turkey from a secular state to a more Islamist one, cracked down on dissent, and watched as several of his political allies were exposed as corrupt.  He has also fostered a revival of Ottoman traditions, leading some to speculate that he has grander schemes than simply presiding as President over Turkey.</Text>
+		</Row>
+		<!-- Mamnoon Hussain -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_NAME">
+			<Text>Mamnoon Hussain</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_TITLES_1">
+			<Text>President of Pakistan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_SUBTITLE">
+			<Text>Leader of the Islamic Republic of Pakistan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_LIVED">
+			<Text>1940 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_HUSSAIN_TEXT_1">
+			<Text>Born in what is now India, Mamnoon Hussain’s family moved to Pakistan after the partition of India following independence from the British Empire.  After earning a degree in commerce from the Karachi University he entered the family shoe-making business before striking out on his own with a textile business.  He later became a political activist and joined the Pakistani Muslim League, eventually being appointed the party’s minister of finance by Nawaz Sharif.  Later Hussain served as Governor of Sindh, after which he was elected President of Pakistan with the help of Sharif, who currently serves as the nation’s Prime Minister.</Text>
+		</Row>
+		<!-- Hassan Rouhani -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_NAME">
+			<Text>Hassan Rouhani</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_TITLES_1">
+			<Text>President of Iran</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_SUBTITLE">
+			<Text>Leader of the Islamic Republic of Iran</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_LIVED">
+			<Text>1948 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_ROUHANI_TEXT_1">
+			<Text>Born Hassan Fereydun, he changed his name to Rouhani, meaning “Spiritual Cleric”, to reflect his religious devotion.  Educated in religion at the Qom Seminary and in law at the University of Tehran, Rouhani joined the military and simultaneously advocated for revolution.  After revolution came with the overthrow of the last Shah of Iran, Rouhani was elected to parliament.  He served as a member of the Supreme Council of Defense and was also a deputy commander in the Iran-Iraq War.  Winning the presidency in 2013, Rouhani is generally seen as more moderate than his predecessor, Mahmoud Ahmadinejad, although Iran has continued its pursuit of nuclear weapons as well as its support for the Assad dictatorship in Syria and various terrorist groups.  The ultimate power in Iran, of course, rests not with the president but with the Supreme Leader Ali Khomeini, a Muslim cleric whose approval is required both to pass laws and to run for office in the nation, so Rouhani’s exactly level of control over Iran’s policies is difficult to discern.</Text>
+		</Row>
+		<!-- Park Geun-hye -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_NAME">
+			<Text>Park Geun-hye</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_TITLES_1">
+			<Text>President of South Korea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_SUBTITLE">
+			<Text>Leader of the Republic of Korea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_LIVED">
+			<Text>1952 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_PARK_TEXT_1">
+			<Text>The daughter of a former South Korean dictator, Park Geun-hye suffered tragedy during early adulthood when her mother and some time later father were both assassinated.  Entering politics on her own in the 1990s, Park was elected to parliament in 1998 and rose to party leadership in the early 2000s when her party was weakened and facing several setbacks.  Park assisted her party to a political comeback and was eventually nominated as its candidate for the presidency, which she won following a vigorous and controversial election.  Park became the first woman to lead South Korea as president and has enjoyed relatively high approval ratings.  While governing she has focused on economic liberalization and welfare expansion, as well as deftly handling foreign policy with respect to the North Korean situation, managing to secure the support of such disparate nations as the USA, Russia, and China.</Text>
+		</Row>
+		<!-- Kim Jong-un -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_NAME">
+			<Text>Kim Jong-un</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_TITLES_1">
+			<Text>Sumpreme Leader of North Korea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_SUBTITLE">
+			<Text>Leader of the Democratic People's Republic of Korea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_LIVED">
+			<Text>1983 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_KIM_TEXT_1">
+			<Text>The son and grandson of the former communist dictators of North Korea, Kim Jong-un has followed in his predecessors’ footsteps.  Living in lavish luxury while oppressing his people, many of who live in squalid poverty, Kim continues the now 67 year reign of authoritarianism in the north half of the divided Korea.  The third son of Kim Jong-il, Jong-un was selected as the designated successor because he was thought of all his siblings to most resemble his father in temperament and will.  How much longer the North Koreans will have to suffer under the rule of the Kims is anyone’s guess.</Text>
+		</Row>
+		<!-- Benjamin Netanyahu -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_NAME">
+			<Text>Benjamin Netanyahu</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_TITLES_1">
+			<Text>Prime Minister of Israel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_SUBTITLE">
+			<Text>Leader of the State of Israel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_LIVED">
+			<Text>1949 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_NETANYAHU_TEXT_1">
+			<Text>Born in Tel Aviv, Benjamin Netanyahu served in the Israeli Defense Force during the Six Day War and the Yom Kippur War and also took part in several special forces missions, during one of which he was shot in the shoulder.  Following his military service, Netanyahu earned a degree from MIT and worked as an economic consultant.  He quit and founded an anti-terror institute following the death of his brother during a hostage rescue mission.  Later he served as Israel’s ambassador to the United Nations, before entering politics as a member of the conservative Likud party.  After achieving leadership of the party, Netanyahu was elected Prime Minister in 1996, becoming the youngest prime minister in Israeli history and the first born in Israel after the foundation of the modern Jewish state.  A series of scandals and a failure to move the Israeli-Palestinian peace process forward led to his defeat in the following election, after which he reentered the private sector.  In the early 2000s he returned to politics to serve as Finance Minister in Ariel Sharon’s administration once Likud had regained power.  While in this position Netanyahu implemented a series of economic reforms that improved the nation’s economic situation.  Disagreements within Likud led to a fracturing of the party, following which Netanyahu regained leadership of the party.  He served as leader of the opposition for three years before once again being elected prime minister.  A hardliner on foreign policy, Netanyahu has promoted a strong defense of the nation, which has helped him retain popularity despite weathering many storms.  Netanyahu in 2015 became only the second prime minister in Israeli history to be elected to the position four times, and he is on his way to becoming the longest serving prime minister the nation has ever had.</Text>
+		</Row>
+		<!-- Adly Mansour -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MANSOUR_NAME">
+			<Text>Adly Mahmoud Mansour</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MANSOUR_TITLES_1">
+			<Text>President of Egypt (Acting)</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MANSOUR_SUBTITLE">
+			<Text>Leader of the Arab Republic of Egypt</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MANSOUR_LIVED">
+			<Text>1945 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MANSOUR_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_MANSOUR_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Abdel el-Sisi -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SISI_NAME">
+			<Text>Abdel Fattah el-Sisi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SISI_TITLES_1">
+			<Text>President of Egypt</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SISI_SUBTITLE">
+			<Text>Leader of the Arab Republic of Egypt</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SISI_LIVED">
+			<Text>1954 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SISI_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_SISI_TEXT_1">
+			<Text>Born and raised in Cairo, Abdel Fattah el-Sisi entered a long military career which culminated with his promotion to Field Marshal, the highest rank in the army.  Sisi served on the Supreme Council of the Armed Forces during the Egyptian revolution that overthrew the military dictator Hosni Mubarak, later being installed as commander in chief.  After the elected government of Mohammed Morsi’s Muslim Brotherhood lost public support, Sisi staged a coup and ousted the government, installing a military council to serve in the interim between elections.  Seeing his own popularity rising, Sisi resigned from the military and entered politics, winning election to become the President of Egypt.  Sisi’s administration has opposed radical Islam and attempted to promote a more tolerant society in the nation.  Facing a severe economic situation, the Sisi government has cut government spending and reshuffled funds to the widening of the Suez Canal, in the hopes that this investment will pay dividends in the future.  On the foreign policy front, Sisi has strengthened his nation’s relationship with other Arab countries and with Russia, but has seen the relationship with Turkey and the United States decline.  Whether he will be able to rescue his nation from the many troubles that beset it remains to be seen.</Text>
+		</Row>
+		<!-- Goodluck Jonathan -->
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_JONATHAN_NAME">
+			<Text>Goodluck Jonathan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_JONATHAN_TITLES_1">
+			<Text>President of Nigeria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_JONATHAN_SUBTITLE">
+			<Text>Leader of the Federal Republic of Nigeria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_JONATHAN_LIVED">
+			<Text>1957 - PRESENT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_JONATHAN_HEADING_1">
+			<Text>Background</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_JONATHAN_TEXT_1">
+			<Text>Born to a family of canoe makers, Goodluck Jonathan earned a masters in hydrobiology and a PhD in zoology.  He worked as an educator and environmental protection officer before entering politics in the late 1990s.  Jonathan served successively as a vice-governor, a governor, vice-president, and later president.  Jonathan attempted to implement several reforms, including privatization of the inefficient state-owned power company, but not all of them were successful.  During his reign Nigeria was wracked with violence as the terrorist group Boko Haram fought to enforce Sharia law in the north, murdering those who opposed them, burning churches, kidnapping children, and even destroying entire villages.  Jonathan was never able to get a hold of the security situation, and this along with charges of corruption led to a decline in his popularity.  Jonathan was eventually defeated in the 2015 presidential election, and he became the first president of Nigeria to concede defeat rather than cling to power.</Text>
+		</Row>
+		
+		<!-- Australia -->
+		<Row Tag="TXT_KEY_CIV5_AUSTRALIA_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_AUSTRALIA_TEXT_1">
+			<Text>Initially settled by tribal peoples, the territory that now comprises Australia began its march towards nationhood with the arrival of European colonists in the 18th and 19th centuries.  The first colony established in Australia was a British penal colony founded at Sydney Cove on January 26, 1788.  Over the course of the following century many other colonies were founded, the European population growing increasingly through the voluntary immigration of free colonists.  In the latter part of the 19th century the colonies separately gained "responsible government", the ability to manage most of their internal affairs locally.  After many years of preparation the colonies came together to form a federation of states as a commonwealth of Great Britain on January 1, 1901.  In 1911 a separate territory was set aside to build the capital of the new commonwealth.  Australia participated in World War I under the auspices of Great Britain as part of the Australian and New Zealand Army Corps (ANZAC), sending over 400,000 soldiers to the trenches of Europe.  This was seen by many as a defining moment in the formative years of the nation.  In 1931 Britain ceded most of its control over the commonwealth to the Australian government, which accepted this new state of affairs in 1942.  Following World War II and the dissolution of the British Empire, Australia entered an alliance with the United States and worked to build good relations with its neighbors.  The post war period also saw the end of the White Australia policy and better treatment of aboriginal Australians.  In 1986 the last vestiges of British power in Australia were officially ended.  Today Australia is a wealthy nation that boasts a high standard of living and a multicultural society.</Text>
+		</Row>
+		<!-- Canada -->
+		<Row Tag="TXT_KEY_CIV5_CANADA_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_CANADA_TEXT_1">
+			<Text>The sparsely populated land that would become Canada was home to numerous indigenous tribes when the first European settlers began to arrive during the Age of Exploration (there had previously been a short-lived Viking colony in Canada five hundred years earlier, but this had little impact on Canadian history).  Rivals Britain and France set up competing colonies in different parts of the territory beginning in the sixteenth century, and Canada served as a battleground between the two nations in a series of wars before finally being conquered by Britain during the Seven Years War in the late 18th century.  To maintain the loyalty of the citizens of French Canada, the British established French law and language in the new territory of Quebec, while maintaining English language and custom in the rest of the territories.  With the loss of the Thirteen Colonies that would form the United States of America, Canada became Great Britain's largest colony in the New World.  Canada once again became a battlefield during the War of 1812 between the United States and Great Britain, repulsing an invasion force of Americans intent on conquering the territory as a response to British offenses.  Following the war, Canada experienced a large surge in immigration from the British Isles.  The immigrants pushed westward, founding many new colonies in the territories.  Responsible government, local control of the provinces, was achieved in the mid 1800s, and in 1867 the Confederation of Canada was formed.  Three transcontinental railroads were constructed to assist in the settling of the west, and even more people were drawn to Canada by a series of gold rushes that occurred in the late 1800s.  Canada joined World War I as a part of the British Empire, contributing over 600,000 soldiers to the war effort.  In 1931 Britain granted full independence to Canada as part of the Statute of Westminster.  Canada joined the Allied powers in World War II, contributing over a million soldiers to help defeat the Axis (over 40% of the 18-45yo male population).  The post-War period saw the fostering of a uniquely Canadian identity and the establishment of its modern welfare state.  Today Canada is a wealthy nation with a high standard of living and significant involvement on the stage of world affairs.</Text>
+		</Row>
+		<!-- Mexico -->
+		<Row Tag="TXT_KEY_CIV5_MEXICO_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_MEXICO_TEXT_1">
+			<Text>While there were many advanced civilizations that occupied the lands of Mexico in pre-colonial times, among them the Aztecs, Mayans, and Zapotecs, the modern state of Mexico traces its heritage primarily from the New World colonies of the Spanish Empire.  In the early 1500s an adventurer named Hernan Cortez conquered the Aztec Empire with a small band of Spanish conquistadors aided by a large contingent of local soldiers from nations long oppressed by the Aztecs.  The Aztec capital of Tenochtitlan was refounded as Mexico City, and the territory of Mexico was added to the Spanish Empire as part of the Viceroyalty of New Spain.  Mexico became an important part of the empire, at one point producing nearly half of the tax income for the King of Spain.  Spanish culture subsumed the native ones as small-pox devastated the indigenous peoples, and over 700,000 Spaniards made their way to Mexico to settle and in many cases inter-marry with the natives.  As the strength of the Spanish crown diminished and Mexico developed a distinct identity and culture, unrest spread, eventually cumulating in a war that led to Mexican independence in 1821.  The early years of the Mexican state were turbulent, marked by economic and political troubles.  The government changed hands between imperial, republican, and dictatorial factions before General Antonio Santa Anna seized and consolidated power.  Revolts against Santa Anna's rule saw the loss of Yucatan and Texas, and a war with the United States saw the further loss of much territory in northern Mexico.  Following Santa Anna's deposition, Mexico descended into a brief Civil War, which was won by the reforming faction led by Benito Juarez.  The Empire of France briefly occupied Mexico in the 1860s, but the monarch installed by France was eventually deposed and Porfirio Diaz, a republican general instrumental in this deposition, dominated Mexican politics for the next three decades.  Diaz's tenure saw growth and strenghtening of Mexico, but problems remained, eventually leading to another civil war, the Mexican Revolution.  The Institutional Revolutionary Party (PRI) came to power, reinstating elections and nationalizing the oil industry.  PRI ruled Mexico for 70 years, bringing stability and growth but also failing to solve the perenial issue of poverty and occassionally resorting to heavy-handed tactics.  One party rule came to an end in the year 2000, bringing a more robust discourse to Mexican politics.  Mexico coninues to grow, but also faces several major issues, including continued trouble from the various drug cartels.</Text>
+		</Row>
+		<!-- Argentina -->
+		<Row Tag="TXT_KEY_CIV5_ARGENTINA_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_ARGENTINA_TEXT_1">
+			<Text>The land that would become Argentina was sparsely populated before the arrival of European colonits in the 16th century.  Settled by the Spanish, Argentina was first a part of the Viceroyalty of Peru before growing enough to become a separate administrative area under the Viceroyalty of the Rio de la Plata.  When the Spanish King Ferdinand VII was deposed by Napoleon Bonaparte of France, numerous revolutions broke out across the Spanish colonies in the New World.  Argentina declared independence in 1816, and Argentinian General Jose de San Martin took an army across the Andes and secured independence for Chile and Peru as well.  The early years of the independent Argentina were marked by strife, with a series of wars and governments before things settled down in the 1860s.  Starting in the 1880s, Argentina liberalized its economic policies and encourage massive immigration from Europe.  From 1880 to 1910 the Argentine population grew five-fold and its economy grew fifteen times over, leading it to have the 7th highest per-capita income in the world (ahead of Germany and France, but behind the UK and USA).  In 1912 universal male suffrage was enacted, which led to Hipolito Yrigoyen of the Radical Civic Union to rise to power.  Following an economic crisis, Yrigoyen was overthrown by a military coup, leading to a period of instability in the nation.  In 1946 Juan Peron was elected president, ushering in a period of change marked by increased socialization and the nationalization of various industries.  The new economic policies at first saw an economic revival in Argentina, but by the 1950s things started to go downhill, leading to Peron going into exile in 1955.  More instability followed, with government rotating between elected factions and military coups.  Violence broke out in a period known as the "Dirty War", with rebel guerillas and government secret police engaged in terrorism.  Following a stinging defeat in a failed attempt to take the Falklands from the UK, the Argentinian military lost face and the country transitioned back to democracy.  Since then the country has struggled economically, even defaulting on its debt, but it has persevered and Argentina is now enjoying its longest period without a coup since the 1920s.</Text>
+		</Row>
+		<!-- South Africa -->
+		<Row Tag="TXT_KEY_CIV5_SOUTH_AFRICA_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_SOUTH_AFRICA_TEXT_1">
+			<Text>In prehistoric times, the territory that would comprise South Africa was inhabited by tribes of hunter/gatherer San peoples and paastoral Khoi peoples who, in the later part of the first and earlier part of the second millenium AD were displaced by the iron-using agricultural Bantu peoples.  The first Europeans, Portugese explorers, arrived in the late 15th century while searching for a sea route to the East Indies.  In the 17th Century the Dutch East India Company founded the first permanent European settlement at Cape Town as a way point on the eastern trade routes.  As European colonies in the area expanded, various wars broke out between the British (who conquered the Cape from the Dutch in the early 19th century), Boers (descendents of the first European settlers who pushed inland), and the native tribes of Sotho, Xhosa, and Zulu, each group at turns fighting one of the others.  The Zulus, led by the mighty warrior king Shaka, came to dominate the other native tribes and keep the Europeans at bay, and after his death were defeated by the British in the Anglo-Zulu war.  The British Empire finally consolidated control over the region after the two bloody Boer Wars, marking the first time that the territory of South Africa would be unified.  Nominal (1909) and then full (1931) independence was granted by the British Empire to the Union of South Africa.  The white controlled government codified the de facto segregation of the union into law and set up the oppressive, segregationist Apartheid system, leaving almost 80% of the population as second-class citizens.  In 1961 the nation voted to abandon it's form of government, Constitutional Monarchy that recognized the British soveriegn, and embrace a republican form of government.  Beginning in the late 1960s violence and strife gripped South Africa as various factions, most notably Nelson Mandela's African National Congress (ANC), agitated and fought against apartheid.  In the 1970s, facing increased international scrutiny, the South African government responded by developing a nuclear program that all told created six nuclear bombs.  In the 1990s the government became conciliatory, repealing apartheid, dismantling its nuclear program, and allowing the ANC (among others) to participate in free and open elections.  In 1994 the ANC won elections and obtained the government, which it still maintains to this day.  Since the ascension of the ANC, black South Africans have enjoyed political equality and greater opporunities to advance, and many have moved into the middle class.  While improving, the country still wrestles with poverty, high levels of violence, and the ravages of the AIDS epidemic.</Text>
+		</Row>
+		<!-- Turkey -->
+		<Row Tag="TXT_KEY_CIV5_TURKEY_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_TURKEY_TEXT_1">
+			<Text>The nation of Turkey is the successor state to the Turkish-controlled Ottoman Empire, which had ruled for over six-hundred years.  The Ottoman Empire had once controlled the Middle East and much of the Mediterranean, but it gradually became weaker and lost territory until its defeat as a member of the Central Powers in World War I resulted in its disintegration.  The harsh terms the Allied Powers set for the Ottomans did not sit well with Turkish nationalists, who, led by Mustafa Kemal Pasha, a Turkish hero of the Great War, overthrew the Sultanate and waged a war in which they managed to retake territory that the Ottomans had been forced to cede to Greece and Armenia.  Following the Turkish success in this war, a treaty was signed recognizing the new nation and the new borders it had won by war.  Mustafa Kemal, given the surname Ataturk -- "Father of the Turks" -- when the new nation required all citizens to adopt surnames, was elected leader of the new republic and set about creating a secular, modern nation.  Turkey remained neutral for most of World War II, only joining the Allies near the end of the conflict.  Turkey became a founding member of the United Nations and later joined NATO, serving as a bulwark against communist expansion.  In 1974 Turkey invaded and occuppied part of Cyprus in response to a Cypriot coup that set up a pro-Greece union government.  In the 1980s the Kurds of eastern Turkey began an insurgency against the government, with the goal of obtaining independence, an insurgency that has simmered unto the present day.  Over the years there has been tension within the Turkish republic between those who hold different ideologies, culminating a series of coups by the generally secular, pro-Western military.  In the early part of the 21st century Turkey began transitioning towards a more Islamist and less secular form of government under the leadership of Recep Tayyip Erdogan, a capable and devout administrator who has led the nation for over a decade.</Text>
+		</Row>
+		<!-- Pakistan -->
+		<Row Tag="TXT_KEY_CIV5_PAKISTAN_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_PAKISTAN_TEXT_1">
+			<Text>The nation of Pakistan was formed by the parition of India upon the independence of the Dominion of India from the British Empire in 1947.  The partition divided India into Muslim (Pakistan) and Hindu (India) majority nations, and in the wake of this division 14 million people migrated between the nations in order to live in the nation of their faith and between 200,00-500,000 people were killed in religious and ethnically motivated riots and purges. Pakistan faced internal strife from the beginning, with the Bengali people of east Pakistan chafing under the rule of the pro-Urdu government favoring the people of west Pakistan.  Martial law was declared in 1958, ushering in an era of military domination of Pakistani politics.  In 1971 tensions between east and west Pakistan boiled over, with the Pakistani government killing hundreds of thousands of Bengali people in an utlimately futile attempt to subjugate the province, which became the independent nation of Bengal.  Pakistan fought a series of wars with India over border disputes, most of which effectively ended in stalemates.  Democracy returned to Pakistan in 1972, and the rivalry with India intensified as both nations developed nuclear weapons.  In the late 80s and the 90s Pakistani politics vacillated back and forth between conservative and progressive factions before general Pervez Musharraf initiated a coup that ushered in another period of military rule.  Starting in the early 2000s, Pakistan became a participant in the War on Terror, fighting extremist elements lodged in its rural provinces, a war that proved costly in both lives and treasure and has yet to fully defeat the Islamic extremists.  Following the assassination of Benazir Bhutto, leader of the progressive faction and former Prime Minister (the first and so far only woman to serve in the role), Musharraf was forced to resign.  The conservative faction, led by Bhutto's rival Nawaz Sharif, won control of the government with a supermajority and now must confront the many issues that plague the nation.</Text>
+		</Row>
+		<!-- North Korea -->
+		<Row Tag="TXT_KEY_CIV5_NORTH_KOREA_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_NORTH_KOREA_TEXT_1">
+			<Text>TBD</Text>
+		</Row>
+		<!-- Israel -->
+		<Row Tag="TXT_KEY_CIV5_ISRAEL_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_ISRAEL_TEXT_1">
+			<Text>The modern state of Israel was the product of Zionism, the movement to encourage Jewish people to return to their ancient homeland in the Holy Land.  At first Jewish immigration to the land was slow, but it picked up in the early 20th century and rose dramatically following Jewish persecution in Europe and the Holocaust.  In 1947 a plan was devised to divide the British Mandate of Palestine between Arab and Jewish states in an attempt to diffuse tensions between the two communities.  In 1948, on the first day after the nation of Israel declared independence as a Jewish state, Israel was attacked by a coalition of Arab nations, resulting in a war that ended with Israeli victory and territorial gains.  Following independence, Israel aggressively promoted Jewish immigration, welcoming refugees and those seeking a better life from both Europe and the Arab world.  Israel struggled economically initially, eventually getting on its feet as immigrants settled in and reforms were implemented.  Continued tensions between Israel and the Arab world erupted again in the 1960s and 70s.  In 1967 Israel launched a preemptive strike against amassing armies on its borders, leading to the Six-Day War that saw territorial gains for Israel from Egypt, Jordan, and Syria.  In 1973 Egypt struck back in the Yom Kippur War, which ended in a stalemate but proved to the Arab world that the Israeli army was not invincible.  In 1979 diplomatic relations were established between Egypt and Israel in exchange for the return of Sinai to Egypt.  In the 1980s Israel adopted a policy of promoting settlements of Jews into the territories occupied in the Six-Day War, a policy that was highly controversial.  Israel struggled with the Palestinian Liberation Organization (PLO) in the 1980s, even invading Lebanon to fight them off and later suffering an "Intifada", or uprising, that included numerous terrorist attacks.  Peace between the two sides was negotiated in the 1990s, giving the Palestinians greater autonomy in exchange for recognizing Israel's right to exist, but it was not to last.  A second Intifada was waged in the early 2000s, in response to which Israel began construction of a wall between Israel and much of the West Bank.  Israel also withdrew all Jewish settlers from the Gaza Strip, which came to be ruled by Hamas, a more extremist group than the moderate Fatah party that governs the semi-autonomous West Bank.  The Palestinian-Israeli conflict remains unresolved to this day.  Israel proper is a prosperous, advanced, democratic nation that retains its founding Jewish identity.</Text>
+		</Row>
+		<!-- Nigeria -->
+		<Row Tag="TXT_KEY_CIV5_NIGERIA_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_NIGERIA_TEXT_1">
+			<Text>The land that would comprise the nation of Nigeria is home to over 500 ethnicities speaking over 500 different languages, and it has seen the rise and fall of many kingdoms and even empires over the broad sweep of history.  The region was long a center of trade, with heavy traffic of goods and slaves being bought and sold.  When Europeans arrived in the 16th century, they eagerly joined in commerce with the locals, purchasing exotic goods and establishing the trans-Atlantic slave trade.  During the next several centuries the Oyo Empire in the west and Edo Empire in the east were the major powers in Nigeria.  In the 19th Century the British began to meddle in local politics to a greater extent, first to shut down the slave trade following its proscription by Parliament in 1807 and later to exert British influence in the area.  At the same time that Britain was extending its influence in the south, in the north the Sokoto Caliphate was founded by an Islamic scholar and came to dominate the region.  The British Empire eventually conquered or absorbed the entirety of the territory and set up the administrative state that would eventually evolve into the Nigerian government.  With a rise of nationalism in the 20th century came calls for independence, which was eventually granted in 1960.  Nigeria was at first ruled by a coalition government, but the various factions soon fell to squabbling, then fighting, culminating in a series of coups and a civil war that lasted for 30 months and resulted in millions dead.  Military juntas dominated Nigerian politics from the close of the civil war in 1970 until 1999, a period of instability, corruption, and violence but also growth and development, in part fueled by newly discovered oil.  Democracy returned in 1999, but this did not spell the end of Nigeria's troubles.  Inter-ethnic violence erupted in the oil producing regions of Nigeria in the south, and in the north Boko Haram, an Islamist group promoting a strict interpretation of Sharia ("Boko Haram" roughly translates as "Western Education is Forbidden by Islam") began to terrorize the region.  Despite these difficulties, Nigeria has managed to continue to grow, becoming the largest nation in Africa by population and then the largest economy in the continent, surpassing South Africa in 2014.  Since 2010 Nigeria has also experienced two consecutive free and fair elections, witnessing the first peaceful, democratic transition of power in the nation's history.</Text>
+		</Row>
+		
+		
+		<!-- Units -->
+		<Row Tag="TXT_KEY_UNIT_JET_BOMBER_PEDIA">
+			<Text>The Boeing B-52 Stratofortress is a long-range, subsonic, jet-powered strategic bomber. The B-52 was designed and built by Boeing, which has continued to provide support and upgrades. It has been operated by the United States Air Force (USAF) since the 1950s. The bomber carries up to 70,000 pounds (32,000 kg) of weapons.[4] Beginning with the successful contract bid in June 1946, the B-52 design evolved from a straight-wing aircraft powered by six turboprop engines to the final prototype YB-52 with eight turbojet engines and swept wings. The B-52 took its maiden flight in April 1952. Built to carry nuclear weapons for Cold War-era deterrence missions, the B-52 Stratofortress replaced the Convair B-36. Although a veteran of several wars, the Stratofortress has dropped only conventional munitions in combat. Its Stratofortress name is rarely used outside of official contexts; it has been referred to by Air Force personnel as the BUFF (Big Ugly Fat/Flying Fucker/Fellow). The B-52 has been in active service with the USAF since 1955. As of 2012, 85 remain in service with 9 in reserve. The bombers flew under the Strategic Air Command (SAC) until it was disestablished in 1992 and its aircraft absorbed into the Air Combat Command (ACC); in 2010 all B-52 Stratofortresses were transferred from the ACC to the new Air Force Global Strike Command (AFGSC). Superior performance at high subsonic speeds and relatively low operating costs have kept the B-52 in service despite the advent of later aircraft, including the cancelled Mach 3 North American XB-70 Valkyrie, the variable-geometry Rockwell B-1B Lancer, and the stealth Northrop Grumman B-2 Spirit. The B-52 marked its 50th anniversary of continuous service with its original operator in 2005 and after being upgraded between 2013 and 2015 it will serve into the 2040s</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_JET_BOMBER_STRATEGY">
+			<Text>The B-52 Stratofortress is an air unit. It is effective against ground targets, less so against naval targets, and it's quite vulnerable to enemy aircraft. The Bomber can be based on a player-owned city. It can move from base to base and perform missions within its range of "18." Use Bombers to attack enemy units and cities. When possible, send in fighters first to "use up" the enemy's anti-aircraft defenses for that turn. See the rules on Aircraft for more information.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_UAV_PEDIA">
+			<Text>The Unmanned Aerial Vehicle, or UAV, is a class of weapons system developed to allow aerial strikes or reconnaissance behind enemy lines without putting pilots in danger. Initial development began in the 1960s, with the first full-scale combat UAV campaign carried out in the Vietnam War, with over three thousand UAV missions flown over the course of the war. Drone development continued throughout the 80s and 90s, seeing use in the Lebanon War and Gulf War. Drones have seen widespread use in the early 21st century as part of the Global War on Terrorism, and now nearly 1 in 3 USAF aircraft are UAVs.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_UAV_STRATEGY">
+			<Text>The UAV is a modern scouting unit that can traverse all land terrain types and is capable of launching a weak ranged attack against nearby units and cities. Relatively cheap, the UAV is an essential component of any modern army that needs to roll back the fog of war and deal death from above.</Text>
+		</Row>
+		
+		
+		<!-- Dawn of Man -->
+		<Row Tag="TXT_KEY_CIV5_EARTH2014_DOM_TEXT">
+			<Text>The year 2021 dawns on a troubled world.  Crises, both great and small, beset the globe from all corners.  In the west, the lingering effects of economic recession threaten to produce longlasting malaise.  The Middle East is in turmoil, with unrest and even civil war errupting across the region.  Africa continues to struggle with the perennial problems that have plauged the continent.	 The great nations of the East jockey for power, their posturing potentially threatening the tranquility that has nutured their rise.  Across the world many nations face a looming demographic	crisis, with aging and declining populations posing problems never faced before. In addition, the COVID-19 virus and its variants ravage the world, causing death, economic turmoil, and often deepening already existing divides. The assumptions underpinning the successes of the previous century may no longer hold, and new ways of thinking and acting may have to be developed to ensure a better tomorrow.[NEWLINE][NEWLINE]Now is a consequential time to lead a nation.  The task is difficult, but the rewards can be great.  Will you lead your people successfully through these troubled times and put them on a path towards greatness?  Can you build a civilization that will stand the test of time?</Text>
+		</Row>
+	</Language_en_US>
+</GameData>

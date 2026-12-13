@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 12/24/2013 7:32:27 PM -->
+<GameData>
+	<Civilizations>
+		<Update>
+			<Where Type="CIVILIZATION_EGYPT"/>
+			<Set>
+				<Description>TXT_KEY_CIV_MODERN_EGYPT_DESC</Description>
+				<ShortDescription>TXT_KEY_CIV_MODERN_EGYPT_SHORT_DESC</ShortDescription>
+				<Adjective>TXT_KEY_CIV_MODERN_EGYPT_ADJECTIVE</Adjective>
+				<DefaultPlayerColor>PLAYERCOLOR_NEW_EGYPT</DefaultPlayerColor>
+				<PortraitIndex>22</PortraitIndex>
+				<IconAtlas>CIV_COLOR_ATLAS_MODERN</IconAtlas>
+				<AlphaIconAtlas>CIV_COLOR_ATLAS_MODERN</AlphaIconAtlas>
+				<MapImage>Egypt_map.dds</MapImage>
+				<DawnOfManQuote>TXT_KEY_CIV5_EARTH2014_DOM_TEXT</DawnOfManQuote>
+				<DawnOfManImage>Sisi_DoM.dds</DawnOfManImage>
+				<DawnOfManAudio/>
+			</Set>
+		</Update>
+	</Civilizations>
+	<Civilization_Leaders>
+		<Update>
+			<Set LeaderheadType="LEADER_SISI"/>
+			<Where CivilizationType="CIVILIZATION_EGYPT"/>
+		</Update>
+	</Civilization_Leaders>
+	<Civilization_UnitClassOverrides>
+		<Delete CivilizationType="CIVILIZATION_EGYPT"/>
+		<Row>
+			<CivilizationType>CIVILIZATION_EGYPT</CivilizationType>
+			<UnitClassType>UNITCLASS_MODERN_ARMOR</UnitClassType>
+			<UnitType>UNIT_M1A1</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_EGYPT</CivilizationType>
+			<UnitClassType>UNITCLASS_EXTRA_MECH</UnitClassType>
+			<UnitType>UNIT_T90MS</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_EGYPT</CivilizationType>
+			<UnitClassType>UNITCLASS_HELICOPTER_GUNSHIP</UnitClassType>
+			<UnitType>UNIT_AH64</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_EGYPT</CivilizationType>
+			<UnitClassType>UNITCLASS_JET_FIGHTER</UnitClassType>
+			<UnitType>UNIT_F16</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_EGYPT</CivilizationType>
+			<UnitClassType>UNITCLASS_EXTRA_FIGHTER</UnitClassType>
+			<UnitType>UNIT_MIRAGE</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_EGYPT</CivilizationType>
+			<UnitClassType>UNITCLASS_BAZOOKA</UnitClassType>
+			<UnitType>UNIT_M109</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_EGYPT</CivilizationType>
+			<UnitClassType>UNITCLASS_ROCKET_ARTILLERY</UnitClassType>
+			<UnitType>UNIT_BM21</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_EGYPT</CivilizationType>
+			<UnitClassType>UNITCLASS_MBT</UnitClassType>
+			<UnitType>UNIT_T55</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_EGYPT</CivilizationType>
+			<UnitClassType>UNITCLASS_TACTICAL_BALLISTIC_MISSILE</UnitClassType>
+			<UnitType>UNIT_SCUD</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_EGYPT</CivilizationType>
+			<UnitClassType>UNITCLASS_DIESELSUB</UnitClassType>
+			<UnitType>UNIT_TYPE212</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_EGYPT</CivilizationType>
+			<UnitClassType>UNITCLASS_ADVANCED_JET_FIGHTER</UnitClassType>
+			<UnitType>UNIT_SU35</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_EGYPT</CivilizationType>
+			<UnitClassType>UNITCLASS_NAVAL_FIGHTER</UnitClassType>
+			<UnitType>UNIT_RAFALE</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_EGYPT</CivilizationType>
+			<UnitClassType>UNITCLASS_UTILITY_HELICOPTER</UnitClassType>
+			<UnitType>UNIT_KA52K</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_EGYPT</CivilizationType>
+			<UnitClassType>UNITCLASS_EXTRA_MODERN_INFANTRY</UnitClassType>
+			<UnitType>UNIT_BMP1</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_EGYPT</CivilizationType>
+			<UnitClassType>UNITCLASS_MOBILE_SAM</UnitClassType>
+			<UnitType>UNIT_PATRIOT</UnitType>
+		</Row>
+		
+		
+	</Civilization_UnitClassOverrides>
+</GameData>

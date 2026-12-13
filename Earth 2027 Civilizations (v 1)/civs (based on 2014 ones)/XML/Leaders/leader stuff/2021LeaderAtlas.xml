@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 1/22/2022 8:11:46 PM -->
+<GameData>
+	<IconTextureAtlases>
+		<!-- Biden -->
+		<Row>
+			<Atlas>2021_LEADER_ATLAS</Atlas>
+			<IconSize>256</IconSize>
+			<Filename>2021ATLAS256.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>2021_LEADER_ATLAS</Atlas>
+			<IconSize>128</IconSize>
+			<Filename>2021ATLAS128.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>2021_LEADER_ATLAS</Atlas>
+			<IconSize>80</IconSize>
+			<Filename>2021ATLAS80.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>2021_LEADER_ATLAS</Atlas>
+			<IconSize>64</IconSize>
+			<Filename>2021ATLAS64.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>2021_LEADER_ATLAS</Atlas>
+			<IconSize>45</IconSize>
+			<Filename>2021ATLAS45.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		
+		
+	</IconTextureAtlases>
+</GameData>

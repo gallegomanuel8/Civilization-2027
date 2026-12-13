@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GameData>
+  <Units>
+    <Row>
+      <Type>UNIT_CHARLESDEGAULLE</Type>
+      <Description>TXT_KEY_UNIT_CHARLESDEGAULLE</Description>
+      <CombatClass>UNITCOMBAT_CARRIER</CombatClass>
+	  <Domain>DOMAIN_SEA</Domain>
+      <Class>UNITCLASS_SUPERCARRIER</Class>
+      <Cost>500</Cost>
+      <HurryCostModifier>150</HurryCostModifier>
+      <AdvancedStartCost>65</AdvancedStartCost>
+      <Combat>90</Combat>
+      <Moves>7</Moves>
+      <SpecialCargo>SPECIALUNIT_FIGHTER</SpecialCargo>
+      <Strategy>TXT_KEY_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888_STRATEGY</Strategy>
+      <Help>TXT_KEY_UNIT_CHARLESDEGAULLE_HELP</Help>
+      <Civilopedia>TXT_KEY_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888_PEDIA</Civilopedia>
+      <PrereqTech>TECH_PARTICLE_PHYSICS</PrereqTech>
+      <MoveRate>BOAT</MoveRate>
+      <Mechanized>true</Mechanized>
+      <UnitArtInfo>ART_DEF_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888</UnitArtInfo>
+      <IconAtlas>ATLAS_ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888</IconAtlas>
+      <PortraitIndex>0</PortraitIndex>
+      <UnitFlagAtlas>IESFMOD_FLAG_ATLAS</UnitFlagAtlas>
+      <UnitFlagIconOffset>1</UnitFlagIconOffset>
+      <DomainCargo>DOMAIN_AIR</DomainCargo>
+      <MilitaryProduction>true</MilitaryProduction>
+      <MilitarySupport>true</MilitarySupport>
+      <DefaultUnitAI>UNITAI_CARRIER_SEA</DefaultUnitAI>
+    </Row>
+  </Units>
+	
+  <Unit_AITypes>
+    <Row>
+      <UnitType>UNIT_CHARLESDEGAULLE</UnitType>
+      <UnitAIType>UNITAI_CARRIER_SEA</UnitAIType>
+    </Row>
+  </Unit_AITypes>
+	
+  <Unit_Flavors>
+    <Row>
+      <UnitType>UNIT_CHARLESDEGAULLE</UnitType>
+      <FlavorType>FLAVOR_AIR_CARRIER</FlavorType>
+      <Flavor>40</Flavor>
+    </Row>
+  </Unit_Flavors>
+
+  <Unit_FreePromotions>
+	  <Row>
+		  <UnitType>UNIT_CHARLESDEGAULLE</UnitType>
+		  <PromotionType>PROMOTION_CARGO_IV</PromotionType>
+	  </Row>
+	  <Row>
+		  <UnitType>UNIT_CHARLESDEGAULLE</UnitType>
+		  <PromotionType>PROMOTION_ONLY_DEFENSIVE</PromotionType>
+	  </Row>
+  </Unit_FreePromotions>
+  <Unit_ResourceQuantityRequirements>
+	  <Row>
+		  <UnitType>UNIT_CHARLESDEGAULLE</UnitType>
+		  <ResourceType>RESOURCE_IRON</ResourceType>
+	  </Row>
+    <Row>
+      <UnitType>UNIT_CHARLESDEGAULLE</UnitType>
+      <ResourceType>RESOURCE_URANIUM</ResourceType>
+    </Row>
+  </Unit_ResourceQuantityRequirements>
+  <ArtDefine_UnitInfos>
+    <Row>
+      <Type>ART_DEF_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888</Type>
+      <DamageStates>3</DamageStates>
+      <Formation />
+    </Row>
+  </ArtDefine_UnitInfos>
+  <ArtDefine_UnitInfoMemberInfos>
+    <Row>
+      <UnitInfoType>ART_DEF_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888</UnitInfoType>
+      <UnitMemberInfoType>ART_DEF_UNIT_MEMBER_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888</UnitMemberInfoType>
+      <NumMembers>1</NumMembers>
+    </Row>
+  </ArtDefine_UnitInfoMemberInfos>
+	<ArtDefine_UnitMemberInfos>
+		<Row>
+			<Type>ART_DEF_UNIT_MEMBER_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888</Type>
+			<Scale>0.16</Scale>
+			<Domain>Sea</Domain>
+			<Model>CDG.fxsxml</Model>
+			<MaterialTypeTag>METAL</MaterialTypeTag>
+			<MaterialTypeSoundOverrideTag>METALLRG</MaterialTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberInfos>
+
+	<ArtDefine_UnitMemberCombats>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888</UnitMemberType>
+			<EnableActions>Idle Attack RunCharge AttackCity Bombard Death BombardDefend Run Fortify CombatReady AttackSurfaceToAir</EnableActions>
+			<DisableActions></DisableActions>
+			<HasShortRangedAttack>1</HasShortRangedAttack>
+			<HasLeftRightAttack>1</HasLeftRightAttack>
+			<HasRefaceAfterCombat>0</HasRefaceAfterCombat>
+			<HasIndependentWeaponFacing>1</HasIndependentWeaponFacing>
+		</Row>
+	</ArtDefine_UnitMemberCombats>
+
+	<ArtDefine_UnitMemberCombatWeapons>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888</UnitMemberType>
+			<Index>0</Index>
+			<SubIndex>0</SubIndex>
+			<VisKillStrengthMin>25</VisKillStrengthMin>
+			<VisKillStrengthMax>50</VisKillStrengthMax>
+			<HitEffect>ART_DEF_VEFFECT_ARTILLERY_IMPACT_$(TERRAIN)</HitEffect>
+			<WeaponTypeTag>EXPLOSIVE</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>EXPLOSION1TON</WeaponTypeSoundOverrideTag>
+		</Row>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888</UnitMemberType>
+			<Index>1</Index>
+			<SubIndex>0</SubIndex>
+			<VisKillStrengthMin>25</VisKillStrengthMin>
+			<VisKillStrengthMax>50</VisKillStrengthMax>
+			<HitEffect>ART_DEF_VEFFECT_ARTILLERY_IMPACT_$(TERRAIN)</HitEffect>
+			<WeaponTypeTag>BULLETHC</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>BULLETHC</WeaponTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberCombatWeapons>
+  <UnitGameplay2DScripts>
+    <Row>
+      <UnitType>UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888</UnitType>
+      <SelectionSound />
+      <FirstSelectionSound />
+    </Row>
+  </UnitGameplay2DScripts>
+  <IconTextureAtlases>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888</Atlas>
+      <IconSize>256</IconSize>
+      <Filename>ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888_256.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888</Atlas>
+      <IconSize>128</IconSize>
+      <Filename>ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888_128.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888</Atlas>
+      <IconSize>80</IconSize>
+      <Filename>ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888_80.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888</Atlas>
+      <IconSize>64</IconSize>
+      <Filename>ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888_64.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888</Atlas>
+      <IconSize>45</IconSize>
+      <Filename>ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888_45.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+  </IconTextureAtlases>
+    <Language_en_US>
+    <Row Tag="TXT_KEY_UNIT_CHARLESDEGAULLE">
+      <Text>Charles de Gaulle Class Carrier</Text>
+    </Row>
+    <Row Tag="TXT_KEY_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888_STRATEGY">
+      <Text>Modern aircraft carrier, able to hold aircraft and project air power anywhere the sea will take it.</Text>
+    </Row>
+    <Row Tag="TXT_KEY_UNIT_CHARLESDEGAULLE_HELP">
+      <Text>Initially carries up to 4 Aircraft; capacity may be boosted through promotions. This unit is cheaper to build than the Supercarrier, which it replaces.</Text>
+    </Row>
+    <Row Tag="TXT_KEY_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888_PEDIA">
+      <Text>Charles de Gaulle (R91) is the flagship of the French Navy (Marine Nationale) and the largest Western European warship currently in commission (although the two Queen Elizabeth-class aircraft carriers currently being built for the Royal Navy are significantly larger). She is the tenth French aircraft carrier, the first French nuclear-powered surface vessel, and the first and so far only nuclear-powered carrier completed outside of the United States Navy. She is named after French statesman and general Charles de Gaulle.[NEWLINE]The ship carries a complement of Dassault-Breguet Super Étendard, Dassault Rafale M and E‑2C Hawkeye aircraft, EC725 Caracal and AS532 Cougar helicopter for combat search and rescue, as well as modern electronics and Aster missiles. It is a CATOBAR-type carrier that uses two 75 m C13‑3 steam catapults of a shorter version of the catapult system installed on the U.S. Nimitz-class aircraft carriers, one catapult at the bow and one across the front of the landing area. - Wikipedia</Text>
+    </Row>
+  </Language_en_US>
+</GameData>
+

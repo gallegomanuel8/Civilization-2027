@@ -1,0 +1,1523 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mod id="e54a75c6-8ced-4966-9be0-05707382ea4d" version="1">
+  <Properties>
+    <Name>Earth 2027 Civilizations</Name>
+    <Stability>Alpha</Stability>
+    <Teaser>Civilizations and unique units for use in the 2021 earth scenario.</Teaser>
+    <Description>Civilizations and unique units for use in the 2021 earth scenario.</Description>
+    <Authors>Alan</Authors>
+    <HideSetupGame>0</HideSetupGame>
+    <AffectsSavedGames>1</AffectsSavedGames>
+    <MinCompatibleSaveVersion>0</MinCompatibleSaveVersion>
+    <SupportsSinglePlayer>1</SupportsSinglePlayer>
+    <SupportsMultiplayer>1</SupportsMultiplayer>
+    <SupportsHotSeat>1</SupportsHotSeat>
+    <SupportsMac>1</SupportsMac>
+    <ReloadAudioSystem>1</ReloadAudioSystem>
+    <ReloadLandmarkSystem>0</ReloadLandmarkSystem>
+    <ReloadStrategicViewSystem>0</ReloadStrategicViewSystem>
+    <ReloadUnitSystem>1</ReloadUnitSystem>
+  </Properties>
+  <Dependencies />
+  <References />
+  <Blocks />
+  <Files>
+    <File md5="A859DA39292FF2C26122A47BB6F5284A" import="1">AnimeItaly/Art/Icons/AnimeItalyAtlas128.dds</File>
+    <File md5="ECA05C4B1EECF9DB66E99501F8305881" import="1">AnimeItaly/Art/Icons/AnimeItalyAtlas256.dds</File>
+    <File md5="8EC722A2FECED85ACFC32C67A7E96B53" import="1">AnimeItaly/Art/Icons/AnimeItalyAtlas32.dds</File>
+    <File md5="283501BAADF949419A1DA70B80E4895D" import="1">AnimeItaly/Art/Icons/AnimeItalyAtlas45.dds</File>
+    <File md5="2FC82D85B4D717269255A6287B57E54E" import="1">AnimeItaly/Art/Icons/AnimeItalyAtlas64.dds</File>
+    <File md5="72821455820B362CA334C0785A071795" import="1">AnimeItaly/Art/Icons/AnimeItalyAtlas80.dds</File>
+    <File md5="FAD41B1113784FA9EBBA7B10AB48F809" import="1">AnimeItaly/XML/AnimeItalyIconAtlas.xml</File>
+    <File md5="884B3052C1D355132F0AD81BF3444F4D" import="0">AnimeItaly/XML/Civilization.xml</File>
+    <File md5="5BA7FFD16521E27B46FB39BF0339AE60" import="1">civs (based on 2014 ones)/art/atlases/CivSymbolsModernAtlas128.dds</File>
+    <File md5="41DFA382FBAD118A9AABE563A181EAC3" import="1">civs (based on 2014 ones)/art/atlases/CivSymbolsModernAtlas16.dds</File>
+    <File md5="43C551531E61FF03A3EFAEF6F5B9A3B9" import="1">civs (based on 2014 ones)/art/atlases/CivSymbolsModernAtlas24.dds</File>
+    <File md5="AA601C0E302B48892FAED3A1A4F07533" import="1">civs (based on 2014 ones)/art/atlases/CivSymbolsModernAtlas256.dds</File>
+    <File md5="D060F3A07C5B8CC9C9B2F0FDEB103D8C" import="1">civs (based on 2014 ones)/art/atlases/CivSymbolsModernAtlas32.dds</File>
+    <File md5="D7506EB8A50D89EA39D4EF9D01268F53" import="1">civs (based on 2014 ones)/art/atlases/CivSymbolsModernAtlas45.dds</File>
+    <File md5="84367463B0B11DB93869C18F00C6AE85" import="1">civs (based on 2014 ones)/art/atlases/CivSymbolsModernAtlas48.dds</File>
+    <File md5="AA0553CD0047ED395AC947AF6562103B" import="1">civs (based on 2014 ones)/art/atlases/CivSymbolsModernAtlas64.dds</File>
+    <File md5="6F15C3E605830EEA4744F5F42954E873" import="1">civs (based on 2014 ones)/art/atlases/CivSymbolsModernAtlas80.dds</File>
+    <File md5="F6622FDF126C71A0257D44656557F1C8" import="1">civs (based on 2014 ones)/art/atlases/LeaderIconsModernAtlas128.dds</File>
+    <File md5="20AD0C489A24E77775AA00B9458D465A" import="1">civs (based on 2014 ones)/art/atlases/LeaderIconsModernAtlas128_New.dds</File>
+    <File md5="80D4495EEE373D0B4034E3F6B1556074" import="1">civs (based on 2014 ones)/art/atlases/LeaderIconsModernAtlas256.dds</File>
+    <File md5="92D6156073219E3D0CCDC704B39AB66A" import="1">civs (based on 2014 ones)/art/atlases/LeaderIconsModernAtlas256_New.dds</File>
+    <File md5="8840D5B29232FDBCF6AE3071604460A7" import="1">civs (based on 2014 ones)/art/atlases/LeaderIconsModernAtlas64.dds</File>
+    <File md5="94162364BBC99A79416C8C5D06302D59" import="1">civs (based on 2014 ones)/art/atlases/LeaderIconsModernAtlas64_New.dds</File>
+    <File md5="443F1934056003626575363D7B5EAD24" import="1">civs (based on 2014 ones)/art/DOM/Abdulaziz_DOM.dds</File>
+    <File md5="29684D9E37B8775BC830056E9B4B4058" import="1">civs (based on 2014 ones)/art/DOM/Bennett_DOM.dds</File>
+    <File md5="7D0C3E57B67B95EC62E5990F8DC9C556" import="1">civs (based on 2014 ones)/art/DOM/Biden_DOM.dds</File>
+    <File md5="DE384EA24913B61401316BFEBD952C0E" import="1">civs (based on 2014 ones)/art/DOM/Bolsonaro_DOM.dds</File>
+    <File md5="6B14B9CFE9FFA14C7D101DBB71FB1537" import="1">civs (based on 2014 ones)/art/DOM/Draghi_DOM.dds</File>
+    <File md5="C1EEDB2152E3DF5265A19E304089D695" import="1">civs (based on 2014 ones)/art/DOM/Erdogan_DoM.dds</File>
+    <File md5="9DFC47C9566D93F9A416951D980C34AE" import="1">civs (based on 2014 ones)/art/DOM/Jae-in_DOM.dds</File>
+    <File md5="261411CAF1F733D948D23F59B97108EC" import="1">civs (based on 2014 ones)/art/DOM/Johnson_DOM.dds</File>
+    <File md5="7A4B34FA8AF237F381F230AB16C4875D" import="1">civs (based on 2014 ones)/art/DOM/Khamenei_DOM.dds</File>
+    <File md5="2F7627A9208A073F1A8E0036C9AAE310" import="1">civs (based on 2014 ones)/art/DOM/Khan_DOM.dds</File>
+    <File md5="7AC18592BC330CA21594E7E743BA32C0" import="1">civs (based on 2014 ones)/art/DOM/Kim_DoM.dds</File>
+    <File md5="F66064B60CC1388F3B2CF0CB53AF31BF" import="1">civs (based on 2014 ones)/art/DOM/Kishida_DOM.dds</File>
+    <File md5="F4DB9360E465E7DA191A40E7E782934C" import="1">civs (based on 2014 ones)/art/DOM/Macron_DOM.dds</File>
+    <File md5="9B520E8D4B61022B6E8833E43537AA54" import="1">civs (based on 2014 ones)/art/DOM/Merkel_DoM.dds</File>
+    <File md5="9BD73948C7462FF301D8EE6E1B82962F" import="1">civs (based on 2014 ones)/art/DOM/Modi_DOM.dds</File>
+    <File md5="8597EE45B7C4AA5DF4E7B9608FA0E4E8" import="1">civs (based on 2014 ones)/art/DOM/Morrison_DOM.dds</File>
+    <File md5="482ED1F067C68E054B5845353C33E6EC" import="1">civs (based on 2014 ones)/art/DOM/Obrador_DOM.dds</File>
+    <File md5="D8024A0FDDB0029B1068DF668343301A" import="1">civs (based on 2014 ones)/art/DOM/Putin_DoM.dds</File>
+    <File md5="3BB32D448F87C9A0F059DD702D26B903" import="1">civs (based on 2014 ones)/art/DOM/Sisi_DoM.dds</File>
+    <File md5="F0DE149278D289D33715BA45D0A34A5D" import="1">civs (based on 2014 ones)/art/DOM/Trudeau_DOM.dds</File>
+    <File md5="431D7DB8EEA4A945041A2F618B50EF03" import="1">civs (based on 2014 ones)/art/DOM/Widodo_DOM.dds</File>
+    <File md5="0A1AC9F3675FF86A482E15168066C425" import="1">civs (based on 2014 ones)/art/DOM/Xi_DoM.dds</File>
+    <File md5="9309774C33232FFC6E47E09F56BDD3C5" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_attack_city_to_run.dge</File>
+    <File md5="FA9CE373BB700CFCD8F0FA3A955B1E69" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_attack_to_run_graph.dge</File>
+    <File md5="BA4F6AEB27527AB47CC284B27C8288A8" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_bombard_defend_loop_graph.dge</File>
+    <File md5="933E4A224EFE615D537517EFE06B34BC" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_civilian_activate_captured.dge</File>
+    <File md5="87476FD4384999BCCBF43AEEF9B3A652" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_civilian_death_final.dge</File>
+    <File md5="9AB143ED19D8B61A7794C90D5D65EE97" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_civilian_enter_bombard_defend.dge</File>
+    <File md5="7BCAF33AE57FA6E4F56F767E1799955E" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_civilian_state_01.fsmxml</File>
+    <File md5="CD02EC91E73F396297C2B3434A8BA034" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_combat_ready_graph.dge</File>
+    <File md5="6B4338103039DFBD431A44C89DA198D6" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_death_final_graph.dge</File>
+    <File md5="F9F109E1E43FD75DFC765D9B3A43CE48" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_death_graph.dge</File>
+    <File md5="014FBFBCB17012BEC0B32D9FFDBF721E" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_enter_bombard_defend_graph.dge</File>
+    <File md5="7A5A0ADFBBB05D6E4FB126383988B264" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_enter_combat_ready_graph.dge</File>
+    <File md5="34488A641F9D948D865BBECF8B3878DF" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_enter_fortify.dge</File>
+    <File md5="ADAECB630FF73EEFBBE3EE3661F1819C" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_enter_sleep_civilian.dge</File>
+    <File md5="F245B80AAC985C0011FEE5CBF3FB25DF" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_fidgets_graph.dge</File>
+    <File md5="65FED4E2E20D7512D6B5E92C1CD37EF7" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_fortify_fidget_graph.dge</File>
+    <File md5="F758D65157483D32C6763F817B216937" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_fortify_graph.dge</File>
+    <File md5="C2C8D0ADFA388980A03E814BF2B335F5" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_fortify_leave_graph.dge</File>
+    <File md5="AD4E2A013238410D8FCE2666AEB1DC08" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_fortify_to_idle_a.dge</File>
+    <File md5="EF6168FF0903555EDCBB9FD626CFB00F" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_idle_graph.dge</File>
+    <File md5="268797759660DA55A0F792A966EB586B" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_idle_offset_continue_true_graph.dge</File>
+    <File md5="C4D8B3EB164B5525B92514645521D0C3" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_leave_bombard_defend_trans_idle_a_graph.dge</File>
+    <File md5="189E34C23C7A19F2C190E1ACB4212C91" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_leave_combat_ready.dge</File>
+    <File md5="225D164523FE1270306005CCD71B075A" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_melee_attacks.dge</File>
+    <File md5="71E511A38054110B5D9A23B311AC0104" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_modern_ship_attacks.dge</File>
+    <File md5="BA0D234DE017F5CEB6DEF37CE7DFE384" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_attack_city_to_run.dge</File>
+    <File md5="75D8FBC3A2C4D56B1089F20A2E9D9DA1" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_attack_to_run_graph.dge</File>
+    <File md5="82C3CE94F7827159DEA80CCF8AAF5D9E" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_bombard_defend_loop_graph.dge</File>
+    <File md5="FF8A929D15C8ECE5089A806AFBC80C8E" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_civilian_activate_captured.dge</File>
+    <File md5="1AE83D5303F9671277D4FEC7F327A2BB" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_civilian_death_final.dge</File>
+    <File md5="0021307C276C3516A57BBADDAC07ACE7" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_civilian_enter_bombard_defend.dge</File>
+    <File md5="C3686411D2E96A715267F9A5C72A5EB1" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_combat_ready_graph.dge</File>
+    <File md5="FE5B902745DEE0860ECEE5BA421D141F" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_death_final_graph.dge</File>
+    <File md5="21659FCED7A08D6FB464A693D0E82597" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_death_graph.dge</File>
+    <File md5="B66FF4B10706BE666A916B917D14AC83" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_enter_bombard_defend_graph.dge</File>
+    <File md5="9B18015ACB470CD66C3294FDA203C27E" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_enter_combat_ready_graph.dge</File>
+    <File md5="FD1B5EABA624344B944CD37BD71DE110" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_enter_fortify.dge</File>
+    <File md5="2470ABA98F462C27DD3C1AC013BD3AC6" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_enter_sleep_civilian.dge</File>
+    <File md5="04680D47D3519A5FFB950F1147D7B1D4" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_fidgets_graph.dge</File>
+    <File md5="327CB90C3BCF5BAC71F77DA677997631" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_fortify_fidget_graph.dge</File>
+    <File md5="998F9D5F9FCAFE31E97022C5C50C67E8" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_fortify_graph.dge</File>
+    <File md5="39370F05801D7D017D605CE224EE11E7" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_fortify_leave_graph.dge</File>
+    <File md5="7BC464D9DF686D87145362DEE0F68A04" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_fortify_to_idle_a.dge</File>
+    <File md5="EF3E7C919600B18CDC0D6F1BCDD45F64" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_idle_graph.dge</File>
+    <File md5="2F7C2570D10BD4E5879F105F9BB3BC53" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_idle_offset_continue_true_graph.dge</File>
+    <File md5="7AAA31587E2E15A0B887A31C861D4B45" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_leave_bombard_defend_trans_idle_a_graph.dge</File>
+    <File md5="4BB9881AAB8B9F3571AA787BB89B4FF1" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_leave_combat_ready.dge</File>
+    <File md5="2937CE1A002CB18C85FA2E3E63221139" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_melee_attacks.dge</File>
+    <File md5="E538938BAD81B88082C8DF076514653E" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_modern_ship_attacks.dge</File>
+    <File md5="DBFC96AE4406957395EC439CEFF8584A" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_running_loop.dge</File>
+    <File md5="BD96EBE9953A41BD78D450DC26561AFC" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_run_no_charge_loop.dge</File>
+    <File md5="91A772D3D07C64329ED801632EB689C7" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_run_start_civilian.dge</File>
+    <File md5="C017AA3F2D83AAB3B6B939B6418071A3" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_start_running.dge</File>
+    <File md5="34D584D857E6CBA51D87EE2FD6950EC6" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_stop_running.dge</File>
+    <File md5="8D3450B63AF23F48CF9DEDC3B586B022" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_stop_running_civilian.dge</File>
+    <File md5="500F6DEDBDB767CAE8C964DBEE647459" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_ms_transitions_for_idles.dge</File>
+    <File md5="A64E86033B61613B4F39979D5603E65F" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_running_loop.dge</File>
+    <File md5="E38EAF3E95C835B93C7E7849A7F4F23B" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_run_no_charge_loop.dge</File>
+    <File md5="9432853873B222F5AEF1CE53C1CD98DA" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_run_start_civilian.dge</File>
+    <File md5="BCF1F945C0CBE7A1C9F62E5B46F84F99" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_start_running.dge</File>
+    <File md5="7B0232A8BE345EB899FF221FBD7BDCFB" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_stop_running.dge</File>
+    <File md5="38B813F99CCD01B77FB798D2AFE91571" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_stop_running_civilian.dge</File>
+    <File md5="2506D6C118D6A9FB915723F731C95FD4" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_aim_transitions_for_idles.dge</File>
+    <File md5="E38F763EEDD8E5CA2320278CC1641F42" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_antiair_vehicle_1gun.ftsxml</File>
+    <File md5="1091C411BFCA66D5EE74CEFFD6EE64DC" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_antiair_vehicle_2gun.ftsxml</File>
+    <File md5="948F20768997973457FAD6CF0F58645E" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_antiair_vehicle_3gun.ftsxml</File>
+    <File md5="76CCDC691B5CBE0C4F3A85BF0E796AA5" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_antiair_vehicle_4gun.ftsxml</File>
+    <File md5="EDA5989385F1C83D85AD44E2B8028A1E" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_artillery.ftsxml</File>
+    <File md5="AB180DC6BFF8E18757D23D554F80784A" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_battleship.ftsxml</File>
+    <File md5="15D16F16B2DA12C59E1DB7565EBAC0ED" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_battleship_4turret.ftsxml</File>
+    <File md5="57B853C5D7F32E9A1000E2F1341916A0" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_Cruiser.ftsxml</File>
+    <File md5="6E0AFDF33543EE37A4770E8903EF3DCB" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_destroyer.ftsxml</File>
+    <File md5="206D2B57E712C46A9B2B06BC024BA5F4" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_EarlyJet.ftsxml</File>
+    <File md5="DE8146AC44DE6C704F0728782C1AE500" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_EarlyTank_1gun.ftsxml</File>
+    <File md5="609CE0B64FB4B5781695009F0D913A51" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_EarlyTank_2gun.ftsxml</File>
+    <File md5="6903919CC91F1C38BC07B661FDCF73AB" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_fighter_2Propellers.ftsxml</File>
+    <File md5="57E688AF2606E958CA088BD229D43F5B" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_infantry.ftsxml</File>
+    <File md5="5B811AF5596286D7B6DAD0FE8E8FA53B" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_jetfighter.ftsxml</File>
+    <File md5="DD04F56BC976D1CC6D925C1677DCF2A2" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_Katyusha.ftsxml</File>
+    <File md5="A08730646EFA18C9E3385EE7D59EA9DC" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_modernarmor.ftsxml</File>
+    <File md5="6E33E758B853E1114BB487111B8FA075" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_paratrooper.ftsxml</File>
+    <File md5="212745C0D1059F32FAC334A46B790713" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_paratrooper_mg.ftsxml</File>
+    <File md5="108FD3B4BAAB4A605BF70CCD44F20E8B" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_tank.ftsxml</File>
+    <File md5="2B8DD37B99816431055263F820529E18" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_tank_lightfire.ftsxml</File>
+    <File md5="2C9B80EF7FD70EFAA250F616A4316DC2" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_tank_mg_1gun.ftsxml</File>
+    <File md5="CCEE19B5A0E7AE186838E1A5A0EE0D33" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_fx_triggers_tank_mg_2gun.ftsxml</File>
+    <File md5="B233D27FC1FA1DB1127E263DC20D30DB" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_mechanized_aim_state_01.fsmxml</File>
+    <File md5="75C5BA4CEC139C9EAFA47AE912EAB3EC" import="1">civs (based on 2014 ones)/art/Edited_Animations/edited_modern_ship_aim_state_01.fsmxml</File>
+    <File md5="5E851C89D57470EF63819F3474DA8A30" import="1">civs (based on 2014 ones)/art/Leaders/Ali_Khamenei.dds</File>
+    <File md5="46F2175EB751BCE0AAD47460EC0CA3E2" import="0">civs (based on 2014 ones)/XML/GameInfo/believes.xml</File>
+    <File md5="F21581383508594C12B073C20F66761F" import="0">civs (based on 2014 ones)/XML/GameInfo/religions.xml</File>
+    <File md5="6302785328F26F3AEEA25476AF3ED9C9" import="0">civs (based on 2014 ones)/newtext/MinorCivText.xml</File>
+    <File md5="F0AF3958A02BCED3500AE3EB87DEB8A5" import="0">civs (based on 2014 ones)/Units/WAW_Promotions.xml</File>
+    <File md5="4CE7711095601464AE3D7BA42CA6D013" import="1">civs (based on 2014 ones)/XML/Interface/LeagueOverview.lua</File>
+    <File md5="073CAAB0A866AF44D78ABCDC9A6B6283" import="1">civs (based on 2014 ones)/XML/Art/EurocopterMk3.xml</File>
+    <File md5="A645CAB16A972214EA41FE8B4EDF0651" import="1">civs (based on 2014 ones)/XML/Interface/CityBannerManager.lua</File>
+    <File md5="807478E09BC37510BB0D494E159C482F" import="0">civs (based on 2014 ones)/Units/SpecialUnits.xml</File>
+    <File md5="6D41F5AC862009ED275B9BAF830F7888" import="0">civs (based on 2014 ones)/Units/Units.xml</File>
+    <File md5="6A3627D0CC6815BEC96C3F36254C11A4" import="0">civs (based on 2014 ones)/XML/Interface/Colors.xml</File>
+    <File md5="808478F7F56F94541CF108B6DA6EF8F2" import="1">civs (based on 2014 ones)/art/Leaders/Andres_Manuel_Lopez_Obrador.dds</File>
+    <File md5="AC1E4B7BC30752C147D7F168FB3E1641" import="1">civs (based on 2014 ones)/art/Leaders/Boris_Johnson.dds</File>
+    <File md5="764B347019A0A236A15475D907FDB2D6" import="1">civs (based on 2014 ones)/art/Leaders/Emmanuel_Macron.dds</File>
+    <File md5="78887B52D6084D641A763D47BF829C40" import="1">civs (based on 2014 ones)/art/Leaders/Erdogan.dds</File>
+    <File md5="C358F62204869815B50301DEB32888F4" import="1">civs (based on 2014 ones)/art/Leaders/Fumio_Kishida.dds</File>
+    <File md5="549EC19D6BEC0F9CDC4DFE736EEC37AF" import="1">civs (based on 2014 ones)/art/Leaders/Imran_Khan.dds</File>
+    <File md5="4AA4108EA700655FD45E33F0E4FF4E7E" import="1">civs (based on 2014 ones)/art/Leaders/Jair_Bolsonaro.dds</File>
+    <File md5="0BFF3DF81F556972839BD0603CDF8276" import="1">civs (based on 2014 ones)/art/Leaders/Joe_Biden.dds</File>
+    <File md5="F1C439306686939C4E6A7C721F3B351C" import="1">civs (based on 2014 ones)/art/Leaders/Joko_Widodo.dds</File>
+    <File md5="42B4C07766E5CCB607C6DD57EB592FC9" import="1">civs (based on 2014 ones)/art/Leaders/Justin_Trudeau.dds</File>
+    <File md5="B7443054E7127AF7F3182CA25983D379" import="1">civs (based on 2014 ones)/art/Leaders/Kim.dds</File>
+    <File md5="C6A6B657345C05631C150378B2C6E0BB" import="1">civs (based on 2014 ones)/art/Leaders/Mario_Draghi.dds</File>
+    <File md5="CFB6AB1A805C4E61E0814E36864D52D9" import="1">civs (based on 2014 ones)/art/Leaders/Merkel.dds</File>
+    <File md5="FCC87204843ED516BBC3A963F60A67F2" import="1">civs (based on 2014 ones)/art/Leaders/Moon_Jae-in.dds</File>
+    <File md5="712D954B430592BD180E0CFF2EB8F0C4" import="1">civs (based on 2014 ones)/art/Leaders/Naftali_Bennett.dds</File>
+    <File md5="D11C69EB9F313BF4F1F7DF14A1D9D394" import="1">civs (based on 2014 ones)/art/Leaders/Narendra_Modi.dds</File>
+    <File md5="5F1A11950875289BD270972CFAE29879" import="1">civs (based on 2014 ones)/art/Leaders/Putin.dds</File>
+    <File md5="71E609D878B74650E1E99B0623388541" import="1">civs (based on 2014 ones)/art/Leaders/Salman_bin_Abdulaziz.dds</File>
+    <File md5="D39269C89EBE5874C6450209E71A7E08" import="1">civs (based on 2014 ones)/art/Leaders/Scott_Morrison.dds</File>
+    <File md5="B438E7C79BC49B84689665AA25CD4094" import="1">civs (based on 2014 ones)/art/Leaders/Sisi.dds</File>
+    <File md5="AB7C79BB46C35CCFC8AFC3617A78540E" import="1">civs (based on 2014 ones)/art/Leaders/Xi.dds</File>
+    <File md5="7F9A70E1BEF6FF16F4F60580E616D89E" import="1">civs (based on 2014 ones)/art/Maps/America_map.dds</File>
+    <File md5="1755B027A75A20CE1FB7146D25F6DB27" import="1">civs (based on 2014 ones)/art/Maps/Argentina_map.dds</File>
+    <File md5="2BBDD7ABFF71B4095D98E61A6A82B8E6" import="1">civs (based on 2014 ones)/art/Maps/Australia_map.dds</File>
+    <File md5="BEA2210EF5AF8A4AB12201D1C7DE372C" import="1">civs (based on 2014 ones)/art/Maps/Canada_map.dds</File>
+    <File md5="A8E423DDD4E2C71D90F04AB32630FAEE" import="1">civs (based on 2014 ones)/art/Maps/China_map.dds</File>
+    <File md5="6ADA04E22B05FFB8EDA7BA3170D93A7D" import="1">civs (based on 2014 ones)/art/Maps/Egypt_map.dds</File>
+    <File md5="FBBB0432E471C50212BDAFA950D458E0" import="1">civs (based on 2014 ones)/art/Maps/France_map.dds</File>
+    <File md5="90FFC11E4B1914892176E8389FE3B60A" import="1">civs (based on 2014 ones)/art/Maps/Iran_map.dds</File>
+    <File md5="8D34FCDC38D5FFEA50E62C6711A88BBB" import="1">civs (based on 2014 ones)/art/Maps/Israel_map.dds</File>
+    <File md5="883CECC0E395555B79730FEE658CD62C" import="1">civs (based on 2014 ones)/art/Maps/Japan_map.dds</File>
+    <File md5="3693A7D8336FDABE30871181B71F06C0" import="1">civs (based on 2014 ones)/art/Maps/Mexico_map.dds</File>
+    <File md5="67762A897D73D391051A466BD0049073" import="1">civs (based on 2014 ones)/art/Maps/Nigeria_map.dds</File>
+    <File md5="F75AD3E085EB1E20D8C88F316CEB54BF" import="1">civs (based on 2014 ones)/art/Maps/N_Korea_map.dds</File>
+    <File md5="955CEC1BEE0BECD03D8186C33129F94C" import="1">civs (based on 2014 ones)/art/Maps/Pakistan_map.dds</File>
+    <File md5="4A9AA8FE9544FF6DC23570F906606BCF" import="1">civs (based on 2014 ones)/art/Maps/Saudi_Arabia_map.dds</File>
+    <File md5="3BEA9598754C40266DEA60AB9A2C0D4C" import="1">civs (based on 2014 ones)/art/Maps/S_Africa_map.dds</File>
+    <File md5="CEE2406DF13C92A8E93D2D70A7AAEE5D" import="1">civs (based on 2014 ones)/art/Maps/S_Korea_map.dds</File>
+    <File md5="AA47372E2781A8B36CB943E1B8B3FA1D" import="1">civs (based on 2014 ones)/art/Maps/Turkey_map.dds</File>
+    <File md5="6E429B9E2721589162BF7CA6A596AFA2" import="1">civs (based on 2014 ones)/art/units/AH64PlainTeamColor/AH64PlainTeamColor.dds</File>
+    <File md5="2F8697020A6B17A5BCE1D5284FB172E5" import="1">civs (based on 2014 ones)/art/units/AH64PlainTeamColor/AH64PlainTeamColor.fxsxml</File>
+    <File md5="AD6CD45290D46137ECF040FD1D8855CA" import="1">civs (based on 2014 ones)/art/units/AH64PlainTeamColor/AH64PlainTeamColor.gr2</File>
+    <File md5="160A7C5C09D2F1810AF67D2E97E7FFA9" import="1">civs (based on 2014 ones)/art/units/AH64PlainTeamColor/AH64SREF.dds</File>
+    <File md5="8EB43F17F75EF2B5478A4690E44E4329" import="1">civs (based on 2014 ones)/art/units/Akula/akula.fxsxml</File>
+    <File md5="512010BAC4BD8A20D41B4AEDC73EB2CA" import="1">civs (based on 2014 ones)/art/units/Akula/Akula.gr2</File>
+    <File md5="D77DD0FF4242D5F1B59DF8E2A52946AA" import="1">civs (based on 2014 ones)/art/units/Akula/Akula_diff.dds</File>
+    <File md5="BA512FB51E590BF722764950E1299D82" import="1">civs (based on 2014 ones)/art/units/Akula/Akula_DMG_diff.dds</File>
+    <File md5="479A14042708E5922DC23B846FD2D26D" import="1">civs (based on 2014 ones)/art/units/Akula/Akula_DMG_sref.dds</File>
+    <File md5="707DEDB367A32EC7A6F5BFECB4A49D10" import="1">civs (based on 2014 ones)/art/units/Akula/Akula_sref.dds</File>
+    <File md5="0CD513A6E02D8DF83E2564A9145B3262" import="1">civs (based on 2014 ones)/art/units/Astute/astute.fxsxml</File>
+    <File md5="4BE275A97A191BC6A07B2256BBA3B253" import="1">civs (based on 2014 ones)/art/units/Astute/Astute.gr2</File>
+    <File md5="283054424FC29E47B66A73CB70B64F8B" import="1">civs (based on 2014 ones)/art/units/Astute/Astute_diff.dds</File>
+    <File md5="7D93FD42B972569AA17E511AE1A59D04" import="1">civs (based on 2014 ones)/art/units/Astute/Astute_sref.dds</File>
+    <File md5="DE15D05FD9BCB01B1A6B44B10C539E8F" import="1">civs (based on 2014 ones)/art/units/BMP2/BMP2Russia.dds</File>
+    <File md5="9D12A592F50CAC78738B858FCEB245C5" import="1">civs (based on 2014 ones)/art/units/BMP2/BMP2Russia.fxsxml</File>
+    <File md5="C8CF336CB45C9D23E8C9B9CF18F8FF4F" import="1">civs (based on 2014 ones)/art/units/BMP2/BMP2Russia.gr2</File>
+    <File md5="6A16D73330412060248E971BB75F4E02" import="1">civs (based on 2014 ones)/art/units/BMP2/BMP2SREF.dds</File>
+    <File md5="FFBDF70B3E5632CB8856DE382A8B504C" import="1">civs (based on 2014 ones)/art/units/BMP2/fx_triggers_bmp2.ftsxml</File>
+    <File md5="F772EB1A071661D7DCD96B929666D294" import="1">civs (based on 2014 ones)/art/units/Bradley/Bradley.dds</File>
+    <File md5="237FAF42950814723CD624D991FFCA1A" import="1">civs (based on 2014 ones)/art/units/Bradley/Bradley_Camo.dds</File>
+    <File md5="451D7A3E97D3DE46883B2AA2BF4809AB" import="1">civs (based on 2014 ones)/art/units/Bradley/Bradley_Desert.dds</File>
+    <File md5="9A0B462DBDED2860B1653584DE1C8FC2" import="1">civs (based on 2014 ones)/art/units/Bradley/Bradley_sref.dds</File>
+    <File md5="97F84903B5DC839B2C8E78FC9C285C51" import="1">civs (based on 2014 ones)/art/units/Bradley/Civ5_Bradley.fxsxml</File>
+    <File md5="575B273409C71C6033ED90DC6493ACA9" import="1">civs (based on 2014 ones)/art/units/Bradley/Civ5_Bradley.gr2</File>
+    <File md5="FFBDF70B3E5632CB8856DE382A8B504C" import="1">civs (based on 2014 ones)/art/units/Bradley/fx_triggers_bradley.ftsxml</File>
+    <File md5="6D9C0B683936B0F1FA09776D2DE0F7E8" import="1">civs (based on 2014 ones)/art/units/ChallengerII/Challenger II Desert.dds</File>
+    <File md5="8AE20154E9ACB7630368D50E00BFD6D8" import="1">civs (based on 2014 ones)/art/units/ChallengerII/Challenger II.dds</File>
+    <File md5="7AB23BCDC8CBF5546D0C3D7744A89767" import="1">civs (based on 2014 ones)/art/units/ChallengerII/Challenger IISREF.dds</File>
+    <File md5="70E419792A1DA79E650FB7D5962D1D10" import="1">civs (based on 2014 ones)/art/units/ChallengerII/ChallengerII.fxsxml</File>
+    <File md5="E2CFC7ECF207C98E789DABFB6C2D1421" import="1">civs (based on 2014 ones)/art/units/ChallengerII/ChallengerII.gr2</File>
+    <File md5="A85707A169D96E2B9077CDDE3A3E215E" import="1">civs (based on 2014 ones)/art/units/Eurocopter Tiger/tiger.fxsxml</File>
+    <File md5="DAB2366D3427BB4D88ADC6758C441043" import="1">civs (based on 2014 ones)/art/units/Eurocopter Tiger/Tiger.gr2</File>
+    <File md5="60CDA54EFAC2A747B389B2158B380AB5" import="1">civs (based on 2014 ones)/art/units/Eurocopter Tiger/Tiger_diff.dds</File>
+    <File md5="33881021B7D2B83112222067A095F3EA" import="1">civs (based on 2014 ones)/art/units/Eurocopter Tiger/Tiger_sref.dds</File>
+    <File md5="ECB9361A133457BE2779B3AB7489F358" import="1">civs (based on 2014 ones)/art/units/Eurofighter/EurofighterSREF.dds</File>
+    <File md5="C9F4FBDE28435D21908933514926AB36" import="1">civs (based on 2014 ones)/art/units/Eurofighter/EurofighterUK.dds</File>
+    <File md5="3C9918A63CE64ED0362AEE4A09DC8492" import="1">civs (based on 2014 ones)/art/units/Eurofighter/EurofighterUK.fxsxml</File>
+    <File md5="12BA109A3B29A322FEF8A1341BEB80A8" import="1">civs (based on 2014 ones)/art/units/Eurofighter/EurofighterUK.gr2</File>
+    <File md5="88F3B87D896D0CF0D060395AFD2304E5" import="1">civs (based on 2014 ones)/art/units/F15/F15.dds</File>
+    <File md5="609B31C87C6D58DAAD30F94220D12973" import="1">civs (based on 2014 ones)/art/units/F15/F15.fxsxml</File>
+    <File md5="E65DDC6D767776D3EA937CFAB46B8F34" import="1">civs (based on 2014 ones)/art/units/F15/F15.gr2</File>
+    <File md5="728028B617FEC8D2751E31037846EE46" import="1">civs (based on 2014 ones)/art/units/F15/F15SREF.dds</File>
+    <File md5="F1286BF199EEE5C5F97137DE82F56528" import="1">civs (based on 2014 ones)/art/units/fv510warrior/FV510Warrior.fxsxml</File>
+    <File md5="04B0E39F04EE02ACC7A5206E7A04D40D" import="1">civs (based on 2014 ones)/art/units/fv510warrior/FV510Warrior.gr2</File>
+    <File md5="BD870355BE0434FD21DD1254B9A81123" import="1">civs (based on 2014 ones)/art/units/fv510warrior/FV510Warrior_diff.dds</File>
+    <File md5="5B5B0526BC32A2DC7A55FF2BD3815EE5" import="1">civs (based on 2014 ones)/art/units/fv510warrior/FV510Warrior_sref.dds</File>
+    <File md5="D4EDA70A246F47A3A9C271182C8CCF7B" import="1">civs (based on 2014 ones)/art/units/Leclerc/Leclerc.fxsxml</File>
+    <File md5="F02B92FBC1DB091BB3FDC6536141F2A2" import="1">civs (based on 2014 ones)/art/units/Leclerc/leclerc.gr2</File>
+    <File md5="DC8B81D40A514D00C02DAA5FE0753582" import="1">civs (based on 2014 ones)/art/units/Leclerc/leclerc_diff.dds</File>
+    <File md5="D3A5D6EF8F124E413E40B375BD2AB0AA" import="1">civs (based on 2014 ones)/art/units/Leclerc/leclerc_sref.dds</File>
+    <File md5="D79DB4F4B4A7C9BFE8D8520278ACC89E" import="1">civs (based on 2014 ones)/art/units/Los Angeles/losangeles.fxsxml</File>
+    <File md5="3B46CBA374C420EEEE4BBF6FEBEA6D23" import="1">civs (based on 2014 ones)/art/units/Los Angeles/LosAngeles.gr2</File>
+    <File md5="037D164E7B796A20C7CD076AE2F51280" import="1">civs (based on 2014 ones)/art/units/Los Angeles/LosAngeles_diff.dds</File>
+    <File md5="73FB18CAC147085EF5232E3CC0C87D4C" import="1">civs (based on 2014 ones)/art/units/Los Angeles/LosAngeles_sref.dds</File>
+    <File md5="8E7A1268F5E359139038173F3A963E97" import="1">civs (based on 2014 ones)/art/units/M1A1/M1Abrams.dds</File>
+    <File md5="C0B09CC6AB307A7157535491AC3DAE9A" import="1">civs (based on 2014 ones)/art/units/M1A1/M1Abrams.fxsxml</File>
+    <File md5="33F290C7F7A4EC6759BA3672C1F758A5" import="1">civs (based on 2014 ones)/art/units/M1A1/M1Abrams.gr2</File>
+    <File md5="FFBDF70B3E5632CB8856DE382A8B504C" import="1">civs (based on 2014 ones)/art/units/Marder/fx_triggers_marder.ftsxml</File>
+    <File md5="94379D3C726520B3C3CA7C0762CF4E51" import="1">civs (based on 2014 ones)/art/units/Marder/Marder.fxsxml</File>
+    <File md5="D5358D21EDC0DF7EE7E437D0C7083DF3" import="1">civs (based on 2014 ones)/art/units/Marder/Marder.gr2</File>
+    <File md5="2F2712878CC44AF3092BE0285D1C292A" import="1">civs (based on 2014 ones)/art/units/Marder/Marder_diff.dds</File>
+    <File md5="5B5B0526BC32A2DC7A55FF2BD3815EE5" import="1">civs (based on 2014 ones)/art/units/Marder/Marder_sref.dds</File>
+    <File md5="82696CBCA31E37073B9A5632CDB8CEBA" import="1">civs (based on 2014 ones)/art/units/Merkava/merkava.dds</File>
+    <File md5="BA28ED0E7A723752D8EE5085D268F6A0" import="1">civs (based on 2014 ones)/art/units/Merkava/Merkava.fxsxml</File>
+    <File md5="5D3703E6C62F405D72F3C52BBA28C21F" import="1">civs (based on 2014 ones)/art/units/Merkava/Merkava.gr2</File>
+    <File md5="AC41C06BA721315512F26433220FEDF7" import="1">civs (based on 2014 ones)/art/units/Merkava/no_gloss.dds</File>
+    <File md5="A254A2862979778AF9FE651DE92D74D6" import="1">civs (based on 2014 ones)/art/units/Mi8Russia/fx_triggers_Mi8.ftsxml</File>
+    <File md5="1619C6CE775BAC397609DB29AD0077E0" import="1">civs (based on 2014 ones)/art/units/Mi8Russia/Mi8Russia.dds</File>
+    <File md5="94908BB3E0E8E068F043CC033874C715" import="1">civs (based on 2014 ones)/art/units/Mi8Russia/Mi8Russia.fxsxml</File>
+    <File md5="744F8B56E20554D78360FF6121FB2C75" import="1">civs (based on 2014 ones)/art/units/Mi8Russia/Mi8Russia.gr2</File>
+    <File md5="80E3E3C92C907E4D324CEB7A11A89345" import="1">civs (based on 2014 ones)/art/units/Mi8Russia/Mi8SREF.dds</File>
+    <File md5="40E981BE76C3F234FD92E972F065B68B" import="1">civs (based on 2014 ones)/art/units/MiG29/MiG29Russia.dds</File>
+    <File md5="70ABB1FAE0DA863F2A8A2A0AF275DCD7" import="1">civs (based on 2014 ones)/art/units/MiG29/MiG29Russia.fxsxml</File>
+    <File md5="86665E40B6F034C18312D18BB5AE8293" import="1">civs (based on 2014 ones)/art/units/MiG29/MiG29Russia.gr2</File>
+    <File md5="1296471C049EBA2EE57D7A04CF640779" import="1">civs (based on 2014 ones)/art/units/MiG29/MiG29SREF.dds</File>
+    <File md5="1875EBC851D5B019687D7C327D07AFE5" import="1">civs (based on 2014 ones)/art/units/Rafale/Rafale.fxsxml</File>
+    <File md5="9A34B84D41357EE1977D3490C0029C73" import="1">civs (based on 2014 ones)/art/units/Rafale/Rafale.gr2</File>
+    <File md5="13F9C95310042771CBEFE53D7FC8B3B2" import="1">civs (based on 2014 ones)/art/units/Rafale/Rafale_diff.dds</File>
+    <File md5="6B9C45B9F0D94AA7F6DE942AD7AE42E5" import="1">civs (based on 2014 ones)/art/units/Rafale/Rafale_diff.tga</File>
+    <File md5="F817665C5BD7F1B927CF3010F9A42AEB" import="1">civs (based on 2014 ones)/art/units/T55Iraq/T55Iraq.dds</File>
+    <File md5="C3B953BCFBA29E1B82FCD30CF0E39EEF" import="1">civs (based on 2014 ones)/art/units/T55Iraq/T55Iraq.fxsxml</File>
+    <File md5="97441A37E5F3F92196EBBCCA0F9AA01E" import="1">civs (based on 2014 ones)/art/units/T55Iraq/T55Iraq.gr2</File>
+    <File md5="1CEA9C8D72C9995D15B338F24733950C" import="1">civs (based on 2014 ones)/art/units/T55Iraq/T55SREF.dds</File>
+    <File md5="3FCE22C8B6FF96AE397760A77D37B662" import="1">civs (based on 2014 ones)/art/units/T90/T90.dds</File>
+    <File md5="F1FF265B898D56D08E967E5E9DAF23E1" import="1">civs (based on 2014 ones)/art/units/T90/T90.fxsxml</File>
+    <File md5="B4F79A607ADFF03BC746E474535B274B" import="1">civs (based on 2014 ones)/art/units/T90/T90.gr2</File>
+    <File md5="4F7359AB4E2A535B7BF58224E0760119" import="0">civs (based on 2014 ones)/art/units/uss_nimitz/USS_Nimitz.fxsxml</File>
+    <File md5="963A69CA8D59AB713514176AA624AA18" import="0">civs (based on 2014 ones)/art/units/uss_nimitz/USS_Nimitz.gr2</File>
+    <File md5="ED4A5AB326883371F14E49AA082574D5" import="0">civs (based on 2014 ones)/art/units/uss_nimitz/USS_Nimitz_diff.dds</File>
+    <File md5="2FF87861C6F97D3DE71A8148E98FD294" import="0">civs (based on 2014 ones)/art/units/uss_nimitz/USS_Nimitz_sref.dds</File>
+    <File md5="B982200B8AFDD8E1E5AF0BAB4D2EA25E" import="0">civs (based on 2014 ones)/newtext/BuildingText.xml</File>
+    <File md5="F7213E28A8F28FA1993FDF988C6C832C" import="0">civs (based on 2014 ones)/newtext/CivilopediaText.xml</File>
+    <File md5="8A3A69B3484A7C8224220AF06ED981D9" import="0">civs (based on 2014 ones)/newtext/CivText.xml</File>
+    <File md5="49AFF677D4AC776C28B7EB62594CD23B" import="0">civs (based on 2014 ones)/newtext/DiploText.xml</File>
+    <File md5="F9FE5E36297801A2663ED1384AD97650" import="0">civs (based on 2014 ones)/XML/Buildings/BuildingClasses.xml</File>
+    <File md5="968159BE75DFC8C7FF27A97358654121" import="0">civs (based on 2014 ones)/XML/Buildings/ModernBuildings.xml</File>
+    <File md5="6DD71DE1C8D996B3C7DE4B6E17C166F2" import="0">civs (based on 2014 ones)/XML/GameInfo/MinorCivs.xml</File>
+    <File md5="0572820572389CE8728ADAB4B08265B8" import="0">civs (based on 2014 ones)/XML/Leaders/leader stuff/Diplomacy_Responses.xml</File>
+    <File md5="D524C0C231C85BC947A01C64CEA9ED39" import="1">civs (based on 2014 ones)/XML/Leaders/leader stuff/NewLeaderAtlasArt/2021Atlas128.dds</File>
+    <File md5="5B26804F74D6849A46D0011C3F7F76AC" import="1">civs (based on 2014 ones)/XML/Leaders/leader stuff/NewLeaderAtlasArt/2021Atlas256.dds</File>
+    <File md5="4E00514244A05878956EB08100687F7B" import="1">civs (based on 2014 ones)/XML/Leaders/leader stuff/NewLeaderAtlasArt/2021Atlas45.dds</File>
+    <File md5="4853C491F39C86BFC72F35D131951A4A" import="1">civs (based on 2014 ones)/XML/Leaders/leader stuff/NewLeaderAtlasArt/2021Atlas64.dds</File>
+    <File md5="D689210A53A6D0A6ACF5CC0780A4D3F1" import="1">civs (based on 2014 ones)/XML/Leaders/leader stuff/NewLeaderAtlasArt/2021Atlas80.dds</File>
+    <File md5="8B5823A21E568ABBE54AF46A2D83322E" import="1">civs (based on 2014 ones)/XML/Leaders/leader stuff/2021LeaderAtlas.xml</File>
+    <File md5="98CD03AE0A0BE7C785C218852B31F065" import="0">civs (based on 2014 ones)/XML/Leaders/leader stuff/NewTraits.xml</File>
+    <File md5="33302C600432FA4B5B87BF1ABFA4AB0C" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Abbott_Scene.xml</File>
+    <File md5="95280507418D15DE8DA8C676765D73DD" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/AlSaud_Scene.xml</File>
+    <File md5="2FEE4F7578A16A6126F44A4C9FC455EF" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Cameron_Scene.xml</File>
+    <File md5="F6E1548B0EE6245AD6E1CA50CA985122" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Erdogan_Scene.xml</File>
+    <File md5="800D3A58FB03C9112480FF062D259534" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Harper_Scene.xml</File>
+    <File md5="17C909D7A60772F7745D4886752987A0" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Hollande_Scene.xml</File>
+    <File md5="1AAC85E4ACAEDBC0286C97E9F51ECEE4" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Hussain_Scene.xml</File>
+    <File md5="9FDA8AC79E2003CF5FA08D3FD3ADAC3F" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Kim_Scene.xml</File>
+    <File md5="535F88E58ADF586153777E78C8DD958F" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Merkel_Scene.xml</File>
+    <File md5="CCC6C11D13D191DA9FB7E07DBDC8ABDC" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Netanyahu_Scene.xml</File>
+    <File md5="CD963041E6FD7A8E83BC07528C671368" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Nieto_Scene.xml</File>
+    <File md5="DFCEBBCDA7F69C24CBE96616593440C5" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Obama_Scene.xml</File>
+    <File md5="F97B70101CE57CF34334C1BBB4A8C09E" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Park_Scene.xml</File>
+    <File md5="532F14A8942B849C3C68A6D25F652B9E" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Putin_Scene.xml</File>
+    <File md5="09E449B781EDDE2591F5AC83C0541FB3" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Rouhani_Scene.xml</File>
+    <File md5="B253F4E8CC81EEB7319545F8E665C45E" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Rousseff_Scene.xml</File>
+    <File md5="1A3A71E279E797B43DF0C1312DC86469" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Shinzo_Scene.xml</File>
+    <File md5="D0D4081328AFE8BD8912A69912808D56" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Singh_Scene.xml</File>
+    <File md5="E47E94E7A7041D992502D9DD2E5B45DE" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Sisi_Scene.xml</File>
+    <File md5="BA194AF6318DB2397B538415C8B4D70E" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Xi_Scene.xml</File>
+    <File md5="81733B140495DF4FDB7046091CEA22DD" import="1">civs (based on 2014 ones)/XML/Leaders/leaderscenes/Yudhoyono_Scene.xml</File>
+    <File md5="BD53ACA844FB3CCA474D379485B09822" import="0">civs (based on 2014 ones)/newtext/UnitText3.xml</File>
+    <File md5="773285BB13A144D3A03B4A69C1CD4633" import="0">civs (based on 2014 ones)/newtext/UnitText2.xml</File>
+    <File md5="56810CB34A6E9433A720E363430C1AAA" import="0">civs (based on 2014 ones)/newtext/LeaderText.xml</File>
+    <File md5="D32372294D678071EE8A06EE17EF5325" import="0">civs (based on 2014 ones)/newtext/Other Languages/ChineseText.xml</File>
+    <File md5="D7F55A91D769125E872377CF20F5D3CD" import="0">civs (based on 2014 ones)/newtext/Other Languages/FrenchText.xml</File>
+    <File md5="3194EC434313B169AAC62F08E0053418" import="0">civs (based on 2014 ones)/newtext/Other Languages/GermanText.xml</File>
+    <File md5="BA8C742CD498B56743FEC9773999568C" import="0">civs (based on 2014 ones)/newtext/Other Languages/ItalianText.xml</File>
+    <File md5="B0987AB6349F6593C180EBA2990177CD" import="0">civs (based on 2014 ones)/newtext/Other Languages/JapaneseText.xml</File>
+    <File md5="682AE704044DDC45D4D4700129D20A29" import="0">civs (based on 2014 ones)/newtext/Other Languages/KoreanText.xml</File>
+    <File md5="C8F8A21E122980DB515003AA030529E5" import="0">civs (based on 2014 ones)/newtext/Other Languages/PolishText.xml</File>
+    <File md5="CA23FF93411B52A24AEAB4467AAF7795" import="0">civs (based on 2014 ones)/newtext/Other Languages/RussianText.xml</File>
+    <File md5="BF64F563F7F9CF1687CCB319BE3F380B" import="0">civs (based on 2014 ones)/newtext/Other Languages/SpanishText.xml</File>
+    <File md5="FED04D04AFA5A73AF8A76BA0ED41F808" import="0">civs (based on 2014 ones)/newtext/PromotionText.xml</File>
+    <File md5="7A504257814081CB6100962EF33B6E7B" import="0">civs (based on 2014 ones)/newtext/TraitText.xml</File>
+    <File md5="5FCE483C9E8A8D57DF37924E644CB124" import="0">civs (based on 2014 ones)/newtext/UnitText1.xml</File>
+    <File md5="6ADF6660CB77391A5FC11CA1DC2BF366" import="0">civs (based on 2014 ones)/Units/NewPromotions.xml</File>
+    <File md5="F7EC863641536BB71619CD0F6B9418E3" import="0">civs (based on 2014 ones)/Units/UnitClasses.xml</File>
+    <File md5="74B55B3C96723A68EEDEA8B083D50DBC" import="1">civs (based on 2014 ones)/XML/Art/civ5artdefines_viseffects.xml</File>
+    <File md5="033D3F98FCF0085812A36845F076B36D" import="1">civs (based on 2014 ones)/XML/Art/Unit_Art_Defines.xml</File>
+    <File md5="5519826CBA2FE7A4A184505BA1F29397" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_America.xml</File>
+    <File md5="9E1C2AC94BCF5FBE145A3CC17B69942C" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Australia.xml</File>
+    <File md5="ED11DA51B4F127E5B1143E2A310DBBD9" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Brazil.xml</File>
+    <File md5="F596B95332B3715AB2548E23EE6AB414" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Canada.xml</File>
+    <File md5="343D3A48B09647CF8C63967F17E66BE0" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_China.xml</File>
+    <File md5="9CD64B9CC6D1E54436FB875B841BF721" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Egypt.xml</File>
+    <File md5="DF6CA0ECFE670A26511B6DE4BAD7A666" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_France.xml</File>
+    <File md5="5D7448F87289E8548761D9F8D8C2BD7E" import="1">civs (based on 2014 ones)/XML/Civilizations/Civ_Germany.xml</File>
+    <File md5="29589DC8AF1910F89D811930B583370F" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_India.xml</File>
+    <File md5="024976B5A8CFECB81D432E72249D31E4" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Indonesia.xml</File>
+    <File md5="449788EFCDAC1315BCA9040D45B940B7" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Iran.xml</File>
+    <File md5="73D3917B9854E1A5C9C9C1969FAB9FCF" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Israel.xml</File>
+    <File md5="02340E414A99647B4B6ABB0FE9AF5552" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Japan.xml</File>
+    <File md5="822C051B850FC0DD73B1EBD30B63637B" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Mexico.xml</File>
+    <File md5="88430D5875379ED761369DCBE2CEB61B" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_North_Korea.xml</File>
+    <File md5="3D91D09FDCF8EA626E953ED01448B72D" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Pakistan.xml</File>
+    <File md5="E9DFEF6E3EF2A77A3AF60A0C2907B258" import="1">civs (based on 2014 ones)/XML/Civilizations/Civ_Russia.xml</File>
+    <File md5="E8B97F830935E528A83EAC5D4535AD62" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Saudi_Arabia.xml</File>
+    <File md5="890E9E39DC436E0B0928C96A62B3CEB2" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_South_Korea.xml</File>
+    <File md5="13E1A6A308FF994F04C25EF16E160DCD" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Turkey.xml</File>
+    <File md5="02CBEE42CFD4132EEB56DB537E71C924" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_UK.xml</File>
+    <File md5="AA014798AC8EAD93310F9AC1BC80AF6F" import="0">civs (based on 2014 ones)/XML/GameInfo/CityDistance.xml</File>
+    <File md5="736B737823E179F4A37F2931E060F10B" import="0">civs (based on 2014 ones)/XML/Interface/PlayerColors.xml</File>
+    <File md5="6410C5BEA3E82C29321C9CCB5CA9CEBC" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Abbott.xml</File>
+    <File md5="5535374805666A6CCE61B1B7EFA61B34" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_AlSaud.xml</File>
+    <File md5="8A4AAAF845B93980D270CB33055B33D4" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Cameron.xml</File>
+    <File md5="EC9E1947050422D1BA39300C4FEF7D93" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Erdogan.xml</File>
+    <File md5="9D4D73F9852C6B75974EF7210ACFD0BC" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Harper.xml</File>
+    <File md5="342CA90828E03536B72853686072631A" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Hollande.xml</File>
+    <File md5="2A20FE205A75FDC13BFC6634B8007604" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Hussain.xml</File>
+    <File md5="3296D80CC2D1E873BDEAA93A86F8FF04" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Kim.xml</File>
+    <File md5="95C5712F7BEA962874CB162F97B73921" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Merkel.xml</File>
+    <File md5="91D5A7BD750CE6E63825E39D774766A8" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Netanyahu.xml</File>
+    <File md5="9EDD3D100B400EFD2DB961BEDF23F946" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Nieto.xml</File>
+    <File md5="9C0BE8EECC5F5D3EF88FCABF8B273737" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Obama.xml</File>
+    <File md5="01DB49B62DB75A1C3B834455DBA8AC2E" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Park.xml</File>
+    <File md5="74C84C1878CCA344619E2765A8B1620B" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Rouhani.xml</File>
+    <File md5="67709E956D54FCD3E5957789F01C969C" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Rousseff.xml</File>
+    <File md5="6C3746CC665887061FD2B48DDE86E71E" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Shinzo.xml</File>
+    <File md5="19B9835D1F389848509839A064E5C108" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Singh.xml</File>
+    <File md5="62D5C3AD6B28A92FE54AAABF1195818B" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Yudhoyono.xml</File>
+    <File md5="119326B1EB9E06F5232151DDE2AFB5A2" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Putin.xml</File>
+    <File md5="8373A2FE6A87EEF026A6E35E32914161" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Sisi.xml</File>
+    <File md5="6A96C2911C7EEAF6C71EED43255A0166" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Xi.xml</File>
+    <File md5="ED778522069674A37AB3AF8E5F2D7BE0" import="1">cruise missile/Art/TomahawkCM128.dds</File>
+    <File md5="E7E2A7F35AFFE2347A51BB2393BB49BE" import="1">cruise missile/Art/TomahawkCM256.dds</File>
+    <File md5="1E328E39DC3202956B9D6349666960BF" import="1">cruise missile/Art/TomahawkCM45.dds</File>
+    <File md5="36E97CB72DB981F07CBA15F54283FA23" import="1">cruise missile/Art/TomahawkCM64.dds</File>
+    <File md5="C4973E5867CE18C4626ACEEC4EB17820" import="1">cruise missile/Art/TomahawkCM80.dds</File>
+    <File md5="F30E4B716EB1F6368EA4EB0F3D2B8974" import="1">cruise missile/XML/GameInfo/IconTextureAtlas.xml</File>
+    <File md5="A367027B677E90DE50317F8BDBB7784D" import="0">cruise missile/XML/Units/TomahawkCruiseMissile.xml</File>
+    <File md5="7AD8AE9DB061D605C5FA6F87CBE452B6" import="1">DPurdy/ART/AC130/C130.dds</File>
+    <File md5="A8D5493E664CE321705D3EF68296032E" import="1">DPurdy/ART/AC130/C130.fxsxml</File>
+    <File md5="F62A56B62EE9E3B40CF677284F7E0952" import="1">DPurdy/ART/AC130/C130.gr2</File>
+    <File md5="20A20E4F27D63D5E486EA41C219A8440" import="1">DPurdy/ART/AC130/AC130.xml</File>
+    <File md5="81ED6C252C01F62D2CD18AF440089E55" import="1">DPurdy/ART/Atlases/ChinaIconsModernAtlas128.dds</File>
+    <File md5="275E8925BA850A082304AE622452E53B" import="1">DPurdy/ART/Atlases/ChinaIconsModernAtlas256.dds</File>
+    <File md5="32BF868D6370BE6B144D171E68C177CD" import="1">DPurdy/ART/Atlases/ChinaIconsModernAtlas32.dds</File>
+    <File md5="61572BA7F66B1FBAA73464B4DF6C0A0D" import="1">DPurdy/ART/Atlases/ChinaIconsModernAtlas45.dds</File>
+    <File md5="51044B179516603A23DFDEEE7DDE7D74" import="1">DPurdy/ART/Atlases/ChinaIconsModernAtlas64.dds</File>
+    <File md5="7D3FEDD8406AD5EA4F4DB121B8BF14FD" import="1">DPurdy/ART/Atlases/ChinaIconsModernAtlas80.dds</File>
+    <File md5="D23B01B831B94BAFD9249DF1303F7BF1" import="1">DPurdy/ART/Atlases/ChinaIconsModernUnits2Atlas128.dds</File>
+    <File md5="87F72A2CDEF50ED33681BBAF96F48646" import="1">DPurdy/ART/Atlases/ChinaIconsModernUnits2Atlas256.dds</File>
+    <File md5="5F0D0F53DDC171B6E27DA3A09FC62943" import="1">DPurdy/ART/Atlases/ChinaIconsModernUnits2Atlas32.dds</File>
+    <File md5="5393D229B35BF49A134DD26EFD24740E" import="1">DPurdy/ART/Atlases/ChinaIconsModernUnits2Atlas45.dds</File>
+    <File md5="C8C7493C891C4D7DD35ECCB4823089A1" import="1">DPurdy/ART/Atlases/ChinaIconsModernUnits2Atlas64.dds</File>
+    <File md5="DA4A5A489DF3DF126431F9AE3234FAB6" import="1">DPurdy/ART/Atlases/ChinaIconsModernUnits2Atlas80.dds</File>
+    <File md5="2313287DEDE3093FC292E0AA032428E8" import="1">DPurdy/ART/Atlases/ChinaIconsModernUnitsAtlas128.dds</File>
+    <File md5="46B97A0D9CB179D940709B6C1A0F7A77" import="1">DPurdy/ART/Atlases/ChinaIconsModernUnitsAtlas256.dds</File>
+    <File md5="F61CEF788E281967584A8E40CDF2E596" import="1">DPurdy/ART/Atlases/ChinaIconsModernUnitsAtlas32.dds</File>
+    <File md5="2E70207292413D51EAC4313CA303C53A" import="1">DPurdy/ART/Atlases/ChinaIconsModernUnitsAtlas45.dds</File>
+    <File md5="5347878D013988F5EF5F3F3E95AAA90F" import="1">DPurdy/ART/Atlases/ChinaIconsModernUnitsAtlas64.dds</File>
+    <File md5="C3EA0B7D33B66A2CF46EAC56CA6B6D0E" import="1">DPurdy/ART/Atlases/ChinaIconsModernUnitsAtlas80.dds</File>
+    <File md5="D15D0705EFF1649CC535D635B5855DF1" import="1">DPurdy/ART/Atlases/CHI_Art_Defines.sql</File>
+    <File md5="740B20665A662D760FBEBD13D13FA2F1" import="1">DPurdy/ART/Atlases/CivPutinModernAtlas128.dds</File>
+    <File md5="45C1DAFAD60ED0B6F4DBFF60934EF0F5" import="1">DPurdy/ART/Atlases/CivPutinModernAtlas256.dds</File>
+    <File md5="B7B13D0C92A61CD66D058521393FE80F" import="1">DPurdy/ART/Atlases/CivPutinModernAtlas32.dds</File>
+    <File md5="5D259F0B7732ED40F0A6B6ABB84C9BE8" import="1">DPurdy/ART/Atlases/CivPutinModernAtlas45.dds</File>
+    <File md5="14497FDD0A3F33A2A66E5D9B8398DB27" import="1">DPurdy/ART/Atlases/CivPutinModernAtlas64.dds</File>
+    <File md5="A2E7E13A0BD325CCF577BD30829DD862" import="1">DPurdy/ART/Atlases/CivPutinModernAtlas80.dds</File>
+    <File md5="147A561AE7FE36D1CD7B4C750552854D" import="1">DPurdy/ART/Atlases/China_NewIcons.xml</File>
+    <File md5="324671379EDA987C6D79D1B8DF22D9B3" import="1">DPurdy/ART/Atlases/NK_UnitAtlas.xml</File>
+    <File md5="8457B89F2D3CEB71558E2F92E0F74118" import="1">DPurdy/ART/Atlases/NK_Modern_Atlas_128.dds</File>
+    <File md5="5BD962335CDBA606546FC7B9000FBA19" import="1">DPurdy/ART/Atlases/NK_Modern_Atlas_16.dds</File>
+    <File md5="16EDF0D8F33E6359D4411C49202467F9" import="1">DPurdy/ART/Atlases/NK_Modern_Atlas_24.dds</File>
+    <File md5="92B590D006C110DC15B40BD08353026E" import="1">DPurdy/ART/Atlases/NK_Modern_Atlas_256.dds</File>
+    <File md5="397671674F04B32ED8E32D63C422ECC6" import="1">DPurdy/ART/Atlases/NK_Modern_Atlas_32.dds</File>
+    <File md5="67D370043E33F1A750AD8B27D298E65F" import="1">DPurdy/ART/Atlases/NK_Modern_Atlas_45.dds</File>
+    <File md5="49EA5D98A2B2281164DAEDECE2F31227" import="1">DPurdy/ART/Atlases/NK_Modern_Atlas_48.dds</File>
+    <File md5="F9D9EEDD9976C3E01C7632A452D8AA0E" import="1">DPurdy/ART/Atlases/NK_Modern_Atlas_64.dds</File>
+    <File md5="00A2951AE0C61464F5CB741C331D07DB" import="1">DPurdy/ART/Atlases/NK_Modern_Atlas_80.dds</File>
+    <File md5="D7FB7EEC5C1EE799EE106E2F9135986F" import="1">DPurdy/ART/Atlases/Russia_NewIcons.xml</File>
+    <File md5="2723C2A4FD412C4C9D86B155FBD6DBA1" import="1">DPurdy/ART/Atlases/Spetsnaz_32.dds</File>
+    <File md5="048A1A50C8C591FA813E61F08C486BE8" import="1">DPurdy/ART/Atlases/UnitIconsModernAtlasPurdy128.dds</File>
+    <File md5="75382EA6414C233CA6D92F527EDBB9BF" import="1">DPurdy/ART/Atlases/UnitIconsModernAtlasPurdy256.dds</File>
+    <File md5="681A5E2C2AC410EBC6B8EE27AF0F4083" import="1">DPurdy/ART/Atlases/UnitIconsModernAtlasPurdy45.dds</File>
+    <File md5="F2F4D20669CD51855986D55E65FE2E92" import="1">DPurdy/ART/Atlases/UnitIconsModernAtlasPurdy64.dds</File>
+    <File md5="F93B0C11557FFF6B4C86CAF3A48AD389" import="1">DPurdy/ART/Atlases/UnitIconsModernAtlasPurdy80.dds</File>
+    <File md5="84F94442E292272375B1141ECBB49352" import="1">DPurdy/ART/CAIC Z-10/z-10.dds</File>
+    <File md5="64A1A1EBF4D7970C69FAAF4D3CE5B565" import="1">DPurdy/ART/CAIC Z-10/Z10.fxsxml</File>
+    <File md5="8A416B05284578AFFC949A6EA26B82B7" import="1">DPurdy/ART/CAIC Z-10/Z10.gr2</File>
+    <File md5="70276F9E93F29C179146F1B461E73C31" import="1">DPurdy/ART/Centauro/b1centauro_hull_d.dds</File>
+    <File md5="4926E546DE114FF20761AD5A2CFCC112" import="1">DPurdy/ART/Centauro/b1centauro_wheels_d.dds</File>
+    <File md5="25EEC7D474D5657FAE45250DB4FBA7DE" import="1">DPurdy/ART/Centauro/Centauro.fxsxml</File>
+    <File md5="9D0D87054FCA7C58180DC9E7E7215E23" import="1">DPurdy/ART/Centauro/Centauro.gr2</File>
+    <File md5="152E13C893FFA2173279A064E2E49675" import="1">DPurdy/ART/Centauro/Centauro.xml</File>
+    <File md5="40E5DCAB154CC2689628682FF9C5C2B2" import="1">DPurdy/ART/Centauro/glass_lights_atlas_d.dds</File>
+    <File md5="F382417E5F9B7EE78FABCFBE66C7140C" import="1">DPurdy/ART/Centauro/p3dm.ru_Tex_1492_0.dds</File>
+    <File md5="9309774C33232FFC6E47E09F56BDD3C5" import="1">DPurdy/ART/Edited_Animations/edited_aim_attack_city_to_run.dge</File>
+    <File md5="FA9CE373BB700CFCD8F0FA3A955B1E69" import="1">DPurdy/ART/Edited_Animations/edited_aim_attack_to_run_graph.dge</File>
+    <File md5="BA4F6AEB27527AB47CC284B27C8288A8" import="1">DPurdy/ART/Edited_Animations/edited_aim_bombard_defend_loop_graph.dge</File>
+    <File md5="933E4A224EFE615D537517EFE06B34BC" import="1">DPurdy/ART/Edited_Animations/edited_aim_civilian_activate_captured.dge</File>
+    <File md5="87476FD4384999BCCBF43AEEF9B3A652" import="1">DPurdy/ART/Edited_Animations/edited_aim_civilian_death_final.dge</File>
+    <File md5="9AB143ED19D8B61A7794C90D5D65EE97" import="1">DPurdy/ART/Edited_Animations/edited_aim_civilian_enter_bombard_defend.dge</File>
+    <File md5="7BCAF33AE57FA6E4F56F767E1799955E" import="1">DPurdy/ART/Edited_Animations/edited_aim_civilian_state_01.fsmxml</File>
+    <File md5="CD02EC91E73F396297C2B3434A8BA034" import="1">DPurdy/ART/Edited_Animations/edited_aim_combat_ready_graph.dge</File>
+    <File md5="6B4338103039DFBD431A44C89DA198D6" import="1">DPurdy/ART/Edited_Animations/edited_aim_death_final_graph.dge</File>
+    <File md5="F9F109E1E43FD75DFC765D9B3A43CE48" import="1">DPurdy/ART/Edited_Animations/edited_aim_death_graph.dge</File>
+    <File md5="014FBFBCB17012BEC0B32D9FFDBF721E" import="1">DPurdy/ART/Edited_Animations/edited_aim_enter_bombard_defend_graph.dge</File>
+    <File md5="7A5A0ADFBBB05D6E4FB126383988B264" import="1">DPurdy/ART/Edited_Animations/edited_aim_enter_combat_ready_graph.dge</File>
+    <File md5="34488A641F9D948D865BBECF8B3878DF" import="1">DPurdy/ART/Edited_Animations/edited_aim_enter_fortify.dge</File>
+    <File md5="ADAECB630FF73EEFBBE3EE3661F1819C" import="1">DPurdy/ART/Edited_Animations/edited_aim_enter_sleep_civilian.dge</File>
+    <File md5="F245B80AAC985C0011FEE5CBF3FB25DF" import="1">DPurdy/ART/Edited_Animations/edited_aim_fidgets_graph.dge</File>
+    <File md5="65FED4E2E20D7512D6B5E92C1CD37EF7" import="1">DPurdy/ART/Edited_Animations/edited_aim_fortify_fidget_graph.dge</File>
+    <File md5="F758D65157483D32C6763F817B216937" import="1">DPurdy/ART/Edited_Animations/edited_aim_fortify_graph.dge</File>
+    <File md5="C2C8D0ADFA388980A03E814BF2B335F5" import="1">DPurdy/ART/Edited_Animations/edited_aim_fortify_leave_graph.dge</File>
+    <File md5="AD4E2A013238410D8FCE2666AEB1DC08" import="1">DPurdy/ART/Edited_Animations/edited_aim_fortify_to_idle_a.dge</File>
+    <File md5="EF6168FF0903555EDCBB9FD626CFB00F" import="1">DPurdy/ART/Edited_Animations/edited_aim_idle_graph.dge</File>
+    <File md5="268797759660DA55A0F792A966EB586B" import="1">DPurdy/ART/Edited_Animations/edited_aim_idle_offset_continue_true_graph.dge</File>
+    <File md5="C4D8B3EB164B5525B92514645521D0C3" import="1">DPurdy/ART/Edited_Animations/edited_aim_leave_bombard_defend_trans_idle_a_graph.dge</File>
+    <File md5="189E34C23C7A19F2C190E1ACB4212C91" import="1">DPurdy/ART/Edited_Animations/edited_aim_leave_combat_ready.dge</File>
+    <File md5="225D164523FE1270306005CCD71B075A" import="1">DPurdy/ART/Edited_Animations/edited_aim_melee_attacks.dge</File>
+    <File md5="71E511A38054110B5D9A23B311AC0104" import="1">DPurdy/ART/Edited_Animations/edited_aim_modern_ship_attacks.dge</File>
+    <File md5="BA0D234DE017F5CEB6DEF37CE7DFE384" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_attack_city_to_run.dge</File>
+    <File md5="75D8FBC3A2C4D56B1089F20A2E9D9DA1" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_attack_to_run_graph.dge</File>
+    <File md5="82C3CE94F7827159DEA80CCF8AAF5D9E" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_bombard_defend_loop_graph.dge</File>
+    <File md5="FF8A929D15C8ECE5089A806AFBC80C8E" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_civilian_activate_captured.dge</File>
+    <File md5="1AE83D5303F9671277D4FEC7F327A2BB" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_civilian_death_final.dge</File>
+    <File md5="0021307C276C3516A57BBADDAC07ACE7" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_civilian_enter_bombard_defend.dge</File>
+    <File md5="C3686411D2E96A715267F9A5C72A5EB1" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_combat_ready_graph.dge</File>
+    <File md5="FE5B902745DEE0860ECEE5BA421D141F" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_death_final_graph.dge</File>
+    <File md5="21659FCED7A08D6FB464A693D0E82597" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_death_graph.dge</File>
+    <File md5="B66FF4B10706BE666A916B917D14AC83" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_enter_bombard_defend_graph.dge</File>
+    <File md5="9B18015ACB470CD66C3294FDA203C27E" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_enter_combat_ready_graph.dge</File>
+    <File md5="FD1B5EABA624344B944CD37BD71DE110" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_enter_fortify.dge</File>
+    <File md5="2470ABA98F462C27DD3C1AC013BD3AC6" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_enter_sleep_civilian.dge</File>
+    <File md5="04680D47D3519A5FFB950F1147D7B1D4" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_fidgets_graph.dge</File>
+    <File md5="327CB90C3BCF5BAC71F77DA677997631" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_fortify_fidget_graph.dge</File>
+    <File md5="998F9D5F9FCAFE31E97022C5C50C67E8" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_fortify_graph.dge</File>
+    <File md5="39370F05801D7D017D605CE224EE11E7" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_fortify_leave_graph.dge</File>
+    <File md5="7BC464D9DF686D87145362DEE0F68A04" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_fortify_to_idle_a.dge</File>
+    <File md5="EF3E7C919600B18CDC0D6F1BCDD45F64" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_idle_graph.dge</File>
+    <File md5="2F7C2570D10BD4E5879F105F9BB3BC53" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_idle_offset_continue_true_graph.dge</File>
+    <File md5="7AAA31587E2E15A0B887A31C861D4B45" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_leave_bombard_defend_trans_idle_a_graph.dge</File>
+    <File md5="4BB9881AAB8B9F3571AA787BB89B4FF1" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_leave_combat_ready.dge</File>
+    <File md5="2937CE1A002CB18C85FA2E3E63221139" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_melee_attacks.dge</File>
+    <File md5="E538938BAD81B88082C8DF076514653E" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_modern_ship_attacks.dge</File>
+    <File md5="DBFC96AE4406957395EC439CEFF8584A" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_running_loop.dge</File>
+    <File md5="BD96EBE9953A41BD78D450DC26561AFC" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_run_no_charge_loop.dge</File>
+    <File md5="91A772D3D07C64329ED801632EB689C7" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_run_start_civilian.dge</File>
+    <File md5="C017AA3F2D83AAB3B6B939B6418071A3" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_start_running.dge</File>
+    <File md5="34D584D857E6CBA51D87EE2FD6950EC6" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_stop_running.dge</File>
+    <File md5="8D3450B63AF23F48CF9DEDC3B586B022" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_stop_running_civilian.dge</File>
+    <File md5="500F6DEDBDB767CAE8C964DBEE647459" import="1">DPurdy/ART/Edited_Animations/edited_aim_ms_transitions_for_idles.dge</File>
+    <File md5="A64E86033B61613B4F39979D5603E65F" import="1">DPurdy/ART/Edited_Animations/edited_aim_running_loop.dge</File>
+    <File md5="E38EAF3E95C835B93C7E7849A7F4F23B" import="1">DPurdy/ART/Edited_Animations/edited_aim_run_no_charge_loop.dge</File>
+    <File md5="9432853873B222F5AEF1CE53C1CD98DA" import="1">DPurdy/ART/Edited_Animations/edited_aim_run_start_civilian.dge</File>
+    <File md5="BCF1F945C0CBE7A1C9F62E5B46F84F99" import="1">DPurdy/ART/Edited_Animations/edited_aim_start_running.dge</File>
+    <File md5="7B0232A8BE345EB899FF221FBD7BDCFB" import="1">DPurdy/ART/Edited_Animations/edited_aim_stop_running.dge</File>
+    <File md5="38B813F99CCD01B77FB798D2AFE91571" import="1">DPurdy/ART/Edited_Animations/edited_aim_stop_running_civilian.dge</File>
+    <File md5="2506D6C118D6A9FB915723F731C95FD4" import="1">DPurdy/ART/Edited_Animations/edited_aim_transitions_for_idles.dge</File>
+    <File md5="E38F763EEDD8E5CA2320278CC1641F42" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_antiair_vehicle_1gun.ftsxml</File>
+    <File md5="1091C411BFCA66D5EE74CEFFD6EE64DC" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_antiair_vehicle_2gun.ftsxml</File>
+    <File md5="948F20768997973457FAD6CF0F58645E" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_antiair_vehicle_3gun.ftsxml</File>
+    <File md5="76CCDC691B5CBE0C4F3A85BF0E796AA5" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_antiair_vehicle_4gun.ftsxml</File>
+    <File md5="EDA5989385F1C83D85AD44E2B8028A1E" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_artillery.ftsxml</File>
+    <File md5="AB180DC6BFF8E18757D23D554F80784A" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_battleship.ftsxml</File>
+    <File md5="15D16F16B2DA12C59E1DB7565EBAC0ED" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_battleship_4turret.ftsxml</File>
+    <File md5="57B853C5D7F32E9A1000E2F1341916A0" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_Cruiser.ftsxml</File>
+    <File md5="6E0AFDF33543EE37A4770E8903EF3DCB" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_destroyer.ftsxml</File>
+    <File md5="206D2B57E712C46A9B2B06BC024BA5F4" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_EarlyJet.ftsxml</File>
+    <File md5="DE8146AC44DE6C704F0728782C1AE500" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_EarlyTank_1gun.ftsxml</File>
+    <File md5="609CE0B64FB4B5781695009F0D913A51" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_EarlyTank_2gun.ftsxml</File>
+    <File md5="6903919CC91F1C38BC07B661FDCF73AB" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_fighter_2Propellers.ftsxml</File>
+    <File md5="57E688AF2606E958CA088BD229D43F5B" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_infantry.ftsxml</File>
+    <File md5="5B811AF5596286D7B6DAD0FE8E8FA53B" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_jetfighter.ftsxml</File>
+    <File md5="DD04F56BC976D1CC6D925C1677DCF2A2" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_Katyusha.ftsxml</File>
+    <File md5="A08730646EFA18C9E3385EE7D59EA9DC" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_modernarmor.ftsxml</File>
+    <File md5="6E33E758B853E1114BB487111B8FA075" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_paratrooper.ftsxml</File>
+    <File md5="212745C0D1059F32FAC334A46B790713" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_paratrooper_mg.ftsxml</File>
+    <File md5="108FD3B4BAAB4A605BF70CCD44F20E8B" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_tank.ftsxml</File>
+    <File md5="2B8DD37B99816431055263F820529E18" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_tank_lightfire.ftsxml</File>
+    <File md5="2C9B80EF7FD70EFAA250F616A4316DC2" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_tank_mg_1gun.ftsxml</File>
+    <File md5="CCEE19B5A0E7AE186838E1A5A0EE0D33" import="1">DPurdy/ART/Edited_Animations/edited_fx_triggers_tank_mg_2gun.ftsxml</File>
+    <File md5="B233D27FC1FA1DB1127E263DC20D30DB" import="1">DPurdy/ART/Edited_Animations/edited_mechanized_aim_state_01.fsmxml</File>
+    <File md5="75C5BA4CEC139C9EAFA47AE912EAB3EC" import="1">DPurdy/ART/Edited_Animations/edited_modern_ship_aim_state_01.fsmxml</File>
+    <File md5="5B8FBDD532486EB60ECB727286CA7706" import="1">DPurdy/ART/Edited_Animations/fx_triggers_modernspetsnaz.ftsxml</File>
+    <File md5="FFBDF70B3E5632CB8856DE382A8B504C" import="1">DPurdy/ART/Edited_Animations/fx_triggers_t15armata.ftsxml</File>
+    <File md5="10FBE81A38F4D40FBB262AA7848681E8" import="1">DPurdy/ART/Edited_Animations/Spetsnaz_ModernInfantry_Attack.gr2</File>
+    <File md5="82C1973B3CED9ACEFFFE2C2003A603D4" import="1">DPurdy/ART/Edited_Animations/Spetsnaz_ModernInfantry_Bombard_Defense.gr2</File>
+    <File md5="4E5C1205401B54CBE76140F440D3200D" import="1">DPurdy/ART/Edited_Animations/Spetsnaz_ModernInfantry_DeathA.gr2</File>
+    <File md5="5D434BEDA164FA4674D624BBD5D5D2A1" import="1">DPurdy/ART/Edited_Animations/Spetsnaz_ModernInfantry_DeathA_Idle.gr2</File>
+    <File md5="90EEA8E512E8E0B848BD323FE8A99780" import="1">DPurdy/ART/Edited_Animations/Spetsnaz_ModernInfantry_DeathB.gr2</File>
+    <File md5="0208C41187615F90A266AB8AF44EFF0A" import="1">DPurdy/ART/Edited_Animations/Spetsnaz_ModernInfantry_DeathB_Idle.gr2</File>
+    <File md5="17FA15D5AF19204D2FBDDBDF0BCD6313" import="1">DPurdy/ART/Edited_Animations/Spetsnaz_ModernInfantry_Fidget.gr2</File>
+    <File md5="B63A001D59F2A07B413BB02898D2E656" import="1">DPurdy/ART/Edited_Animations/Spetsnaz_ModernInfantry_Fortify.gr2</File>
+    <File md5="4DB8C1D2B17255833878519BA8CF4568" import="1">DPurdy/ART/Edited_Animations/Spetsnaz_ModernInfantry_Fortify_Idle.gr2</File>
+    <File md5="A6DDF301AB9DFC99838E77EC71416A0C" import="1">DPurdy/ART/Edited_Animations/Spetsnaz_ModernInfantry_Idle.gr2</File>
+    <File md5="DCB52786F02DF0FE8C8C64A68733041A" import="1">DPurdy/ART/Edited_Animations/Spetsnaz_ModernInfantry_Run.gr2</File>
+    <File md5="FFBDF70B3E5632CB8856DE382A8B504C" import="1">DPurdy/ART/Japan/Type89/fx_triggers_type89.ftsxml</File>
+    <File md5="F15998C79AC5343E13BCE4E3FF5368CF" import="1">DPurdy/ART/Japan/Type89/Type89.dds</File>
+    <File md5="511748517B6C0DA6CD47D3DD646EF594" import="1">DPurdy/ART/Japan/Type89/type89.fxsxml</File>
+    <File md5="7485ABA9DC42F4EE138F22F04BBA9FC2" import="1">DPurdy/ART/Japan/Type89/Type89.gr2</File>
+    <File md5="89F5044ACB1B6595FAD49C6E318A0807" import="1">DPurdy/ART/Japan/Type90/Type90.dds</File>
+    <File md5="E8314E6B4AA9B5B2C20AB622B6810A0D" import="1">DPurdy/ART/Japan/Type90/Type90.fxsxml</File>
+    <File md5="38E898F2DFC163F942393AA7443B103C" import="1">DPurdy/ART/Japan/Type90/Type90.gr2</File>
+    <File md5="19C8E8CDD49655811F306E260CB0752C" import="1">DPurdy/ART/JAP_Icons/CivShinzoModernAtlas128.dds</File>
+    <File md5="1FF1A6748A7557373716948B6F6CB295" import="1">DPurdy/ART/JAP_Icons/CivShinzoModernAtlas256.dds</File>
+    <File md5="B4EE6B78B566681F622E470AFFF71456" import="1">DPurdy/ART/JAP_Icons/CivShinzoModernAtlas32.dds</File>
+    <File md5="19EFAE079AC537B6CB690C14B1CBDC5D" import="1">DPurdy/ART/JAP_Icons/CivShinzoModernAtlas45.dds</File>
+    <File md5="6EEE71D1001F584A96EE02AA901ED6CE" import="1">DPurdy/ART/JAP_Icons/CivShinzoModernAtlas64.dds</File>
+    <File md5="E4A9D3908828583527582550AD3486C5" import="1">DPurdy/ART/JAP_Icons/CivShinzoModernAtlas80.dds</File>
+    <File md5="AB8BDACCAC34C9528F5A46412D17D1FC" import="1">DPurdy/ART/JAP_Icons/JapanIconsModernAtlas128.dds</File>
+    <File md5="4E03E90EE68A99C37C2094785E21080D" import="1">DPurdy/ART/JAP_Icons/JapanIconsModernAtlas16.dds</File>
+    <File md5="CE4149D1F1CB01DAFB262E0650598BDD" import="1">DPurdy/ART/JAP_Icons/JapanIconsModernAtlas24.dds</File>
+    <File md5="AFB7A814E22AD915BE624EE9C2D49AC8" import="1">DPurdy/ART/JAP_Icons/JapanIconsModernAtlas256.dds</File>
+    <File md5="8A1EF968EC7CD8BC1AB6D31C5793AA44" import="1">DPurdy/ART/JAP_Icons/JapanIconsModernAtlas32.dds</File>
+    <File md5="3DF75EDD90D5ED631002735BB18092A3" import="1">DPurdy/ART/JAP_Icons/JapanIconsModernAtlas45.dds</File>
+    <File md5="3B05B2C5DF7D71C25B77702CD43992E3" import="1">DPurdy/ART/JAP_Icons/JapanIconsModernAtlas48.dds</File>
+    <File md5="0CF6E9989A449302178DCD1D70279F1E" import="1">DPurdy/ART/JAP_Icons/JapanIconsModernAtlas64.dds</File>
+    <File md5="EE54D174BA98EA97C67AB1BD287041DD" import="1">DPurdy/ART/JAP_Icons/JapanIconsModernAtlas80.dds</File>
+    <File md5="63216ED41D0306351792F7E083F6D02F" import="1">DPurdy/ART/JAP_Icons/JFD_JapanShinzo_AlphaAtlas_128.dds</File>
+    <File md5="436168E9E21176978AFC6EF6758AF852" import="1">DPurdy/ART/JAP_Icons/JFD_JapanShinzo_AlphaAtlas_16.dds</File>
+    <File md5="742661E7A4C7579FBA0151298A04BE43" import="1">DPurdy/ART/JAP_Icons/JFD_JapanShinzo_AlphaAtlas_22.dds</File>
+    <File md5="2461F1C55AAAD7BB2176DB2861C7AAA6" import="1">DPurdy/ART/JAP_Icons/JFD_JapanShinzo_AlphaAtlas_24.dds</File>
+    <File md5="179E965614C36C296A830A5C5006D718" import="1">DPurdy/ART/JAP_Icons/JFD_JapanShinzo_AlphaAtlas_256.dds</File>
+    <File md5="DBC3D3258C5FF97BAFA3A455441D0E42" import="1">DPurdy/ART/JAP_Icons/JFD_JapanShinzo_AlphaAtlas_32.dds</File>
+    <File md5="43CED952FC73250910699EF78FAE9DF9" import="1">DPurdy/ART/JAP_Icons/JFD_JapanShinzo_AlphaAtlas_45.dds</File>
+    <File md5="0C00578A7E37AFF4EEA46C67C69B54F9" import="1">DPurdy/ART/JAP_Icons/JFD_JapanShinzo_AlphaAtlas_48.dds</File>
+    <File md5="DA0F4781E83C3F34F19B22D6389C247D" import="1">DPurdy/ART/JAP_Icons/JFD_JapanShinzo_AlphaAtlas_64.dds</File>
+    <File md5="237E4DC17F498551C6C897023C243011" import="1">DPurdy/ART/JAP_Icons/JFD_JapanShinzo_AlphaAtlas_80.dds</File>
+    <File md5="FFBDF70B3E5632CB8856DE382A8B504C" import="1">DPurdy/ART/K21/fx_triggers_k21.ftsxml</File>
+    <File md5="DCF49572502C299A83C4EC118D2F5F72" import="1">DPurdy/ART/K21/K21.fxsxml</File>
+    <File md5="0A141BDC269C46084DB7FE9EC004DCE4" import="1">DPurdy/ART/K21/K21.gr2</File>
+    <File md5="9FA874870CF4074FB1614643836B7753" import="1">DPurdy/ART/K21/K21_New_K21_BaseColor copy.dds</File>
+    <File md5="6E6F18A0309305CC9D0628A282960B80" import="1">DPurdy/ART/K21/K21_New_K21_Height copy.dds</File>
+    <File md5="5744CE9AE52DDFBF3E7572D92D229F80" import="1">DPurdy/ART/K21/K21_New_K21_Metallic copy.dds</File>
+    <File md5="F90932E19DD92527F61BD1C2644A4310" import="1">DPurdy/ART/K21/K21_New_K21_Normal copy.dds</File>
+    <File md5="D92630A5431A06A2A63333D26424B855" import="1">DPurdy/ART/K21/K21_New_K21_Roughness copy.dds</File>
+    <File md5="2DB5A00C3E1DE1960923921DBA528783" import="1">DPurdy/ART/K2/K2Panther.fxsxml</File>
+    <File md5="E0527AADBD16DBC98D306D8609FAFFCE" import="1">DPurdy/ART/K2/K2Panther.gr2</File>
+    <File md5="27B7FA87E4EA4C773385A40334CC27C0" import="1">DPurdy/ART/K2/k2skin01.dds</File>
+    <File md5="B432A82CFD367E0416B15C7C24EB07EB" import="1">DPurdy/ART/Ka-52/KA52.dds</File>
+    <File md5="7BA14AA5B27DFF7FFA84F5E2B2B2DA5F" import="1">DPurdy/ART/Ka-52/KA52.fxsxml</File>
+    <File md5="A959BD2ABC47743A0F2265DE32C24F52" import="1">DPurdy/ART/Ka-52/KA52.gr2</File>
+    <File md5="89B968D04E7880761F2681EABD324339" import="1">DPurdy/ART/KFX/KFX.dds</File>
+    <File md5="799A62EC4836D486D38437BC78D4D165" import="1">DPurdy/ART/KFX/KFX.fxsxml</File>
+    <File md5="664B360770FC06CB5CCEC4DCA8B87F4F" import="1">DPurdy/ART/KFX/KFX.gr2</File>
+    <File md5="CC96347140C91876DBF0E2E5B80BD510" import="1">DPurdy/ART/M2020/M2020 Base Color.dds</File>
+    <File md5="69088C73C39897B722BD71B1F6EC7ABF" import="1">DPurdy/ART/M2020/M2020 Metallic.dds</File>
+    <File md5="BC4F233D17EA327B590410809E8A975B" import="1">DPurdy/ART/M2020/M2020 Normal.dds</File>
+    <File md5="D85739969552DB0BE82BB759EA955409" import="1">DPurdy/ART/M2020/M2020 Roughness.dds</File>
+    <File md5="B0431BC031E27E14C823CFE43D05B06D" import="1">DPurdy/ART/M2020/M2020.fxsxml</File>
+    <File md5="F64DB51463FF8B7D8F5CB256B24CB4B0" import="1">DPurdy/ART/M2020/M2020.gr2</File>
+    <File md5="7D54219BF6F9DB786158E3C629AE947F" import="1">DPurdy/ART/Mig21/jetfighter_256.dds</File>
+    <File md5="61378C9AA724D2751C7FBFF861359E4A" import="1">DPurdy/ART/Mig21/jetfighter_damaged.dds</File>
+    <File md5="575026998C021BEDF633E98485A0ECDF" import="1">DPurdy/ART/Mig21/jetfighter_glossmap.dds</File>
+    <File md5="5D1556285CF0BA45E100239090B77495" import="1">DPurdy/ART/Mig21/Mig21Tx_rus.dds</File>
+    <File md5="4D490C08F27D5028B0E1380E3C37BFEA" import="1">DPurdy/ART/Mig21/MiG21USSR.xml</File>
+    <File md5="9BD9E1A6043A3CE62D8231DF3028B6F9" import="1">DPurdy/ART/Mig21/MiG_29USSR.fxsxml</File>
+    <File md5="BB55860855BD0A348718CB4284EAA570" import="1">DPurdy/ART/Mig21/MiG_29USSR.gr2</File>
+    <File md5="7F8BBDEF113C8E3238EDF57C112127B9" import="1">DPurdy/ART/ROK_Icons/KoreaIconsModernAtlas128.dds</File>
+    <File md5="1B4D60BCE1F876C8A93567708DED714F" import="1">DPurdy/ART/ROK_Icons/KoreaIconsModernAtlas256.dds</File>
+    <File md5="2AED1E8A35563133202CE74050648F9B" import="1">DPurdy/ART/ROK_Icons/KoreaIconsModernAtlas2_128.dds</File>
+    <File md5="2412F5989FCAD59C93B194CA46F69D9D" import="1">DPurdy/ART/ROK_Icons/KoreaIconsModernAtlas2_256.dds</File>
+    <File md5="2DBB84DA2D481F893DF869A036BAF7F1" import="1">DPurdy/ART/ROK_Icons/KoreaIconsModernAtlas2_32.dds</File>
+    <File md5="9011199DBCCAB4278660F28C23E36AD8" import="1">DPurdy/ART/ROK_Icons/KoreaIconsModernAtlas2_45.dds</File>
+    <File md5="DA4A30A61E078FD5D77DB137D3445937" import="1">DPurdy/ART/ROK_Icons/KoreaIconsModernAtlas2_64.dds</File>
+    <File md5="FBEB5AF1F2B8A8B1C091D0E276BF0466" import="1">DPurdy/ART/ROK_Icons/KoreaIconsModernAtlas2_80.dds</File>
+    <File md5="98B7DDD2F9F6AFA1C5F5738BD496C54C" import="1">DPurdy/ART/ROK_Icons/KoreaIconsModernAtlas32.dds</File>
+    <File md5="B323E3345B61A0AD89E45C2E014D65B7" import="1">DPurdy/ART/ROK_Icons/KoreaIconsModernAtlas45.dds</File>
+    <File md5="F7D9CCFD5DC796F95F425DCB251222FE" import="1">DPurdy/ART/ROK_Icons/KoreaIconsModernAtlas64.dds</File>
+    <File md5="A29AFBA2B78719182EC4908CC1FEF0C3" import="1">DPurdy/ART/ROK_Icons/KoreaIconsModernAtlas80.dds</File>
+    <File md5="845A6FD52E31E5612028DF5368EB0DB9" import="1">DPurdy/ART/T14/T14 big tonk_Material.001_BaseColor_result.dds</File>
+    <File md5="DBF03CCD9909D5D783B7C79DBB029595" import="1">DPurdy/ART/T14/T14.fxsxml</File>
+    <File md5="1A3ABD8B9FB3822E2A790C70195867AA" import="1">DPurdy/ART/T14/T14.gr2</File>
+    <File md5="F3DA52809FFD75A57215FD31B8EC9C10" import="1">DPurdy/ART/T14/T14_Art.xml</File>
+    <File md5="066048FC62904CF6FC63DDC2F63EBEDC" import="1">DPurdy/ART/T15/T15.dds</File>
+    <File md5="5777C5B7E7513ABC9FD9A7A2BA395084" import="1">DPurdy/ART/T15/T15Armata.fxsxml</File>
+    <File md5="27A28A93B6578361B85D3A36295D7B70" import="1">DPurdy/ART/T15/T15Armata.gr2</File>
+    <File md5="7E88CA0F5FBABE91AA09E7CF2D060C53" import="1">DPurdy/ART/Type08/Type08.dds</File>
+    <File md5="2E0582A298603FDEE5596BEADB7AA970" import="1">DPurdy/ART/Type08/Type08.fxsxml</File>
+    <File md5="870F4BDFFD2B77A658A8B93B6E741614" import="1">DPurdy/ART/Type08/Type08.gr2</File>
+    <File md5="29E2C9F777DA4B6988BB44C0F9ED80EF" import="1">DPurdy/ART/Type99/Type99.dds</File>
+    <File md5="2A0606FE539EF41C4489DC4F48A2621C" import="1">DPurdy/ART/Type99/Type99.fxsxml</File>
+    <File md5="1E85783CE41B0AEABC87E50E426EB1AE" import="1">DPurdy/ART/Type99/Type99.gr2</File>
+    <File md5="AE76B19C7FB1D42AF93C87FC10E23955" import="1">DPurdy/ART/UpdatedRussia/ART/BMD unwrapped_lambert10SG_BaseColor.dds</File>
+    <File md5="E660A0BCDA96D1DAE6B4A569844D9C1E" import="1">DPurdy/ART/UpdatedRussia/ART/BMD unwrapped_lambert10SG_Height.dds</File>
+    <File md5="CF754B51D1394EA3DFA8AFD9E88E3057" import="1">DPurdy/ART/UpdatedRussia/ART/BMD unwrapped_lambert10SG_Metallic.dds</File>
+    <File md5="175B7A730908A80C6F8B400431605CEA" import="1">DPurdy/ART/UpdatedRussia/ART/BMD unwrapped_lambert10SG_Normal.dds</File>
+    <File md5="20AFA2AA574499BAC5DC0110241CB5FE" import="1">DPurdy/ART/UpdatedRussia/ART/BMD unwrapped_lambert10SG_Roughness.dds</File>
+    <File md5="317BC581E54A1B180773CE17C279F6F5" import="1">DPurdy/ART/UpdatedRussia/ART/BMD4.fxsxml</File>
+    <File md5="062146A1466FCD4158E48EDE934D075D" import="1">DPurdy/ART/UpdatedRussia/ART/BMD4.gr2</File>
+    <File md5="1762E6674FD33D727924AECA20E8A8E2" import="1">DPurdy/ART/UpdatedRussia/ART/e_None_BaseColor.dds</File>
+    <File md5="F9EAB055B364A1F709453193D6FFA56F" import="1">DPurdy/ART/UpdatedRussia/ART/e_None_Metallic.dds</File>
+    <File md5="7A1ADEF92BD80BFC5A7D7978CE90D816" import="1">DPurdy/ART/UpdatedRussia/ART/e_None_Normal.dds</File>
+    <File md5="E968EDA6C0F249B1CC0C58BF2871DDBD" import="1">DPurdy/ART/UpdatedRussia/ART/e_None_Roughness.dds</File>
+    <File md5="FFBDF70B3E5632CB8856DE382A8B504C" import="1">DPurdy/ART/UpdatedRussia/ART/fx_triggers_bmd4.ftsxml</File>
+    <File md5="0C759F1CED95795CCFBE40C6BD9A963C" import="1">DPurdy/ART/UpdatedRussia/ART/no_gloss.dds</File>
+    <File md5="F8025704367570B3C4D4142588723F49" import="1">DPurdy/ART/UpdatedRussia/ART/quick_None_Metallic.dds</File>
+    <File md5="ABCA19DCF6E72F8E11C69A1E78A43B7A" import="1">DPurdy/ART/UpdatedRussia/ART/Russai UV_None_BaseColor.dds</File>
+    <File md5="81E0C120AF2BE011B912D52472544C05" import="1">DPurdy/ART/UpdatedRussia/ART/Russai UV_None_Height.dds</File>
+    <File md5="146CE1230DF2FFDA5556C6E74C86CEC0" import="1">DPurdy/ART/UpdatedRussia/ART/Russai UV_None_Metallic.dds</File>
+    <File md5="C5DE7C6DBABB7AF47952764BC036AAC4" import="1">DPurdy/ART/UpdatedRussia/ART/Russai UV_None_Normal.dds</File>
+    <File md5="68EEF707171E79274F2CB4D58BBD7150" import="1">DPurdy/ART/UpdatedRussia/ART/Russai UV_None_Roughness.dds</File>
+    <File md5="496F74F85F2145A398AF86869BE84B81" import="1">DPurdy/ART/UpdatedRussia/ART/SU final_None_BaseColor.dds</File>
+    <File md5="9FD2BA2BBFDEBBD7A9571189AEE03FC3" import="1">DPurdy/ART/UpdatedRussia/ART/SU final_None_Metallic.dds</File>
+    <File md5="A83A4F5CFFE4B8C009C3DB70D4EF388D" import="1">DPurdy/ART/UpdatedRussia/ART/SU final_None_Normal.dds</File>
+    <File md5="707E88822E3426952967F83241E96D4B" import="1">DPurdy/ART/UpdatedRussia/ART/SU final_None_Roughness.dds</File>
+    <File md5="2BCD20873122A04F1A3E6B26776A6333" import="1">DPurdy/ART/UpdatedRussia/ART/SU57.fxsxml</File>
+    <File md5="749724BB36304FD16F1BE4E1D882C470" import="1">DPurdy/ART/UpdatedRussia/ART/SU57.gr2</File>
+    <File md5="FD821C95A4BB4C28F0799206B6223566" import="1">DPurdy/ART/UpdatedRussia/ART/SU75.fxsxml</File>
+    <File md5="B4DF52C66D7761043F45AE43FEEB0550" import="1">DPurdy/ART/UpdatedRussia/ART/SU75.gr2</File>
+    <File md5="1C10DABF875903E65321C1560280A566" import="1">DPurdy/ART/UpdatedRussia/BMD_Icon.dds</File>
+    <File md5="C32BB4E5A49BB7CB820721F4EC5821EF" import="1">DPurdy/ART/UpdatedRussia/RUSTrooper_Icon.dds</File>
+    <File md5="7916CF9A773C7A9029E1205F04841D8A" import="1">DPurdy/ART/UpdatedRussia/RUS_Modern_Atlas_128.dds</File>
+    <File md5="B0B9FB05D3EFAEC22EBD30A81BDE58E4" import="1">DPurdy/ART/UpdatedRussia/RUS_Modern_Atlas_16.dds</File>
+    <File md5="2F3C8B4A6CE6F5EA102C79160ED76154" import="1">DPurdy/ART/UpdatedRussia/RUS_Modern_Atlas_24.dds</File>
+    <File md5="08C7638A05CD2BD08ADC205D369CA8F4" import="1">DPurdy/ART/UpdatedRussia/RUS_Modern_Atlas_256.dds</File>
+    <File md5="12690B0A1C8E7923176DAF6F300EBC0B" import="1">DPurdy/ART/UpdatedRussia/RUS_Modern_Atlas_32.dds</File>
+    <File md5="3F209D6928CBB2D813A58E2AFC935380" import="1">DPurdy/ART/UpdatedRussia/RUS_Modern_Atlas_45.dds</File>
+    <File md5="8997AA8631458FEB3ED8C6DE887A0A42" import="1">DPurdy/ART/UpdatedRussia/RUS_Modern_Atlas_48.dds</File>
+    <File md5="2025DEA781683E8ABC1E05F8D48981C6" import="1">DPurdy/ART/UpdatedRussia/RUS_Modern_Atlas_64.dds</File>
+    <File md5="0B3BD8BA1983A27D5EE8669016AE8B14" import="1">DPurdy/ART/UpdatedRussia/RUS_Modern_Atlas_80.dds</File>
+    <File md5="FFBDF70B3E5632CB8856DE382A8B504C" import="1">DPurdy/ART/VTT-323/fx_triggers_vtt.ftsxml</File>
+    <File md5="8426D3DC780831F35A7F1707A63C65E9" import="1">DPurdy/ART/VTT-323/VTT.fxsxml</File>
+    <File md5="D176CF1BB2737126CFFB12C63E8B3A0E" import="1">DPurdy/ART/VTT-323/VTT.gr2</File>
+    <File md5="9D8CCEE1B0F722A1F270A7325254FEDB" import="1">DPurdy/ART/VTT-323/vttbase.dds</File>
+    <File md5="E163F243095676AB8D8CA41CA0FCA819" import="1">DPurdy/ART/VTT-323/vttmetallic.dds</File>
+    <File md5="6ABCBFBC7DB54132D606AA88C64FF8D2" import="1">DPurdy/ART/VTT-323/vttnormal.dds</File>
+    <File md5="3B8B139D25AA4AE283490F54E14BD05A" import="1">DPurdy/ART/VTT-323/vttroughness.dds</File>
+    <File md5="A5A9E6916CECB38555EC0D505D3BCE0F" import="1">DPurdy/BMP3/BMP3.dds</File>
+    <File md5="F74824CFE33A88C219059632EED40EC6" import="1">DPurdy/BMP3/BMP3.fxsxml</File>
+    <File md5="C4BFAB7C370866D73E04F744D75F1CCD" import="1">DPurdy/BMP3/BMP3.gr2</File>
+    <File md5="FFBDF70B3E5632CB8856DE382A8B504C" import="1">DPurdy/BMP3/fx_triggers_bmp3.ftsxml</File>
+    <File md5="44E92A57ED2BC6F60ADEABD5E349A9C8" import="1">DPurdy/BMP3/BMP3.xml</File>
+    <File md5="38E609BF9593EF32E8740D30156A056D" import="1">DPurdy/China J31/Art/J31.fxsxml</File>
+    <File md5="B47500B50FBD8E13B3239C36BF14A32E" import="1">DPurdy/China J31/Art/J31.gr2</File>
+    <File md5="77957D668D41203106AB66BA575FC5A8" import="1">DPurdy/China J31/Art/J31New.dds</File>
+    <File md5="7D8AC7B0D9911D632FAFD27DB348714B" import="1">DPurdy/China J31/Art/su57.xml</File>
+    <File md5="3CDADD379B8F7F2CE4463254B73AA1AE" import="1">DPurdy/Leopard1/Leopard1.xml</File>
+    <File md5="8EB9D18B31D1D2E3B7074A7260D8B8F8" import="1">DPurdy/Leopard1/Leopard1.dds</File>
+    <File md5="C2C246915E88BEDFD3F11000450D31E8" import="1">DPurdy/Leopard1/Leopard1.fxsxml</File>
+    <File md5="49070A8798A750E6CD870CCFC59422DD" import="1">DPurdy/Leopard1/Leopard1.gr2</File>
+    <File md5="2C7709E4EC18E18A419B51AF75918D81" import="0">DPurdy/M60/M60.xml</File>
+    <File md5="43B696FA25D42B2476DAD0E8FBF0011D" import="1">DPurdy/M60/M60.dds</File>
+    <File md5="4F95232ED04B9E1FD862C464C9A9178E" import="1">DPurdy/M60/M60.fxsxml</File>
+    <File md5="E05E77D8BEE4442C7D4F3FF472F3F449" import="1">DPurdy/M60/M60.gr2</File>
+    <File md5="58B5B72D07137DC912DF8C76C3AB1BBA" import="1">DPurdy/Puma/Art/Art_Defines_Unit.xml</File>
+    <File md5="302560FEA31ADDCBDC9E07702108E66C" import="1">DPurdy/Puma/Art/Base.dds</File>
+    <File md5="FFBDF70B3E5632CB8856DE382A8B504C" import="1">DPurdy/Puma/Art/fx_triggers_Puma.ftsxml</File>
+    <File md5="5B5B0526BC32A2DC7A55FF2BD3815EE5" import="1">DPurdy/Puma/Art/Marder_sref.dds</File>
+    <File md5="82B5D2FAC295BE55FF100240A98B4442" import="1">DPurdy/Puma/Art/Metallic.dds</File>
+    <File md5="F18D64C6F16D0B9E9F8FEDB2A01ABFB7" import="1">DPurdy/Puma/Art/Normal.dds</File>
+    <File md5="2485FC42D5A029C4811C6D2B833D19A7" import="1">DPurdy/Puma/Art/Puma.fxsxml</File>
+    <File md5="8F086153DDCB4CD6E6C8DB0B6FE7FDC6" import="1">DPurdy/Puma/Art/Puma.gr2</File>
+    <File md5="77637B6FFD29D9C9E94E6CE744BDA3F4" import="1">DPurdy/Puma/Art/puma.nb2</File>
+    <File md5="DB0FA1CA718796DB795B95B22B0EA3C6" import="1">DPurdy/Puma/Art/Roughness.dds</File>
+    <File md5="C115EF3C456266C61FB2BA67C35C3B9E" import="1">DPurdy/T-55 Enigma/AO_result.dds</File>
+    <File md5="2949319268D3E2AB77F31C280BEB8DB9" import="1">DPurdy/T-55 Enigma/Icons/DSaddamAlpha_128.dds</File>
+    <File md5="A5CF5C6EF4C7CCBE2B973FB1B11B629E" import="1">DPurdy/T-55 Enigma/Icons/DSaddamAlpha_16.dds</File>
+    <File md5="E282F0A5134D9D6152C370BFCB70DCB4" import="1">DPurdy/T-55 Enigma/Icons/DSaddamAlpha_24.dds</File>
+    <File md5="5DBAC454645CECB3E20F917E48C67188" import="1">DPurdy/T-55 Enigma/Icons/DSaddamAlpha_32.dds</File>
+    <File md5="EFCC15E1E1FD0C05FBB9C355916C1398" import="1">DPurdy/T-55 Enigma/Icons/DSaddamAlpha_45.dds</File>
+    <File md5="2AB656197AEF52F1F31C6941CA657A01" import="1">DPurdy/T-55 Enigma/Icons/DSaddamAlpha_48.dds</File>
+    <File md5="45AB6D77D771B6689E7E74CBCEA353F2" import="1">DPurdy/T-55 Enigma/Icons/DSaddamAlpha_64.dds</File>
+    <File md5="AEC5154EE4154944B1B992170CBFDA58" import="1">DPurdy/T-55 Enigma/Icons/DSaddamAlpha_80.dds</File>
+    <File md5="8A03F48CF6FDE0BBBBB877756D941C56" import="1">DPurdy/T-55 Enigma/Icons/DSaddamIcons_128.dds</File>
+    <File md5="BC99BA8AEBF0A3386020CBD8D41E2D0A" import="1">DPurdy/T-55 Enigma/Icons/DSaddamIcons_256.dds</File>
+    <File md5="FB4391FCEE342317EA81693C09D9413B" import="1">DPurdy/T-55 Enigma/Icons/DSaddamIcons_32.dds</File>
+    <File md5="123B226FD40005F302294B29AB87E40B" import="1">DPurdy/T-55 Enigma/Icons/DSaddamIcons_45.dds</File>
+    <File md5="FD2B4D162C9B273F7B3860A84DD7946B" import="1">DPurdy/T-55 Enigma/Icons/DSaddamIcons_64.dds</File>
+    <File md5="7739445721BB18BD6A1CB60CE3A1D7FC" import="1">DPurdy/T-55 Enigma/Icons/DSaddamIcons_80.dds</File>
+    <File md5="0DD60CB5B59630457124C2D2F3AAB4D6" import="1">DPurdy/T-55 Enigma/Icons/SaddamH_Atlases.sql</File>
+    <File md5="B1EEE545573C05DBD2E495998CDB0C30" import="1">DPurdy/T-55 Enigma/T55Enigma.fxsxml</File>
+    <File md5="721CC3C9BA5DA0809072F04BBF69EB59" import="1">DPurdy/T-55 Enigma/T55Enigma.gr2</File>
+    <File md5="2CB99C71152CAC00745807DFBFBB7722" import="1">DPurdy/T-55 Enigma/T55Enigma_Art.xml</File>
+    <File md5="90E4A1A9F6859BA227F8EBEF4AAB1B98" import="1">DPurdy/T-55 Enigma/Tank 12_None_BaseColor_result.dds</File>
+    <File md5="C5E27C809D7758D07328976365442C03" import="1">DPurdy/T-55 Enigma/Tank 12_None_Metallic_result.dds</File>
+    <File md5="57A2C65F999B5C9A8C9F6D9C0B26AB7F" import="1">DPurdy/T-55 Enigma/Tank 12_None_Normal_result.dds</File>
+    <File md5="FAB83A12DE942967F0EA3B1F8E494677" import="1">DPurdy/T-55 Enigma/Tank 12_None_Roughness_result.dds</File>
+    <File md5="71A265205C0FDE5172A72E3B5351A97A" import="1">DPurdy/T80/T80.xml</File>
+    <File md5="5818FCBE66CAE8EB1566DEB5B507DD8C" import="1">DPurdy/T80/T72.dds</File>
+    <File md5="766210DA0D3E6705CE8824B8E417F85B" import="1">DPurdy/T80/T80.fxsxml</File>
+    <File md5="54A13E31088A5728E1813E3B9D29F63A" import="1">DPurdy/T80/T80.gr2</File>
+    <File md5="59046EBBB2F311D01E569F487C806925" import="1">DPurdy/T80/t80u.dds</File>
+    <File md5="077895C8CD639D1554691BC0839B95A3" import="0">DPurdy/XML/CHI_GameDefines.sql</File>
+    <File md5="268DFB6E4E5E8308A4DCFE232071ABF9" import="1">DPurdy/XML/civ5artdefines_viseffects.xml</File>
+    <File md5="003539B5ADDDEBFCB5F200463F4BACAC" import="1">DPurdy/XML/Japan_NewIcons.xml</File>
+    <File md5="0027539C3DBC1644F37EC1959E25ECAC" import="1">DPurdy/XML/JAP_ArtDefines.xml</File>
+    <File md5="44596172250BB94A6D67EC7EFAF60231" import="0">DPurdy/XML/JAP_GameDefines.sql</File>
+    <File md5="B998E536633BCB7B214CE3D9D51048D8" import="0">DPurdy/XML/MBRussia_GameDefines.sql</File>
+    <File md5="B893EDBAA95E0F2BC44FEE888BB7EB83" import="1">DPurdy/XML/NK_Art_defines.xml</File>
+    <File md5="CC1BBAC104F15DB5E50CD2A4BD366D02" import="1">DPurdy/XML/ROK_Art_Defines.sql</File>
+    <File md5="3A167971F27A980DACF54BA12AC2D100" import="0">DPurdy/XML/ROK_GameDefines.sql</File>
+    <File md5="9FA57079EB474A3FE71943946FE0B2E4" import="1">DPurdy/XML/Russia_ArtDefinesUnit.xml</File>
+    <File md5="93C1A884DAB9ABC7646C4DD0EAC4C4AC" import="1">DPurdy/XML/RUS_Art_defines.xml</File>
+    <File md5="D4ADB9691BDABF82A32B2B55F03EF2F0" import="0">Italy (Rome)/Civilization.xml</File>
+    <File md5="F6A3734E23F556AB449649A03EDC5A27" import="1">Italy (Rome)/Draghi_Scene.xml</File>
+    <File md5="A26E46205F9EA4657CCA9D662F3A8167" import="0">Italy (Rome)/Leader.xml</File>
+    <File md5="7A0EEF482A8C000DC71FFD4EAB9B5A90" import="0">Italy (Rome)/Trait.xml</File>
+    <File md5="6E3D685AF7FA6978E42D48C40932E826" import="0">Italy (Rome)/Units.xml</File>
+    <File md5="74B55B3C96723A68EEDEA8B083D50DBC" import="0">jet bomber and UAV (2014 civs)/art/civ5artdefines_viseffects.xml</File>
+    <File md5="5B811AF5596286D7B6DAD0FE8E8FA53B" import="1">jet bomber and UAV (2014 civs)/art/Drone/edited_fx_triggers_jetfighter.ftsxml</File>
+    <File md5="A8D818212DEF10FF499B93C51F5EFD0F" import="1">jet bomber and UAV (2014 civs)/art/Drone/SV_UAV.dds</File>
+    <File md5="25508B471913335C68040D5530CDA408" import="1">jet bomber and UAV (2014 civs)/art/Drone/UAV.dds</File>
+    <File md5="90DF67F1E343BB93D85AFED78C12E1F2" import="1">jet bomber and UAV (2014 civs)/art/Drone/UAV.fxsxml</File>
+    <File md5="F4883E68FD3C96A8EBD0C18DCF6DB79E" import="1">jet bomber and UAV (2014 civs)/art/Drone/uav.gr2</File>
+    <File md5="FA6D61D0AB7AF957EF09E8CA7DA1D638" import="1">jet bomber and UAV (2014 civs)/art/Drone/UAVatlas128.dds</File>
+    <File md5="ADF4D54987AC6EC6B9F4654624326FCD" import="1">jet bomber and UAV (2014 civs)/art/Drone/UAVatlas256.dds</File>
+    <File md5="E55DE3DE2A81BF86E8A8E37F5FF314FF" import="1">jet bomber and UAV (2014 civs)/art/Drone/UAVatlas32.dds</File>
+    <File md5="7763F0960003B5A0568707C423FE73D8" import="1">jet bomber and UAV (2014 civs)/art/Drone/UAVatlas45.dds</File>
+    <File md5="C60F3988BEF7B401DF6FA37A88AA0E4B" import="1">jet bomber and UAV (2014 civs)/art/Drone/UAVatlas64.dds</File>
+    <File md5="38224851BE5EE8A2D30F6199C103A3D7" import="1">jet bomber and UAV (2014 civs)/art/Drone/UAVatlas80.dds</File>
+    <File md5="E67EC2B0DCD3D94063F3720CBE02018A" import="1">jet bomber and UAV (2014 civs)/art/Drone/UAV_SREF.dds</File>
+    <File md5="5B672D1A8C98089201D9C0680C3D8600" import="1">jet bomber and UAV (2014 civs)/art/jet bomber/B52.dds</File>
+    <File md5="85DA270D56771841D9F895FA86C953BA" import="1">jet bomber and UAV (2014 civs)/art/jet bomber/B52.fxsxml</File>
+    <File md5="CEF5304A4B810775B212CD1C2E4B9AD8" import="1">jet bomber and UAV (2014 civs)/art/jet bomber/B52.gr2</File>
+    <File md5="73470599AF8B50B5C5160760B3D53179" import="1">jet bomber and UAV (2014 civs)/art/jet bomber/B52atlas128.dds</File>
+    <File md5="456C7348F0C5E8AC0069DB92D62A918E" import="1">jet bomber and UAV (2014 civs)/art/jet bomber/B52atlas256.dds</File>
+    <File md5="0BA90D764BEEDB3FF7E8607E82D05186" import="1">jet bomber and UAV (2014 civs)/art/jet bomber/B52atlas32.dds</File>
+    <File md5="7BA1E7EDB6F4F9B31FD91BF8E2C55396" import="1">jet bomber and UAV (2014 civs)/art/jet bomber/B52atlas45.dds</File>
+    <File md5="C3E2A403B7F0F5C7DFE76502CAB92E1F" import="1">jet bomber and UAV (2014 civs)/art/jet bomber/B52atlas64.dds</File>
+    <File md5="92E287A7005891B166EEE32F30D6F99A" import="1">jet bomber and UAV (2014 civs)/art/jet bomber/B52atlas80.dds</File>
+    <File md5="3355C44C9175B4A247B5E0EAEDDE1723" import="1">jet bomber and UAV (2014 civs)/art/jet bomber/stealthbomber_gloss.dds</File>
+    <File md5="66948E411A81C7D64A654C5ACBF43532" import="1">jet bomber and UAV (2014 civs)/art/jet bomber/SV_B52.dds</File>
+    <File md5="90E2EB3B08F177B04F7BF87232FDA3EC" import="1">jet bomber and UAV (2014 civs)/art/UnitIconsModernAtlas128.dds</File>
+    <File md5="7240284806DA054DEEBDBB3227783EC8" import="1">jet bomber and UAV (2014 civs)/art/UnitIconsModernAtlas256.dds</File>
+    <File md5="49C043228E2193C9160F6D6DAEF04ED5" import="1">jet bomber and UAV (2014 civs)/art/UnitIconsModernAtlas45.dds</File>
+    <File md5="D2CEB4B0888E6D14E51A8DC6A48A001E" import="1">jet bomber and UAV (2014 civs)/art/UnitIconsModernAtlas64.dds</File>
+    <File md5="D0ECF1F7CF271BFE92A764CB88E4B11A" import="1">jet bomber and UAV (2014 civs)/art/UnitIconsModernAtlas80.dds</File>
+    <File md5="8CD577F903838946C5861AAB46B9C27B" import="0">jet bomber and UAV (2014 civs)/XML/GameInfo/B52IconTextureAtlases.xml</File>
+    <File md5="919F7175DD75D39CF78EF3CAC673DB84" import="1">jet bomber and UAV (2014 civs)/XML/GameInfo/CIV5IconTextureAtlases.xml</File>
+    <File md5="2BE27EF9C382FD58B4E871379322D3E0" import="1">Megamod assets/A10/A-10.fxsxml</File>
+    <File md5="B4FC49BD2EAD79B88796C888986CA760" import="1">Megamod assets/A10/A-10.gr2</File>
+    <File md5="210F0AAF9CCA036907E90DC209C525F7" import="1">Megamod assets/A10/A-10_diff.dds</File>
+    <File md5="6B32B7D4FEE94C70CDE92DC6490D1187" import="1">Megamod assets/A10/A-10_sref.dds</File>
+    <File md5="BD4A40EF833F38C52200577367065388" import="1">Megamod assets/A10/ICON_UNIT_A10_THUNDERBOLT_II_128.dds</File>
+    <File md5="3F64EBCE1CF2C7B90DC42E4EF9DE0352" import="1">Megamod assets/A10/ICON_UNIT_A10_THUNDERBOLT_II_256.dds</File>
+    <File md5="6CB0E67D80D60D7D9306D18E5C7D96FC" import="1">Megamod assets/A10/ICON_UNIT_A10_THUNDERBOLT_II_45.dds</File>
+    <File md5="5360DE175A4713E8C2924213DF5B257A" import="1">Megamod assets/A10/ICON_UNIT_A10_THUNDERBOLT_II_64.dds</File>
+    <File md5="D71B6CA338BD88B410EB7BC66C6B5C67" import="1">Megamod assets/A10/ICON_UNIT_A10_THUNDERBOLT_II_80.dds</File>
+    <File md5="3F99B32C205650D6E8B6A6993EECA156" import="1">Megamod assets/A10/UnitA10ThunderboltII.xml</File>
+    <File md5="3D01740E1E7595C532F2D088EC4152BD" import="1">Megamod assets/A129/ICON_UNIT_A129_MANGUSTA_128.dds</File>
+    <File md5="836680546134221FA8FB470CA1709D9E" import="1">Megamod assets/A129/ICON_UNIT_A129_MANGUSTA_256.dds</File>
+    <File md5="7346776E5AC3AC4B9CC41773E9076060" import="1">Megamod assets/A129/ICON_UNIT_A129_MANGUSTA_45.dds</File>
+    <File md5="75173FAEDADF9734D0B43DB7DB2A6DD0" import="1">Megamod assets/A129/ICON_UNIT_A129_MANGUSTA_64.dds</File>
+    <File md5="F2C2D8BAC3DDCF2B5E996226981CEFEC" import="1">Megamod assets/A129/ICON_UNIT_A129_MANGUSTA_80.dds</File>
+    <File md5="4B65299C45026D3D9DEB975AD30832F3" import="1">Megamod assets/A129/mangusta.fxsxml</File>
+    <File md5="D8B73FCDEEDB7D7E7469C4D385627BEF" import="1">Megamod assets/A129/Mangusta.gr2</File>
+    <File md5="AA8D8341D02DCE42D999A2555481EFDC" import="1">Megamod assets/A129/Mangusta_diff.dds</File>
+    <File md5="D66F713F0FFD5A474F52BCEB41313B80" import="1">Megamod assets/A129/Mangusta_sref.dds</File>
+    <File md5="072031291667F8854835A76BFBECACD1" import="1">Megamod assets/A129/UnitA129Mangusta.xml</File>
+    <File md5="E7F5DC1D699336245676AAF986BE0BA2" import="1">Megamod assets/AH1/cobra.fxsxml</File>
+    <File md5="3EB0186F2372718ECDF351477EFDCE58" import="1">Megamod assets/AH1/Cobra.gr2</File>
+    <File md5="E719D20FD2CF95A9F9D291A40466DAA2" import="1">Megamod assets/AH1/fx_triggers_cobra.ftsxml</File>
+    <File md5="D53771FE38BE395334F73F92A2438161" import="1">Megamod assets/AH1/gunship_128.dds</File>
+    <File md5="88F43C4564B9AC6BD99D9709D373E525" import="1">Megamod assets/AH1/gunship_128_gloss.dds</File>
+    <File md5="C7F2BB1FD4251151C2D3197575C30800" import="1">Megamod assets/AH1/ICON_UNIT_AH1_COBRA888_128.dds</File>
+    <File md5="EA43ADD4A6BD548D8BB95C57C8C21A3D" import="1">Megamod assets/AH1/ICON_UNIT_AH1_COBRA888_256.dds</File>
+    <File md5="2CADCD0812C5518EB056F4A4AA6B0302" import="1">Megamod assets/AH1/ICON_UNIT_AH1_COBRA888_45.dds</File>
+    <File md5="73661C3F92B9E4A8FEAB685CFC8F1761" import="1">Megamod assets/AH1/ICON_UNIT_AH1_COBRA888_64.dds</File>
+    <File md5="34F2FC76A22121AC54AF149CF47D69B0" import="1">Megamod assets/AH1/ICON_UNIT_AH1_COBRA888_80.dds</File>
+    <File md5="A4DC2FF3F70F3567C756EA5C2C002F5C" import="1">Megamod assets/AH1/UnitAH1Cobra888.xml</File>
+    <File md5="C77D130D2A662BDF5AB19BFCB7D5B05A" import="1">Megamod assets/Autocannone_90-53/Autocannone_90-53.blend</File>
+    <File md5="B62D08D39F25581B8856751AF9501B7B" import="1">Megamod assets/Autocannone_90-53/Autocannone_90-53.dds</File>
+    <File md5="B97ABCB2A147A3CD5306CCF8AAE9D316" import="1">Megamod assets/Autocannone_90-53/Autocannone_90-53.fxsxml</File>
+    <File md5="2401BC5CCFB4C4E2942A5ABFD80822FC" import="1">Megamod assets/Autocannone_90-53/Autocannone_90-53.gr2</File>
+    <File md5="915934B955230389DF5FE618D9F9BBEA" import="1">Megamod assets/Autocannone_90-53/ICON_UNIT_AUTOCANNONE_9053_AA888_128.dds</File>
+    <File md5="518E121ED472FD504B25C0C24A70D49F" import="1">Megamod assets/Autocannone_90-53/ICON_UNIT_AUTOCANNONE_9053_AA888_256.dds</File>
+    <File md5="0E7069E6FFF4E4B53719B8F0B5EB020B" import="1">Megamod assets/Autocannone_90-53/ICON_UNIT_AUTOCANNONE_9053_AA888_45.dds</File>
+    <File md5="BC54B6816945CDBD84227986C11A203C" import="1">Megamod assets/Autocannone_90-53/ICON_UNIT_AUTOCANNONE_9053_AA888_64.dds</File>
+    <File md5="ECCFA9A5521BEC3CB954A21CC15CF7D3" import="1">Megamod assets/Autocannone_90-53/ICON_UNIT_AUTOCANNONE_9053_AA888_80.dds</File>
+    <File md5="AC41C06BA721315512F26433220FEDF7" import="1">Megamod assets/Autocannone_90-53/no_gloss.dds</File>
+    <File md5="93D662F8EA47B671F1AAC617BB4E173A" import="1">Megamod assets/Autocannone_90-53/UnitAutocannone9053AA888.xml</File>
+    <File md5="EA3B066416912927C63BC0131C794E69" import="1">Megamod assets/BMP1/BMP2GreenTeam.dds</File>
+    <File md5="0B0AE2AE9FC06E6540282A521F65BCC3" import="1">Megamod assets/BMP1/BMP2GreenTeam.fxsxml</File>
+    <File md5="434A9645127DA3EF30CB1E70F1FEC23D" import="1">Megamod assets/BMP1/BMP2GreenTeam.gr2</File>
+    <File md5="6A16D73330412060248E971BB75F4E02" import="1">Megamod assets/BMP1/BMP2SREF.dds</File>
+    <File md5="FFBDF70B3E5632CB8856DE382A8B504C" import="1">Megamod assets/BMP1/fx_triggers_bmp2.ftsxml</File>
+    <File md5="20B71D4F643E4BD70E2C40F4EEE61967" import="1">Megamod assets/BMP1/ICON_UNIT_BMP2888_128.dds</File>
+    <File md5="DC8E64BE8C488CABFF55A806B99FCB27" import="1">Megamod assets/BMP1/ICON_UNIT_BMP2888_256.dds</File>
+    <File md5="2B5E19DA760B63B83DFFE11A40550966" import="1">Megamod assets/BMP1/ICON_UNIT_BMP2888_45.dds</File>
+    <File md5="F0D0C29AFEA2D04ED257574F01FC77C0" import="1">Megamod assets/BMP1/ICON_UNIT_BMP2888_64.dds</File>
+    <File md5="2588EA0852917C690C8E83A7AC5D4E6A" import="1">Megamod assets/BMP1/ICON_UNIT_BMP2888_80.dds</File>
+    <File md5="9A46E4E6876941D46E4FD22767DCE96B" import="1">Megamod assets/BMP1/UnitBMP2888GREEN.xml</File>
+    <File md5="9362567CE1F28AF8930E96B4E46343C7" import="1">Megamod assets/CF-105/arrow_diff.dds</File>
+    <File md5="B8E09C64B3EDCA84485E36747B308996" import="1">Megamod assets/CF-105/arrow_sref.dds</File>
+    <File md5="0577CC5B2172F805CA41DBBC9526221A" import="1">Megamod assets/CF-105/AvroArrow.fxsxml</File>
+    <File md5="705B1A78E34DC7123EE80C2D455A31D6" import="1">Megamod assets/CF-105/AvroArrow.gr2</File>
+    <File md5="02E02B2E980A2FEAFC817A35F6EF5712" import="1">Megamod assets/CF-105/ICON_UNIT_CF105_AVRO_ARROW11_128.dds</File>
+    <File md5="9AF3AABE7C45372495858BB81DCFF1A5" import="1">Megamod assets/CF-105/ICON_UNIT_CF105_AVRO_ARROW11_256.dds</File>
+    <File md5="915595700A98B770174CCCBED84C1B07" import="1">Megamod assets/CF-105/ICON_UNIT_CF105_AVRO_ARROW11_45.dds</File>
+    <File md5="7192E68092573EA9865A13A6C2E801A6" import="1">Megamod assets/CF-105/ICON_UNIT_CF105_AVRO_ARROW11_64.dds</File>
+    <File md5="A29B83C33EF1D27B5BD1C4475B5D4AE5" import="1">Megamod assets/CF-105/ICON_UNIT_CF105_AVRO_ARROW11_80.dds</File>
+    <File md5="F8F2E373E958A5B041BBE91FCAC372C0" import="1">Megamod assets/CF-105/UnitCF105AvroArrow11.xml</File>
+    <File md5="16366824DFB0009603EB9AD8F9403ED5" import="1">Megamod assets/F14/F-14_5.fxsxml</File>
+    <File md5="2FB3D1A322A511EE1B3D999D4F9BB92D" import="1">Megamod assets/F14/F-14_5.gr2</File>
+    <File md5="7218D6BE49DFE2A89CBF38D829E6854E" import="1">Megamod assets/F14/F-14_5_diff.dds</File>
+    <File md5="FFD782D930E84AC23ED07A1943F93AB6" import="1">Megamod assets/F14/F-14_sref.dds</File>
+    <File md5="2ABF09075C4C57F28D929C31CCB6A656" import="1">Megamod assets/F14/F-14.xml</File>
+    <File md5="D5060BDB4F4AAE0ECAE7523100659979" import="1">Megamod assets/F22/ICON_UNIT_F22_RAPTOR_128.dds</File>
+    <File md5="251B493E41A7DDE4313F1CD743B55F7F" import="1">Megamod assets/F22/ICON_UNIT_F22_RAPTOR_256.dds</File>
+    <File md5="2CC3278EE2AE5786FCD23F201D43AC3B" import="1">Megamod assets/F22/ICON_UNIT_F22_RAPTOR_45.dds</File>
+    <File md5="70DC01169C298980260C7364E1979C2D" import="1">Megamod assets/F22/ICON_UNIT_F22_RAPTOR_64.dds</File>
+    <File md5="B97E1EF8BC6F63170D2640CC4E5D61E9" import="1">Megamod assets/F22/ICON_UNIT_F22_RAPTOR_80.dds</File>
+    <File md5="FAA44F5F83953E9FB09AB00FCAEAD53F" import="0">Megamod assets/F22/UnitF22Raptor22.xml</File>
+    <File md5="70F577BAD82FB9D2C5099FA8CD1C5FDD" import="1">Megamod assets/F35/ICON_UNIT_F35_LIGHTNING_II_128.dds</File>
+    <File md5="54F4F8B00492B2A00AE918CE365ED82D" import="1">Megamod assets/F35/ICON_UNIT_F35_LIGHTNING_II_256.dds</File>
+    <File md5="61295014DD8448BC3D9D16DDAF2C772E" import="1">Megamod assets/F35/ICON_UNIT_F35_LIGHTNING_II_45.dds</File>
+    <File md5="496633294B6E74625A2ABC2B09F5491B" import="1">Megamod assets/F35/ICON_UNIT_F35_LIGHTNING_II_64.dds</File>
+    <File md5="0FD43793A3A7E388B19926D1DB1788FD" import="1">Megamod assets/F35/ICON_UNIT_F35_LIGHTNING_II_80.dds</File>
+    <File md5="C632370E90CC3B884653452F99D4ED32" import="0">Megamod assets/F35/UnitF35LightningII33.xml</File>
+    <File md5="3341E659D8BC935E68CF700802825A39" import="1">Megamod assets/FA-18/FA-18.fxsxml</File>
+    <File md5="A7BFAA2660009355E7AF4983DE5370C0" import="1">Megamod assets/FA-18/FA-18.gr2</File>
+    <File md5="BA1E5303419BF5D4CE79FE88F2381188" import="1">Megamod assets/FA-18/FA-18_diff.dds</File>
+    <File md5="84A8757CB8EC4B2EBE1225E92A95F075" import="1">Megamod assets/FA-18/FA-18_sref.dds</File>
+    <File md5="B3CB8E88F532320ED95E0A576E53E579" import="1">Megamod assets/FA-18/FA-18.xml</File>
+    <File md5="F755FFB94D9B33A97D2B61A87288EE7D" import="1">Megamod assets/FA-18/HornetAtlas128.dds</File>
+    <File md5="8EA41D6170058DC3598235C419281BA0" import="1">Megamod assets/FA-18/HornetAtlas214.dds</File>
+    <File md5="8E5D20AF828C23484AC4F69BF526A383" import="1">Megamod assets/FA-18/HornetAtlas256.dds</File>
+    <File md5="7BC35527A2BE3A975E444CC4460D48F4" import="1">Megamod assets/FA-18/HornetAtlas32.dds</File>
+    <File md5="0C30F67E40B63C0050B81DA9D26A1730" import="1">Megamod assets/FA-18/HornetAtlas45.dds</File>
+    <File md5="093213296D340411BF9395F55D27EC59" import="1">Megamod assets/FA-18/HornetAtlas64.dds</File>
+    <File md5="CA7AA5302545DE9528B3C77F8BF8E635" import="1">Megamod assets/FA-18/HornetAtlas80.dds</File>
+    <File md5="467FB136ED3CC315034961F557A35841" import="1">Megamod assets/FA-18/IconTextureAtlases33.xml</File>
+    <File md5="0AC4AE245A5CE1FA9E663B2C260F2BC2" import="1">Megamod assets/Harrier/harrier.fxsxml</File>
+    <File md5="7ED3973CCEAEB197D7D3839C49022CDF" import="1">Megamod assets/Harrier/Harrier.gr2</File>
+    <File md5="AB24EEBE0F92F8E0E49B4CC6ADB2F989" import="1">Megamod assets/Harrier/Harrier_diff.dds</File>
+    <File md5="1E4E47B90E7EE2A55A8933922BC35DA0" import="1">Megamod assets/Harrier/Harrier_sref.dds</File>
+    <File md5="F2BE973CB911B41C7A04A5329087AA3F" import="1">Megamod assets/Harrier/ICON_UNIT_AV8B_SEA_HARRIER_II_128.dds</File>
+    <File md5="AB9D302568A69B92732270E8E79ECC21" import="1">Megamod assets/Harrier/ICON_UNIT_AV8B_SEA_HARRIER_II_256.dds</File>
+    <File md5="969D8EA88F9A0CFB53433154B313DA7B" import="1">Megamod assets/Harrier/ICON_UNIT_AV8B_SEA_HARRIER_II_45.dds</File>
+    <File md5="08031A0F3FB9F405AF6EDD644B91060F" import="1">Megamod assets/Harrier/ICON_UNIT_AV8B_SEA_HARRIER_II_64.dds</File>
+    <File md5="6A31E7F47E43EC597FD329F84FCDF1CC" import="1">Megamod assets/Harrier/ICON_UNIT_AV8B_SEA_HARRIER_II_80.dds</File>
+    <File md5="5B72E3435F840705094466EC62C0553D" import="1">Megamod assets/Harrier/UnitAV8BSeaHarrierII.xml</File>
+    <File md5="A020538D3A8E4634A80C0E47A79E76F5" import="1">Megamod assets/Heli and carrier and harrier/ART/AAS.blend</File>
+    <File md5="35B03E3ADEABD13037F6E581EDBC38B8" import="1">Megamod assets/Heli and carrier and harrier/ART/AAS.fxsxml</File>
+    <File md5="849EDC7508DE6090C811047EFCBA0C5C" import="1">Megamod assets/Heli and carrier and harrier/ART/AAS.gr2</File>
+    <File md5="07E035A7A324AAF75BE5F248077FAB96" import="1">Megamod assets/Heli and carrier and harrier/ART/AAS_diff.dds</File>
+    <File md5="6942C7E16D7F3E3649CF2489F68CF612" import="1">Megamod assets/Heli and carrier and harrier/ART/AAS_dmg_diff.dds</File>
+    <File md5="DB568C2BDAF287594562241AF1BDAB6B" import="1">Megamod assets/Heli and carrier and harrier/ART/AAS_dmg_sref.dds</File>
+    <File md5="FD1B7E7F5DB7D9F065AE81F8B174655B" import="1">Megamod assets/Heli and carrier and harrier/ART/AAS_sref.dds</File>
+    <File md5="36D316F8B66ADBBE900427A079F60F70" import="1">Megamod assets/Heli and carrier and harrier/ART/cobraSC.fxsxml</File>
+    <File md5="3EB0186F2372718ECDF351477EFDCE58" import="1">Megamod assets/Heli and carrier and harrier/ART/CobraSC.gr2</File>
+    <File md5="C010D42E3B4003209E64BF35972D1738" import="1">Megamod assets/Heli and carrier and harrier/ART/diea.gr2</File>
+    <File md5="099B4856A4FB485206FC10D50C73DD7F" import="1">Megamod assets/Heli and carrier and harrier/ART/diefadea.gr2</File>
+    <File md5="04C4FB8C221A8F67736D024421F67376" import="1">Megamod assets/Heli and carrier and harrier/ART/fortf.gr2</File>
+    <File md5="DB38614B7C65411803A2EEE23ABC6A8A" import="1">Megamod assets/Heli and carrier and harrier/ART/fortidlea.gr2</File>
+    <File md5="E719D20FD2CF95A9F9D291A40466DAA2" import="1">Megamod assets/Heli and carrier and harrier/ART/fx_triggers_cobra.ftsxml</File>
+    <File md5="224D8BA04EE0FD65BC4A736194198B11" import="1">Megamod assets/Heli and carrier and harrier/ART/fx_triggers_uh-1_huey.ftsxml</File>
+    <File md5="D8B63EF4FD59C4D8229F6881E4EA5F13" import="1">Megamod assets/Heli and carrier and harrier/ART/gunshipSC_128.dds</File>
+    <File md5="88F43C4564B9AC6BD99D9709D373E525" import="1">Megamod assets/Heli and carrier and harrier/ART/gunshipSC_128_gloss.dds</File>
+    <File md5="D53771FE38BE395334F73F92A2438161" import="1">Megamod assets/Heli and carrier and harrier/ART/gunship_128.dds</File>
+    <File md5="88F43C4564B9AC6BD99D9709D373E525" import="1">Megamod assets/Heli and carrier and harrier/ART/gunship_128_gloss.dds</File>
+    <File md5="0AC4AE245A5CE1FA9E663B2C260F2BC2" import="1">Megamod assets/Heli and carrier and harrier/ART/harrier.fxsxml</File>
+    <File md5="7ED3973CCEAEB197D7D3839C49022CDF" import="1">Megamod assets/Heli and carrier and harrier/ART/Harrier.gr2</File>
+    <File md5="AB24EEBE0F92F8E0E49B4CC6ADB2F989" import="1">Megamod assets/Heli and carrier and harrier/ART/Harrier_diff.dds</File>
+    <File md5="1E4E47B90E7EE2A55A8933922BC35DA0" import="1">Megamod assets/Heli and carrier and harrier/ART/Harrier_sref.dds</File>
+    <File md5="B609CFCFF555450AF79217045D67D22A" import="1">Megamod assets/Heli and carrier and harrier/ART/huey_usmc.fxsxml</File>
+    <File md5="EB67305441EE88654B49B85D1440C0AA" import="1">Megamod assets/Heli and carrier and harrier/ART/hurta.gr2</File>
+    <File md5="8B7BEE68A6B77E957E6985CF01F5FF2F" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_AH1_SEACOBRA888_128.dds</File>
+    <File md5="FFB349B98C2F09FAADF8B6267EBC294D" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_AH1_SEACOBRA888_256.dds</File>
+    <File md5="42E05584BFB84E8CF6322932C467D569" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_AH1_SEACOBRA888_45.dds</File>
+    <File md5="D3411BCCA43A5D80FF7282F49C731A8B" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_AH1_SEACOBRA888_64.dds</File>
+    <File md5="5AF13C9A0C9045E491C286DD4A1DB593" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_AH1_SEACOBRA888_80.dds</File>
+    <File md5="F2BE973CB911B41C7A04A5329087AA3F" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_AV8B_SEA_HARRIER_II_128.dds</File>
+    <File md5="AB9D302568A69B92732270E8E79ECC21" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_AV8B_SEA_HARRIER_II_256.dds</File>
+    <File md5="969D8EA88F9A0CFB53433154B313DA7B" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_AV8B_SEA_HARRIER_II_45.dds</File>
+    <File md5="08031A0F3FB9F405AF6EDD644B91060F" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_AV8B_SEA_HARRIER_II_64.dds</File>
+    <File md5="6A31E7F47E43EC597FD329F84FCDF1CC" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_AV8B_SEA_HARRIER_II_80.dds</File>
+    <File md5="BCA4AA41484DCEA27D2CFF17B1FB54F1" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_LHA888_128.dds</File>
+    <File md5="91E6363ED4BF901B0DE07297FE267527" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_LHA888_256.dds</File>
+    <File md5="78B451A7143E2E9FDD7E6B6EDA93A50C" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_LHA888_45.dds</File>
+    <File md5="7A8D645840EDFF70145DE0DBD09825DC" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_LHA888_64.dds</File>
+    <File md5="69C7B7070EA6FFBCA4A319B590FD7E7C" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_LHA888_80.dds</File>
+    <File md5="926E978DE6F1F258E1878F96BB86A275" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_LHD888_128.dds</File>
+    <File md5="DD973BD5BBF42C8537A2048BB31827DC" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_LHD888_256.dds</File>
+    <File md5="9AEDCFBDFA33C49C2FEFDA99AD4EB1B1" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_LHD888_45.dds</File>
+    <File md5="1C324740C1D3FF7E0DAA31D53BA8E465" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_LHD888_64.dds</File>
+    <File md5="7A752B63B3A1A9BC404D5ED453BD2CB3" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_LHD888_80.dds</File>
+    <File md5="842670E0A5275EC49F2915BC0F4FC2ED" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_UH1_SEAHUEY_128.dds</File>
+    <File md5="EBF075323AE9FF3AFC1AC216E18A87AD" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_UH1_SEAHUEY_256.dds</File>
+    <File md5="B7357B9483AF61FD2917A7369E445F36" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_UH1_SEAHUEY_45.dds</File>
+    <File md5="58AC6F886A27361BEB7302A7CB6DEB33" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_UH1_SEAHUEY_64.dds</File>
+    <File md5="49C2678527F418C4B66232AB486A325C" import="1">Megamod assets/Heli and carrier and harrier/ART/ICON_UNIT_UH1_SEAHUEY_80.dds</File>
+    <File md5="009863D72249DF0C97EF7D7C1ADB9E42" import="1">Megamod assets/Heli and carrier and harrier/ART/runr.gr2</File>
+    <File md5="45610501DFD8EF406A7AF01FCF18CF47" import="1">Megamod assets/Heli and carrier and harrier/ART/shoota.gr2</File>
+    <File md5="6D59EE50F85506139144BF8EADAB8079" import="1">Megamod assets/Heli and carrier and harrier/ART/UH-1_Huey_USMC.gr2</File>
+    <File md5="FBD9DC546ED3DB4E46B7EFFFDDEEDFBC" import="1">Megamod assets/Heli and carrier and harrier/ART/UH1_team_diff.dds</File>
+    <File md5="D8E6DA28791101D3DEB76BCE7D4C4A37" import="1">Megamod assets/Heli and carrier and harrier/ART/UH1_team_sref.dds</File>
+    <File md5="43ACE09BA829B236258B22AA7E996CBA" import="1">Megamod assets/Heli and carrier and harrier/ART/UH1_USA_diff.dds</File>
+    <File md5="94A297DDE84D2A43F18972B3165C3F1C" import="1">Megamod assets/Heli and carrier and harrier/ART/UH1_USA_sref.dds</File>
+    <File md5="F7D4C45CA48BF36FE98F4EBC896BEA89" import="1">Megamod assets/Heli and carrier and harrier/ART/UH1_USMC_diff.dds</File>
+    <File md5="B6C8142AD3BBC0D8555CD8D737B2ED29" import="1">Megamod assets/Heli and carrier and harrier/ART/UH1_USMC_sref.dds</File>
+    <File md5="C6ECBE8700902E7EE912FAC62798F80D" import="0">Megamod assets/Heli and carrier and harrier/XML/UnitAH1SeaCobra888.xml</File>
+    <File md5="A0706DFAB2B280590B3A4750C7B9830E" import="0">Megamod assets/Heli and carrier and harrier/XML/UnitAV8BSeaHarrierII.xml</File>
+    <File md5="2EBA9B8A32029FA5F2B40313DF5904E9" import="1">Megamod assets/Heli and carrier and harrier/XML/UnitLHD888.xml</File>
+    <File md5="7B3A95B82A4D06A1CCD10593B399D17F" import="0">Megamod assets/Heli and carrier and harrier/XML/UnitUH1SEAHuey222.xml</File>
+    <File md5="86D5ED562A110F59E40116F50438E1B3" import="1">Megamod assets/Kilo/ICON_UNIT_KILO_CLASS_SUBMARINE888_128.dds</File>
+    <File md5="A37AB2BDD2A716EE888A999FBACF50EE" import="1">Megamod assets/Kilo/ICON_UNIT_KILO_CLASS_SUBMARINE888_256.dds</File>
+    <File md5="91F61398A9DDCADAF3D926ADD3CD1831" import="1">Megamod assets/Kilo/ICON_UNIT_KILO_CLASS_SUBMARINE888_45.dds</File>
+    <File md5="041090379137F041E1BBB0637D670F4E" import="1">Megamod assets/Kilo/ICON_UNIT_KILO_CLASS_SUBMARINE888_64.dds</File>
+    <File md5="BD2BCE8289BBED56EA7A0CE13CDF097E" import="1">Megamod assets/Kilo/ICON_UNIT_KILO_CLASS_SUBMARINE888_80.dds</File>
+    <File md5="8180461740C2E11EB166A6E1AF6B9BBA" import="1">Megamod assets/Kilo/kilo.fxsxml</File>
+    <File md5="1C622CE408B899588161E89331F3E2AB" import="1">Megamod assets/Kilo/Kilo.gr2</File>
+    <File md5="D3EDA71B4617AD1FAC13FE945309E5FB" import="1">Megamod assets/Kilo/kilo_diff.dds</File>
+    <File md5="7F78615DE118F02F8B35D1B920CFC9F1" import="1">Megamod assets/Kilo/kilo_DMG_diff.dds</File>
+    <File md5="422C667A5537F39FED37C9A475405A15" import="1">Megamod assets/Kilo/kilo_DMG_sref.dds</File>
+    <File md5="C56AC67A8C173E71611353F24F1DFD13" import="1">Megamod assets/Kilo/kilo_sref.dds</File>
+    <File md5="6653E153372C779AAF05F885384727A6" import="1">Megamod assets/Kilo/UnitKiloClassSubmarine888.xml</File>
+    <File md5="99A340B728F85534AD7B907819C7BBDF" import="1">Megamod assets/kirov/kirov.fxsxml</File>
+    <File md5="BD3AF15E621D1A7272DD5BD83B144229" import="1">Megamod assets/kirov/Kirov.gr2</File>
+    <File md5="B887CF58592E1CF8925CA63400E3CCF3" import="1">Megamod assets/kirov/kirov_diff.dds</File>
+    <File md5="ADF05B09040E695D2ABFD657A0382505" import="1">Megamod assets/kirov/kirov_sref.dds</File>
+    <File md5="C7C917F23C734267880E95C9D86FB6EF" import="0">Megamod assets/kirov/UnitKirovClassBattlecruiser888.xml</File>
+    <File md5="F7071DE9B993CA70EC27D7129EDEA3A4" import="1">Megamod assets/kuznetsov/Kuznetsov.fxsxml</File>
+    <File md5="1E66CDD04E2CFDEA98E101D2F6B95F37" import="1">Megamod assets/kuznetsov/Kuznetsov.gr2</File>
+    <File md5="ABAAE57C8351FBF01E4DAFF0C4F88C5F" import="0">Megamod assets/kuznetsov/Kuznetsov_Art.xml</File>
+    <File md5="E044A0F3BE75D5731F1347B1C3909BA4" import="1">Megamod assets/kuznetsov/kuznetsov_diff.dds</File>
+    <File md5="3992FCB4D0F0C0CA34CA4AABECC14C0A" import="1">Megamod assets/kuznetsov/kuznetsov_sref.dds</File>
+    <File md5="B03C3C6021F978310527870E54BF70E8" import="1">Megamod assets/Mirage/ICON_UNIT_DASSAULT_MIRAGE_2000888_128.dds</File>
+    <File md5="8748FAD11D56EE6B69E932E32C8EA648" import="1">Megamod assets/Mirage/ICON_UNIT_DASSAULT_MIRAGE_2000888_256.dds</File>
+    <File md5="654CB90F4C9F74BEC83B89D7ACB8C604" import="1">Megamod assets/Mirage/ICON_UNIT_DASSAULT_MIRAGE_2000888_45.dds</File>
+    <File md5="C6014E8EA5CD2AA2401653CF0FAC5B47" import="1">Megamod assets/Mirage/ICON_UNIT_DASSAULT_MIRAGE_2000888_64.dds</File>
+    <File md5="D772C4B0EC34A2AFE5324D667E301AC4" import="1">Megamod assets/Mirage/ICON_UNIT_DASSAULT_MIRAGE_2000888_80.dds</File>
+    <File md5="1FBB9057047076138F6A66171548EE37" import="1">Megamod assets/Mirage/Mirage2000.fxsxml</File>
+    <File md5="C062DBFA70549D84B3E36341B713DBAD" import="1">Megamod assets/Mirage/Mirage2000.gr2</File>
+    <File md5="48CD29B3D41191A1C28E84E6094C25EA" import="1">Megamod assets/Mirage/Mirage2000_diff.dds</File>
+    <File md5="0BC836749ACB5EF07A39989DA0E5B0AA" import="1">Megamod assets/Mirage/Mirage2000_sref.dds</File>
+    <File md5="3AE89C9F2AD5745D01A81FD81F732136" import="0">Megamod assets/Mirage/UnitDassaultMirage2000888.xml</File>
+    <File md5="27577D55598B148C4F05DF941D16A077" import="1">Megamod assets/Naval fighter/F-8.fxsxml</File>
+    <File md5="0C918A99A37D6992BB133C99CE27B3A3" import="1">Megamod assets/Naval fighter/F-8.gr2</File>
+    <File md5="4BA3E685DE9444E60102E33D9DC06AED" import="1">Megamod assets/Naval fighter/F-8_diff.dds</File>
+    <File md5="82958130D7C4EC362C505D7CC450A4E5" import="1">Megamod assets/Naval fighter/F-8_sref.dds</File>
+    <File md5="C018A835241A4A2C7E91A4F1B087C70D" import="1">Megamod assets/Naval fighter/ICON_UNIT_F8_CRUSADER22_128.dds</File>
+    <File md5="28B384DD3C67A187AA405A0FC929BE90" import="1">Megamod assets/Naval fighter/ICON_UNIT_F8_CRUSADER22_256.dds</File>
+    <File md5="271D112DA5AF92F038ED0D5EBBCEC5A3" import="1">Megamod assets/Naval fighter/ICON_UNIT_F8_CRUSADER22_45.dds</File>
+    <File md5="42052824E2E203DBFB8D153D03C5287B" import="1">Megamod assets/Naval fighter/ICON_UNIT_F8_CRUSADER22_64.dds</File>
+    <File md5="245FF79EF0784D8452D842C659CDAAC9" import="1">Megamod assets/Naval fighter/ICON_UNIT_F8_CRUSADER22_80.dds</File>
+    <File md5="431BBF0D1A8A835ED5C3E105A686FF94" import="1">Megamod assets/Naval fighter/UnitF8Crusader22.xml</File>
+    <File md5="E59E0D87BE6099EC83DAE71E1E4AF145" import="1">Megamod assets/Panavia Tornado/ICON_UNIT_PANAVIA_TORNADO777_128.dds</File>
+    <File md5="ED29D5B70DD78FA230715572E795C483" import="1">Megamod assets/Panavia Tornado/ICON_UNIT_PANAVIA_TORNADO777_256.dds</File>
+    <File md5="01E104AB493D80FA99851D550CB8D930" import="1">Megamod assets/Panavia Tornado/ICON_UNIT_PANAVIA_TORNADO777_45.dds</File>
+    <File md5="77BAA96015790398004DEF65095B56A6" import="1">Megamod assets/Panavia Tornado/ICON_UNIT_PANAVIA_TORNADO777_64.dds</File>
+    <File md5="C707A71E819DDA60E19C57256F593239" import="1">Megamod assets/Panavia Tornado/ICON_UNIT_PANAVIA_TORNADO777_80.dds</File>
+    <File md5="AD141CA355644ABE248F43A5C3492D66" import="1">Megamod assets/Panavia Tornado/Tornado Britain.dds</File>
+    <File md5="A7FB315A776C34E771E6400754545325" import="1">Megamod assets/Panavia Tornado/Tornado Britain2.dds</File>
+    <File md5="3D85A44B727CF1F245FB0187E83DAEF3" import="1">Megamod assets/Panavia Tornado/TornadoGR1_Britain.fxsxml</File>
+    <File md5="B2C62F2A2143F17E9D31379E0D522EA3" import="1">Megamod assets/Panavia Tornado/TornadoGR1_Britain.gr2</File>
+    <File md5="AD141CA355644ABE248F43A5C3492D66" import="1">Megamod assets/Panavia Tornado/TornadoGR1_diff.dds</File>
+    <File md5="E6F787A971DEE88B8142E25B107E57DB" import="1">Megamod assets/Panavia Tornado/TornadoGR1_sref.dds</File>
+    <File md5="9393D5740D625C276C201E29DC95EB79" import="1">Megamod assets/Panavia Tornado/UnitPanaviaTornado777.xml</File>
+    <File md5="1BF519D788217841B9881ECE964AB3B7" import="1">Megamod assets/Queen Elizabeth/ICON_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_128.dds</File>
+    <File md5="857C3FF374998B88A22E34C2FEFDA97B" import="1">Megamod assets/Queen Elizabeth/ICON_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_256.dds</File>
+    <File md5="7ABA85D50849150A9F1CD48D571BCD3D" import="1">Megamod assets/Queen Elizabeth/ICON_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_45.dds</File>
+    <File md5="5F51892A4E720E736D05078CEE9FC497" import="1">Megamod assets/Queen Elizabeth/ICON_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_64.dds</File>
+    <File md5="F88BBB2F355581CF9D85A67255F16497" import="1">Megamod assets/Queen Elizabeth/ICON_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_80.dds</File>
+    <File md5="1458BA4AD2D8AAE0F1BBEB0E2C7EC198" import="1">Megamod assets/Queen Elizabeth/Queen_Elizabeth_Class_Carrier.dds</File>
+    <File md5="D969F01BACEC618B4DB4954F012B448F" import="1">Megamod assets/Queen Elizabeth/Queen_Elizabeth_Class_Carrier.fxsxml</File>
+    <File md5="B4AA996980CDEC1B592C039166C30B4E" import="1">Megamod assets/Queen Elizabeth/Queen_Elizabeth_Class_Carrier.gr2</File>
+    <File md5="4B27E46F131D3A67BE91DFFBA6D6524D" import="1">Megamod assets/Queen Elizabeth/Queen_Elizabeth_Class_Carrier_gloss.dds</File>
+    <File md5="1729EB97B72AE0464FA645A67E5CB3FE" import="0">Megamod assets/Queen Elizabeth/UnitQueenElizabethClassAircraftCarrier888.xml</File>
+    <File md5="66F07206630A65E32A0FBC5B1C029EDA" import="1">Megamod assets/Scorpene/ICON_UNIT_SCORPENE_CLASS_SUBMARINE888_128.dds</File>
+    <File md5="75E3AB05C5911C770F327A12F87B3C0C" import="1">Megamod assets/Scorpene/ICON_UNIT_SCORPENE_CLASS_SUBMARINE888_256.dds</File>
+    <File md5="C33A84987911137AE7498BB786361139" import="1">Megamod assets/Scorpene/ICON_UNIT_SCORPENE_CLASS_SUBMARINE888_45.dds</File>
+    <File md5="0EA18EA99145BEA67A5CD88A2728104A" import="1">Megamod assets/Scorpene/ICON_UNIT_SCORPENE_CLASS_SUBMARINE888_64.dds</File>
+    <File md5="14C8C11C79ABCD86EB030559EAA8FF40" import="1">Megamod assets/Scorpene/ICON_UNIT_SCORPENE_CLASS_SUBMARINE888_80.dds</File>
+    <File md5="3CDD7DDEE4930DD222742299B17B3839" import="1">Megamod assets/Scorpene/scorpene.fxsxml</File>
+    <File md5="965710105978E2081424C5E53DBEC520" import="1">Megamod assets/Scorpene/Scorpene.gr2</File>
+    <File md5="865166B7DD6311B83EB721A68D5668E6" import="1">Megamod assets/Scorpene/Scorpene_diff.dds</File>
+    <File md5="21FDE2812E7121B3DA11697DE28B2070" import="1">Megamod assets/Scorpene/Scorpene_DMG_diff.dds</File>
+    <File md5="6DFF173C3C087E448089965A77AAFE1F" import="1">Megamod assets/Scorpene/Scorpene_DMG_sref.dds</File>
+    <File md5="1949C0165F7A0FF6391DE110290313D4" import="1">Megamod assets/Scorpene/Scorpene_sref.dds</File>
+    <File md5="12D4403737584A8EEFFF77EFE559CEDC" import="1">Megamod assets/Scorpene/UnitScorpeneClassSubmarine888.xml</File>
+    <File md5="679B18DFD9DBDBF7C9226250AF6B25C0" import="1">Megamod assets/Su-25/Su-25.xml</File>
+    <File md5="49F467810B99E5C9CF54B1F225FC0CF0" import="1">Megamod assets/Su-25/Su-25.fxsxml</File>
+    <File md5="E6DC17FA5EE81225543DEA391AFA9CD2" import="1">Megamod assets/Su-25/Su-25.gr2</File>
+    <File md5="2534360B3254610A6B5223151A073C0A" import="1">Megamod assets/Su-25/Su-25_diff.dds</File>
+    <File md5="06B6A2FEA947D2087A158CA427C09D28" import="1">Megamod assets/Su-25/Su-25_sref.dds</File>
+    <File md5="19B8500B4D39CAA2A38890E560DDEF52" import="1">Megamod assets/Su-34/ICON_UNIT_SU34_FULLBACK888_128.dds</File>
+    <File md5="DCEF4F22A8094AADF5834D2F83FC71AC" import="1">Megamod assets/Su-34/ICON_UNIT_SU34_FULLBACK888_256.dds</File>
+    <File md5="7D2867F5D4D3905267D4F4A82E2D1A17" import="1">Megamod assets/Su-34/ICON_UNIT_SU34_FULLBACK888_45.dds</File>
+    <File md5="45F27C4B795C6394C4B3408B1739CBD4" import="1">Megamod assets/Su-34/ICON_UNIT_SU34_FULLBACK888_64.dds</File>
+    <File md5="E764BC731A81AD4047CF2580A3F53BE0" import="1">Megamod assets/Su-34/ICON_UNIT_SU34_FULLBACK888_80.dds</File>
+    <File md5="D5D2382AF412301164AF724E59B51745" import="1">Megamod assets/Su-34/Su-34.fxsxml</File>
+    <File md5="0695F0ED312661CBFD9EF856E6F53CE5" import="1">Megamod assets/Su-34/Su-34.gr2</File>
+    <File md5="69F797D7A2B53F79B3BBEA4341515CCD" import="1">Megamod assets/Su-34/Su-34_Cam1.fxsxml</File>
+    <File md5="766F538B11C25ADEEC25EEAB59CC71B1" import="1">Megamod assets/Su-34/Su-34_Cam1.gr2</File>
+    <File md5="08CFA3625EC1A2B2C0063F9269CE64BA" import="1">Megamod assets/Su-34/Su-34_Cam1_diff.dds</File>
+    <File md5="498CFAFE1DDBF78F01CD5C9BF229C3C1" import="1">Megamod assets/Su-34/Su-34_Cam2.fxsxml</File>
+    <File md5="4E2F27389EB79F719BB2A5B0BC46340B" import="1">Megamod assets/Su-34/Su-34_Cam2.gr2</File>
+    <File md5="AF9F74533E7EEB61FD151E230DEC08BA" import="1">Megamod assets/Su-34/Su-34_Cam2_diff.dds</File>
+    <File md5="4FE533F8473F0787DE0790569A47179E" import="1">Megamod assets/Su-34/Su-34_Cam3.fxsxml</File>
+    <File md5="A5769A88AB662FEE7BDDBF29ECE388CC" import="1">Megamod assets/Su-34/Su-34_Cam3.gr2</File>
+    <File md5="C553EA10449D8038937328A9605AB904" import="1">Megamod assets/Su-34/Su-34_Cam3_diff.dds</File>
+    <File md5="4299EEEF3B89C882CBD139BDDF2D7F33" import="1">Megamod assets/Su-34/Su-34_diff.dds</File>
+    <File md5="03372A58791972391CB6950095D7949A" import="1">Megamod assets/Su-34/Su-34_sref.dds</File>
+    <File md5="35DA74B70D570D1149F72B5A749C6070" import="1">Megamod assets/Su-34/UnitSU34Fullback888.xml</File>
+    <File md5="4220B7CC6367B2EE8AC332AD7F5B31A0" import="1">Megamod assets/Su-35/ICON_UNIT_SUKHOI_SU2799_128.dds</File>
+    <File md5="ED2F08EA1B4679005D5A81985531B134" import="1">Megamod assets/Su-35/ICON_UNIT_SUKHOI_SU2799_256.dds</File>
+    <File md5="5095FF6A124160453C19089886066040" import="1">Megamod assets/Su-35/ICON_UNIT_SUKHOI_SU2799_45.dds</File>
+    <File md5="1B1B8EA253ED000BB02A1E4D19A3CE4E" import="1">Megamod assets/Su-35/ICON_UNIT_SUKHOI_SU2799_64.dds</File>
+    <File md5="7BD119B18A33066241679BDA3DC5F09C" import="1">Megamod assets/Su-35/ICON_UNIT_SUKHOI_SU2799_80.dds</File>
+    <File md5="9E8D39BDAC93C1492CCF0E000D7483E5" import="1">Megamod assets/Su-35/Su-27.fxsxml</File>
+    <File md5="BE973396E26C3BF03777A93BCB5086A5" import="1">Megamod assets/Su-35/Su-27.gr2</File>
+    <File md5="4342A257E4E668C1EB411DB4C163C3BB" import="1">Megamod assets/Su-35/Su-27_diff.dds</File>
+    <File md5="15BC476FDBC09646F3CF94065370B927" import="1">Megamod assets/Su-35/Su-27_sref.dds</File>
+    <File md5="6DE9FDF74B28B164955A8EFE7FCDB76A" import="1">Megamod assets/Su-35/UnitSukhoiSU2799.xml</File>
+    <File md5="EE549B2C9E182BF8D46F6BE497630B53" import="1">Megamod assets/Tu-22M/fx_triggers_tu-22m.ftsxml</File>
+    <File md5="4424CF41F862D61898281A57093D7AE0" import="1">Megamod assets/Tu-22M/ICON_UNIT_TUPOLEV_TU22M33_128.dds</File>
+    <File md5="0865387A4658E8676BF1730DAE028344" import="1">Megamod assets/Tu-22M/ICON_UNIT_TUPOLEV_TU22M33_256.dds</File>
+    <File md5="18C00C6054EC775170706F758AE3A59A" import="1">Megamod assets/Tu-22M/ICON_UNIT_TUPOLEV_TU22M33_45.dds</File>
+    <File md5="9258EF2261C06E6512BC05427D6361E9" import="1">Megamod assets/Tu-22M/ICON_UNIT_TUPOLEV_TU22M33_64.dds</File>
+    <File md5="BE00E65DCEED182BC8ED18BA6F5B7E18" import="1">Megamod assets/Tu-22M/ICON_UNIT_TUPOLEV_TU22M33_80.dds</File>
+    <File md5="610EC5CBE062E19D8252B11C65A35F8D" import="1">Megamod assets/Tu-22M/tu-22m.fxsxml</File>
+    <File md5="0D2662867D318022439F9730ABDC5261" import="1">Megamod assets/Tu-22M/Tu-22M.gr2</File>
+    <File md5="1FC4B09BEC64EAAF9A876D2758320CA8" import="1">Megamod assets/Tu-22M/Tu-22M_diff.dds</File>
+    <File md5="0B9C50CDDAC2E48E216842ECF3E38D71" import="1">Megamod assets/Tu-22M/Tu-22M_sref.dds</File>
+    <File md5="857FA3B6BDC45BAB2290513EC537D994" import="1">Megamod assets/Tu-22M/UnitTupolevTu22M33.xml</File>
+    <File md5="315516BBF596B474270DD96254F64CF3" import="1">Megamod assets/type 212/212A.fxsxml</File>
+    <File md5="8650F2303B760D426F5E1D1FCDC70807" import="1">Megamod assets/type 212/212A.gr2</File>
+    <File md5="15A200E49D56EC58515243F40DA2126B" import="1">Megamod assets/type 212/212A_diff.dds</File>
+    <File md5="509842DBCA2D2DF5ACABBA4A905B2E12" import="1">Megamod assets/type 212/212A_DMG_diff.dds</File>
+    <File md5="C371C563F42F7004B862A1BCC34DDAA3" import="1">Megamod assets/type 212/212A_DMG_sref.dds</File>
+    <File md5="E6F55A67ECBDDC0C52AAD2A12B2DD699" import="1">Megamod assets/type 212/212A_sref.dds</File>
+    <File md5="6D7C5142830B7F0A9CB25DCB5BDC2536" import="1">Megamod assets/type 212/ICON_UNIT_TYPE_212_SUBMARINE888_128.dds</File>
+    <File md5="A0624E785F0DAA5986DEB3BA0A014A0F" import="1">Megamod assets/type 212/ICON_UNIT_TYPE_212_SUBMARINE888_256.dds</File>
+    <File md5="E996FE1CB4E062745EAB40405E08D5C2" import="1">Megamod assets/type 212/ICON_UNIT_TYPE_212_SUBMARINE888_45.dds</File>
+    <File md5="FDCD8F564EB8AE4A539DD127AA108416" import="1">Megamod assets/type 212/ICON_UNIT_TYPE_212_SUBMARINE888_64.dds</File>
+    <File md5="C900E5E3F56811FADE21BE166F3B2365" import="1">Megamod assets/type 212/ICON_UNIT_TYPE_212_SUBMARINE888_80.dds</File>
+    <File md5="702DEC2F65BC3F30BE3658587C9CD6E0" import="0">Megamod assets/type 212/UnitType212Submarine888.xml</File>
+    <File md5="5726830B442A6BDF14A4F098F10364C9" import="1">Megamod assets/Udaloy/BPK1155.fxsxml</File>
+    <File md5="244749BD51378E9A7A571735A6653F7D" import="1">Megamod assets/Udaloy/BPK1155.gr2</File>
+    <File md5="59691E8066A89121B146BC375B4B1ACD" import="1">Megamod assets/Udaloy/BPK1155_diff.dds</File>
+    <File md5="3872E535CC6D36CD1B6B721A9B040510" import="1">Megamod assets/Udaloy/BPK1155_sref.dds</File>
+    <File md5="7573880A7898BDF5BCA69E92F9314D61" import="1">Megamod assets/Udaloy/ICON_UNIT_UDALOY_CLASS_DESTROYER888_128.dds</File>
+    <File md5="34F524D7D299EED314299069B3D97339" import="1">Megamod assets/Udaloy/ICON_UNIT_UDALOY_CLASS_DESTROYER888_256.dds</File>
+    <File md5="464EE52C774F50699078D6BDDF0F279E" import="1">Megamod assets/Udaloy/ICON_UNIT_UDALOY_CLASS_DESTROYER888_45.dds</File>
+    <File md5="1FAD904EFF4A33D4C112A7E8E183D556" import="1">Megamod assets/Udaloy/ICON_UNIT_UDALOY_CLASS_DESTROYER888_64.dds</File>
+    <File md5="1D12B4ABB8796D89781CBE1E7275E5C0" import="1">Megamod assets/Udaloy/ICON_UNIT_UDALOY_CLASS_DESTROYER888_80.dds</File>
+    <File md5="C555AC20DFA637610B6A62AD906C3244" import="0">Megamod assets/Udaloy/UnitUdaloyClassDestroyer888.xml</File>
+    <File md5="2F3930A017682640A18E710F20BCFBDE" import="1">Megamod assets/UH60/Blackhawk.dds</File>
+    <File md5="1DA5EA94BD63077CD10D9862E5DD926F" import="1">Megamod assets/UH60/Blackhawk.fxsxml</File>
+    <File md5="A0AA1B67B8F1ACB037B066E3D5468FC1" import="1">Megamod assets/UH60/Blackhawk.gr2</File>
+    <File md5="17C0E53365C21189F161D6C30F2744BC" import="1">Megamod assets/UH60/Blackhawk_sref.dds</File>
+    <File md5="9EB4D48E2A4631496AE9A62F9F3E272F" import="1">Megamod assets/UH60/fx_triggers_Blackhawk.ftsxml</File>
+    <File md5="CBC6848B2CCF16F5F6FB8A3B5003752B" import="1">Megamod assets/UH60/ICON_UNIT_UH60M_BLACKHAWK888_128.dds</File>
+    <File md5="DDBD23DA52D86D6BD7D8CBA77E867A3E" import="1">Megamod assets/UH60/ICON_UNIT_UH60M_BLACKHAWK888_256.dds</File>
+    <File md5="038D4632E79162564640CD745BF5C7D3" import="1">Megamod assets/UH60/ICON_UNIT_UH60M_BLACKHAWK888_45.dds</File>
+    <File md5="67E30CC2C4D2A52389855555E9DE7987" import="1">Megamod assets/UH60/ICON_UNIT_UH60M_BLACKHAWK888_64.dds</File>
+    <File md5="B62EE879C5ACFC96533415F04A114EB6" import="1">Megamod assets/UH60/ICON_UNIT_UH60M_BLACKHAWK888_80.dds</File>
+    <File md5="3D4E1428393EAFA5BF4CDBA2C3D2EA74" import="1">Megamod assets/UH60/UnitUH60MBlackhawk888.xml</File>
+    <File md5="A35C2DED9AB472EF0A25D10357FD91C5" import="0">Megamod assets/yf23/ArtDefines22.xml</File>
+    <File md5="B34E60CF09BC48B3CB58E85B6F035754" import="1">Megamod assets/yf23/YF23.xml</File>
+    <File md5="959D65457C63D8F82FAD115A6BD31CDE" import="0">Megamod assets/yf23/Jets2.xml</File>
+    <File md5="94BB1326964D0E54EE6C4DF2870BD9FE" import="1">Megamod assets/yf23/YF23.dds</File>
+    <File md5="E2E0B11C9A7A8B7E96F0A80C86045C67" import="1">Megamod assets/yf23/YF23.fxsxml</File>
+    <File md5="FE75BBD715B37043C6B140E33512D55B" import="1">Megamod assets/yf23/YF23.gr2</File>
+    <File md5="CA80074CA0BFAE25B54873E0D156135A" import="1">Megamod assets/yf23/YF23_SREF.dds</File>
+    <File md5="8ACDE8B42BC6D3F40F896E53D7E5CA89" import="1">Pontoon Bridge/sv_pontoon_bridge.dds</File>
+    <File md5="118FB50E50C1664952EC72E18AC0653A" import="1">Pontoon Bridge/TPB - Data.xml</File>
+    <File md5="B604EBDDA1A31CB7E658F5A86E392041" import="1">ship fix/Art.xml</File>
+    <File md5="25CD31F751ADF6C81C65AC5869EF20A6" import="1">ship fix/Art/IESFmod_atlas_128.dds</File>
+    <File md5="8F8A26CB8DFF66A881BAA60EA64396F2" import="1">ship fix/Art/IESFmod_atlas_256.dds</File>
+    <File md5="E0AE61AB8C2DABF4A0C9D380954F26B3" import="1">ship fix/Art/IESFmod_atlas_45.dds</File>
+    <File md5="2CCBA7AA1F3D34E4020AA3817DCFA7CD" import="1">ship fix/Art/IESFmod_atlas_64.dds</File>
+    <File md5="AA70E7784041FA81C700B5028806148A" import="1">ship fix/Art/IESFmod_atlas_80.dds</File>
+    <File md5="F1C18104E5918B24925D05F9935C5A7B" import="1">ship fix/Art/IESFmod_flag_atlas_32.dds</File>
+    <File md5="4F7359AB4E2A535B7BF58224E0760119" import="1">ship fix/Art/Supercarrier/USS_Nimitz.fxsxml</File>
+    <File md5="963A69CA8D59AB713514176AA624AA18" import="1">ship fix/Art/Supercarrier/USS_Nimitz.gr2</File>
+    <File md5="ED4A5AB326883371F14E49AA082574D5" import="1">ship fix/Art/Supercarrier/USS_Nimitz_diff.dds</File>
+    <File md5="2FF87861C6F97D3DE71A8148E98FD294" import="1">ship fix/Art/Supercarrier/USS_Nimitz_sref.dds</File>
+    <File md5="937EEFDE1324DA509BEBDAD689D7A22F" import="1">ship fix/Art/sv_Fleet_Carrier.dds</File>
+    <File md5="407F03E907576BE4B5C469EE96FCE44B" import="1">ship fix/Art/sv_Missile_Destroyer.dds</File>
+    <File md5="FC01BE18D4EF1D3D8E2F3EBD6FB3E065" import="1">ship fix/Art/sv_Supercarrier.dds</File>
+    <File md5="24A718CC551AE33AE01559DD84F1EB96" import="0">ship fix/Information Era Ship Fix.xml</File>
+    <File md5="903F96927396F854331A378F945FF244" import="0">ship fix/Text.xml</File>
+    <File md5="8DE6E1E793EF2702F0DA54C93AB0EC2C" import="1">SMANs WAW assets/03 - Advanced Fighter - MiG-15/ART/WAWUU-RUS_AdvFighter.fxsxml</File>
+    <File md5="8A64357330082330AFB63BA7B15941AB" import="1">SMANs WAW assets/03 - Advanced Fighter - MiG-15/ART/WAWUU-RUS_AdvFighter.gr2</File>
+    <File md5="EDBF6FA71ADF3EB4F7B0D65F8C21DB3E" import="1">SMANs WAW assets/03 - Advanced Fighter - MiG-15/ART/WAWUU-RUS_AdvFighter_diff.dds</File>
+    <File md5="E4CC9A11B3D6B6FF75D72E311DB07EFB" import="1">SMANs WAW assets/03 - Advanced Fighter - MiG-15/ART/WAWUU-RUS_AdvFighter_gloss.dds</File>
+    <File md5="C999C7D35B71C804B7249C2C9E6C4DFB" import="0">SMANs WAW assets/03 - Advanced Fighter - MiG-15/WAWUU_RUS_AdvFighter.xml</File>
+    <File md5="95AEDF6D86899E19620C3857CF2DE828" import="1">SMANs WAW assets/03 - RocketLauncher - BM13/ART/WAW_RUS_RocketLauncher.fxsxml</File>
+    <File md5="D3DB03831DE79D492C5CC1EDC1CCC088" import="1">SMANs WAW assets/03 - RocketLauncher - BM13/ART/WAW_RUS_RocketLauncher.gr2</File>
+    <File md5="6ED5E97201680748088E61F5FADC0CC8" import="1">SMANs WAW assets/03 - RocketLauncher - BM13/ART/WAW_RUS_RocketLauncher_diff.dds</File>
+    <File md5="19C4AE851816D2538BEDC739EAC4335B" import="1">SMANs WAW assets/03 - RocketLauncher - BM13/WAW_RUS_RocketLauncher.xml</File>
+    <File md5="BDD30A3417EB1003F5699472990602B2" import="1">SMANs WAW assets/04 - FighterJet-F16/ART/WAW_USA_FighterJet.fxsxml</File>
+    <File md5="58BBD775900C3EFF7D31A8079165EB8B" import="1">SMANs WAW assets/04 - FighterJet-F16/ART/WAW_USA_FighterJet.gr2</File>
+    <File md5="A52C727AB088B8A112694D92E0F8FD51" import="1">SMANs WAW assets/04 - FighterJet-F16/ART/WAW_USA_FighterJet_diff.dds</File>
+    <File md5="5893F094474DBB9D91B43C542CD50C32" import="1">SMANs WAW assets/04 - FighterJet-F16/ART/WAW_USA_FighterJet_gloss.dds</File>
+    <File md5="2DADA9E892556C0117C0683ACD970FCD" import="0">SMANs WAW assets/04 - FighterJet-F16/WAW_USA_FighterJet.xml</File>
+    <File md5="A96C6DBC807423A51939B082AFCFBF2A" import="1">SMANs WAW assets/04 - Late Strat Bomber - Lancer/ART/fx_triggers_WAWUU_B1_Lancer.ftsxml</File>
+    <File md5="835CCABF301ADDEA94C3B02059342E56" import="1">SMANs WAW assets/04 - Late Strat Bomber - Lancer/ART/WAWUU_USA_AdvStratBomber.fxsxml</File>
+    <File md5="3879CE60609B7000C55DBAB8A68462C1" import="1">SMANs WAW assets/04 - Late Strat Bomber - Lancer/ART/WAWUU_USA_AdvStratBomber.gr2</File>
+    <File md5="8FBF360E1F299B1EC93B7BC51D05DA5A" import="1">SMANs WAW assets/04 - Late Strat Bomber - Lancer/ART/WAWUU_USA_AdvStratBomber_diff.dds</File>
+    <File md5="33B1CCEB16A0F2E23F9FD7338CD897CE" import="0">SMANs WAW assets/04 - Late Strat Bomber - Lancer/WAWUU_USA_AdvStratBomber.xml</File>
+    <File md5="0EB98A171E47B9F6570708811B6806CC" import="1">SMANs WAW assets/04 - MBT - Centurion/ART/WAWUU_UK_MBT.fxsxml</File>
+    <File md5="4E6CA4D68334AFC1AEF1783F22376400" import="1">SMANs WAW assets/04 - MBT - Centurion/ART/WAWUU_UK_MBT.gr2</File>
+    <File md5="5B89C864C02595AAC4D107820E3321C7" import="1">SMANs WAW assets/04 - MBT - Centurion/ART/WAWUU_UK_MBT_diff.dds</File>
+    <File md5="88F382F6385FCD88D7F76C86C20AF8F0" import="1">SMANs WAW assets/04 - MBT - Centurion/ART/WAWUU_UK_MBT_sref.dds</File>
+    <File md5="92A8BD2FA9ECEE5B1CF51EBA0100C721" import="0">SMANs WAW assets/04 - MBT - Centurion/WAWUU_UK_MBT.xml</File>
+    <File md5="4B2FD07F6D5B13658D19D97D9D568D18" import="1">SMANs WAW assets/04 - Mech Inf - Dardo/ART/WAWUU_ITA_MechInfantry.fxsxml</File>
+    <File md5="125E2ACBD65EA86C423663B27324122D" import="1">SMANs WAW assets/04 - Mech Inf - Dardo/ART/WAWUU_ITA_MechInfantry.gr2</File>
+    <File md5="012F4EF52C6E8CC07B5EDE6E839885AE" import="1">SMANs WAW assets/04 - Mech Inf - Dardo/ART/WAWUU_ITA_MechInfantry_diff.dds</File>
+    <File md5="1528CD12367306580508E1284F2E07A6" import="1">SMANs WAW assets/04 - Mech Inf - Dardo/ART/WAWUU_ITA_MechInfantry_sref.dds</File>
+    <File md5="74BB3477B2D4AB1A7CBD456BA8C5F43D" import="1">SMANs WAW assets/04 - Mech Inf - Dardo/ART/WAWUU_ITA_MechInfantry_track_diff.dds</File>
+    <File md5="5475A162FD7B7A14DE7B3610C43631BD" import="0">SMANs WAW assets/04 - Mech Inf - Dardo/WAWUU_ITA_MechInfantry.xml</File>
+    <File md5="38A9CD11C005F8BEDB02EE70CCE6859C" import="1">SMANs WAW assets/04 - Modern Armor - Ariete/ART/WAWUU_ITA_ModernArmor.fxsxml</File>
+    <File md5="C784355AB129DE883C385B91C6D19569" import="1">SMANs WAW assets/04 - Modern Armor - Ariete/ART/WAWUU_ITA_ModernArmor.gr2</File>
+    <File md5="58A8E7145BB106CD7FDDB97AE413BE4B" import="1">SMANs WAW assets/04 - Modern Armor - Ariete/ART/WAWUU_ITA_ModernArmor_diff.dds</File>
+    <File md5="7BB45EC74982F8ABA23D14C5C9BB43B0" import="0">SMANs WAW assets/04 - Modern Armor - Ariete/WAW_ITA_ModernArmor.xml</File>
+    <File md5="319A02C45B8004F60FD3BB028A6BB898" import="1">SMANs WAW assets/04 - SF/ART/WAWUU_USA_SpecialForces.fxsxml</File>
+    <File md5="0F68BD2189B000486592A9682132DEDA" import="1">SMANs WAW assets/04 - SF/ART/WAWUU_USA_SpecialForces.gr2</File>
+    <File md5="F91634C760FB61DE5262EA9D31C040EF" import="1">SMANs WAW assets/04 - SF/ART/WAWUU_USA_SpecialForces_diff.dds</File>
+    <File md5="D7D055F8ED548CF82D118404891C625D" import="0">SMANs WAW assets/04 - SF/WAWUU_USA_SpecialForces.xml</File>
+    <File md5="F334F9609477C131AA91C9BEC4247FFF" import="1">SMANs WAW assets/04 - Strat Bomber - Tu95/ART/WAWUU_RUS_StratBomber.fxsxml</File>
+    <File md5="FA8958282AD94DE4A268D85733DF85A1" import="1">SMANs WAW assets/04 - Strat Bomber - Tu95/ART/WAWUU_RUS_StratBomber.gr2</File>
+    <File md5="AB557BB532DAE5A6EA77FC13928883DC" import="1">SMANs WAW assets/04 - Strat Bomber - Tu95/ART/WAWUU_RUS_StratBomber_diff.dds</File>
+    <File md5="B8FE29E8B94B66C1548549023D088D4E" import="1">SMANs WAW assets/04 - Strat Bomber - Tu95/ART/WAWUU_RUS_StratBomber_sref.dds</File>
+    <File md5="45996A6F43F590046CD98ACB3D8DBD7B" import="0">SMANs WAW assets/04 - Strat Bomber - Tu95/WAWUU_RUS_StratBomber.xml</File>
+    <File md5="8C39E4627ED29D8A8DE0AE70AAF3DA9B" import="1">SMANs WAW assets/04-ArtyRocket/ART/WAW_CHI_ArtyRocket.fxsxml</File>
+    <File md5="ECC59050B961CAD625A97F102CF0AEDC" import="1">SMANs WAW assets/04-ArtyRocket/ART/WAW_CHI_ArtyRocket.gr2</File>
+    <File md5="199F71A7F70541DA4876A04FC235B93B" import="1">SMANs WAW assets/04-ArtyRocket/ART/WAW_CHI_ArtyRocket_diff.DDS</File>
+    <File md5="9214B4B2860B69BB89B8E4A2B6E4ABAF" import="1">SMANs WAW assets/04-ArtyRocket/ART/WAW_CHI_ArtyRocket_sref.dds</File>
+    <File md5="76F5180EC9847B0CE32A10B8668B703E" import="0">SMANs WAW assets/04-ArtyRocket/WAW_CHI_ArtyRocket.xml</File>
+    <File md5="D2E76FBB89A7B597A1FB63FB95B4CEB7" import="1">SMANs WAW assets/04-FighterJet/ART/WAW_CHI_FighterJet.fxsxml</File>
+    <File md5="4509E53FD9E7D4EF4260BDBC17377E10" import="1">SMANs WAW assets/04-FighterJet/ART/WAW_CHI_FighterJet.gr2</File>
+    <File md5="2241395C8D6EF870C9292C71B538B49A" import="1">SMANs WAW assets/04-FighterJet/ART/WAW_CHI_FighterJet_diff.dds</File>
+    <File md5="03372A58791972391CB6950095D7949A" import="1">SMANs WAW assets/04-FighterJet/ART/WAW_CHI_FighterJet_sref.dds</File>
+    <File md5="07E96038E0D887B8EC1A9411A899294D" import="0">SMANs WAW assets/04-FighterJet/WAW_CHI_FighterJet.xml</File>
+    <File md5="4AD308D1B5BAB23F332C0FA51FF1EFD2" import="1">SMANs WAW assets/04-TankAdvModern/ART/WAW_CHI_AdvModArmor.fxsxml</File>
+    <File md5="C166E5590FB6F02CC6455CF1D530AEF2" import="1">SMANs WAW assets/04-TankAdvModern/ART/WAW_CHI_AdvModArmor.gr2</File>
+    <File md5="E5B05A96CBE2C541C14190B1E61D5358" import="1">SMANs WAW assets/04-TankAdvModern/ART/WAW_CHI_AdvModArmor_diff.dds</File>
+    <File md5="7AB23BCDC8CBF5546D0C3D7744A89767" import="1">SMANs WAW assets/04-TankAdvModern/ART/WAW_CHI_AdvModArmor_sref.dds</File>
+    <File md5="E915832BA9C5F2F5E5C16484158DF3C0" import="0">SMANs WAW assets/04-TankAdvModern/WAW_CHI_AdvModArmor.xml</File>
+    <File md5="A4FCFC649A1D18D3609CC71ADE7B511C" import="1">SMANs WAW assets/AIR - Fifth Gen Fighter/ART/WAW_FW_FifthGenFighter.fxsxml</File>
+    <File md5="FC077A3D28334C57932170708F354CAB" import="1">SMANs WAW assets/AIR - Fifth Gen Fighter/ART/WAW_FW_FifthGenFighter.gr2</File>
+    <File md5="97A24EDFF01AF530B0BC79BF72478144" import="1">SMANs WAW assets/AIR - Fifth Gen Fighter/ART/WAW_FW_FifthGenFighter_diff.dds</File>
+    <File md5="E485AC0F9B72F1037866AA4AB7203F21" import="1">SMANs WAW assets/AIR - Fifth Gen Fighter/ART/WAW_FW_FifthGenFighter_sref.dds</File>
+    <File md5="F20811B02F556809F5D933596DB4D288" import="0">SMANs WAW assets/AIR - Fifth Gen Fighter/WAW_FW_FifthGenFighter.xml</File>
+    <File md5="451336AAFB863ABA6876095EE54ABDCF" import="1">SMANs WAW assets/AIR - Orbital Bomber/ART/WAW_FW_OrbitalBomber.fxsxml</File>
+    <File md5="E225655B84C71530135062999DA22410" import="1">SMANs WAW assets/AIR - Orbital Bomber/ART/WAW_FW_OrbitalBomber.gr2</File>
+    <File md5="89BC5705273AA2DBA35A886E373B9AFF" import="1">SMANs WAW assets/AIR - Orbital Bomber/ART/WAW_FW_OrbitalBomber_diff.dds</File>
+    <File md5="15072DC9CF12065AA87F29EFFFED0F31" import="1">SMANs WAW assets/AIR - Orbital Bomber/ART/WAW_FW_OrbitalBomber_gloss.dds</File>
+    <File md5="37F558743FCE61ADEE35C2046256205B" import="0">SMANs WAW assets/AIR - Orbital Bomber/WAW_FW_OrbitalBomber.xml</File>
+    <File md5="DBBDA09BC83916D915EFD9FDB97D528F" import="1">SMANs WAW assets/AIR - Predator UAV/ART/fx_triggers_WAW_CW_predator.ftsxml</File>
+    <File md5="391E1968BD7E01FC30159E4E44AB2F79" import="1">SMANs WAW assets/AIR - Predator UAV/ART/WAW_CW_Predator.fxsxml</File>
+    <File md5="B926AA954C358A14E16BBC61FF448B93" import="1">SMANs WAW assets/AIR - Predator UAV/ART/WAW_CW_Predator.gr2</File>
+    <File md5="2A2CDD9995156F7459E8F721C15B3229" import="1">SMANs WAW assets/AIR - Predator UAV/ART/WAW_CW_Predator_diff.dds</File>
+    <File md5="E67EC2B0DCD3D94063F3720CBE02018A" import="1">SMANs WAW assets/AIR - Predator UAV/ART/WAW_CW_Predator_sref.dds</File>
+    <File md5="3AE0D58480E8DC45055216EC3D401BCC" import="0">SMANs WAW assets/AIR - Predator UAV/WAW_CW_PredatorDone.xml</File>
+    <File md5="F900BC2047CF51C9B4741DDE0E82A197" import="1">SMANs WAW assets/AIR - Wild Weasel/ART/WAW_CW_Wild_Weasel.fxsxml</File>
+    <File md5="38160DE9CF75938B786223028C6ED798" import="1">SMANs WAW assets/AIR - Wild Weasel/ART/WAW_CW_Wild_Weasel.gr2</File>
+    <File md5="3D983986AD49271AD7D2B54868746DE3" import="1">SMANs WAW assets/AIR - Wild Weasel/ART/WAW_CW_Wild_Weasel_diff.dds</File>
+    <File md5="F9008695BB62FB829A6C881304A6DC32" import="1">SMANs WAW assets/AIR - Wild Weasel/ART/WAW_CW_Wild_Weasel_sref.dds</File>
+    <File md5="2454B07FAE6C9554207FE36843F5DB5B" import="0">SMANs WAW assets/AIR - Wild Weasel/WAW_CW_Wild_Weasel.xml</File>
+    <File md5="D26B32AF38A7CA287800053675CA97E8" import="1">SMANs WAW assets/Icons/WAWUU_AtlasDefinitions.xml</File>
+    <File md5="9CB3D88D53ABC4C30B31BE13B73A15FB" import="1">SMANs WAW assets/Icons/WAW_AtlasDefinitions.xml</File>
+    <File md5="395824D5ED461703DC9C984FCC914EE0" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlas032.dds</File>
+    <File md5="5C9EEBA730FAC313BF6A0569D0301A9E" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlas045.dds</File>
+    <File md5="874AEDF13B021FFF3A39A46E47471070" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlas064.dds</File>
+    <File md5="558BEEB9A7D3170B9F244F343AB677E4" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlas080.dds</File>
+    <File md5="B90CDDF81BFA217E50878FA04B8D6F80" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlas128.dds</File>
+    <File md5="912862C2F0B6AE29442F04925DD7015D" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlas256.dds</File>
+    <File md5="0C0B48C07014A9F46FA38B097F37BD92" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlasB032.dds</File>
+    <File md5="DBAD70D248287D6D4B86E7C2477FE063" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlasB045.dds</File>
+    <File md5="B432C1B415A221F9B6D0673AF89D81E3" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlasB064.dds</File>
+    <File md5="B14C80A7B4C1746FB06E7BECC0FCD689" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlasB080.dds</File>
+    <File md5="89AA1C9606A657086B7878E48ED9F42C" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlasB128.dds</File>
+    <File md5="A089AD325C5E63B3B038852B6B4217FE" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlasB256.dds</File>
+    <File md5="7154BA40D56B9662992C81FBCA24A55E" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlasC032.dds</File>
+    <File md5="3CA32D2363D46BC4166F729395452C5D" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlasC045.dds</File>
+    <File md5="19AC3C2811ACFA03752DA9A96FCF06E1" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlasC064.dds</File>
+    <File md5="803CCBADB74CBC4029D86B3933151F2C" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlasC080.dds</File>
+    <File md5="7AA57E760CECC2C8A416042DB972C2AB" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlasC128.dds</File>
+    <File md5="0A10356F409B58FA251CE9F84A1A31E8" import="1">SMANs WAW assets/Icons/WorldAtWarUniqueUnitAtlasC256.dds</File>
+    <File md5="217441281A5F777350C80FC211FDF3E9" import="1">SMANs WAW assets/Icons/WorldAtWarUnitAtlasA032.dds</File>
+    <File md5="BB583C4679F93ACAE35331E770F1736A" import="1">SMANs WAW assets/Icons/WorldAtWarUnitAtlasA045.dds</File>
+    <File md5="D31FE2E5C5505DF7DD605185AB279DE4" import="1">SMANs WAW assets/Icons/WorldAtWarUnitAtlasA064.dds</File>
+    <File md5="553D0056AC169271F883EB41E9FAD8F5" import="1">SMANs WAW assets/Icons/WorldAtWarUnitAtlasA080.dds</File>
+    <File md5="77314C441A42678B099188E863A61F3B" import="1">SMANs WAW assets/Icons/WorldAtWarUnitAtlasA128.dds</File>
+    <File md5="315322754AF7402D1E732DB280F25F4A" import="1">SMANs WAW assets/Icons/WorldAtWarUnitAtlasA256.dds</File>
+    <File md5="D517C36D0D8069C60F76AF2CFFE5B2EA" import="1">SMANs WAW assets/Icons/WorldAtWarUnitAtlasB032.dds</File>
+    <File md5="34EB8955DFA64B28FF5CC5099D635FDC" import="1">SMANs WAW assets/Icons/WorldAtWarUnitAtlasB045.dds</File>
+    <File md5="02C8EB09CC36E135088B9A5651BD0785" import="1">SMANs WAW assets/Icons/WorldAtWarUnitAtlasB064.dds</File>
+    <File md5="49D76752F35A402C5D156145BA231CB7" import="1">SMANs WAW assets/Icons/WorldAtWarUnitAtlasB080.dds</File>
+    <File md5="E320ACD3CFF9979DA4E6C4E1C08A4C2F" import="1">SMANs WAW assets/Icons/WorldAtWarUnitAtlasB128.dds</File>
+    <File md5="C93E019F98C8F23FDC0F595B0115C281" import="1">SMANs WAW assets/Icons/WorldAtWarUnitAtlasB256.dds</File>
+    <File md5="B2551FD9500DD0A2496D444EF68BD532" import="1">SMANs WAW assets/Icons/WorldAtWarUnitFlagAtlasA032.dds</File>
+    <File md5="7A8AE28A48C5DFA1179F61D6BFC5D93C" import="1">SMANs WAW assets/Icons/WorldAtWarUnitFlagAtlasB032.dds</File>
+    <File md5="B69B98003C0ECCA5888C36CDF7DE8FDC" import="1">SMANs WAW assets/Icons/WorldAtWarUnitFlagAtlasC032.dds</File>
+    <File md5="E5884A9683165110DEEE09D73F8F3FD9" import="1">SMANs WAW assets/LAND - Private Mil Contractors/ART/WAW_CW_PMC_Inf.fxsxml</File>
+    <File md5="CB20064F0B70AD17DC7C330368E33234" import="1">SMANs WAW assets/LAND - Private Mil Contractors/ART/WAW_CW_PMC_Inf.gr2</File>
+    <File md5="596FE9E00354ADE3E104919AA370C9DD" import="1">SMANs WAW assets/LAND - Private Mil Contractors/ART/WAW_CW_PMC_Inf_diff.dds</File>
+    <File md5="771C3E7BE5D0DCD80345C87ACFF04DED" import="1">SMANs WAW assets/LAND - Private Mil Contractors/ART/WAW_CW_PMC_Mech.fxsxml</File>
+    <File md5="6FCF5F897A600707DE80D41ACCC38D2C" import="1">SMANs WAW assets/LAND - Private Mil Contractors/ART/WAW_CW_PMC_Mech.gr2</File>
+    <File md5="ADBB1C924379AD3FD2BB60EF2FBE1A51" import="1">SMANs WAW assets/LAND - Private Mil Contractors/ART/WAW_CW_PMC_Mech_diff.dds</File>
+    <File md5="76BF5FAB69E1FED58836577FDB581B81" import="1">SMANs WAW assets/LAND - Private Mil Contractors/ART/WAW_CW_PMC_Mech_sref.dds</File>
+    <File md5="C80F1E9C1A56F38671057A7CE4F150A2" import="0">SMANs WAW assets/LAND - Private Mil Contractors/Misc Text Adjustments.sql</File>
+    <File md5="59818E0AC9961CE319BC27E4E8D1F136" import="1">SMANs WAW assets/LAND - Private Mil Contractors/VCBI/vbci french.xml</File>
+    <File md5="0EF1FA5F891270DF2A90CE31ACD8A759" import="1">SMANs WAW assets/LAND - Private Mil Contractors/WAW_CW_PMC.xml</File>
+    <File md5="70FBF08C85DF1F7D0022B393B79C28FB" import="1">SMANs WAW assets/LAND - SP Artillery/ART/WAW_CW_SPArty.fxsxml</File>
+    <File md5="35E0DB8F1A1254B536EFF64C1FEEB3A8" import="1">SMANs WAW assets/LAND - SP Artillery/ART/WAW_CW_SPArty.gr2</File>
+    <File md5="D76A0A3A259E87DFC2C154649EA6685A" import="1">SMANs WAW assets/LAND - SP Artillery/ART/WAW_CW_SPArty_diff.dds</File>
+    <File md5="71A23318AEE25838A5C700EFF6478D85" import="0">SMANs WAW assets/LAND - SP Artillery/WAW_CW_SPArty.xml</File>
+    <File md5="CE33693093DBE9265C74B90C02AADBE1" import="1">SMANs WAW assets/LAND - Tracked SAM/ART/WAW_CW_TrackedSAM.fxsxml</File>
+    <File md5="9497BF81511EF61A96D81D2BA656C498" import="1">SMANs WAW assets/LAND - Tracked SAM/ART/WAW_CW_TrackedSAM.gr2</File>
+    <File md5="96194BB366B8FD087C63FBF0F263FA45" import="1">SMANs WAW assets/LAND - Tracked SAM/ART/WAW_CW_TrackedSAM_diff.dds</File>
+    <File md5="34E5B32EE44E45093F628C711C6E3433" import="1">SMANs WAW assets/LAND - Tracked SAM/ART/WAW_CW_TrackedSAM_sref.dds</File>
+    <File md5="B0CAC736D53B0C47F2BF651EB5FD1A8A" import="1">SMANs WAW assets/LAND - Tracked SAM/WAW_CW_TrackedSAM.xml</File>
+    <File md5="3843050C95D33CD37C415BF49F8613AB" import="1">SMANs WAW assets/SEA - Aegis Destroyer/ART/WAW_CW_AegisDestroyer.fxsxml</File>
+    <File md5="4621E5F2F5A27F357C072FF77B001836" import="1">SMANs WAW assets/SEA - Aegis Destroyer/ART/WAW_CW_AegisDestroyer.gr2</File>
+    <File md5="D1A613298F280AE4C6C5265F1D8F1907" import="1">SMANs WAW assets/SEA - Aegis Destroyer/ART/WAW_CW_AegisDestroyer_diff.dds</File>
+    <File md5="3EE94DE8468EEE9447E650443FD16A74" import="1">SMANs WAW assets/SEA - Aegis Destroyer/ART/WAW_CW_AegisDestroyer_sref.dds</File>
+    <File md5="0998FD6F66DC1493D33D3ECC5CA58A27" import="0">SMANs WAW assets/SEA - Aegis Destroyer/WAW_CW_AegisDestroyer.xml</File>
+    <File md5="49CD7DC1896A59A17909EE8B33134A22" import="1">SMANs WAW assets/SEA - Ballistic Missile Submarine/ART/WAW_CW_BallisticMissileSub.fxsxml</File>
+    <File md5="8D030F97BEE1CF1BEA18741956BA7EA5" import="1">SMANs WAW assets/SEA - Ballistic Missile Submarine/ART/WAW_CW_BallisticMissileSub.gr2</File>
+    <File md5="B3CA3D75AB029575EADCA9931AA93FFE" import="1">SMANs WAW assets/SEA - Ballistic Missile Submarine/ART/WAW_CW_BallisticMissileSub_diff.dds</File>
+    <File md5="B3CA3D75AB029575EADCA9931AA93FFE" import="1">SMANs WAW assets/SEA - Ballistic Missile Submarine/ART/WAW_CW_BallisticMissileSub_dmg_diff.dds</File>
+    <File md5="0FFFCC60FF94A61C2B9C2EECBAF5C73E" import="1">SMANs WAW assets/SEA - Ballistic Missile Submarine/ART/WAW_CW_BallisticMissileSub_dmg_sref.dds</File>
+    <File md5="0FFFCC60FF94A61C2B9C2EECBAF5C73E" import="1">SMANs WAW assets/SEA - Ballistic Missile Submarine/ART/WAW_CW_BallisticMissileSub_sref.dds</File>
+    <File md5="1B92087B1E6B64246C423B8C754131AA" import="0">SMANs WAW assets/SEA - Ballistic Missile Submarine/WAW_CW_BallisticMissileSub.xml</File>
+    <File md5="9E67E675A20C8A3C81EF69FA8B137B5F" import="1">SMANs WAW assets/theatre airbase/Airfield3-Theater/3_TheaterAirbaseImprovement.sql</File>
+    <File md5="B07DDAE154140DE57C3DD7CBB69058CC" import="1">SMANs WAW assets/theatre airbase/Airfield3-Theater/3_TheaterAirbaseUnit.xml</File>
+    <File md5="838E605D69C0938CBBAAF351EE61767F" import="1">SMANs WAW assets/theatre airbase/Airfield3-Theater/ImprovementAirbase.lua</File>
+    <File md5="E9BD1CCD87FD083C617A00A25AB1B909" import="1">SMANs WAW assets/theatre airbase/Theater/Airfield_Era2.dds</File>
+    <File md5="6F523F45CD230B693C7F4FB2D5ACDCF1" import="1">SMANs WAW assets/theatre airbase/Theater/Airfield_Era2.fxsxml</File>
+    <File md5="A5F198FE2B2595EA9D24675CDA6B0E04" import="1">SMANs WAW assets/theatre airbase/Theater/Airfield_Era2.gr2</File>
+    <File md5="40C8E40328170181A0C58B9CD4C5C8DC" import="1">SMANs WAW assets/theatre airbase/Theater/Airfield_Era2_HB.dds</File>
+    <File md5="A3A23CD69DF9C6AC83C61F89A8A8EF75" import="1">SMANs WAW assets/theatre airbase/Theater/Airfield_Era2_HB.fxsxml</File>
+    <File md5="2D4EDC58C68F5404CAF1BEB1307B6C29" import="1">SMANs WAW assets/theatre airbase/Theater/Airfield_Era2_HB.gr2</File>
+    <File md5="08AD9840B7C14B7AF15DB26063386A12" import="1">SMANs WAW assets/theatre airbase/Theater/Icons/WAW_ImprovementsAtlasDefinitions.xml</File>
+    <File md5="BCBA4594F959F101F9D10002EC472520" import="1">SMANs WAW assets/theatre airbase/Theater/Icons/WorldAtWarImprovementActionsAtlas045.dds</File>
+    <File md5="CD96EC29EA69E39DDE3FDBA8F641558B" import="1">SMANs WAW assets/theatre airbase/Theater/Icons/WorldAtWarImprovementActionsAtlas064.dds</File>
+    <File md5="9AAB13CABA1152D38149F33AFDD314F5" import="1">SMANs WAW assets/theatre airbase/Theater/Icons/WorldAtWarImprovementsAtlas032.dds</File>
+    <File md5="7C03490FF2D8A02853B856443C014004" import="1">SMANs WAW assets/theatre airbase/Theater/Icons/WorldAtWarImprovementsAtlas045.dds</File>
+    <File md5="67462E040C195F55EA7957C110F70AED" import="1">SMANs WAW assets/theatre airbase/Theater/Icons/WorldAtWarImprovementsAtlas064.dds</File>
+    <File md5="D84CBC7353B134C5FE7B2352CFB613F7" import="1">SMANs WAW assets/theatre airbase/Theater/Icons/WorldAtWarImprovementsAtlas080.dds</File>
+    <File md5="706B45766F0E6D660B44C39B091940CF" import="1">SMANs WAW assets/theatre airbase/Theater/Icons/WorldAtWarImprovementsAtlas128.dds</File>
+    <File md5="A1C286E757B90531BC8AB6D839A349AA" import="1">SMANs WAW assets/theatre airbase/Theater/Icons/WorldAtWarImprovementsAtlas256.dds</File>
+    <File md5="3D3ADBE88BDA68A2862A37A361E7B848" import="1">SMANs WAW assets/theatre airbase/Theater/Icons/WorldAtWarImprovementsFlagAtlas032.dds</File>
+    <File md5="40C77BBF019DBAD7E274B78D4B01E116" import="1">SMANs WAW assets/theatre airbase/Theater/SV_WAW_Airbase.dds</File>
+    <File md5="FA5E9757E53A2A5A8EF37888A91D9C13" import="0">special forces/InformationEraSpecialForces.xml</File>
+    <File md5="F4E9CE0B1B7FD708408B85B76108354C" import="0">special forces/ParaProblems.xml</File>
+    <File md5="B82B7007CA8C718E5ED302F25480E511" import="0">special forces/RemoveXCOM.xml</File>
+    <File md5="B29DE170062B7F4B1D66B5B453E8DD21" import="1">Voltrock assets/Charles de gaulle/CDG.dds</File>
+    <File md5="BB98C00DCEB370B94E11D069BF4A519B" import="1">Voltrock assets/Charles de gaulle/CDG.fxsxml</File>
+    <File md5="7F3D135FD6E13B7041E3DB3CE0DB7E8C" import="1">Voltrock assets/Charles de gaulle/CDG.gr2</File>
+    <File md5="90A47791D0BA520B17A598A7B11768BD" import="1">Voltrock assets/Charles de gaulle/ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888_128.dds</File>
+    <File md5="DD87DEBF886F941B1D05F88C308816EA" import="1">Voltrock assets/Charles de gaulle/ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888_256.dds</File>
+    <File md5="02CFDE0C1AA400DC7FC2A62DDC43A427" import="1">Voltrock assets/Charles de gaulle/ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888_45.dds</File>
+    <File md5="31B81D249B40AD2FD99AE5A77E08635E" import="1">Voltrock assets/Charles de gaulle/ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888_64.dds</File>
+    <File md5="A52BF457F74B5B029DBB656444134978" import="1">Voltrock assets/Charles de gaulle/ICON_UNIT_CHARLES_DE_GAULLE_CLASS_AIRCRAFT_CARRIER888_80.dds</File>
+    <File md5="9220B64AB70D782B5DF25420CA5E0869" import="1">Voltrock assets/Charles de gaulle/UnitCharlesdeGaulleClassAircraftCarrier888.xml</File>
+  </Files>
+  <Actions>
+    <OnModActivated>
+      <UpdateDatabase>cruise missile/XML/GameInfo/IconTextureAtlas.xml</UpdateDatabase>
+      <UpdateDatabase>cruise missile/XML/Units/TomahawkCruiseMissile.xml</UpdateDatabase>
+      <UpdateDatabase>special forces/InformationEraSpecialForces.xml</UpdateDatabase>
+      <UpdateDatabase>special forces/ParaProblems.xml</UpdateDatabase>
+      <UpdateDatabase>special forces/RemoveXCOM.xml</UpdateDatabase>
+      <UpdateDatabase>ship fix/Art.xml</UpdateDatabase>
+      <UpdateDatabase>ship fix/Information Era Ship Fix.xml</UpdateDatabase>
+      <UpdateDatabase>ship fix/Text.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/newtext/CivText.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/newtext/DiploText.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/newtext/LeaderText.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/newtext/PromotionText.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/newtext/TraitText.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/Units/NewPromotions.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/Units/UnitClasses.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Art/civ5artdefines_viseffects.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Art/Unit_Art_Defines.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_America.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_Australia.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_Brazil.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_Canada.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_China.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_Egypt.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_France.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_Germany.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_India.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_Indonesia.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_Iran.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_Israel.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_Japan.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_Mexico.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_North_Korea.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_Pakistan.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_Russia.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_Saudi_Arabia.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_South_Korea.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_Turkey.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Civilizations/Civ_UK.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Interface/PlayerColors.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Erdogan.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Kim.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Merkel.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Putin.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Sisi.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Xi.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Obama.xml</UpdateDatabase>
+      <UpdateDatabase>jet bomber and UAV (2014 civs)/XML/GameInfo/B52IconTextureAtlases.xml</UpdateDatabase>
+      <UpdateDatabase>jet bomber and UAV (2014 civs)/XML/GameInfo/CIV5IconTextureAtlases.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/kuznetsov/Kuznetsov_Art.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/kirov/UnitKirovClassBattlecruiser888.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/Icons/WAWUU_AtlasDefinitions.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/04 - Late Strat Bomber - Lancer/WAWUU_USA_AdvStratBomber.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/AIR - Fifth Gen Fighter/WAW_FW_FifthGenFighter.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/AIR - Predator UAV/WAW_CW_PredatorDone.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/SEA - Aegis Destroyer/WAW_CW_AegisDestroyer.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/theatre airbase/Airfield3-Theater/3_TheaterAirbaseUnit.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/theatre airbase/Airfield3-Theater/3_TheaterAirbaseImprovement.sql</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/theatre airbase/Theater/Icons/WAW_ImprovementsAtlasDefinitions.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/04-TankAdvModern/WAW_CHI_AdvModArmor.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/04-FighterJet/WAW_CHI_FighterJet.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/type 212/UnitType212Submarine888.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Cameron.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Queen Elizabeth/UnitQueenElizabethClassAircraftCarrier888.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Hollande.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Shinzo.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Abbott.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/04 - FighterJet-F16/WAW_USA_FighterJet.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/FA-18/IconTextureAtlases33.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Park.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Singh.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Rousseff.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/04 - Modern Armor - Ariete/WAW_ITA_ModernArmor.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/04 - Mech Inf - Dardo/WAWUU_ITA_MechInfantry.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/newtext/UnitText1.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/newtext/UnitText2.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/newtext/UnitText3.xml</UpdateDatabase>
+      <UpdateDatabase>Italy (Rome)/Civilization.xml</UpdateDatabase>
+      <UpdateDatabase>Italy (Rome)/Leader.xml</UpdateDatabase>
+      <UpdateDatabase>Italy (Rome)/Trait.xml</UpdateDatabase>
+      <UpdateDatabase>Italy (Rome)/Units.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Netanyahu.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_AlSaud.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Yudhoyono.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/AIR - Wild Weasel/WAW_CW_Wild_Weasel.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Hussain.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Harper.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Nieto.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/F22/UnitF22Raptor22.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/A10/UnitA10ThunderboltII.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/04 - Strat Bomber - Tu95/WAWUU_RUS_StratBomber.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Mirage/UnitDassaultMirage2000888.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/newtext/CivilopediaText.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leader stuff/Diplomacy_Responses.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leader stuff/2021LeaderAtlas.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leader stuff/NewTraits.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Abbott_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/AlSaud_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Cameron_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Harper_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Erdogan_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Hollande_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Hussain_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Kim_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Merkel_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Netanyahu_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Nieto_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Obama_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Park_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Putin_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Rouhani.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Rousseff_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Shinzo_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Singh_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Sisi_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Xi_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Yudhoyono_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Leaders/leaderscenes/Rouhani_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>Italy (Rome)/Draghi_Scene.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/03 - RocketLauncher - BM13/WAW_RUS_RocketLauncher.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/04 - MBT - Centurion/WAWUU_UK_MBT.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/04-ArtyRocket/WAW_CHI_ArtyRocket.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/Icons/WAW_AtlasDefinitions.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/LAND - SP Artillery/WAW_CW_SPArty.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/GameInfo/MinorCivs.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/GameInfo/CityDistance.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/newtext/BuildingText.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Buildings/BuildingClasses.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Buildings/ModernBuildings.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/F35/UnitF35LightningII33.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/Units/Units.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/XML/Japan_NewIcons.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/XML/ROK_Art_Defines.sql</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/SEA - Ballistic Missile Submarine/WAW_CW_BallisticMissileSub.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/XML/Russia_ArtDefinesUnit.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Kilo/UnitKiloClassSubmarine888.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/Units/SpecialUnits.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/04 - SF/WAWUU_USA_SpecialForces.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/CF-105/UnitCF105AvroArrow11.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Naval fighter/UnitF8Crusader22.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Heli and carrier and harrier/XML/UnitAH1SeaCobra888.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Heli and carrier and harrier/XML/UnitAV8BSeaHarrierII.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Heli and carrier and harrier/XML/UnitLHD888.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Heli and carrier and harrier/XML/UnitUH1SEAHuey222.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Su-25/Su-25.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/FA-18/FA-18.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/F14/F-14.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/yf23/YF23.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/AIR - Orbital Bomber/WAW_FW_OrbitalBomber.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Udaloy/UnitUdaloyClassDestroyer888.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Panavia Tornado/UnitPanaviaTornado777.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/AH1/UnitAH1Cobra888.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/UH60/UnitUH60MBlackhawk888.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Tu-22M/UnitTupolevTu22M33.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Su-34/UnitSU34Fullback888.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Su-35/UnitSukhoiSU2799.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/ART/Atlases/Russia_NewIcons.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/ART/Mig21/MiG21USSR.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/ART/Atlases/CHI_Art_Defines.sql</UpdateDatabase>
+      <UpdateDatabase>DPurdy/ART/Atlases/China_NewIcons.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Harrier/UnitAV8BSeaHarrierII.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/XML/JAP_ArtDefines.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/03 - Advanced Fighter - MiG-15/WAWUU_RUS_AdvFighter.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/XML/civ5artdefines_viseffects.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/XML/NK_Art_defines.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/ART/Atlases/NK_UnitAtlas.xml</UpdateDatabase>
+      <UpdateDatabase>AnimeItaly/XML/AnimeItalyIconAtlas.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Scorpene/UnitScorpeneClassSubmarine888.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/XML/RUS_Art_defines.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/BMP1/UnitBMP2888GREEN.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/Autocannone_90-53/UnitAutocannone9053AA888.xml</UpdateDatabase>
+      <UpdateDatabase>Megamod assets/A129/UnitA129Mangusta.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/Art/EurocopterMk3.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/LAND - Private Mil Contractors/Misc Text Adjustments.sql</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/LAND - Private Mil Contractors/WAW_CW_PMC.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/ART/AC130/AC130.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/ART/Centauro/Centauro.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/BMP3/BMP3.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/Leopard1/Leopard1.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/M60/M60.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/T80/T80.xml</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/LAND - Tracked SAM/WAW_CW_TrackedSAM.xml</UpdateDatabase>
+      <UpdateDatabase>Pontoon Bridge/TPB - Data.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/newtext/MinorCivText.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/T-55 Enigma/T55Enigma_Art.xml</UpdateDatabase>
+      <UpdateDatabase>Voltrock assets/Charles de gaulle/UnitCharlesdeGaulleClassAircraftCarrier888.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/ART/T14/T14_Art.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/T-55 Enigma/Icons/SaddamH_Atlases.sql</UpdateDatabase>
+      <UpdateDatabase>SMANs WAW assets/LAND - Private Mil Contractors/VCBI/vbci french.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/China J31/Art/su57.xml</UpdateDatabase>
+      <UpdateDatabase>DPurdy/Puma/Art/Art_Defines_Unit.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/GameInfo/believes.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/GameInfo/religions.xml</UpdateDatabase>
+    </OnModActivated>
+  </Actions>
+  <EntryPoints>
+    <EntryPoint type="InGameUIAddin" file="SMANs WAW assets/theatre airbase/Airfield3-Theater/ImprovementAirbase.lua">
+      <Name>theatre airbase</Name>
+      <Description>
+      </Description>
+    </EntryPoint>
+  </EntryPoints>
+</Mod>

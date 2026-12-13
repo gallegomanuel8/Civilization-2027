@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 9/22/2013 6:51:49 PM -->
+<GameData>
+	<Diplomacy_Responses>
+		<Row LeaderType="LEADER_OBAMA">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_OBAMA_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_OBAMA">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_OBAMA_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_XI">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_XI_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_XI">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_XI_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_PUTIN">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_PUTIN_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_PUTIN">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_PUTIN_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_SHINZO">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_SHINZO_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_SHINZO">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_SHINZO_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_MERKEL">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_MERKEL_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_MERKEL">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_MERKEL_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_CAMERON">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_CAMERON_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_CAMERON">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_CAMERON_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_HOLLANDE">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_HOLLANDE_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_HOLLANDE">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_HOLLANDE_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_SINGH">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_SINGH_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_SINGH">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_SINGH_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_ROUSSEFF">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_ROUSSEFF_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_ROUSSEFF">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_ROUSSEFF_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_YUDHOYONO">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_YUDHOYONO_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_YUDHOYONO">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_YUDHOYONO_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_ABBOTT">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_ABBOTT_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_ABBOTT">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_ABBOTT_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_HARPER">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_HARPER_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_HARPER">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_HARPER_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_NIETO">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_NIETO_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_NIETO">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_NIETO_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_KIRCHNER">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_KIRCHNER_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_KIRCHNER">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_KIRCHNER_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_ZUMA">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_ZUMA_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_ZUMA">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_ZUMA_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_ALSAUD">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_ALSAUD_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_ALSAUD">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_ALSAUD_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_ERDOGAN">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_ERDOGAN_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_ERDOGAN">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_ERDOGAN_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_HUSSAIN">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_HUSSAIN_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_HUSSAIN">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_HUSSAIN_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_ROUHANI">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_ROUHANI_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_ROUHANI">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_ROUHANI_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_PARK">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_PARK_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_PARK">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_PARK_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_KIM">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_KIM_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_KIM">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_KIM_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_NETANYAHU">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_NETANYAHU_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_NETANYAHU">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_NETANYAHU_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_MANSOUR">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_MANSOUR_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_MANSOUR">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_MANSOUR_DEFEATED_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_JONATHAN">
+			<ResponseType>RESPONSE_FIRST_GREETING</ResponseType>
+			<Response>TXT_KEY_LEADER_JONATHAN_FIRSTGREETING_%</Response>
+		</Row>
+		<Row LeaderType="LEADER_JONATHAN">
+			<ResponseType>RESPONSE_DEFEATED</ResponseType>
+			<Response>TXT_KEY_LEADER_JONATHAN_DEFEATED_%</Response>
+		</Row>
+	</Diplomacy_Responses>
+</GameData>

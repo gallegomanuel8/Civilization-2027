@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 07/01/17 9:32:00 AM -->
+<GameData>
+
+	<UnitClasses>
+		<Row>
+			<Type>UNITCLASS_SMAN_THEATER_AIRBASE</Type>
+			<Description>TXT_KEY_UNIT_SMAN_THEATER_AIRBASE</Description>
+			<DefaultUnit>UNIT_SMAN_THEATER_AIRBASE</DefaultUnit>
+		</Row>
+	</UnitClasses>
+
+	<Units>
+		<Row>
+			<Type>UNIT_SMAN_THEATER_AIRBASE</Type>
+			<Class>UNITCLASS_SMAN_THEATER_AIRBASE</Class>
+			<Combat>100</Combat>
+			<Cost>-1</Cost>
+			<Moves>0</Moves>
+			<Immobile>1</Immobile>
+			<BaseSightRange>4</BaseSightRange>
+
+			<PrereqTech>TECH_ROCKETRY</PrereqTech>
+			<!--<ObsoleteTech>TECH_SMAN_MATERIALS_SCIENCE</ObsoleteTech>-->
+
+			<Description>TXT_KEY_UNIT_SMAN_THEATER_AIRBASE</Description>
+			<Civilopedia>TXT_KEY_UNIT_SMAN_THEATER_AIRBASE_PEDIA</Civilopedia>
+			<Strategy>TXT_KEY_UNIT_SMAN_THEATER_AIRBASE_STRATEGY</Strategy>
+			<Help>TXT_KEY_UNIT_SMAN_THEATER_AIRBASE_HELP</Help>
+
+			<!--<AirInterceptRange>2</AirInterceptRange>-->
+			<CombatClass>UNITCOMBAT_CARRIER</CombatClass>
+			<Domain>DOMAIN_LAND</Domain>
+			<DefaultUnitAI>UNITAI_CARRIER_SEA</DefaultUnitAI>
+			<MilitarySupport>true</MilitarySupport>
+			<MilitaryProduction>true</MilitaryProduction>
+			<Pillage>false</Pillage>
+			<IgnoreBuildingDefense>false</IgnoreBuildingDefense>
+			<Mechanized>true</Mechanized>
+			<AdvancedStartCost>60</AdvancedStartCost>
+			<MinAreaSize>10</MinAreaSize>
+			<MoveRate>AIR_REBASE</MoveRate>
+			<CombatLimit>100</CombatLimit>
+			<XPValueAttack>3</XPValueAttack>
+			<XPValueDefense>3</XPValueDefense>
+
+			<!--<SpecialCargo>SPECIALUNIT_SBOMBER</SpecialCargo>-->
+			<!--<DomainCargo>DOMAIN_AIR</DomainCargo>-->
+
+			<!--<UnitArtInfo>ART_DEF_UNIT_CARRIER</UnitArtInfo>-->
+			<UnitArtInfo>ART_DEF_UNIT_SMAN_THEATER_AIRBASE</UnitArtInfo>
+
+
+			<IconAtlas>WAW_IMPROVEMENTS_ATLAS</IconAtlas>
+			<PortraitIndex>7</PortraitIndex>
+			<UnitFlagAtlas>WAW_IMPROVEMENTS_FLAG_ATLAS</UnitFlagAtlas>
+			<UnitFlagIconOffset>7</UnitFlagIconOffset>
+
+		</Row>
+	</Units>
+
+	<Civilization_UnitClassOverrides>
+		<Row>
+			<CivilizationType>CIVILIZATION_BARBARIAN</CivilizationType>
+			<UnitClassType>UNITCLASS_SMAN_THEATER_AIRBASE</UnitClassType>
+			<UnitType/>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_MINOR</CivilizationType>
+			<UnitClassType>UNITCLASS_SMAN_THEATER_AIRBASE</UnitClassType>
+			<UnitType/>
+		</Row>
+	</Civilization_UnitClassOverrides>
+
+	<!--
+	<Unit_ClassUpgrades>
+		<Row>
+			<UnitType>UNIT_SMAN_THEATER_AIRBASE</UnitType>
+			<UnitClassType>UNITCLASS_WAW_WW2_NAVCARRIER_2</UnitClassType>
+		</Row>
+	</Unit_ClassUpgrades>
+	-->
+
+	<!--
+	<Unit_BuildingClassRequireds>
+		<Row>
+			<UnitType>UNIT_SMAN_THEATER_AIRBASE</UnitType>
+			<BuildingClassType>BUILDINGCLASS_WAW_SHIPYARD</BuildingClassType>
+		</Row>
+	</Unit_BuildingClassRequireds>
+	-->
+
+	<Unit_AITypes>
+		<Row>
+			<UnitType>UNIT_SMAN_THEATER_AIRBASE</UnitType>
+			<UnitAIType>UNITAI_CARRIER_SEA</UnitAIType>
+		</Row>
+	</Unit_AITypes>
+
+	<Unit_Flavors>
+		<Row>
+			<UnitType>UNIT_SMAN_THEATER_AIRBASE</UnitType>
+			<FlavorType>FLAVOR_AIR_CARRIER</FlavorType>
+			<Flavor>99</Flavor>
+		</Row>
+	</Unit_Flavors>
+
+	<Unit_FreePromotions>
+		<Row>
+			<UnitType>UNIT_SMAN_THEATER_AIRBASE</UnitType>
+			<PromotionType>PROMOTION_CARGO_I</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_SMAN_THEATER_AIRBASE</UnitType>
+			<PromotionType>PROMOTION_CARGO_III</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_SMAN_THEATER_AIRBASE</UnitType>
+			<PromotionType>PROMOTION_CARGO_IV</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_SMAN_THEATER_AIRBASE</UnitType>
+			<PromotionType>PROMOTION_ONLY_DEFENSIVE</PromotionType>
+		</Row>
+	</Unit_FreePromotions>
+
+	<!--
+	<Unit_ResourceQuantityRequirements>
+		<Row>
+			<UnitType>UNIT_SMAN_THEATER_AIRBASE</UnitType>
+			<ResourceType>RESOURCE_OIL</ResourceType>
+		</Row>
+	</Unit_ResourceQuantityRequirements>
+	-->
+
+
+	<ArtDefine_UnitInfos>
+		<Row>
+			<Type>ART_DEF_UNIT_SMAN_THEATER_AIRBASE</Type>
+			<DamageStates>3</DamageStates>
+			<Formation></Formation>
+		</Row>
+	</ArtDefine_UnitInfos>
+
+	<ArtDefine_UnitInfoMemberInfos>
+		<Row>
+			<UnitInfoType>ART_DEF_UNIT_SMAN_THEATER_AIRBASE</UnitInfoType>
+			<UnitMemberInfoType>ART_DEF_UNIT_MEMBER_SMAN_THEATER_AIRBASE</UnitMemberInfoType>
+			<NumMembers>1</NumMembers>
+		</Row>
+	</ArtDefine_UnitInfoMemberInfos>
+
+	<ArtDefine_UnitMemberInfos>
+		<Row>
+			<Type>ART_DEF_UNIT_MEMBER_SMAN_THEATER_AIRBASE</Type>
+			<Scale>0.01</Scale>
+			<Domain>Land</Domain>
+			<ZOffset>-5</ZOffset>
+			<Model>Carrier.fxsxml</Model>
+			<MaterialTypeTag>METAL</MaterialTypeTag>
+			<MaterialTypeSoundOverrideTag>METALLRG</MaterialTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberInfos>
+
+	<ArtDefine_UnitMemberCombats>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_SMAN_THEATER_AIRBASE</UnitMemberType>
+			<EnableActions>Idle Attack RunCharge AttackCity Bombard Death BombardDefend Run Fortify CombatReady AttackSurfaceToAir</EnableActions>
+			<HasShortRangedAttack>1</HasShortRangedAttack>
+			<HasLeftRightAttack>1</HasLeftRightAttack>
+			<HasRefaceAfterCombat>0</HasRefaceAfterCombat>
+			<HasIndependentWeaponFacing>1</HasIndependentWeaponFacing>
+		</Row>
+	</ArtDefine_UnitMemberCombats>
+
+	<ArtDefine_UnitMemberCombatWeapons>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_SMAN_THEATER_AIRBASE</UnitMemberType>
+			<Index>0</Index>
+			<SubIndex>0</SubIndex>
+			<VisKillStrengthMin>25</VisKillStrengthMin>
+			<VisKillStrengthMax>50</VisKillStrengthMax>
+			<HitEffect>ART_DEF_VEFFECT_ARTILLERY_IMPACT_$(TERRAIN)</HitEffect>
+			<WeaponTypeTag>EXPLOSIVE</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>EXPLOSION1TON</WeaponTypeSoundOverrideTag>
+		</Row>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_SMAN_THEATER_AIRBASE</UnitMemberType>
+			<Index>1</Index>
+			<SubIndex>0</SubIndex>
+			<VisKillStrengthMin>25</VisKillStrengthMin>
+			<VisKillStrengthMax>50</VisKillStrengthMax>
+			<HitEffect>ART_DEF_VEFFECT_ARTILLERY_IMPACT_$(TERRAIN)</HitEffect>
+			<WeaponTypeTag>BULLETHC</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>BULLETHC</WeaponTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberCombatWeapons>
+
+
+
+	<UnitGameplay2DScripts>
+		<Row>
+			<UnitType>UNIT_SMAN_THEATER_AIRBASE</UnitType>
+			<SelectionSound>AS2D_SELECT_CARRIER</SelectionSound>
+			<FirstSelectionSound>AS2D_BIRTH_CARRIER</FirstSelectionSound>
+		</Row>
+	</UnitGameplay2DScripts>
+
+	<ArtDefine_StrategicView>
+		<Row>
+			<StrategicViewType>ART_DEF_UNIT_SMAN_THEATER_AIRBASE</StrategicViewType>
+			<TileType>Unit</TileType>
+			<Asset>SV_WAW_Airbase.dds</Asset>
+		</Row>
+	</ArtDefine_StrategicView>
+
+
+	<Language_en_US>
+		<Row Tag="TXT_KEY_UNIT_SMAN_THEATER_AIRBASE">
+			<Text>Theater Airbase</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SMAN_THEATER_AIRBASE_HELP">
+			<Text>Cold War Era Airfield unit.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SMAN_THEATER_AIRBASE_STRATEGY">
+			<Text>The Theater Airbase is an airfield unit, that allows the stationing of 8 aircraft units (Fighters and Bombers). </Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SMAN_THEATER_AIRBASE_PEDIA">
+			<Text>
+				The Theater Airbase is a Cold War Era land-based, air-unit carrier, allowing the stationing of aircraft outside of Cities or sea-based Carriers. It is available on the discovery of Rocketry.
+			</Text>
+		</Row>
+	</Language_en_US>
+
+
+</GameData>

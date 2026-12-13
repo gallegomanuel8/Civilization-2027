@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 1/9/2014 3:25:08 PM -->
+<GameData>
+	<MinorCivilizations>
+		<Update>
+			<Where Type="MINOR_CIV_PANAMA_CITY"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_PANAMA</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_PANAMA</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_PANAMA_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_ALMATY"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_KAZAKHSTAN</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_KAZAKHSTAN</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_KAZAKHSTAN_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_MANILA"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_PHILIPPINES</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_PHILIPPINES</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_PHILIPPINES_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_WELLINGTON"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_NEW_ZEALAND</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_NEW_ZEALAND</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_NEW_ZEALAND_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_ANTANANARIVO"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_MADAGASCAR</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_MADAGASCAR</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_MADAGASCAR_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_BOGOTA"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_VENEZUELA</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_VENEZUELA</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_VENEZUELA_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_KIEV"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_UKRAINE</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_UKRAINE</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_UKRAINE_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_KABUL"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_AFGHANISTAN</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_AFGHANISTAN</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_AFGHANISTAN_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_COLOMBO"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_SRI_LANKA</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_SRI_LANKA</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_SRI_LANKA_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_HANOI"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_VIETNAM</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_VIETNAM</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_VIETNAM_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_JERUSALEM"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_SPAIN</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_SPAIN</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_SPAIN_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_KYZYL"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_PERU</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_PERU</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_PERU_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_GENEVA"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_CHILE</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_CHILE</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_CHILE_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_UR"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_ARGENTINA</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_ARGENTINA</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_ARGENTINA_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_GENOA"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_NORWAY</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_NORWAY</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_NORWAY_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_VALLETTA"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_SWEDEN</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_SWEDEN</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_SWEDEN_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_BRATISLAVA"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_DENMARK</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_DENMARK</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_DENMARK_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_ANTWERP"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_NETHERLANDS</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_NETHERLANDS</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_NETHERLANDS_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_ZURICH"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_SWITZERLAND</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_SWITZERLAND</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_SWITZERLAND_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_TYRE"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_PORTUGAL</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_PORTUGAL</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_PORTUGAL_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_WITTENBERG"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_FINLAND</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_FINLAND</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_FINLAND_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_BRUSSELS"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_POLAND</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_POLAND</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_POLAND_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_BELGRADE"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_SERBIA</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_SERBIA</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_SERBIA_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_BUCHAREST"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_GREECE</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_GREECE</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_GREECE_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_MELBOURNE"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_ALGERIA</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_ALGERIA</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_ALGERIA_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_MOMBASA"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_COTE_DIVOIRE</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_COTE_DIVOIRE</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_COTE_DIVOIRE_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_BYBLOS"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_LIBYA</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_LIBYA</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_LIBYA_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_IFE"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_NIGERIA</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_NIGERIA</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_NIGERIA_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_MBANZA_KONGO"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_DRCONGO</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_DRCONGO</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_DRCONGO_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_MILAN"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_ANGOLA</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_ANGOLA</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_ANGOLA_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_CAPE_TOWN"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_SOUTH_AFRICA</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_SOUTH_AFRICA</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_SOUTH_AFRICA_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_ZANZIBAR"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_ETHIOPIA</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_ETHIOPIA</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_ETHIOPIA_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_MOGADISHU"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_YEMEN</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_YEMEN</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_YEMEN_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_LHASA"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_IRAQ</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_IRAQ</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_IRAQ_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_SIDON"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_MONGOLIA</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_MONGOLIA</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_MONGOLIA_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_SINGAPORE"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_THAILAND</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_THAILAND</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_THAILAND_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_HONG_KONG"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_TAIWAN</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_TAIWAN</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_TAIWAN_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_BUDAPEST"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_CZECH_REPUBLIC</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_CZECH_REPUBLIC</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_CZECH_REPUBLIC_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_SYDNEY"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_PAPUA_NEW_GUINEA</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_PAPUA_NEW_GUINEA</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_PAPUA_NEW_GUINEA_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_KUALA_LUMPUR"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_MALAYSIA</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_MALAYSIA</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_MALAYSIA_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Update>
+			<Where Type="MINOR_CIV_FLORENCE"/>
+			<Set>
+				<Description>TXT_KEY_CITYSTATE_IRELAND</Description>
+				<ShortDescription>TXT_KEY_CITYSTATE_IRELAND</ShortDescription>
+				<Adjective>TXT_KEY_CITYSTATE_IRELAND_ADJ</Adjective>
+			</Set>
+		</Update>
+		<Delete Type="MINOR_CIV_BUENOS_AIRES"/>
+		<Delete Type="MINOR_CIV_HELSINKI"/>
+		<Delete Type="MINOR_CIV_PRAGUE"/>
+	</MinorCivilizations>
+	<MinorCivilization_CityNames>
+	
+		<Row>
+			<MinorCivType>MINOR_CIV_JERUSALEM</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_MADRID1</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_KYZYL</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_LIMA</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_GENEVA</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_SANTIAGO</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_UR</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_BUENOS_AIRES</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_GENOA</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_OSLO1</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_VALLETTA</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_STOCKHOLM1</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_BRATISLAVA</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_COPENHAGEN1</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_ANTWERP</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_AMSTERDAM1</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_TYRE</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_LISBON1</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_WITTENBERG</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_HELSINKI</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_BRUSSELS</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_WARSAW1</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_BUCHAREST</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_ATHENS1</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_MELBOURNE</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_ALGIERS</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_MOMBASA</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_ABIDJAN</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_BYBLOS</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_TRIPOLI</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_IFE</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_ABUJA</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_MBANZA_KONGO</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_KINSHASA</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_MILAN</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_LUANDA</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_ZANZIBAR</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_ADDIS_ABABA1</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_MOGADISHU</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_ADEN1</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_LHASA</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_BAGHDAD1</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_SIDON</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_ULAANBAATAR1</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_SINGAPORE</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_BANGKOK1</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_HONG_KONG</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_TAIPEI1</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_BUDAPEST</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_PRAGUE</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_SYDNEY</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_PORT_MORESBY</CityName>
+		</Row>
+		<Row>
+			<MinorCivType>MINOR_CIV_FLORENCE</MinorCivType>
+			<CityName>TXT_KEY_CITY_NAME_DUBLIN1</CityName>
+		</Row>
+	</MinorCivilization_CityNames>
+	
+</GameData>

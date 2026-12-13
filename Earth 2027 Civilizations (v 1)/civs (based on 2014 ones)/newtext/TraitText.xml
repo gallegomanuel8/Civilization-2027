@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 9/24/2013 7:49:19 PM -->
+<GameData>
+	<Language_en_US>
+		<Row Tag="TXT_KEY_TRAIT_AMERICAN_EXCEPTIONALISM_SHORT">
+			<Text>Global Superpower</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_AMERICAN_EXCEPTIONALISM">
+			<Text>City-State [ICON_INFLUENCE] Influence degrades at half and recovers at twice the normal rate. Each culture building produces +1 [ICON_CULTURE] Culture.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_RUSSIA_SHORT">
+			<Text>Legacy of the Soviet Union</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_RUSSIA">
+			<Text>Cities yield +2 [ICON_CULTURE] Culture. [ICON_HAPPINESS_4] Unhappiness from number of cities halved. Iron, Oil, and Uranium Resources provide double quantity.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_AUSTRALIA_SHORT">
+			<Text>Wealth of the Outback</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_AUSTRALIA">
+			<Text>Happiness and yields from Natural Wonders doubled. Strategic resources yield +1 [ICON_GOLD] Gold.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_CHINA_SHORT">
+			<Text>Belt and Road</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_CHINA">
+			<Text>Caravans gain 50% extended range. Each plot that yields at least 3 [ICON_GOLD] Gold will produce +1 extra [ICON_GOLD] Gold.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_CANADA_SHORT">
+			<Text>Northern Hospitality</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_CANADA">
+			<Text>Golden Ages last 50% longer.  When declaring friendship, Canada and their friend gain a +10% boost to Great Person generation.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_MEXICO_SHORT">
+			<Text>Mexican Industry</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_MEXICO">
+			<Text>Workers build improvements 50% faster.  Improvement maintenance costs 50% less [ICON_GOLD] Gold.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_TURKEY_SHORT">
+			<Text>Ataturk's Legacy</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_TURKEY">
+			<Text>Combat bonus (+15%) for armor and gunpowder units when fighting in friendly territory or attacking cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_PAKISTAN_SHORT">
+			<Text>Faith, Unity, Discipline</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_PAKISTAN">
+			<Text>+1 [ICON_PEACE] Faith for all specialists.  Infantry-type units have +15% [ICON_STRENGTH] Combat Strength when fighting in hills.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_NORTH_KOREA_SHORT">
+			<Text>Glorious People's Army</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_NORTH_KOREA">
+			<Text>All land units cost 50% less upkeep.  All land units have 20% less combat strength.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_ISRAEL_SHORT">
+			<Text>Warriors of Zion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_ISRAEL">
+			<Text>Combat bonus (+25%) when fighting a civilization with more cities than Israel.  Survives even after losing its last city.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_EGYPT_SHORT">
+			<Text>Children of the Nile</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_EGYPT">
+			<Text>Each city produces +1 [ICON_CULTURE] Culture.  Each plot that yields at least 3 [ICON_FOOD] Food will produce +1 extra [ICON_FOOD] Food.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_GERMANY_SHORT">
+			<Text>European Union</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_GERMANY">
+			<Text>[ICON_FOOD] Food, [ICON_CULTURE] Culture, and [ICON_PEACE] Faith from friendly City-States increased by 50%.  Each plot that yields at least 3 [ICON_PRODUCTION] Production will produce +1 extra [ICON_PRODUCTION] Production.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_UK_SHORT">
+			<Text>Legacy of Greatness</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_UK">
+			<Text>Each Great Person Improvement provides +2 more of the appropriate yield.  +1 Extra Spy. +2 [ICON_MOVES] Movement for all naval units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_INDIA_SHORT">
+			<Text>Main Bhi Chowkidar</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_INDIA">
+			<Text>25% Less [ICON_HAPPINESS_4] Unhappiness from Population. +2 [ICON_PRODUCTION] Production from Specialists.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_IRAN_SHORT">
+			<Text>Reign of the Ayatollahs</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_IRAN">
+			<Text>Holy Sites yield double faith.  Gain +2 [ICON_PEACE] Faith for every enemy unit defeated.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_SOUTH_KOREA_SHORT">
+			<Text>Chaebol Reform</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_SOUTH_KOREA">
+			<Text>+2 [ICON_GOLD] Gold per Specialist. +2 [ICON_CULTURE] Culture per trade route with another Civilization.  </Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_FRANCE_SHORT">
+			<Text>Eurozone</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_FRANCE">
+			<Text>Receives +3 [ICON_GOLD] Gold and +1 [ICON_CULTURE] Culture for each Trade Route with a different civ or City-State. The Trade Route owners receive +2 [ICON_GOLD] Gold for each Trade Route sent to France. Museum and World Wonder theming bonuses are doubled in their capital.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_JAPAN_SHORT">
+			<Text>Pacifist Constitution</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_JAPAN">
+			<Text>+2 [ICON_CULTURE] Culture from each Great Person Improvement. [ICON_HAPPINESS_4] Unhappiness from number of Citizens halved.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_MODERN_BRAZIL_SHORT">
+			<Text>You're going to Brazil</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_MODERN_BRAZIL">
+			<Text>During a Golden Age, units receive +2 [ICON_MOVES] Movement. Tourism [ICON_TOURISM] output is +100% during their Golden Ages. Earn Great Artists, Musicians, and Writers 50% faster during their Golden Ages.</Text>
+		</Row>
+	</Language_en_US>
+</GameData>

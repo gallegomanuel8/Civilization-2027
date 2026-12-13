@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 11/23/16 5:21:27 PM -->
+<GameData>
+
+	
+
+	<!-- ====================================================================================================================== -->
+	<!--		Art Defines Data			-->
+
+	<!--		Unit Data					-->
+	<ArtDefine_UnitInfos>
+		<Row>
+			<Type>ART_DEF_UNIT_WAW_USA_SPECIAL_FORCES</Type>
+			<DamageStates>1</DamageStates>
+			<Formation>UnFormed</Formation>
+		</Row>
+	</ArtDefine_UnitInfos>
+
+	<ArtDefine_UnitInfoMemberInfos>
+		<Row>
+			<UnitInfoType>ART_DEF_UNIT_WAW_USA_SPECIAL_FORCES</UnitInfoType>
+			<UnitMemberInfoType>ART_DEF_UNIT_MEMBER_WAW_USA_SPECIAL_FORCES</UnitMemberInfoType>
+			<NumMembers>10</NumMembers>
+		</Row>
+	</ArtDefine_UnitInfoMemberInfos>
+
+	<ArtDefine_StrategicView>
+		<Row>
+			<StrategicViewType>ART_DEF_UNIT_WAW_USA_SPECIAL_FORCES</StrategicViewType>
+			<TileType>Unit</TileType>
+			<Asset>SV_Paratrooper.dds</Asset>
+		</Row>
+	</ArtDefine_StrategicView>
+
+
+	<!--		Member Data					-->
+	<ArtDefine_UnitMemberInfos>
+		<Row>
+			<Type>ART_DEF_UNIT_MEMBER_WAW_USA_SPECIAL_FORCES</Type>
+			<Scale>0.15</Scale>
+			<Model>WAWUU_USA_SpecialForces.fxsxml</Model>
+			<MaterialTypeTag>CLOTH</MaterialTypeTag>
+			<MaterialTypeSoundOverrideTag>FLESH</MaterialTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberInfos>
+
+	<ArtDefine_UnitMemberCombats>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_WAW_USA_SPECIAL_FORCES</UnitMemberType>
+			<EnableActions>Idle Attack RunCharge AttackCity Bombard Death BombardDefend Run Fortify CombatReady Walk AttackCharge</EnableActions>
+			<ShortMoveRadius>12.0</ShortMoveRadius>
+			<ShortMoveRate>0.349999994039536</ShortMoveRate>
+			<TargetHeight>8.0</TargetHeight>
+			<HasShortRangedAttack>1</HasShortRangedAttack>
+			<HasRefaceAfterCombat>1</HasRefaceAfterCombat>
+			<ReformBeforeCombat>1</ReformBeforeCombat>
+		</Row>
+	</ArtDefine_UnitMemberCombats>
+
+	<ArtDefine_UnitMemberCombatWeapons>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_WAW_USA_SPECIAL_FORCES</UnitMemberType>
+			<Index>0</Index>
+			<SubIndex>0</SubIndex>
+			<WeaponTypeTag>BULLET</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>BULLET</WeaponTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberCombatWeapons>
+
+</GameData>

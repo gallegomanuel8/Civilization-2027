@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GameData>
+  <ArtDefine_UnitInfos>
+    <Row>
+      <Type>ART_DEF_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</Type>
+      <DamageStates>3</DamageStates>
+      <Formation />
+    </Row>
+  </ArtDefine_UnitInfos>
+  <ArtDefine_UnitInfoMemberInfos>
+    <Row>
+      <UnitInfoType>ART_DEF_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</UnitInfoType>
+      <UnitMemberInfoType>ART_DEF_UNIT_MEMBER_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</UnitMemberInfoType>
+      <NumMembers>1</NumMembers>
+    </Row>
+  </ArtDefine_UnitInfoMemberInfos>
+	<ArtDefine_UnitMemberInfos>
+		<Row>
+			<Type>ART_DEF_UNIT_MEMBER_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</Type>
+			<Scale>0.12</Scale>
+			<Domain>Sea</Domain>
+			<Model>Art/Queen_Elizabeth_Class_Carrier.fxsxml</Model>
+			<MaterialTypeTag>METAL</MaterialTypeTag>
+			<MaterialTypeSoundOverrideTag>METALLRG</MaterialTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberInfos>
+
+	<ArtDefine_UnitMemberCombats>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</UnitMemberType>
+			<EnableActions>Idle Attack RunCharge AttackCity Bombard Death BombardDefend Run Fortify CombatReady AttackSurfaceToAir</EnableActions>
+			<DisableActions></DisableActions>
+			<HasShortRangedAttack>1</HasShortRangedAttack>
+			<HasLeftRightAttack>1</HasLeftRightAttack>
+			<HasRefaceAfterCombat>0</HasRefaceAfterCombat>
+			<HasIndependentWeaponFacing>1</HasIndependentWeaponFacing>
+		</Row>
+	</ArtDefine_UnitMemberCombats>
+
+	<ArtDefine_UnitMemberCombatWeapons>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</UnitMemberType>
+			<Index>0</Index>
+			<SubIndex>0</SubIndex>
+			<VisKillStrengthMin>25</VisKillStrengthMin>
+			<VisKillStrengthMax>50</VisKillStrengthMax>
+			<HitEffect>ART_DEF_VEFFECT_ARTILLERY_IMPACT_$(TERRAIN)</HitEffect>
+			<WeaponTypeTag>EXPLOSIVE</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>EXPLOSION1TON</WeaponTypeSoundOverrideTag>
+		</Row>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</UnitMemberType>
+			<Index>1</Index>
+			<SubIndex>0</SubIndex>
+			<VisKillStrengthMin>25</VisKillStrengthMin>
+			<VisKillStrengthMax>50</VisKillStrengthMax>
+			<HitEffect>ART_DEF_VEFFECT_ARTILLERY_IMPACT_$(TERRAIN)</HitEffect>
+			<WeaponTypeTag>BULLETHC</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>BULLETHC</WeaponTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberCombatWeapons>
+  <UnitGameplay2DScripts>
+    <Row>
+      <UnitType>UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</UnitType>
+      <SelectionSound />
+      <FirstSelectionSound />
+    </Row>
+  </UnitGameplay2DScripts>
+  <IconTextureAtlases>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</Atlas>
+      <IconSize>256</IconSize>
+      <Filename>ICON_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_256.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</Atlas>
+      <IconSize>128</IconSize>
+      <Filename>ICON_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_128.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</Atlas>
+      <IconSize>80</IconSize>
+      <Filename>ICON_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_80.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</Atlas>
+      <IconSize>64</IconSize>
+      <Filename>ICON_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_64.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</Atlas>
+      <IconSize>45</IconSize>
+      <Filename>ICON_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_45.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+  </IconTextureAtlases>
+  <Language_en_US>
+    <Row Tag="TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888">
+      <Text>Queen Elizabeth Class Aircraft Carrier</Text>
+    </Row>
+    <Row Tag="TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_STRATEGY">
+      <Text>Modern aircraft carrier, able to hold aircraft and project air power anywhere the sea will take it.</Text>
+    </Row>
+    <Row Tag="TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_HELP">
+      <Text>The Queen Elizabeth Aircraft Carrier has the ability to hold 5 aircraft, and project power ashore from anywhere there is a water tile.  It has a range of 18 and a defensive attack power of 110.</Text>
+    </Row>
+    <Row Tag="TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_PEDIA">
+      <Text>The Queen Elizabeth class is a class of two aircraft carriers currently under construction for the Royal Navy. The first, HMS Queen Elizabeth was named on 4 July 2014, with her commissioning planned for 2017, and an initial operational capability expected in 2020. The second, HMS Prince of Wales is scheduled for launch around 2017, followed by commissioning in 2020 and service thereafter — on 5 September 2014, at the NATO summit in Wales, the Prime Minister announced that the second carrier will be brought into service, ending years of uncertainty surrounding its future.[NEWLINE]The contract for the vessels was announced on 25 July 2007 by the then Secretary of State for Defence, Des Browne, ending several years of delay over cost issues and British naval shipbuilding restructuring. The contracts were signed one year later on 3 July 2008 after the creation of BVT Surface Fleet through the merger of BAE Systems Surface Fleet Solutions and VT Group's VT Shipbuilding which was a requirement of the UK Government.[NEWLINE]The vessels currently have a displacement of approximately 70,600 tonnes (69,500 long tons), but the design anticipates growth over the lifetime of the ships. The ships will be 280 metres (920 ft) long and have a tailored air group of up to forty aircraft (though are capable of carrying up to fifty at full load). They will be the largest warships ever constructed for the Royal Navy. The projected cost of the programme is £6.2 billion. [NEWLINE]The carriers will be completed as originally planned, in a Short Take-Off and Vertical Landing (STOVL) configuration, deploying the Lockheed Martin F-35B. Following the 2010 Strategic Defence and Security Review, the British government had intended to purchase the F-35C carrier version of this aircraft, and adopted plans for Prince of Wales to be built to a Catapult Assisted Take Off But Arrested Recovery (CATOBAR) configuration. After the projected costs of the CATOBAR system rose to around twice the original estimate, the government announced that it would revert to the original design on 10 May 2012.- Wikipedia</Text>
+    </Row>
+	  <Row Tag="TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_QUEEN_ELIZABETH">
+		  <Text>HMS Queen Elizabeth</Text>
+	  </Row>
+	  <Row Tag="TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_PRINCE_OF_WHALES">
+		  <Text>HMS Prince of Whales</Text>
+	  </Row>
+	  <Row Tag="TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_DUKE_OF_CORNWALL">
+		  <Text>HMS Duke of Cornwall</Text>
+	  </Row>
+	  <Row Tag="TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_KING_RICHARD">
+		  <Text>HMS King Richard</Text>
+	  </Row>
+	  <Row Tag="TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_DUTCHESS_OF_YORK">
+		  <Text>HMS Dutchess of York</Text>
+	  </Row>
+	  <Row Tag="TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_KING_ARTHUR">
+		  <Text>HMS King Arthur</Text>
+	  </Row>
+	  <Row Tag="TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_EXCALIBUR">
+		  <Text>HMS Excalibur</Text>
+	  </Row>
+  </Language_en_US>
+	<Unit_UniqueNames>
+		<Row>
+			<UnitType>UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</UnitType>
+			<UniqueName>TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_QUEEN_ELIZABETH</UniqueName>
+		</Row>
+		<Row>
+			<UnitType>UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</UnitType>
+			<UniqueName>TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_PRINCE_OF_WHALES</UniqueName>
+		</Row>
+		<Row>
+			<UnitType>UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</UnitType>
+			<UniqueName>TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_DUKE_OF_CORNWALL</UniqueName>
+		</Row>
+		<Row>
+			<UnitType>UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</UnitType>
+			<UniqueName>TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_KING_RICHARD</UniqueName>
+		</Row>
+		<Row>
+			<UnitType>UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</UnitType>
+			<UniqueName>TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_DUTCHESS_OF_YORK</UniqueName>
+		</Row>
+		<Row>
+			<UnitType>UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</UnitType>
+			<UniqueName>TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_KING_ARTHUR</UniqueName>
+		</Row>
+		<Row>
+			<UnitType>UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888</UnitType>
+			<UniqueName>TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS_AIRCRAFT_CARRIER888_EXCALIBUR</UniqueName>
+		</Row>
+		</Unit_UniqueNames>
+</GameData>
+

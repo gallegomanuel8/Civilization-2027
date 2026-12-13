@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 9/28/2013 8:09:07 PM -->
+<GameData>
+	<Language_en_US>
+		<Row Tag="TXT_KEY_PROMOTION_STEALTH">
+			<Text>Stealth</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_STEALTH_HELP">
+			<Text>Almost immune to interception damage</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_CONSCRIPTS">
+			<Text>Conscripts</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_CONSCRIPTS_HELP">
+			<Text>-20% [ICON_STRENGTH] Combat Strength</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ATATURK">
+			<Text>Ataturk's Legacy</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ATATURK_HELP">
+			<Text>+15% [ICON_STRENGTH] Combat Strength when fighting in friendly territory.  +15% [ICON_STRENGTH] Combat Strength vs Cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_HILL_DISCIPLINE">
+			<Text>Mountain Discipline</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_HILL_DISCIPLINE_HELP">
+			<Text>+15% [ICON_STRENGTH] Combat Strength when fighting in hills.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_CLOSE_ANTI_TANK">
+			<Text>Close-Quarters Anti-Tank</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_CLOSE_ANTI_TANK_HELP">
+			<Text>+33% [ICON_STRENGTH] Combat Strength when attacking Tanks and Modern Armor.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_NUKE_IMMUNE">
+			<Text>Nuke-Immune</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_NUKE_IMMUNE_HELP">
+			<Text>Unit cannot be destroyed by nukes</Text>
+		</Row>
+	</Language_en_US>
+</GameData>

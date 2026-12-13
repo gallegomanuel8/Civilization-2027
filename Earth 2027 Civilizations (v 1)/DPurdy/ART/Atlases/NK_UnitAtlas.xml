@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 2/21/2022 4:11:05 PM -->
+<GameData>
+	<IconTextureAtlases>
+		<Row>
+			<Atlas>NK_MODERN_ATLAS</Atlas>
+			<IconSize>256</IconSize>
+			<Filename>NK_Modern_Atlas_256.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>NK_MODERN_ATLAS</Atlas>
+			<IconSize>128</IconSize>
+			<Filename>NK_Modern_Atlas_128.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>NK_MODERN_ATLAS</Atlas>
+			<IconSize>80</IconSize>
+			<Filename>NK_Modern_Atlas_80.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>NK_MODERN_ATLAS</Atlas>
+			<IconSize>64</IconSize>
+			<Filename>NK_Modern_Atlas_64.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>NK_MODERN_ATLAS</Atlas>
+			<IconSize>45</IconSize>
+			<Filename>NK_Modern_Atlas_45.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>NK_MODERN_ATLAS</Atlas>
+			<IconSize>32</IconSize>
+			<Filename>NK_Modern_Atlas_32.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>NK_MODERN_ATLAS</Atlas>
+			<IconSize>16</IconSize>
+			<Filename>NK_Modern_Atlas_32.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+
+
+
+	</IconTextureAtlases>
+
+</GameData>

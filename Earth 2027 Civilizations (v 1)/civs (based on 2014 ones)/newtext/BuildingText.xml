@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 10/3/2013 8:12:02 PM -->
+<GameData>
+	<Language_en_US>
+		<!-- New Buildings -->
+		<Row Tag="TXT_KEY_BUILDING_OIL_REFINERY">
+			<Text>Oil Refinery</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_OIL_REFINERY_HELP">
+			<Text>
+				Maximum of 5 may be built. Provides 4 [ICON_RES_OIL] Oil. Provides 2 Engineer Specialist slots.
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NUCLEAR_ENRICHMENT_FACILITY">
+			<Text>Nuclear Enrichment Facility</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_NUCLEAR_ENRICHMENT_FACILITY_HELP">
+			<Text>
+				Maximum of 5 may be built. Provides 2 [ICON_RES_URANIUM] Uranium. Provides 2 Scientist Specialist slots.
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_STEEL_MILL">
+			<Text>Steel Mill</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_STEEL_MILL_HELP">
+			<Text>
+				Maximum of 5 may be built. Provides 2 [ICON_RES_IRON] Iron. Provides 2 Engineer Specialist slots.
+			</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_CBD">
+			<Text>CBD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_CBD_HELP">
+			<Text>
+				Provides 3 Merchant Specialist slots.
+			</Text>
+		</Row>
+	</Language_en_US>
+</GameData>

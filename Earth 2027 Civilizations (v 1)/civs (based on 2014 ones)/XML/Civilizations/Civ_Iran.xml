@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 9/25/2013 9:07:28 PM -->
+<GameData>
+	<Civilizations>
+		<Update>
+			<Where Type="CIVILIZATION_PERSIA"/>
+			<Set>
+				<Description>TXT_KEY_CIV_IRAN_DESC</Description>
+				<ShortDescription>TXT_KEY_CIV_IRAN_SHORT_DESC</ShortDescription>
+				<Adjective>TXT_KEY_CIV_IRAN_ADJECTIVE</Adjective>
+				<PortraitIndex>18</PortraitIndex>
+				<IconAtlas>CIV_COLOR_ATLAS_MODERN</IconAtlas>
+				<AlphaIconAtlas>CIV_COLOR_ATLAS_MODERN</AlphaIconAtlas>
+				<MapImage>Iran_map.dds</MapImage>
+				<DawnOfManQuote>TXT_KEY_CIV5_EARTH2014_DOM_TEXT</DawnOfManQuote>
+				<DawnOfManImage>Khamenei_DOM.dds</DawnOfManImage>
+				<DawnOfManAudio/>
+			</Set>
+		</Update>
+	</Civilizations>
+	<Civilization_Leaders>
+		<Update>
+			<Set LeaderheadType="LEADER_ROUHANI"/>
+			<Where CivilizationType="CIVILIZATION_PERSIA"/>
+		</Update>
+	</Civilization_Leaders>
+	<Civilization_UnitClassOverrides>
+		<Delete CivilizationType="CIVILIZATION_PERSIA"/>
+		<Row>
+			<CivilizationType>CIVILIZATION_PERSIA</CivilizationType>
+			<UnitClassType>UNITCLASS_MBT</UnitClassType>
+			<UnitType>UNIT_T55</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_PERSIA</CivilizationType>
+			<UnitClassType>UNITCLASS_MECH</UnitClassType>
+			<UnitType>UNIT_ADVANCED_MODERN_ARMOR</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_PERSIA</CivilizationType>
+			<UnitClassType>UNITCLASS_MECHANIZED_INFANTRY</UnitClassType>
+			<UnitType>UNIT_BMP2</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_PERSIA</CivilizationType>
+			<UnitClassType>UNITCLASS_JET_FIGHTER</UnitClassType>
+			<UnitType>UNIT_F5</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_PERSIA</CivilizationType>
+			<UnitClassType>UNITCLASS_B52</UnitClassType>
+			<UnitType>UNIT_F4</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_PERSIA</CivilizationType>
+			<UnitClassType>UNITCLASS_EXTRA_TANK</UnitClassType>
+			<UnitType>UNIT_T72</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_PERSIA</CivilizationType>
+			<UnitClassType>UNITCLASS_BAZOOKA</UnitClassType>
+			<UnitType>UNIT_M109</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_PERSIA</CivilizationType>
+			<UnitClassType>UNITCLASS_ROCKET_ARTILLERY</UnitClassType>
+			<UnitType>UNIT_BM21</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_PERSIA</CivilizationType>
+			<UnitClassType>UNITCLASS_DIESELSUB</UnitClassType>
+			<UnitType>UNIT_KILO_CLASS</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_PERSIA</CivilizationType>
+			<UnitClassType>UNITCLASS_TACTICAL_BALLISTIC_MISSILE</UnitClassType>
+			<UnitType>UNIT_SCUD</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_PERSIA</CivilizationType>
+			<UnitClassType>UNITCLASS_TACTICAL_JET_BOMBER</UnitClassType>
+			<UnitType>UNIT_MIG21</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_PERSIA</CivilizationType>
+			<UnitClassType>UNITCLASS_UTILITY_HELICOPTER</UnitClassType>
+			<UnitType>UNIT_AH1</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_PERSIA</CivilizationType>
+			<UnitClassType>UNITCLASS_EXTRA_JET_BOMBER</UnitClassType>
+			<UnitType>UNIT_SU24</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_PERSIA</CivilizationType>
+			<UnitClassType>UNITCLASS_EXTRA_MODERN_INFANTRY</UnitClassType>
+			<UnitType>UNIT_BMP1</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_PERSIA</CivilizationType>
+			<UnitClassType>UNITCLASS_EXTRA_JET_FIGHTER</UnitClassType>
+			<UnitType>F14</UnitType>
+		</Row>
+	
+		
+	</Civilization_UnitClassOverrides>
+</GameData>

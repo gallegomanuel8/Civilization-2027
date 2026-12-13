@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 10/3/2013 8:10:09 PM -->
+<GameData>
+	<Buildings>
+		<Row>
+			<Type>BUILDING_OIL_REFINERY</Type>
+			<BuildingClass>BUILDINGCLASS_OIL_REFINERY</BuildingClass>
+			<Cost>400</Cost>
+			<GoldMaintenance>3</GoldMaintenance>
+			<PrereqTech>TECH_PLASTIC</PrereqTech>
+			<Description>TXT_KEY_BUILDING_OIL_REFINERY</Description>
+			<Civilopedia>TXT_KEY_BUILDING_RECYCLING_CENTER_PEDIA</Civilopedia>
+			<Strategy>TXT_KEY_BUILDING_RECYCLING_CENTER_STRATEGY</Strategy>
+			<Help>TXT_KEY_BUILDING_OIL_REFINERY_HELP</Help>
+			<SpecialistType>SPECIALIST_ENGINEER</SpecialistType>
+			<SpecialistCount>2</SpecialistCount>
+			<ArtDefineTag>FACTORY</ArtDefineTag>
+			<MinAreaSize>-1</MinAreaSize>
+			<ConquestProb>100</ConquestProb>
+			<HurryCostModifier>0</HurryCostModifier>
+			<IconAtlas>RESOURCE_ATLAS</IconAtlas>
+			<PortraitIndex>3</PortraitIndex>
+		</Row>
+		<Row>
+			<Type>BUILDING_NUCLEAR_ENRICHMENT_FACILITY</Type>
+			<BuildingClass>BUILDINGCLASS_NUCLEAR_ENRICHMENT_FACILITY</BuildingClass>
+			<Cost>400</Cost>
+			<GoldMaintenance>3</GoldMaintenance>
+			<PrereqTech>TECH_NUCLEAR_FISSION</PrereqTech>
+			<Description>TXT_KEY_BUILDING_NUCLEAR_ENRICHMENT_FACILITY</Description>
+			<Civilopedia>TXT_KEY_BUILDING_RECYCLING_CENTER_PEDIA</Civilopedia>
+			<Strategy>TXT_KEY_BUILDING_RECYCLING_CENTER_STRATEGY</Strategy>
+			<Help>TXT_KEY_BUILDING_NUCLEAR_ENRICHMENT_FACILITY_HELP</Help>
+			<SpecialistType>SPECIALIST_SCIENTIST</SpecialistType>
+			<SpecialistCount>2</SpecialistCount>
+			<ArtDefineTag>FACTORY</ArtDefineTag>
+			<MinAreaSize>-1</MinAreaSize>
+			<ConquestProb>100</ConquestProb>
+			<HurryCostModifier>0</HurryCostModifier>
+			<IconAtlas>BW_ATLAS_1</IconAtlas>
+			<PortraitIndex>55</PortraitIndex>
+		</Row>
+		<Row>
+			<Type>BUILDING_STEEL_MILL</Type>
+			<BuildingClass>BUILDINGCLASS_STEEL_MILL</BuildingClass>
+			<Cost>400</Cost>
+			<GoldMaintenance>3</GoldMaintenance>
+			<PrereqTech>TECH_METALLURGY</PrereqTech>
+			<Description>TXT_KEY_BUILDING_STEEL_MILL</Description>
+			<Civilopedia>TXT_KEY_BUILDING_RECYCLING_CENTER_PEDIA</Civilopedia>
+			<Strategy>TXT_KEY_BUILDING_RECYCLING_CENTER_STRATEGY</Strategy>
+			<Help>TXT_KEY_BUILDING_STEEL_MILL_HELP</Help>
+			<SpecialistType>SPECIALIST_ENGINEER</SpecialistType>
+			<SpecialistCount>2</SpecialistCount>
+			<ArtDefineTag>FACTORY</ArtDefineTag>
+			<MinAreaSize>-1</MinAreaSize>
+			<ConquestProb>100</ConquestProb>
+			<HurryCostModifier>0</HurryCostModifier>
+			<IconAtlas>BW_ATLAS_1</IconAtlas>
+			<PortraitIndex>53</PortraitIndex>
+		</Row>
+		<Row>
+			<Type>BUILDING_CBD</Type>
+			<BuildingClass>BUILDINGCLASS_CBD</BuildingClass>
+			<Cost>650</Cost>
+			<GoldMaintenance>0</GoldMaintenance>
+			<PrereqTech>TECH_GLOBALIZATION</PrereqTech>
+			<Description>TXT_KEY_BUILDING_CBD</Description>
+			<Civilopedia>TXT_KEY_BUILDING_STOCK_EXCHANGE_PEDIA</Civilopedia>
+			<Strategy>TXT_KEY_BUILDING_STOCK_EXCHANGE_STRATEGY</Strategy>
+			<Help>TXT_KEY_BUILDING_CBD_HELP</Help>
+			<ArtDefineTag>STOCK_EXCHANGE</ArtDefineTag>
+			<MinAreaSize>-1</MinAreaSize>
+			<ConquestProb>100</ConquestProb>
+			<HurryCostModifier>0</HurryCostModifier>
+			<SpecialistType>SPECIALIST_MERCHANT</SpecialistType>
+			<SpecialistCount>3</SpecialistCount>
+			<IconAtlas>BW_ATLAS_1</IconAtlas>
+			<PortraitIndex>51</PortraitIndex>
+		</Row>
+		</Buildings>
+	<Building_ResourceQuantity>
+		<Row>
+			<BuildingType>BUILDING_OIL_REFINERY</BuildingType>
+			<ResourceType>RESOURCE_OIL</ResourceType>
+			<Quantity>4</Quantity>
+		</Row>
+		<Row>
+			<BuildingType>BUILDING_STEEL_MILL</BuildingType>
+			<ResourceType>RESOURCE_IRON</ResourceType>
+			<Quantity>2</Quantity>
+		</Row>
+		<Row>
+			<BuildingType>BUILDING_NUCLEAR_ENRICHMENT_FACILITY</BuildingType>
+			<ResourceType>RESOURCE_URANIUM</ResourceType>
+			<Quantity>2</Quantity>
+		</Row>
+	</Building_ResourceQuantity>
+	
+	<Building_ClassesNeededInCity>
+		<Row>
+			<BuildingType>BUILDING_OIL_REFINERY</BuildingType>
+			<BuildingClassType>BUILDINGCLASS_WORKSHOP</BuildingClassType>
+		</Row>
+		<Row>
+			<BuildingType>BUILDING_STEEL_MILL</BuildingType>
+			<BuildingClassType>BUILDINGCLASS_WORKSHOP</BuildingClassType>
+		</Row>
+		<Row>
+			<BuildingType>BUILDING_NUCLEAR_ENRICHMENT_FACILITY</BuildingType>
+			<BuildingClassType>BUILDINGCLASS_WORKSHOP</BuildingClassType>
+		</Row>
+		<Row>
+			<BuildingType>BUILDING_CBD</BuildingType>
+			<BuildingClassType>BUILDINGCLASS_STOCK_EXCHANGE</BuildingClassType>
+		</Row>
+	</Building_ClassesNeededInCity>
+	
+
+	<Building_Flavors>
+		<Row>
+			<BuildingType>BUILDING_OIL_REFINERY</BuildingType>
+			<FlavorType>FLAVOR_GROWTH</FlavorType>
+			<Flavor>5</Flavor>
+		</Row>
+		<Row>
+			<BuildingType>BUILDING_OIL_REFINERY</BuildingType>
+			<FlavorType>FLAVOR_PRODUCTION</FlavorType>
+			<Flavor>15</Flavor>
+		</Row>
+		<Row>
+			<BuildingType>BUILDING_OIL_REFINERY</BuildingType>
+			<FlavorType>FLAVOR_OFFENSE</FlavorType>
+			<Flavor>10</Flavor>
+		</Row>
+		<Row>
+			<BuildingType>BUILDING_STEEL_MILL</BuildingType>
+			<FlavorType>FLAVOR_GROWTH</FlavorType>
+			<Flavor>5</Flavor>
+		</Row>
+		<Row>
+			<BuildingType>BUILDING_STEEL_MILL</BuildingType>
+			<FlavorType>FLAVOR_PRODUCTION</FlavorType>
+			<Flavor>15</Flavor>
+		</Row>
+		<Row>
+			<BuildingType>BUILDING_STEEL_MILL</BuildingType>
+			<FlavorType>FLAVOR_OFFENSE</FlavorType>
+			<Flavor>10</Flavor>
+		</Row>
+		<Row>
+			<BuildingType>BUILDING_NUCLEAR_ENRICHMENT_FACILITY</BuildingType>
+			<FlavorType>FLAVOR_GROWTH</FlavorType>
+			<Flavor>5</Flavor>
+		</Row>
+		<Row>
+			<BuildingType>BUILDING_NUCLEAR_ENRICHMENT_FACILITY</BuildingType>
+			<FlavorType>FLAVOR_SCIENCE</FlavorType>
+			<Flavor>15</Flavor>
+		</Row>
+		<Row>
+			<BuildingType>BUILDING_NUCLEAR_ENRICHMENT_FACILITY</BuildingType>
+			<FlavorType>FLAVOR_OFFENSE</FlavorType>
+			<Flavor>10</Flavor>
+		</Row>
+		<Row>
+			<BuildingType>BUILDING_CBD</BuildingType>
+			<FlavorType>FLAVOR_GOLD</FlavorType>
+			<Flavor>35</Flavor>
+		</Row>
+
+
+
+		
+	</Building_Flavors>
+	
+	<Building_ResourceYieldChanges>
+		
+	</Building_ResourceYieldChanges>
+	<Building_UnitCombatProductionModifiers>
+		
+	</Building_UnitCombatProductionModifiers>
+	<Building_YieldChanges>
+	
+	</Building_YieldChanges>
+	<Building_YieldChangesPerPop>
+		
+	</Building_YieldChangesPerPop>
+	<Building_YieldModifiers>
+		
+	</Building_YieldModifiers>
+	<Building_ThemingBonuses>
+		
+	</Building_ThemingBonuses>
+</GameData>

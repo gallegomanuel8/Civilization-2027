@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 9/28/2013 8:00:42 PM -->
+<GameData>
+	<UnitPromotions>
+		<Row>
+			<Type>PROMOTION_STEALTH</Type>
+			<Description>TXT_KEY_PROMOTION_STEALTH</Description>
+			<Help>TXT_KEY_PROMOTION_STEALTH_HELP</Help>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<InterceptionDefenseDamageModifier>-1000</InterceptionDefenseDamageModifier>
+			<PortraitIndex>23</PortraitIndex>
+			<IconAtlas>PROMOTION_ATLAS</IconAtlas>
+			<PediaType>PEDIA_AIR</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_STEALTH</PediaEntry>
+			<CannotBeChosen>true</CannotBeChosen>
+		</Row>
+		<Row>
+			<Type>PROMOTION_CONSCRIPTS</Type>
+			<Description>TXT_KEY_PROMOTION_CONSCRIPTS</Description>
+			<Help>TXT_KEY_PROMOTION_CONSCRIPTS_HELP</Help>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<PortraitIndex>57</PortraitIndex>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_CONSCRIPTS</PediaEntry>
+			<CannotBeChosen>true</CannotBeChosen>
+			<CombatPercent>-20</CombatPercent>
+		</Row>
+		<Row>
+			<Type>PROMOTION_ATATURK</Type>
+			<Description>TXT_KEY_PROMOTION_ATATURK</Description>
+			<Help>TXT_KEY_PROMOTION_ATATURK_HELP</Help>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<PortraitIndex>59</PortraitIndex>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_ATATURK</PediaEntry>
+			<CannotBeChosen>true</CannotBeChosen>
+			<FriendlyLandsAttackModifier>15</FriendlyLandsAttackModifier>
+			<CityAttack>15</CityAttack>
+		</Row>
+		<Row>
+			<Type>PROMOTION_HILL_DISCIPLINE</Type>
+			<Description>TXT_KEY_PROMOTION_HILL_DISCIPLINE</Description>
+			<Help>TXT_KEY_PROMOTION_HILL_DISCIPLINE_HELP</Help>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<PortraitIndex>59</PortraitIndex>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_HILL_DISCIPLINE</PediaEntry>
+			<CannotBeChosen>true</CannotBeChosen>
+			<HillsAttack>15</HillsAttack>
+			<HillsDefense>15</HillsDefense>
+		</Row>
+		<Row>
+			<Type>PROMOTION_CLOSE_ANTI_TANK</Type>
+			<Description>TXT_KEY_PROMOTION_CLOSE_ANTI_TANK</Description>
+			<Help>TXT_KEY_PROMOTION_CLOSE_ANTI_TANK_HELP</Help>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<PortraitIndex>59</PortraitIndex>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_CLOSE_ANTI_TANK</PediaEntry>
+		</Row>
+		<Row>
+			<Type>PROMOTION_NUKE_IMMUNE</Type>
+			<Description>TXT_KEY_PROMOTION_NUKE_IMMUNE</Description>
+			<Help>TXT_KEY_PROMOTION_NUKE_IMMUNE_HELP</Help>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<NukeImmune>true</NukeImmune>
+			<CannotBeChosen>true</CannotBeChosen>
+			<PortraitIndex>59</PortraitIndex>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_NUKE_IMMUNE</PediaEntry>
+		</Row>
+		<Row>
+			<Type>PROMOTION_ANTI_MISSILE</Type>
+			<Description>TXT_KEY_PROMOTION_ANTI_MISSILE</Description>
+			<Help>TXT_KEY_PROMOTION_ANTI_MISSILE_HELP</Help>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_ANTI_MISSILE</PediaEntry>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PortraitIndex>59</PortraitIndex>
+		</Row>
+		<Row>
+			<Type>PROMOTION_ANTI_AIR_1</Type>
+			<Description>TXT_KEY_PROMOTION_ANTI_AIR_1</Description>
+			<Help>TXT_KEY_PROMOTION_ANTI_AIR_1_HELP</Help>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_ANTI_AIR_1</PediaEntry>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PortraitIndex>59</PortraitIndex>
+		</Row>
+		<Row>
+			<Type>PROMOTION_ANTI_AIR_2</Type>
+			<Description>TXT_KEY_PROMOTION_ANTI_AIR_2</Description>
+			<Help>TXT_KEY_PROMOTION_ANTI_AIR_2_HELP</Help>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_ANTI_AIR_2</PediaEntry>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PortraitIndex>59</PortraitIndex>
+		</Row>
+		<Row>
+			<Type>PROMOTION_BONUS_VS_BOMBERS</Type>
+			<Description>TXT_KEY_PROMOTION_BONUS_VS_BOMBERS</Description>
+			<Help>TXT_KEY_PROMOTION_BONUS_VS_BOMBERS_HELP</Help>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_BONUS_VS_BOMBERS</PediaEntry>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PortraitIndex>59</PortraitIndex>
+		</Row>
+	</UnitPromotions>
+	<UnitPromotions_UnitClasses>
+		<Delete PromotionType="PROMOTION_ANTI_FIGHTER"/>
+		<Row>
+			<PromotionType>PROMOTION_CLOSE_ANTI_TANK</PromotionType>
+			<UnitClassType>UNITCLASS_TANK</UnitClassType>
+			<Attack>33</Attack>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_CLOSE_ANTI_TANK</PromotionType>
+			<UnitClassType>UNITCLASS_MODERN_ARMOR</UnitClassType>
+			<Attack>33</Attack>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_ANTI_SUBMARINE_II</PromotionType>
+			<UnitClassType>UNITCLASS_DIESELSUB</UnitClassType>
+			<Attack>100</Attack>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_ANTI_SUBMARINE_II</PromotionType>
+			<UnitClassType>UNITCLASS_BALLISTIC_MISSILE_SUBMARINE</UnitClassType>
+			<Attack>100</Attack>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_ANTI_AIR_II</PromotionType>
+			<UnitClassType>UNITCLASS_UAV</UnitClassType>
+			<Attack>100</Attack>
+		</Row>
+	</UnitPromotions_UnitClasses>
+	<UnitPromotions_UnitCombatMods>
+		<Row>
+			<PromotionType>PROMOTION_ANTI_FIGHTER</PromotionType>
+			<UnitCombatType>UNITCOMBAT_FIGHTER</UnitCombatType>
+			<Modifier>33</Modifier>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_ANTI_MISSILE</PromotionType>
+			<UnitCombatType>UNITCOMBAT_MISSILE</UnitCombatType>
+			<Modifier>600</Modifier>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_ANTI_AIR_1</PromotionType>
+			<UnitCombatType>UNITCOMBAT_FIGHTER</UnitCombatType>
+			<Modifier>33</Modifier>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_ANTI_AIR_1</PromotionType>
+			<UnitCombatType>UNITCOMBAT_BOMBER</UnitCombatType>
+			<Modifier>33</Modifier>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_ANTI_AIR_2</PromotionType>
+			<UnitCombatType>UNITCOMBAT_FIGHTER</UnitCombatType>
+			<Modifier>66</Modifier>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_ANTI_AIR_2</PromotionType>
+			<UnitCombatType>UNITCOMBAT_BOMBER</UnitCombatType>
+			<Modifier>66</Modifier>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_BONUS_VS_BOMBERS</PromotionType>
+			<UnitCombatType>UNITCOMBAT_BOMBER</UnitCombatType>
+			<Modifier>50</Modifier>
+		</Row>
+	</UnitPromotions_UnitCombatMods>
+
+	<Language_en_US>
+		<Row Tag="TXT_KEY_PROMOTION_ANTI_MISSILE">
+			<Text>Anti-Missile Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ANTI_MISSILE_HELP">
+			<Text>Provides +600% extra damage vs missile units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ANTI_AIR_1">
+			<Text>Anti-Air 1 Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ANTI_AIR_1_HELP">
+			<Text>Provides +33% extra strength vs air units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ANTI_AIR_2">
+			<Text>Anti-Air 2 Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ANTI_AIR_2_HELP">
+			<Text>Provides +66% extra strength vs air units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_BONUS_VS_BOMBERS">
+			<Text>Bonus vs Bombers Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_BONUS_VS_BOMBERS_HELP">
+			<Text>Provides +50% extra strength vs bomber units.</Text>
+		</Row>
+	</Language_en_US>
+</GameData>

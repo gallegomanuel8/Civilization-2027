@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 9/22/2013 4:53:22 PM -->
+<GameData>
+	<Civilizations>
+		<Update>
+			<Where Type="CIVILIZATION_FRANCE"/>
+			<Set>
+				<Description>TXT_KEY_CIV_MODERN_FRANCE_DESC</Description>
+				<ShortDescription>TXT_KEY_CIV_MODERN_FRANCE_SHORT_DESC</ShortDescription>
+				<Adjective>TXT_KEY_CIV_MODERN_FRANCE_ADJECTIVE</Adjective>
+				<PortraitIndex>6</PortraitIndex>
+				<IconAtlas>CIV_COLOR_ATLAS_MODERN</IconAtlas>
+				<AlphaIconAtlas>CIV_COLOR_ATLAS_MODERN</AlphaIconAtlas>
+				<MapImage>France_map.dds</MapImage>
+				<DawnOfManQuote>TXT_KEY_CIV5_EARTH2014_DOM_TEXT</DawnOfManQuote>
+				<DawnOfManImage>Macron_DOM.dds</DawnOfManImage>
+				<DawnOfManAudio/>
+				
+			</Set>
+		</Update>
+	</Civilizations>
+	<Civilization_Leaders>
+		<Update>
+			<Set LeaderheadType="LEADER_HOLLANDE"/>
+			<Where CivilizationType="CIVILIZATION_FRANCE"/>
+		</Update>
+	</Civilization_Leaders>
+	<Civilization_BuildingClassOverrides>
+		
+	</Civilization_BuildingClassOverrides>
+	<Civilization_UnitClassOverrides>
+		<Delete CivilizationType="CIVILIZATION_FRANCE"/>
+		<Row>
+			<CivilizationType>CIVILIZATION_FRANCE</CivilizationType>
+			<UnitClassType>UNITCLASS_SPECIALFORCES</UnitClassType>
+			<UnitType>UNIT_GIGN</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_FRANCE</CivilizationType>
+			<UnitClassType>UNITCLASS_MODERN_ARMOR</UnitClassType>
+			<UnitType>UNIT_LECLERC</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_FRANCE</CivilizationType>
+			<UnitClassType>UNITCLASS_MECH</UnitClassType>
+			<UnitType>UNIT_LECLERCXLR</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_FRANCE</CivilizationType>
+			<UnitClassType>UNITCLASS_NAVAL_FIGHTER</UnitClassType>
+			<UnitType>UNIT_RAFALE</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_FRANCE</CivilizationType>
+			<UnitClassType>UNITCLASS_HELICOPTER_GUNSHIP</UnitClassType>
+			<UnitType>UNIT_EUROCOPTER</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_FRANCE</CivilizationType>
+			<UnitClassType>UNITCLASS_UAV</UnitClassType>
+			<UnitType>UNIT_MQ9A_REAPER</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_FRANCE</CivilizationType>
+			<UnitClassType>UNITCLASS_EXTRA_FIGHTER</UnitClassType>
+			<UnitType>UNIT_MIRAGE</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_FRANCE</CivilizationType>
+			<UnitClassType>UNITCLASS_ROCKET_ARTILLERY</UnitClassType>
+			<UnitType>UNIT_M270</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_FRANCE</CivilizationType>
+			<UnitClassType>UNITCLASS_BAZOOKA</UnitClassType>
+			<UnitType>UNIT_CAESAR</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_FRANCE</CivilizationType>
+			<UnitClassType>UNITCLASS_ARV</UnitClassType>
+			<UnitType>UNIT_AMX10</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_FRANCE</CivilizationType>
+			<UnitClassType>UNITCLASS_MECHANIZED_INFANTRY</UnitClassType>
+			<UnitType>UNIT_VBCI</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_FRANCE</CivilizationType>
+			<UnitClassType>UNITCLASS_SUPERCARRIER</UnitClassType>
+			<UnitType>UNIT_CHARLESDEGAULLE</UnitType>
+		</Row>
+
+		<Row>
+			<CivilizationType>CIVILIZATION_FRANCE</CivilizationType>
+			<UnitClassType>UNITCLASS_JET_FIGHTER</UnitClassType>
+			<UnitType></UnitType>
+		</Row>
+	</Civilization_UnitClassOverrides>
+</GameData>

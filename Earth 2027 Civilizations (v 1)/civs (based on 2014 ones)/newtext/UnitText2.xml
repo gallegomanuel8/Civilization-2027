@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 1/21/2022 5:30:04 PM -->
+<GameData>
+	<Language_en_US>
+		
+		<Row Tag="TXT_KEY_UNIT_KPASOF">
+			<Text>KPASOF</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_KPASOF">
+			<Text>Information Era infantry units suited for unconventional warfare.[NEWLINE][NEWLINE] This unit is weaker, but starts with the Sapper promotion. It is also cheaper to produce.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_K1A1">
+			<Text>K1A1</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_K1A1">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]This Unit starts with Drill 1 due to its hydropneumatic suspension, unlike other modern armour units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_K2">
+			<Text>K2 Black Panther</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_K2">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]Unlike other modern armour units, this Unit starts with Drill 1 and Cover 1, due to its hydropneumatic suspension, and explosive reactive armor.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_BLACK_BERETS">
+			<Text>Black Berets</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_BLACK_BERETS">
+			<Text>Information Era infantry units suited for unconventional warfare.[NEWLINE][NEWLINE] This unit is stronger, and starts with combat bonuses in Rough terrain and when Attacking. It is also more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_T90MS">
+			<Text>T-90MS</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_T90MS">
+			<Text>Fast and powerful late-game Unit. Upgraded T-90. [NEWLINE][NEWLINE]This Unit starts with Cover 1 due to its explosive reactive armour.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_F4">
+			<Text>F-4 Phantom II</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_F4">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft. Replaces the Jet Bomber.[NEWLINE][NEWLINE]Unlike the Jet Fighter, this Unit starts with a bonus vs ground targets, and is cheaper. However, since it is an older design it is also weaker.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_F22">
+			<Text>F-22 Raptor</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_F22">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Unlike the Jet Fighter, this Unit is stronger, starts with a bonus vs fighters due to its thrust vectoring, and starts with a strong bonus vs air units, and Evasion. However, it is more expensive, and cannot go on carriers.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_A10">
+			<Text>A-10 'Warthog'</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_A10">
+			<Text>Air Unit designed to rain death from above.[NEWLINE][NEWLINE]Unlike the Jet Bomber, this Unit is weaker and has less range, but starts with a bonus vs Ground and Armored Targets. In addition, it starts with the logistics promotion due to its high loiter time.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_T72">
+			<Text>T-72</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_T72">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]This Unit starts with Cover 1 due to its explosive reactive armour. It is weaker, but cheaper to produce than the Modern Armor.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SU25">
+			<Text>Su-25 Frogfoot</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_SU25">
+			<Text>Air Unit designed to rain death from above.[NEWLINE][NEWLINE]Unlike the Jet Bomber, this Unit is weaker and has less range, but starts with a bonus vs Ground and Armored Targets, is cheaper to produce, can do air-sweeps, and can go on carriers.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_TU95">
+			<Text>Tu-95 'Bear'</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_TU95">
+			<Text>Unlike the Jet Bomber, this unit has a bonus vs cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MIRAGE">
+			<Text>Mirage</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MIRAGE">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Unlike the Jet Fighter, this Unit is weaker, but cheaper, and starts with the Interception 1 promotion.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_PUMA">
+			<Text>Puma</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_PUMA">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]It is stronger and faster than mechanized infantry units, and has extra defence due to its modular armour packages. However, it is more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_VBCI">
+			<Text>VBCI</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_VBCI">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]The Véhicule Blindé de Combat d'Infanterie's DRAGAR turret allows for anti-air self-defence. However, due to it's wheeled design it is faster on flat but slower in rough terrain.</Text>
+		</Row>
+	</Language_en_US>
+</GameData>

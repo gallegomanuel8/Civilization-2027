@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 1/21/2022 5:28:59 PM -->
+<GameData>
+	<Language_en_US>
+		<Row Tag="TXT_KEY_UNIT_UAV">
+			<Text>UAV</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_UAV">
+			<Text>UAV, a modern recon and ranged unit</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_JET_BOMBER">
+			<Text>Jet Bomber</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_JET_BOMBER">
+			<Text>A long-range Jet-Bomber.</Text>
+		</Row>
+		<!-- Modern Armor Replacements -->
+		<Row Tag="TXT_KEY_UNIT_M1A1">
+			<Text>M1A1</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_M1A1">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]</Text>This Unit is stronger (and more expensive) than the Modern Armor, which it replaces.
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_M1A2SEPV4_ABRAMS">
+			<Text>M1A2 SEPv4 Abrams</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_M1A2SEPV4_ABRAMS">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]Upgraded M1A1. This Unit starts with Cover 1 and 2 due to its explosive reactive armour and active protection system, and is slightly expensive than other advanced modern armour units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_T90">
+			<Text>T-90</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_T90">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]This Unit starts with Cover 1 due to its explosive reactive armour.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_LEOPARD2">
+			<Text>Leopard 2</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_LEOPARD2">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]This Unit is stronger and faster than the Modern Armor, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_LEOPARD2A7+">
+			<Text>Leopard 2A7+</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_LEOPARD2A7+">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]Upgraded Leopard 2. Stronger, and with enhanced side armour for better protection in urban environments.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_LECLERC">
+			<Text>Leclerc</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_LECLERC">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]This Unit starts with Sneak Attack due to its high power to weight ratio and low infrared signature, unlike the Modern Armor, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_LECLERCXLR">
+			<Text>Leclerc XLR</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_LECLERCXLR">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]This Unit starts with Sneak Attack due to its high power to weight ratio and low infrared signature, unlike the Modern Armor, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_CHALLENGER2">
+			<Text>Challenger 2</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_CHALLENGER2">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE] This Unit is stronger when defending, unlike the Modern Armor, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_CHALLENGER3">
+			<Text>Challenger 3</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_CHALLENGER3">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]Upgraded Challenger 2. This Unit starts with a bonus when defending, unlike other advanced modern armour units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MERKAVA">
+			<Text>Merkava</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MERKAVA">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]This Unit gains experience faster due to its battle-tested design, unlike the Modern Armor, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_T55">
+			<Text>T-55</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_T55">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]This Unit is cheaper than the MBT, which it replaces.</Text>
+		</Row>
+		<!-- Mech Infantry Replacements -->
+		<Row Tag="TXT_KEY_UNIT_BRADLEY">
+			<Text>M2 Bradley</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_BRADLEY">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]This Unit is stronger but more expensive than the Mechanized Infantry, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MARDER">
+			<Text>Marder</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MARDER">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE] This Unit has +1 extra movement than the Mechanized Infantry, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_BMP2">
+			<Text>BMP-2</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_BMP2">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]Only Russia, Iran, and India may build it.  This Unit starts with the Amphibious promotion, unlike the Mechanized Infantry, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_FV510_WARRIOR">
+			<Text>FV 510 Warrior</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_FV510_WARRIOR">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]This Unit is much faster but costs more than the Mechanized Infantry, which it replaces.</Text>
+		</Row>
+		<!-- Jet Fighter Replacements -->
+		<Row Tag="TXT_KEY_UNIT_MIG29">
+			<Text>MiG-29</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MIG29">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Only Russia, Iran, India, and North Korea may build it.  This Unit is cheaper to build than the Jet Fighter, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_EUROFIGHTER">
+			<Text>Eurofighter Typhoon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_EUROFIGHTER">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]This Unit is stronger and starts with a bonus vs other fighters due to its high manoeuvrability, unlike the Jet Fighter which it replaces. However, it cannot go on carriers.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_F15">
+			<Text>F-15</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_F15">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]This Unit has greater range than the Advanced Jet Fighter which it replaces, and starts with the Interception 1 promotion. However, it is more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_RAFALE">
+			<Text>Rafale</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_RAFALE">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]This Unit starts with a bonus vs other fighters due to its high manoeuvrability, unlike the Jet Fighter which it replaces.</Text>
+		</Row>
+		<!-- Helicopter Gunship Replacements -->
+	
+		<Row Tag="TXT_KEY_UNIT_AH64">
+			<Text>AH-64 Apache</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_AH64">
+			<Text>Unit specializing in fighting Modern Armor and Tanks.  It is capable of hovering over mountains, but takes damage if ending its turn on one.[NEWLINE][NEWLINE]This unit is stronger, but more expensive than the Helicopter Gunship, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_EUROCOPTER">
+			<Text>Eurocopter Tiger</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_EUROCOPTER">
+			<Text>Unit specializing in fighting Modern Armor and Tanks.  It is capable of hovering over mountains, but takes damage if ending its turn on one.[NEWLINE][NEWLINE]This unit starts with the Cover 1 promotion due to its high agility and stealth, unlike the Helicopter Gunship which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MI24">
+			<Text>Mil Mi-24</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MI24">
+			<Text>Unit specializing in fighting Modern Armor and Tanks.  It is capable of hovering over mountains, but takes damage if ending its turn on one.[NEWLINE][NEWLINE]This unit is cheaper than the Helicopter Gunship, which it replaces.</Text>
+		</Row>
+		<!-- Nuclear Submarine Replacements -->
+		<Row Tag="TXT_KEY_UNIT_VIRGINIA_CLASS">
+			<Text>Virginia-class</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_VIRGINIA_CLASS">
+			<Text>Invisible to all Units except Destroyers, Missile Cruisers, and other Submarines, or until it attacks or is adjacent to another Unit.  Can carry 2 Missiles, and is specialized in attacking Naval Units.[NEWLINE][NEWLINE]Only America may build it.  This unit is stronger, but more expensive to build than the Nuclear Submarine which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ASTUTE">
+			<Text>Astute</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ASTUTE">
+			<Text>Invisible to all Units except Destroyers, Missile Cruisers, and other Submarines, or until it attacks or is adjacent to another Unit.  Can carry 2 Missiles, and is specialized in attacking Naval Units.[NEWLINE][NEWLINE]Due to its advanced sonar system, this unit has greater range and sight than the Nuclear Submarine, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_AKULA">
+			<Text>Akula</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_AKULA">
+			<Text>Invisible to all Units except Destroyers, Missile Cruisers, and other Submarines, or until it attacks or is adjacent to another Unit.  Can carry 2 Missiles, and is specialized in attacking Naval Units.[NEWLINE][NEWLINE]This unit is slightly stronger than the Nuclear Submarine which it replaces.</Text>
+		</Row>
+		<!-- Aircraft Carrier Replacements -->
+		<Row Tag="TXT_KEY_UNIT_CARRIER_NIMITZ">
+			<Text>Nimitz Class Carrier</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_CARRIER_NIMITZ">
+			<Text>This unit initially carries up to 5 aircraft, one more than the Supercarrier which it replaces. It is also stronger, faster, but costs more.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_T14_ARMATA">
+			<Text>T-14 Armata</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_T14_ARMATA">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]This Unit starts with Cover 1 and 2 due to its explosive reactive armour and active protection system, and is stronger but more expensive than other advanced modern armour units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_S400">
+			<Text>S-400</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_S400">
+			<Text>Will intercept enemy aircraft which try to bomb nearby Units. Stronger, and with a greater range than the Mobile SAM, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SPETZNAZ">
+			<Text>Spetznaz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_SPETZNAZ">
+			<Text>Information Era infantry units suited for unconventional warfare. Able to sabotage the defences of enemy cities, and is stronger than the Special Forces unit, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_KIROV_CLASS">
+			<Text>Kirov-class</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_KIROV_CLASS">
+			<Text>Stronger, but more expensive than the Missile Cruiser, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_KUZNETSOV_CLASS">
+			<Text>Kuznetsov-class</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_KUZNETSOV_CLASS">
+			<Text>Initially carries up to 4 aircraft. Unlike the Supercarrier, that it replaces, it uses traditional oil instead of uranium for fuel, and is equipped with anti-ship missiles, enabling it to conduct ranged attacks.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_TU160_WHITE_SWAN">
+			<Text>Tu-160 White Swan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_TU160_WHITE_SWAN">
+			<Text>Stronger, but more expensive than the original Jet-Bomber. Couldn't find a model that was white, so I guess its the black swan for now.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SU57_FELON">
+			<Text>Su-57 Felon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_SU57_FELON">
+			<Text>Replaces the Stealth Fighter. Is a high-performance 5th gen fighter jet. Starts with the Evasion promotion, and a bonus vs air units and other fighters, however is more expensive and cannot go on carriers.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SEAL">
+			<Text>SEAL</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_SEAL">
+			<Text>Information Era infantry units suited for unconventional warfare. Is stronger, has a bonus when attacking, can see further and is tougher while embarked, has an extra move and can move after attacking. However, it costs much more than the Special Forces unit, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MQ9A_REAPER">
+			<Text>MQ-9A Reaper</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MQ9A_REAPER">
+			<Text>UAV, a modern recon and ranged unit. Has a bonus vs ground targets compared to the normal UAV, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_TICONDEROGA_CLASS">
+			<Text>Ticonderoga-class</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_TICONDEROGA_CLASS">
+			<Text>Has one more move than the Missile Cruiser, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ARLEIGH_BURKE_CLASS">
+			<Text>Arleigh Burke-class</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ARLEIGH_BURKE_CLASS">
+			<Text>Unit specialised in hunting submarines and defending vs air. Stronger and can see further, but more expensive than the Missile Destroyer, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_B2_SPIRIT">
+			<Text>B-2 Spirit</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_B2_SPIRIT">
+			<Text>A long-range Air Unit that rains death from above onto enemy Units and Cities. Slightly stronger, longer range, and starts with Evasion 1 unlike the Jet Bomber which it replaces. However, it is significantly more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_F35_LIGHTNING_II">
+			<Text>F-35 Lightning II</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_F35_LIGHTNING_II">
+			<Text>Replaces the Stealth Fighter. Is a high-performance 5th gen fighter jet. Is more expensive, starts with the Evasion promotion, can go on helicopter carriers (but not normal carriers since coding is hard), and has a bonus against ground targets.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ZTZ99">
+			<Text>ZTZ-99</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ZTZ99">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]This Unit starts with Cover 1 due to its explosive reactive armour, and is cheaper to build but weaker than other advanced modern armour units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SU33_FLANKER">
+			<Text>Su-33 Flanker-D</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_SU33_FLANKER">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]This Unit has a longer range than the Jet Fighter, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_J20_MIGHTY_DRAGON">
+			<Text>J-20 Mighty Dragon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_J20_MIGHTY_DRAGON">
+			<Text>Replaces the Stealth Fighter. Is a stealthy high-performance 5th gen fighter jet. It starts with Evasion and a bonus vs air units, has a longer range, and is stronger than the Jet Fighter, but cannot go on Carriers.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_KSK">
+			<Text>Kommando Spezialkräfte</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_KSK">
+			<Text>Information Era infantry units suited for unconventional warfare.[NEWLINE][NEWLINE]This unit starts with the Ambition promotion, as in 2020 the unit was partially disbanded due to growing far-right extremism and a toxic leadership culture within the ranks.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_EUROCOPTERMK3">
+			<Text>Eurocopter Tiger Mk3</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_EUROCOPTERMK3">
+			<Text>Replaces the Utility Helicopter. Unit specializing in fighting Modern Armor and Tanks, and able to be based on helicopter carriers. [NEWLINE][NEWLINE]This unit starts with the Evasion promotion due to its high agility and stealth.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_TYPE212">
+			<Text>Type 212</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_TYPE212">
+			<Text>Invisible to all Units except Destroyers, Missile Cruisers, and other Submarines, or until it attacks or is adjacent to another Unit.  Can carry 2 Missiles, and is specialized in attacking Naval Units.[NEWLINE][NEWLINE]This unit is conventionally powered, so is slower in ocean tiles, and uses oil instead of uranium for fuel. It has +1 movement than other diesel submarines.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SAS">
+			<Text>SAS</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_SAS">
+			<Text>Information Era infantry units suited for unconventional warfare.[NEWLINE][NEWLINE] Due to their history of expertise, they are stronger, and start with combat bonuses in Rough and Flat terrain, and in Cities</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_QUEEN_ELIZABETH_CLASS">
+			<Text>Queen Elizabeth-Class</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_QUEEN_ELIZABETH_CLASS">
+			<Text>This unit initially carries up to 4 aircraft. Unlike the Supercarrier, that it replaces, it uses traditional oil instead of uranium for fuel.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_TYPE90">
+			<Text>Type 90</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_TYPE90">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]This Unit starts with Drill 1 due to its hydropneumatic suspension, unlike other modern armour units. However, due to Japan's policies it is more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_TYPE10">
+			<Text>Type 10</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_TYPE10">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]This Unit starts with Drill 1 due to its hydropneumatics suspension, and has a bonus when attacking due to its improved gun, unlike other advanced modern armour units. However, due to Japan's policies it is more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_F2_VIPERZERO">
+			<Text>F-2 'Viper Zero'</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_F2_VIPERZERO">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft. Replaces the Jet Fighter.[NEWLINE][NEWLINE]Unlike the Jet Fighter, this Unit starts with a bonus vs naval units and other fighters, and is slightly stronger. However, it cannot go on carriers and due to Japan's policies it is more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_F16">
+			<Text>F-16 'Viper'</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_F16">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft. [NEWLINE][NEWLINE]Unlike the Jet Fighter, this Unit starts with a bonus vs other fighters due to its high maneuverability, and is slightly cheaper and stronger. However, it cannot go on carriers and has a shorter range.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MERKAVA4M">
+			<Text>Merkava Mark 4M</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MERKAVA4M">
+			<Text>Fast and powerful late-game Unit. Upgraded Merkava.[NEWLINE][NEWLINE]This Unit starts with Cover 1 due to its active protection system, and gains experience faster, unlike other advanced modern armour units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SAYERET_MATKAL">
+			<Text>Sayeret Matkal</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_SAYERET_MATKAL">
+			<Text>Information Era infantry units suited for unconventional warfare.[NEWLINE][NEWLINE] This unit is stronger, and starts with extra sight due to its intelligence gathering specialisation.</Text>
+		</Row>
+		
+
+	</Language_en_US>
+</GameData>

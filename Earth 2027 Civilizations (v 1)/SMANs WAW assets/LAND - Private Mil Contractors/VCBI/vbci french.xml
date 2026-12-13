@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 9/7/2022 12:44:59 PM -->
+<GameData>
+	<Units>
+		<Row>
+			<Class>UNITCLASS_MECHANIZED_INFANTRY</Class>
+			<Type>UNIT_VBCI</Type>
+			<PrereqTech>TECH_MOBILE_TACTICS</PrereqTech>
+			<Combat>90</Combat>
+			<AirInterceptRange>1</AirInterceptRange>
+			<Cost>375</Cost>
+			<FaithCost>750</FaithCost>
+			<RequiresFaithPurchaseEnabled>true</RequiresFaithPurchaseEnabled>
+			<Moves>7</Moves>
+			<CombatClass>UNITCOMBAT_GUN</CombatClass>
+			<Domain>DOMAIN_LAND</Domain>
+			<DefaultUnitAI>UNITAI_DEFENSE</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_VBCI</Description>
+			<Civilopedia>TXT_KEY_CIVILOPEDIA_UNITS_MODERN_MECHANIZEDINFANTRY_TEXT</Civilopedia>
+			<Strategy>TXT_KEY_UNIT_MECHANIZED_INFANTRY_STRATEGY</Strategy>
+			<Help>TXT_KEY_UNIT_HELP_VBCI</Help>
+			<MilitarySupport>true</MilitarySupport>
+			<MilitaryProduction>true</MilitaryProduction>
+			<Pillage>true</Pillage>
+			<IgnoreBuildingDefense>true</IgnoreBuildingDefense>
+			<AdvancedStartCost>50</AdvancedStartCost>
+			<XPValueAttack>3</XPValueAttack>
+			<XPValueDefense>3</XPValueDefense>
+			<Conscription>7</Conscription>
+			<UnitArtInfo>ART_DEF_UNIT_WAW_CW_INFANTRY_3</UnitArtInfo>
+			<UnitFlagIconOffset>73</UnitFlagIconOffset>
+			<IconAtlas>WAW_UNIT_ATLAS_2</IconAtlas>
+			<PortraitIndex>5</PortraitIndex>
+			<MoveRate>WHEELED</MoveRate>
+		</Row>
+	</Units>
+	
+	<Unit_AITypes>
+		<Row>
+			<UnitType>UNIT_VBCI</UnitType>
+			<UnitAIType>UNITAI_ATTACK</UnitAIType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_VBCI</UnitType>
+			<UnitAIType>UNITAI_DEFENSE</UnitAIType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_VBCI</UnitType>
+			<UnitAIType>UNITAI_FAST_ATTACK</UnitAIType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_VBCI</UnitType>
+			<UnitAIType>UNITAI_EXPLORE</UnitAIType>
+		</Row>
+	</Unit_AITypes>
+
+	<Unit_Flavors>
+		<Row>
+			<UnitType>UNIT_VBCI</UnitType>
+			<FlavorType>FLAVOR_OFFENSE</FlavorType>
+			<Flavor>12</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_VBCI</UnitType>
+			<FlavorType>FLAVOR_DEFENSE</FlavorType>
+			<Flavor>15</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_VBCI</UnitType>
+			<FlavorType>FLAVOR_MOBILE</FlavorType>
+			<Flavor>6</Flavor>
+		</Row>
+	</Unit_Flavors>
+
+	<Unit_FreePromotions>
+		<Row>
+			<UnitType>UNIT_VBCI</UnitType>
+			<PromotionType>PROMOTION_ROUGH_TERRAIN_ENDS_TURN</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_VBCI</UnitType>
+			<PromotionType>PROMOTION_INTERCEPTION_II</PromotionType>
+		</Row>
+	</Unit_FreePromotions>
+
+	<Unit_ResourceQuantityRequirements>
+		<Row>
+			<UnitType>UNIT_VBCI</UnitType>
+			<ResourceType>RESOURCE_OIL</ResourceType>
+		</Row>
+	</Unit_ResourceQuantityRequirements>
+
+	<UnitGameplay2DScripts>
+		<Row>
+			<UnitType>UNIT_VBCI</UnitType>
+			<SelectionSound>AS2D_SELECT_MECH_INFANTRY</SelectionSound>
+			<FirstSelectionSound>AS2D_BIRTH_MECH_INFANTRY</FirstSelectionSound>
+		</Row>
+	</UnitGameplay2DScripts>
+
+	<!--		
+		<ArtDefine_UnitInfos>
+		<Row>
+			<Type>ART_DEF_UNIT_WAW_CW_INFANTRY_3</Type>
+			<DamageStates>1</DamageStates>
+			<Formation>Vehicle</Formation>
+		</Row>
+	</ArtDefine_UnitInfos>
+
+	<ArtDefine_UnitInfoMemberInfos>
+		<Row>
+			<UnitInfoType>ART_DEF_UNIT_WAW_CW_INFANTRY_3</UnitInfoType>
+			<UnitMemberInfoType>ART_DEF_UNIT_MEMBER_WAW_CW_INFANTRY_3_VEHICLE</UnitMemberInfoType>
+			<NumMembers>3</NumMembers>
+		</Row>
+
+		<Row>
+			<UnitInfoType>ART_DEF_UNIT_WAW_CW_INFANTRY_3</UnitInfoType>
+			<UnitMemberInfoType>ART_DEF_UNIT_MEMBER_WAW_CW_INFANTRY_3_TROOPS</UnitMemberInfoType>
+			<NumMembers>10</NumMembers>
+		</Row>
+	</ArtDefine_UnitInfoMemberInfos>
+
+	<ArtDefine_StrategicView>
+		<Row>
+			<StrategicViewType>ART_DEF_UNIT_WAW_CW_INFANTRY_3</StrategicViewType>
+			<TileType>Unit</TileType>
+			<Asset>SV_MechanizedInfantry.dds</Asset>
+		</Row>
+	</ArtDefine_StrategicView>
+-->
+
+	<!--		Member Data					-->
+	<!--
+	<ArtDefine_UnitMemberInfos>
+		<Row>
+			<Type>ART_DEF_UNIT_MEMBER_WAW_CW_INFANTRY_3_VEHICLE</Type>
+			<Scale>0.12</Scale>
+			<Model>WAW_CW_PMC_Mech.fxsxml</Model>
+			<MaterialTypeTag>CLOTH</MaterialTypeTag>
+			<MaterialTypeSoundOverrideTag>METALSM</MaterialTypeSoundOverrideTag>
+		</Row>
+
+		<Row>
+			<Type>ART_DEF_UNIT_MEMBER_WAW_CW_INFANTRY_3_TROOPS</Type>
+			<Scale>0.11</Scale>
+			<Model>WAW_CW_PMC_Inf.fxsxml</Model>
+			<MaterialTypeTag>CLOTH</MaterialTypeTag>
+			<MaterialTypeSoundOverrideTag>FLESH</MaterialTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberInfos>
+
+	<ArtDefine_UnitMemberCombats>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_WAW_CW_INFANTRY_3_VEHICLE</UnitMemberType>
+			<EnableActions>Idle Attack RunCharge AttackCity Bombard Death BombardDefend Run Fortify CombatReady</EnableActions>
+			<HasShortRangedAttack>1</HasShortRangedAttack>
+			<HasStationaryMelee>1</HasStationaryMelee>
+			<HasRefaceAfterCombat>1</HasRefaceAfterCombat>
+			<ReformBeforeCombat>1</ReformBeforeCombat>
+		</Row>
+
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_WAW_CW_INFANTRY_3_TROOPS</UnitMemberType>
+			<EnableActions>Idle Attack RunCharge AttackCity Bombard Death BombardDefend Run Fortify CombatReady Walk AttackCharge</EnableActions>
+			<ShortMoveRadius>12.0</ShortMoveRadius>
+			<ShortMoveRate>0.349999994039536</ShortMoveRate>
+			<TargetHeight>8.0</TargetHeight>
+			<HasShortRangedAttack>1</HasShortRangedAttack>
+			<HasRefaceAfterCombat>1</HasRefaceAfterCombat>
+			<ReformBeforeCombat>1</ReformBeforeCombat>
+		</Row>
+	</ArtDefine_UnitMemberCombats>
+
+	<ArtDefine_UnitMemberCombatWeapons>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_WAW_CW_INFANTRY_3_VEHICLE</UnitMemberType>
+			<Index>0</Index>
+			<SubIndex>0</SubIndex>
+			<WeaponTypeTag>BULLETHC</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>BULLETHC</WeaponTypeSoundOverrideTag>
+		</Row>
+
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_WAW_CW_INFANTRY_3_TROOPS</UnitMemberType>
+			<Index>0</Index>
+			<SubIndex>0</SubIndex>
+			<WeaponTypeTag>BULLET</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>BULLET</WeaponTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberCombatWeapons>
+-->
+</GameData>

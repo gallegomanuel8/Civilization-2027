@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 1/7/2014 6:03:06 PM -->
+<GameData>
+
+	<Defines>
+		<Update>
+			<Where Name="MIN_CITY_RANGE"/>
+			<Set>
+				<Value>2</Value>
+			</Set>
+		</Update>
+	</Defines>
+</GameData>

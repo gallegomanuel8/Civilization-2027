@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 9/25/2013 9:14:21 PM -->
+<GameData>
+	<Civilizations>
+		<Update>
+			<Where Type="CIVILIZATION_KOREA"/>
+			<Set>
+				<Description>TXT_KEY_CIV_S_KOREA_DESC</Description>
+				<ShortDescription>TXT_KEY_CIV_S_KOREA_SHORT_DESC</ShortDescription>
+				<Adjective>TXT_KEY_CIV_S_KOREA_ADJECTIVE</Adjective>
+				<PortraitIndex>19</PortraitIndex>
+				<IconAtlas>CIV_COLOR_ATLAS_MODERN</IconAtlas>
+				<AlphaIconAtlas>CIV_COLOR_ATLAS_MODERN</AlphaIconAtlas>
+				<MapImage>S_Korea_map.dds</MapImage>
+				<DawnOfManQuote>TXT_KEY_CIV5_EARTH2014_DOM_TEXT</DawnOfManQuote>
+				<DawnOfManImage>Jae-in_DOM.dds</DawnOfManImage>
+				<DawnOfManAudio/>
+				
+			</Set>
+		</Update>
+	</Civilizations>
+	<Civilization_Leaders>
+		<Update>
+			<Set LeaderheadType="LEADER_PARK"/>
+			<Where CivilizationType="CIVILIZATION_KOREA"/>
+		</Update>
+	</Civilization_Leaders>
+	<Civilization_Religions>
+		<Update>
+			<Set ReligionType="RELIGION_PROTESTANTISM"/>
+			<Where CivilizationType="CIVILIZATION_KOREA"/>
+		</Update>
+	</Civilization_Religions>
+	<Civilization_UnitClassOverrides>
+		<Delete CivilizationType="CIVILIZATION_KOREA"/>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_JET_FIGHTER</UnitClassType>
+			<UnitType>UNIT_F16</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_HELICOPTER_GUNSHIP</UnitClassType>
+			<UnitType>UNIT_AH64</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_STEALTH_FIGHTER</UnitClassType>
+			<UnitType>UNIT_F35_LIGHTNING_II</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_MODERN_ARMOR</UnitClassType>
+			<UnitType>UNIT_K1A1</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_MECH</UnitClassType>
+			<UnitType>UNIT_K2</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_SPECIALFORCES</UnitClassType>
+			<UnitType>UNIT_BLACK_BERETS</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_B52</UnitClassType>
+			<UnitType>UNIT_F4</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_BAZOOKA</UnitClassType>
+			<UnitType>UNIT_K9THUNDER</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_ROCKET_ARTILLERY</UnitClassType>
+			<UnitType>UNIT_M270</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_DIESELSUB</UnitClassType>
+			<UnitType>UNIT_TYPE212</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_ADVANCED_JET_FIGHTER</UnitClassType>
+			<UnitType>UNIT_F15</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_UTILITY_HELICOPTER</UnitClassType>
+			<UnitType>UNIT_AH1</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_MECHANIZED_INFANTRY</UnitClassType>
+			<UnitType>UNIT_K21</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_EXTRA_TANK</UnitClassType>
+			<UnitType>UNIT_M48</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_EXTRA_SAM</UnitClassType>
+			<UnitType>UNIT_THAAD</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_MOBILE_SAM</UnitClassType>
+			<UnitType>UNIT_PATRIOT</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_KOREA</CivilizationType>
+			<UnitClassType>UNITCLASS_MBT</UnitClassType>
+			<UnitType></UnitType>
+		</Row>
+	</Civilization_UnitClassOverrides>
+</GameData>

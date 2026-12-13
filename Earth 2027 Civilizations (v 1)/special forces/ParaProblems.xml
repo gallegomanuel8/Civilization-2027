@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 11/5/2017 7:45:05 AM -->
+<GameData>
+	<Unit_ClassUpgrades>
+		<Update>
+			<Where Type="UNIT_PARATROOPER" />
+			<Set UnitClassType="UNITCLASS_FW_AIRBORNE_FORCES" />
+		</Update>
+	</Unit_ClassUpgrades>
+  
+</GameData>

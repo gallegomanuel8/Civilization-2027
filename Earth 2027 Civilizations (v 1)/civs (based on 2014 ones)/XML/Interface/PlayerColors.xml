@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 9/22/2013 6:47:00 PM -->
+<GameData>
+	<PlayerColors>
+		<Row>
+			<Type>PLAYERCOLOR_AUSTRALIA</Type>
+			<PrimaryColor>COLOR_PLAYER_WHITE</PrimaryColor>
+			<SecondaryColor>COLOR_PLAYER_DARK_BLUE</SecondaryColor>
+			<TextColor>COLOR_PLAYER_WHITE_TEXT</TextColor>
+		</Row>
+		<Row>
+			<Type>PLAYERCOLOR_CANADA</Type>
+			<PrimaryColor>COLOR_PLAYER_WHITE</PrimaryColor>
+			<SecondaryColor>COLOR_PLAYER_RED</SecondaryColor>
+			<TextColor>COLOR_PLAYER_WHITE_TEXT</TextColor>
+		</Row>
+		<Row>
+			<Type>PLAYERCOLOR_MEXICO</Type>
+			<PrimaryColor>COLOR_PLAYER_RED</PrimaryColor>
+			<SecondaryColor>COLOR_PLAYER_DARK_GREEN</SecondaryColor>
+			<TextColor>COLOR_PLAYER_RED_TEXT</TextColor>
+		</Row>
+		<Row>
+			<Type>PLAYERCOLOR_TURKEY</Type>
+			<PrimaryColor>COLOR_PLAYER_WHITE</PrimaryColor>
+			<SecondaryColor>COLOR_PLAYER_DARK_RED</SecondaryColor>
+			<TextColor>COLOR_PLAYER_WHITE_TEXT</TextColor>
+		</Row>
+		<Row>
+			<Type>PLAYERCOLOR_PAKISTAN</Type>
+			<PrimaryColor>COLOR_PLAYER_DARK_GREEN</PrimaryColor>
+			<SecondaryColor>COLOR_PLAYER_LIGHT_GREEN</SecondaryColor>
+			<TextColor>COLOR_PLAYER_DARK_GREEN_TEXT</TextColor>
+		</Row>
+		<Row>
+			<Type>PLAYERCOLOR_NORTH_KOREA</Type>
+			<PrimaryColor>COLOR_PLAYER_RED</PrimaryColor>
+			<SecondaryColor>COLOR_PLAYER_BLUE</SecondaryColor>
+			<TextColor>COLOR_PLAYER_RED_TEXT</TextColor>
+		</Row>
+		<Row>
+			<Type>PLAYERCOLOR_ISRAEL</Type>
+			<PrimaryColor>COLOR_PLAYER_DARK_BLUE</PrimaryColor>
+			<SecondaryColor>COLOR_PLAYER_WHITE</SecondaryColor>
+			<TextColor>COLOR_PLAYER_DARK_BLUE_TEXT</TextColor>
+		</Row>
+		<Row>
+			<Type>PLAYERCOLOR_NEW_EGYPT</Type>
+			<PrimaryColor>COLOR_PLAYER_BLACK</PrimaryColor>
+			<SecondaryColor>COLOR_PLAYER_WHITE</SecondaryColor>
+			<TextColor>COLOR_PLAYER_RED_TEXT</TextColor>
+		</Row>
+	</PlayerColors>
+</GameData>

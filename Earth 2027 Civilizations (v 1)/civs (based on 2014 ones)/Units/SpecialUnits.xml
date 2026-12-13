@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 2/9/2022 11:43:31 AM -->
+<GameData>
+	<SpecialUnits>
+		<Row>
+			<Type>SPECIALUNIT_UTILITYHELICOPTER</Type>
+			<Description>TXT_KEY_SPECIALUNIT_UTILITYHELICOPTER</Description>
+			<Valid>true</Valid>
+			<CityLoad>true</CityLoad>
+		</Row>
+	</SpecialUnits>
+	<SpecialUnit_CarrierUnitAI>
+		<Row>
+			<SpecialUnitType>SPECIALUNIT_UTILITYHELICOPTER</SpecialUnitType>
+			<UnitAIType>UNITAI_CARRIER_AIR</UnitAIType>
+		</Row>
+	</SpecialUnit_CarrierUnitAI>
+</GameData>

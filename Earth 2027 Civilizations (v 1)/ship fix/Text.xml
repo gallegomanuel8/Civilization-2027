@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 20-Oct-14 2:09:36 -->
+<GameData>
+	<Language_en_US>
+		<Update>
+			<Where Tag="TXT_KEY_UNIT_HELP_DESTROYER"/>
+			<Set Text="The Destroyer is a fast ship, highly effective at recon, and specialized at hunting down submarines and intercepting aircraft. Fights as a naval melee unit."/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_UNIT_DESTROYER_STRATEGY"/>
+			<Set Text="The Destroyer is a fast naval melee attack unit designed to hunt down submarines and to provide anti-aircraft support. It often operates as an escort to embarked units, Battleships and Carriers when in range of enemy planes and subs.  It is quick, having a good chance to withdraw to the rear before an enemy naval melee attack can occur."/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_UNIT_HELP_CARRIER"/>
+			<Set Text="Initially carries up to 2 Aircraft; capacity may be boosted through promotions."/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_UNIT_CARRIER_STRATEGY"/>
+			<Set Text="The Carrier is a specialized vessel which carries fighter airplanes, bombers (but not stealth bombers), and atomic bombs. The Carrier itself is unable to attack, but the aircraft it carries make it the most powerful offensive weapon afloat of its era. Defensively, however, the Carrier is weak and should be escorted by Destroyers and Submarines."/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_UNIT_HELP_BATTLESHIP"/>
+			<Set Text="Most powerful Naval Unit of its era, able to ward off enemy aircraft and hunt down enemy Submarines. Can hold 3 Missiles."/>
+		</Update>
+		<!-- Battleship Strategy didn't need an update -->
+		<Update>
+			<Where Tag="TXT_KEY_UNIT_HELP_MISSILE_CRUISER"/>
+			<Set Text="Most powerful Naval Unit of its era, able to ward off enemy aircraft and hunt down enemy Submarines. Can hold 3 Missiles."/>
+		</Update>
+		<Update>
+			<Where Tag="TXT_KEY_UNIT_MISSILE_CRUISER_STRATEGY"/>
+			<Set Text="Fast and tough, the Missile Cruiser is a modern warship which carries a mean Ranged Combat punch. It is pretty good at intercepting enemy aircraft and hunting submarines, though not as good as the specialized Missile Destroyer. Most importantly, the Missile Cruiser can carry Missiles, allowing you to carry these deadly weapons right up to the enemy shore. Missile Cruisers combined with Supercarriers, Missile Destroyers, Nuclear Submarines make a fiendishly powerful armada."/>
+		</Update>
+		<Row Tag="TXT_KEY_UNIT_FLEET_CARRIER">
+			<Text>Fleet Carrier</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_FLEET_CARRIER_HELP">
+			<Text>Initially carries up to 2 Aircraft; capacity may be boosted through promotions.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_FLEET_CARRIER_STRATEGY">
+			<Text>The Fleet Carrier is a specialized vessel which carries fighter airplanes, bombers (but not stealth bombers), and atomic bombs. The Fleet Carrier itself is unable to attack, but the aircraft it carries make it the most powerful offensive weapon afloat of its era. Defensively, however, the Fleet Carrier is weak and should be escorted by Destroyers and Submarines.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_FLEET_CARRIER_TEXT">
+			<Text>A fleet carrier is an aircraft carrier designed to operate with the main fleet of a nation's navy. The term was developed during World War II, to distinguish it from the escort carrier and other lesser types. Fleet carriers include supercarriers and light carriers (light fleet carriers), as well as standard fleet carriers.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SUPERCARRIER">
+			<Text>Supercarrier</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SUPERCARRIER_HELP">
+			<Text>Initially carries up to 4 Aircraft; capacity may be boosted through promotions.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SUPERCARRIER_STRATEGY">
+			<Text>The Supercarrier is a specialized vessel which carries fighter airplanes, bombers (but not stealth bombers), and atomic bombs. The Supercarrier itself is unable to attack, but the aircraft it carries make it the most powerful offensive weapon afloat of its era. Defensively, however, the Supercarrier is weak and should be escorted by Destroyers and Submarines.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_SUPERCARRIER_TEXT">
+			<Text>Supercarrier is an unofficial descriptive term for the largest type of aircraft carrier, typically those displacing over 70,000 tons (64,000 metric tons). Supercarriers are the largest warships ever built, larger than the largest battleship class laid down by any country. The largest, such as those in the US Navy are nuclear powered.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MISSILE_DESTROYER">
+			<Text>Missile Destroyer</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MISSILE_DESTROYER_HELP">
+			<Text>The Missile Destroyer is a fast ship, highly effective at recon, and specialized at hunting down submarines and intercepting aircraft. Fights as a naval melee unit.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MISSILE_DESTROYER_STRATEGY">
+			<Text>The Missile Destroyer is a fast naval melee attack unit designed to hunt down submarines and to provide anti-aircraft support. It often operates as an escort to embarked units, Battleships and Carriers when in range of enemy planes and subs.  It is quick, having a good chance to withdraw to the rear before an enemy naval melee attack can occur.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_MISSILE_DESTROYER_TEXT">
+			<Text>A Missile Destroyer is a larger, tougher Destroyer capable of carrying missiles. Like the Destroyer, but more so, it is specialized at hunting submarines and intercepting aircraft attempting to attack the larger ships it often escorts.</Text>
+		</Row>
+	</Language_en_US>
+</GameData>

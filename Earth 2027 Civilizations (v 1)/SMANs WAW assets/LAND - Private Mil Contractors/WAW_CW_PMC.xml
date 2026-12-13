@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	
+	<UnitClasses>
+		<Row>
+			<Type>UNITCLASS_PMC</Type>
+			<Description>TXT_KEY_UNIT_PMC</Description>
+			<DefaultUnit>UNIT_PMC</DefaultUnit>
+		</Row>
+	</UnitClasses>
+	
+	<Units>
+		<Row>
+			<Class>UNITCLASS_PMC</Class>
+			<Type>UNIT_PMC</Type>
+			<Combat>85</Combat>			
+			<Moves>3</Moves>
+			<Cost>300</Cost>
+
+			<PrereqTech>TECH_GLOBALIZATION</PrereqTech>
+					
+			<Description>TXT_KEY_UNIT_PMC</Description>
+			<Help>TXT_KEY_UNIT_PMC_HELP</Help>
+			<Strategy>TXT_KEY_UNIT_WAW_CW_INFANTRY_3_STRATEGY</Strategy>			
+			<Civilopedia>TXT_KEY_UNIT_WAW_CW_INFANTRY_3_PEDIA</Civilopedia>
+
+			<DefaultUnitAI>UNITAI_DEFENSE</DefaultUnitAI>
+			<PurchaseOnly>true</PurchaseOnly>
+			<MoveAfterPurchase>true</MoveAfterPurchase>
+			<CombatClass>UNITCOMBAT_GUN</CombatClass>
+			<Domain>DOMAIN_LAND</Domain>			
+			<MilitarySupport>true</MilitarySupport>
+			<MilitaryProduction>true</MilitaryProduction>
+			<Pillage>true</Pillage>
+			<IgnoreBuildingDefense>true</IgnoreBuildingDefense>
+			<GoodyHutUpgradeUnitClass></GoodyHutUpgradeUnitClass>
+			<AdvancedStartCost>25</AdvancedStartCost>
+			<MoveRate>WHEELED</MoveRate>
+			<XPValueAttack>3</XPValueAttack>
+			<XPValueDefense>3</XPValueDefense>
+			<PolicyType>POLICY_TRADE_UNIONS</PolicyType>
+			
+			<UnitArtInfo>ART_DEF_UNIT_WAW_CW_INFANTRY_3</UnitArtInfo>
+			
+			<IconAtlas>WAW_UNIT_ATLAS_2</IconAtlas>
+			<PortraitIndex>5</PortraitIndex>
+			<UnitFlagAtlas>WAW_UNIT_FLAG_ATLAS_B</UnitFlagAtlas>
+			<UnitFlagIconOffset>37</UnitFlagIconOffset>			
+		</Row>
+	</Units>
+
+	<Civilization_UnitClassOverrides>
+		
+	</Civilization_UnitClassOverrides>
+		
+	<Unit_FreePromotions>
+		<Row>
+			<UnitType>UNIT_PMC</UnitType>
+			<PromotionType>PROMOTION_FREE_PILLAGE_MOVES</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_PMC</UnitType>
+			<PromotionType>PROMOTION_DOUBLE_PLUNDER</PromotionType>
+		</Row>
+	</Unit_FreePromotions>	
+
+	<Unit_AITypes>
+		<Row>
+			<UnitType>UNIT_PMC</UnitType>
+			<UnitAIType>UNITAI_ATTACK</UnitAIType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_PMC</UnitType>
+			<UnitAIType>UNITAI_DEFENSE</UnitAIType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_PMC</UnitType>
+			<UnitAIType>UNITAI_FAST_ATTACK</UnitAIType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_PMC</UnitType>
+			<UnitAIType>UNITAI_EXPLORE</UnitAIType>
+		</Row>
+	</Unit_AITypes>
+
+	<Unit_Flavors>
+		<Row>
+			<UnitType>UNIT_PMC</UnitType>
+			<FlavorType>FLAVOR_OFFENSE</FlavorType>
+			<Flavor>14</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_PMC</UnitType>
+			<FlavorType>FLAVOR_DEFENSE</FlavorType>
+			<Flavor>18</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_PMC</UnitType>
+			<FlavorType>FLAVOR_MOBILE</FlavorType>
+			<Flavor>8</Flavor>
+		</Row>
+	</Unit_Flavors>
+
+	<UnitGameplay2DScripts>
+		<Row>
+			<UnitType>UNIT_WAW_CW_INFANTRY_3</UnitType>
+			<SelectionSound>AS2D_SELECT_MECH_INFANTRY</SelectionSound>
+			<FirstSelectionSound>AS2D_BIRTH_MECH_INFANTRY</FirstSelectionSound>
+		</Row>
+	</UnitGameplay2DScripts>
+	
+	
+	<Language_en_US>
+		<Row Tag="TXT_KEY_UNIT_PMC">
+			<Text>Private Military Contractors</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_PMC_HELP">
+			<Text>Private Military Contractors are a unit only available through the Mercenary Army social policy that must be purchased with gold. They are slightly weaker than mechanized infantry units, but are cheaper to purchase, require no special resources, and have a number of bonuses related to pillaging tiles and sacking cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_WAW_CW_INFANTRY_3_STRATEGY">
+			<Text>Use these mercenaries when you need forces quickly to quickly close on your enemies and destroy them all.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_WAW_CW_INFANTRY_3_PEDIA">
+			<Text>
+				Private Military Contractors (PMC) are a late Cold War Era Infantry Unit, They must be purchased, and are available immediately.[NEWLINE][NEWLINE]PMC units are provided by private companies providing armed combat or security services. They are one type of private security companies. PMCs refer to their staff as 'security contractors' or 'private military contractors.' Private military companies refer to their business generally as the 'private military industry' or 'The Circuit.' The UN General Assembly, in a convention so far ratified by 35 states, considers PMCs to be mercenaries and prohibits them. None of the permanent members of the Security Council are signatories to the convention, and the United States has rejected the classification of PMCs as mercenaries.[NEWLINE][NEWLINE]The services and expertise offered by PMCs are typically similar to those of governmental security, military or police forces, most often on a smaller scale. While PMCs often provide services to train or supplement official armed forces in service of governments, they can also be employed by private companies to provide bodyguards for key staff or protection of company premises, especially in hostile territories. However, contractors who use offensive force in a war zone could be considered unlawful combatants, in reference to a concept outlined in the Geneva Conventions and explicitly specified by the 2006 American Military Commissions Act.[NEWLINE][NEWLINE]The services of private contractors are used around the world. P. W. Singer, author of Corporate Warriors: The Rise of the Privatized Military Industry, says 'In geographic terms, it operates in over 50 different countries. It’s operated in every single continent but Antarctica.' Singer states that in the 1990s there used to be 50 military personnel for every 1 contractor, and now the ratio is 10 to 1. He also points out that these contractors have a number of duties depending on whom they are hired by. In developing countries that have natural resources, such as oil refineries in Iraq, they are hired to guard the area. They are also hired to guard companies that contract services and reconstruction efforts such as General Electric. Apart from securing companies, they secure officials and government affiliates. Private military companies carry out many different missions and jobs. Some examples are supplying bodyguards to the Afghan president Hamid Karzai and piloting reconnaissance airplanes and helicopters as a part of Plan Colombia. According to a study from 2003 the PMC industry was worth over $100 billion a year at that time.[NEWLINE][NEWLINE]According to a 2008 study by the Office of the Director of National Intelligence, private contractors make up 29% of the workforce in the United States Intelligence Community and cost the equivalent of 49% of their personnel budgets. [NEWLINE][NEWLINE]According to the Brazilian geostrategist De Leon Petta, far from meaning a possible weakening of the national state power and its monopoly on violence, these PMCs will actually serve as alternative forms of power application abroad through irregular means, without violating international law, causing troubles in the domestic or public policy, or too many international repercussions. American scholar Phelps makes a similar claim by finding that PMCs wrap themselves in state governments 'cloak of legitimacy.' It is often difficult to tell national troops from private security contractors, or national support personnel from supply and support contractors. The obfuscation between private and public actors allows for the responsibility of criminal actions to be placed on the private firm, while allowing the state to achieve its foreign policy goals.
+			</Text>
+		</Row>
+	</Language_en_US>
+
+
+
+	<!-- ====================================================================================================================== -->
+	<!--		Art Defines Data			-->
+
+	<!--		Unit Data					-->
+	<ArtDefine_UnitInfos>
+		<Row>
+			<Type>ART_DEF_UNIT_WAW_CW_INFANTRY_3</Type>
+			<DamageStates>1</DamageStates>
+			<Formation>Vehicle</Formation>
+		</Row>
+	</ArtDefine_UnitInfos>
+
+	<ArtDefine_UnitInfoMemberInfos>
+		<Row>
+			<UnitInfoType>ART_DEF_UNIT_WAW_CW_INFANTRY_3</UnitInfoType>
+			<UnitMemberInfoType>ART_DEF_UNIT_MEMBER_WAW_CW_INFANTRY_3_VEHICLE</UnitMemberInfoType>
+			<NumMembers>3</NumMembers>
+		</Row>
+
+		<Row>
+			<UnitInfoType>ART_DEF_UNIT_WAW_CW_INFANTRY_3</UnitInfoType>
+			<UnitMemberInfoType>ART_DEF_UNIT_MEMBER_WAW_CW_INFANTRY_3_TROOPS</UnitMemberInfoType>
+			<NumMembers>10</NumMembers>
+		</Row>
+	</ArtDefine_UnitInfoMemberInfos>
+
+	<ArtDefine_StrategicView>
+		<Row>
+			<StrategicViewType>ART_DEF_UNIT_WAW_CW_INFANTRY_3</StrategicViewType>
+			<TileType>Unit</TileType>
+			<Asset>SV_MechanizedInfantry.dds</Asset>
+		</Row>
+	</ArtDefine_StrategicView>
+
+
+	<!--		Member Data					-->
+	<ArtDefine_UnitMemberInfos>
+		<Row>
+			<Type>ART_DEF_UNIT_MEMBER_WAW_CW_INFANTRY_3_VEHICLE</Type>
+			<Scale>0.12</Scale>
+			<Model>WAW_CW_PMC_Mech.fxsxml</Model>
+			<MaterialTypeTag>CLOTH</MaterialTypeTag>
+			<MaterialTypeSoundOverrideTag>METALSM</MaterialTypeSoundOverrideTag>
+		</Row>
+
+		<Row>
+			<Type>ART_DEF_UNIT_MEMBER_WAW_CW_INFANTRY_3_TROOPS</Type>
+			<Scale>0.11</Scale>
+			<Model>WAW_CW_PMC_Inf.fxsxml</Model>
+			<MaterialTypeTag>CLOTH</MaterialTypeTag>
+			<MaterialTypeSoundOverrideTag>FLESH</MaterialTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberInfos>
+
+	<ArtDefine_UnitMemberCombats>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_WAW_CW_INFANTRY_3_VEHICLE</UnitMemberType>
+			<EnableActions>Idle Attack RunCharge AttackCity Bombard Death BombardDefend Run Fortify CombatReady</EnableActions>
+			<HasShortRangedAttack>1</HasShortRangedAttack>
+			<HasStationaryMelee>1</HasStationaryMelee>
+			<HasRefaceAfterCombat>1</HasRefaceAfterCombat>
+			<ReformBeforeCombat>1</ReformBeforeCombat>			
+		</Row>
+
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_WAW_CW_INFANTRY_3_TROOPS</UnitMemberType>
+			<EnableActions>Idle Attack RunCharge AttackCity Bombard Death BombardDefend Run Fortify CombatReady Walk AttackCharge</EnableActions>
+			<ShortMoveRadius>12.0</ShortMoveRadius>
+			<ShortMoveRate>0.349999994039536</ShortMoveRate>
+			<TargetHeight>8.0</TargetHeight>
+			<HasShortRangedAttack>1</HasShortRangedAttack>
+			<HasRefaceAfterCombat>1</HasRefaceAfterCombat>
+			<ReformBeforeCombat>1</ReformBeforeCombat>
+		</Row>
+	</ArtDefine_UnitMemberCombats>
+
+	<ArtDefine_UnitMemberCombatWeapons>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_WAW_CW_INFANTRY_3_VEHICLE</UnitMemberType>
+			<Index>0</Index>
+			<SubIndex>0</SubIndex>
+			<WeaponTypeTag>BULLETHC</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>BULLETHC</WeaponTypeSoundOverrideTag>
+		</Row>
+
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_WAW_CW_INFANTRY_3_TROOPS</UnitMemberType>
+			<Index>0</Index>
+			<SubIndex>0</SubIndex>
+			<WeaponTypeTag>BULLET</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>BULLET</WeaponTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberCombatWeapons>
+
+
+
+
+</GameData>

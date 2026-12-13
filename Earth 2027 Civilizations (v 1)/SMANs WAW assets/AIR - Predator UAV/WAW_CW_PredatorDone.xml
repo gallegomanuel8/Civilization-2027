@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 12/09/17 2:15:31 PM -->
+<GameData>
+	<Units>
+			<UnitArtInfo>ART_DEF_UNIT_WAW_CW_RECON_2</UnitArtInfo>
+			
+			<IconAtlas>WAW_UNIT_ATLAS_2</IconAtlas>
+			<PortraitIndex>14</PortraitIndex>
+			<UnitFlagAtlas>WAW_UNIT_FLAG_ATLAS_C</UnitFlagAtlas>
+			<UnitFlagIconOffset>35</UnitFlagIconOffset>
+	</Units>
+
+	<Civilization_UnitClassOverrides>
+		<Row>
+			<CivilizationType>CIVILIZATION_BARBARIAN</CivilizationType>
+			<UnitClassType>UNITCLASS_WAW_CW_RECON_2</UnitClassType>
+			<UnitType/>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_MINOR</CivilizationType>
+			<UnitClassType>UNITCLASS_WAW_CW_RECON_2</UnitClassType>
+			<UnitType/>
+		</Row>
+	</Civilization_UnitClassOverrides>
+
+	<Unit_ClassUpgrades>
+		<Row>
+			<UnitType>UNIT_WAW_CW_RECON_2</UnitType>
+			<UnitClassType>UNITCLASS_WAW_FW_RECON_1</UnitClassType>
+		</Row>
+	</Unit_ClassUpgrades>
+	
+	<Unit_AITypes>
+		<Row>
+			<UnitType>UNIT_WAW_CW_RECON_2</UnitType>
+			<UnitAIType>UNITAI_FAST_ATTACK</UnitAIType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_WAW_CW_RECON_2</UnitType>
+			<UnitAIType>UNITAI_EXPLORE</UnitAIType>
+		</Row>
+	</Unit_AITypes>
+
+	<Unit_Flavors>
+		<Row>
+			<UnitType>UNIT_WAW_CW_RECON_2</UnitType>
+			<FlavorType>FLAVOR_OFFENSE</FlavorType>
+			<Flavor>10</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_WAW_CW_RECON_2</UnitType>
+			<FlavorType>FLAVOR_MOBILE</FlavorType>
+			<Flavor>18</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_WAW_CW_RECON_2</UnitType>
+			<FlavorType>FLAVOR_RECON</FlavorType>
+			<Flavor>10</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_WAW_CW_RECON_2</UnitType>
+			<FlavorType>FLAVOR_RANGED</FlavorType>
+			<Flavor>15</Flavor>
+		</Row>
+	</Unit_Flavors>
+	
+	<Unit_FreePromotions>
+		<Row>
+			<UnitType>UNIT_WAW_CW_RECON_2</UnitType>
+			<PromotionType>PROMOTION_WAW_UAV</PromotionType>
+		</Row>
+	</Unit_FreePromotions>
+
+	<Unit_ResourceQuantityRequirements>
+		<Row>
+			<UnitType>UNIT_WAW_CW_RECON_2</UnitType>
+			<ResourceType>RESOURCE_OIL</ResourceType>
+		</Row>
+	</Unit_ResourceQuantityRequirements>
+	
+	<UnitGameplay2DScripts>
+		<Row>
+			<UnitType>UNIT_WAW_CW_RECON_2</UnitType>
+			<SelectionSound>AS2D_SELECT_FIGHTER</SelectionSound>
+			<FirstSelectionSound>AS2D_BIRTH_FIGHTER</FirstSelectionSound>
+		</Row>
+	</UnitGameplay2DScripts>
+
+
+	<Language_en_US>
+		<Row Tag="TXT_KEY_UNIT_WAW_CW_RECON_2">
+			<Text>Predator Drone</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_WAW_CW_RECON_2_HELP">
+			<Text>The Predator Drone is a Cold War Era Recon and Ranged unit. Requires [ICON_RES_OIL] Oil.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_WAW_CW_RECON_2_STRATEGY">
+			<Text>Hovering unit that moves around the map like helicopters. It can perform ranged attacks within its range of 2 tiles. The Predator Drone provides great flexibility to military operations, quickly responding to crises around the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_WAW_CW_RECON_2_PEDIA">
+			<Text>
+				The Predator Drone is a Cold War Era enhanced Recon Unit, operating similarly to the Helicopter Gunship. It deals light damage up to 2 tiles away. It is available on the discovery of Composite Materials, and becomes obsolete on the discovery of Biotechnology. Requires [ICON_RES_OIL] Oil. Upgrades to the Reaper Drone Unit.[NEWLINE][NEWLINE]The Predator Drone is based on the General Atomics MQ-1 Predator, which is an American remotely piloted aircraft built by General Atomics and used primarily by the United States Air Force and Central Intelligence Agency. Initially conceived in the early 1990s for aerial reconnaissance and forward observation roles, the Predator carries cameras and other sensors but has been modified and upgraded to carry and fire two AGM-114 Hellfire missiles or other munitions. The aircraft, in use since 1995, has seen combat in war in Afghanistan, Pakistan, the NATO intervention in Bosnia, Serbia, Iraq War, Yemen, Libyan civil war, the intervention in Syria, and Somalia.[NEWLINE][NEWLINE]The USAF describes the Predator as a 'Tier II' MALE UAS, for medium-altitude, long-endurance unmanned aircraft system. The UAS consists of four aircraft or 'air vehicles' with sensors, a ground control station, and a primary satellite link communication suite Powered by a Rotax engine and driven by a propeller, the air vehicle can fly up to 460 miles to a target, loiter overhead for 14 hours, then return to its base.[NEWLINE][NEWLINE]Following 2001, the RQ-1 Predator became the primary remotely piloted aircraft used for offensive operations by the USAF and the CIA in Afghanistan and the Pakistani tribal areas; it has also been deployed elsewhere. Because offensive uses of the Predator are classified by the US, U.S. military officials have reported an appreciation for the intelligence and reconnaissance-gathering abilities of RPAs but declined to publicly discuss their offensive use.
+			</Text>
+		</Row>
+	</Language_en_US>
+
+
+
+	<!-- ====================================================================================================================== -->
+	<!--		Art Defines Data			-->
+
+	<!--		Unit Data					-->
+	<ArtDefine_UnitInfos>
+		<Row>
+			<Type>ART_DEF_UNIT_WAW_CW_RECON_2</Type>
+			<DamageStates>1</DamageStates>
+			<Formation>BomberWing</Formation>
+		</Row>
+	</ArtDefine_UnitInfos>
+
+	<ArtDefine_UnitInfoMemberInfos>
+		<Row>
+			<UnitInfoType>ART_DEF_UNIT_WAW_CW_RECON_2</UnitInfoType>
+			<UnitMemberInfoType>ART_DEF_UNIT_MEMBER_WAW_CW_RECON_2</UnitMemberInfoType>
+			<NumMembers>3</NumMembers>
+		</Row>
+	</ArtDefine_UnitInfoMemberInfos>
+
+	<ArtDefine_StrategicView>
+		<Row>
+			<StrategicViewType>UNIT_WAW_CW_RECON_2</StrategicViewType>
+			<TileType>Unit</TileType>
+			<Asset>SV_Fighter.dds</Asset>
+		</Row>
+	</ArtDefine_StrategicView>
+
+
+	<!--		Member Data					-->
+	<ArtDefine_UnitMemberInfos>
+		<Row>
+			<Type>ART_DEF_UNIT_MEMBER_WAW_CW_RECON_2</Type>
+			<Scale>.09</Scale>
+			<ZOffset>5.0</ZOffset>
+			<Domain>Air</Domain>
+			<Model>WAW_CW_Predator.fxsxml</Model>
+			<MaterialTypeTag>METAL</MaterialTypeTag>
+			<MaterialTypeSoundOverrideTag>METALLRG</MaterialTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberInfos>
+	<ArtDefine_UnitMemberCombats>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_WAW_CW_RECON_2</UnitMemberType>
+			<EnableActions>Idle Attack Bombard Death Run</EnableActions>
+			<AttackRadius>135.0</AttackRadius>
+			<MoveRate>2.2</MoveRate>
+			<TurnRateMin>0.25</TurnRateMin>
+			<TurnRateMax>0.5</TurnRateMax>
+			<HasRefaceAfterCombat>0</HasRefaceAfterCombat>
+		</Row>
+	</ArtDefine_UnitMemberCombats>
+	<ArtDefine_UnitMemberCombatWeapons>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_WAW_CW_RECON_2</UnitMemberType>
+			<Index>0</Index>
+			<SubIndex>0</SubIndex>
+			<ProjectileSpeed>3.0</ProjectileSpeed>
+			<HitEffect>ART_DEF_VEFFECT_FIGHTER_MACHINE_GUN_HIT_$(TERRAIN)</HitEffect>
+			<HitRadius>15.0</HitRadius>
+			<WeaponTypeTag>BULLETHC</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>BULLETHC</WeaponTypeSoundOverrideTag>
+		</Row>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_WAW_CW_RECON_2</UnitMemberType>
+			<Index>1</Index>
+			<SubIndex>0</SubIndex>
+			<VisKillStrengthMin>1.0</VisKillStrengthMin>
+			<VisKillStrengthMax>1.0</VisKillStrengthMax>
+			<HitEffect>ART_DEF_VEFFECT_FIGHTER_MACHINE_GUN_HIT_$(TERRAIN)</HitEffect>
+			<HitRadius>15.0</HitRadius>
+			<WeaponTypeTag>BULLETHC</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>BULLETHC</WeaponTypeSoundOverrideTag>
+		</Row>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_WAW_CW_RECON_2</UnitMemberType>
+			<Index>1</Index>
+			<SubIndex>1</SubIndex>
+			<ID>PROJECTILE</ID>
+			<VisKillStrengthMin>25.0</VisKillStrengthMin>
+			<VisKillStrengthMax>50.0</VisKillStrengthMax>
+			<ProjectileSpeed>3.0</ProjectileSpeed>
+			<WeaponTypeTag>EXPLOSIVE</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>EXPLOSION200POUND</WeaponTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberCombatWeapons>
+
+</GameData>

@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 20-Oct-14 2:09:29 -->
+<GameData>
+	<ArtDefine_UnitInfos>
+		<Row>
+			<Type>ART_DEF_UNIT_DESTROYER_SMALL</Type>
+			<DamageStates>3</DamageStates>
+			<Formation></Formation>
+		</Row>
+		<Row>
+			<Type>ART_DEF_UNIT_CARRIER_SMALL</Type>
+			<DamageStates>3</DamageStates>
+			<Formation></Formation>
+		</Row>
+		<Row>
+			<Type>ART_DEF_UNIT_SUPERCARRIER</Type>
+			<DamageStates>3</DamageStates>
+			<Formation></Formation>
+		</Row>
+	</ArtDefine_UnitInfos>
+
+	<ArtDefine_UnitInfoMemberInfos>
+		<Row>
+			<UnitInfoType>ART_DEF_UNIT_DESTROYER_SMALL</UnitInfoType>
+			<UnitMemberInfoType>ART_DEF_UNIT_MEMBER_DESTROYER_SMALL</UnitMemberInfoType>
+			<NumMembers>1</NumMembers>
+		</Row>
+		<Row>
+			<UnitInfoType>ART_DEF_UNIT_CARRIER_SMALL</UnitInfoType>
+			<UnitMemberInfoType>ART_DEF_UNIT_MEMBER_CARRIER_SMALL</UnitMemberInfoType>
+			<NumMembers>1</NumMembers>
+		</Row>
+		<Row>
+			<UnitInfoType>ART_DEF_UNIT_SUPERCARRIER</UnitInfoType>
+			<UnitMemberInfoType>ART_DEF_UNIT_MEMBER_SUPERCARRIER</UnitMemberInfoType>
+			<NumMembers>1</NumMembers>
+		</Row>
+	</ArtDefine_UnitInfoMemberInfos>
+	
+	<ArtDefine_UnitMemberInfos>
+		<Update>
+			<!--Smaller Missile Cruiser, used by Missile Destroyer-->
+			<Where Type="ART_DEF_UNIT_MEMBER_DESTROYER"/>
+			<Set Scale="0.0799999982118607"/>
+		</Update>
+		<Update>
+			<!--Smaller Missile Cruiser, used by Missile Destroyer-->
+			<Where Type="ART_DEF_UNIT_MEMBER_DESTROYER"/>
+			<Set Model="Assets/Units/MissileCruiser/MissileCruiser.fxsxml"/>
+		</Update>
+		<Update>
+			<!-- Bigger Carrier, used by Fleet Carrier -->
+			<Where Type="ART_DEF_UNIT_MEMBER_CARRIER"/>
+			<Set Scale="0.0900000035762787"/>
+		</Update>
+		<Row>
+			<Type>ART_DEF_UNIT_MEMBER_DESTROYER_SMALL</Type>
+			<Scale>0.0900000035762787</Scale>
+			<Domain>Sea</Domain>
+			<Model>Assets/Units/Destroyer/Destroyer.fxsxml</Model>
+			<MaterialTypeTag>METAL</MaterialTypeTag>
+			<MaterialTypeSoundOverrideTag>METALLRG</MaterialTypeSoundOverrideTag>
+		</Row>
+		<Row>
+			<Type>ART_DEF_UNIT_MEMBER_CARRIER_SMALL</Type>
+			<Scale>0.0700000002980232</Scale>
+			<Domain>Sea</Domain>
+			<Model>Assets/Units/Carrier/Carrier.fxsxml</Model>
+			<MaterialTypeTag>METAL</MaterialTypeTag>
+			<MaterialTypeSoundOverrideTag>METALLRG</MaterialTypeSoundOverrideTag>
+		</Row>
+		<Row>
+			<Type>ART_DEF_UNIT_MEMBER_SUPERCARRIER</Type>
+			<Scale>0.119999997317791</Scale>
+			<Domain>Sea</Domain>
+			<Model>Art/Supercarrier/USS_Nimitz.fxsxml</Model>
+			<MaterialTypeTag>METAL</MaterialTypeTag>
+			<MaterialTypeSoundOverrideTag>METALLRG</MaterialTypeSoundOverrideTag>
+		</Row>
+		<Update>
+			<Where Type="ART_DEF_UNIT_MEMBER_BATTLESHIP"/>
+			<Set Scale="0.0799999982118607"/>
+		</Update>
+	</ArtDefine_UnitMemberInfos>
+
+	<ArtDefine_UnitMemberCombats>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_DESTROYER_SMALL</UnitMemberType>
+			<EnableActions>Idle Attack RunCharge AttackCity Bombard Death BombardDefend Run Fortify CombatReady AttackSurfaceToAir</EnableActions>
+			<HasShortRangedAttack>1</HasShortRangedAttack>
+			<HasLeftRightAttack>1</HasLeftRightAttack>
+			<HasRefaceAfterCombat>0</HasRefaceAfterCombat>
+			<HasIndependentWeaponFacing>1</HasIndependentWeaponFacing>
+		</Row>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_CARRIER_SMALL</UnitMemberType>
+			<EnableActions>Idle Attack RunCharge AttackCity Bombard Death BombardDefend Run Fortify CombatReady AttackSurfaceToAir</EnableActions>
+			<HasShortRangedAttack>1</HasShortRangedAttack>
+			<HasLeftRightAttack>1</HasLeftRightAttack>
+			<HasRefaceAfterCombat>0</HasRefaceAfterCombat>
+			<HasIndependentWeaponFacing>1</HasIndependentWeaponFacing>
+		</Row>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_SUPERCARRIER</UnitMemberType>
+			<EnableActions>Idle Attack RunCharge AttackCity Bombard Death BombardDefend Run Fortify CombatReady AttackSurfaceToAir</EnableActions>
+			<HasShortRangedAttack>1</HasShortRangedAttack>
+			<HasLeftRightAttack>1</HasLeftRightAttack>
+			<HasRefaceAfterCombat>0</HasRefaceAfterCombat>
+			<HasIndependentWeaponFacing>1</HasIndependentWeaponFacing>
+		</Row>
+	</ArtDefine_UnitMemberCombats>
+
+	<ArtDefine_UnitMemberCombatWeapons>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_DESTROYER_SMALL</UnitMemberType>
+			<Index>0</Index>
+			<SubIndex>0</SubIndex>
+			<VisKillStrengthMin>25</VisKillStrengthMin>
+			<VisKillStrengthMax>50</VisKillStrengthMax>
+			<HitEffect>ART_DEF_VEFFECT_ARTILLERY_IMPACT_$(TERRAIN)</HitEffect>
+			<WeaponTypeTag>EXPLOSIVE</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>EXPLOSION200POUND</WeaponTypeSoundOverrideTag>
+		</Row>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_DESTROYER_SMALL</UnitMemberType>
+			<Index>1</Index>
+			<SubIndex>0</SubIndex>
+			<VisKillStrengthMin>25</VisKillStrengthMin>
+			<VisKillStrengthMax>50</VisKillStrengthMax>
+			<HitEffect>ART_DEF_VEFFECT_ARTILLERY_IMPACT_$(TERRAIN)</HitEffect>
+			<WeaponTypeTag>BULLETHC</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>BULLETHC</WeaponTypeSoundOverrideTag>
+		</Row>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_CARRIER_SMALL</UnitMemberType>
+			<Index>0</Index>
+			<SubIndex>0</SubIndex>
+			<VisKillStrengthMin>25</VisKillStrengthMin>
+			<VisKillStrengthMax>50</VisKillStrengthMax>
+			<HitEffect>ART_DEF_VEFFECT_ARTILLERY_IMPACT_$(TERRAIN)</HitEffect>
+			<WeaponTypeTag>EXPLOSIVE</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>EXPLOSION1TON</WeaponTypeSoundOverrideTag>
+		</Row>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_CARRIER_SMALL</UnitMemberType>
+			<Index>1</Index>
+			<SubIndex>0</SubIndex>
+			<VisKillStrengthMin>25</VisKillStrengthMin>
+			<VisKillStrengthMax>50</VisKillStrengthMax>
+			<HitEffect>ART_DEF_VEFFECT_ARTILLERY_IMPACT_$(TERRAIN)</HitEffect>
+			<WeaponTypeTag>BULLETHC</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>BULLETHC</WeaponTypeSoundOverrideTag>
+		</Row>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_SUPERCARRIER</UnitMemberType>
+			<Index>0</Index>
+			<SubIndex>0</SubIndex>
+			<VisKillStrengthMin>25</VisKillStrengthMin>
+			<VisKillStrengthMax>50</VisKillStrengthMax>
+			<HitEffect>ART_DEF_VEFFECT_ARTILLERY_IMPACT_$(TERRAIN)</HitEffect>
+			<WeaponTypeTag>EXPLOSIVE</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>EXPLOSION1TON</WeaponTypeSoundOverrideTag>
+		</Row>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_SUPERCARRIER</UnitMemberType>
+			<Index>1</Index>
+			<SubIndex>0</SubIndex>
+			<VisKillStrengthMin>25</VisKillStrengthMin>
+			<VisKillStrengthMax>50</VisKillStrengthMax>
+			<HitEffect>ART_DEF_VEFFECT_ARTILLERY_IMPACT_$(TERRAIN)</HitEffect>
+			<WeaponTypeTag>BULLETHC</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>BULLETHC</WeaponTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberCombatWeapons>
+	
+	<ArtDefine_StrategicView>
+		<Row>
+			<StrategicViewType>ART_DEF_UNIT_DESTROYER_SMALL</StrategicViewType>
+			<TileType>Unit</TileType>
+			<Asset>SV_Destroyer.dds</Asset>
+		</Row>
+		<Row>
+			<StrategicViewType>ART_DEF_UNIT_CARRIER_SMALL</StrategicViewType>
+			<TileType>Unit</TileType>
+			<Asset>SV_Carrier.dds</Asset>
+		</Row>
+		<Update>
+			<Where StrategicViewType="ART_DEF_UNIT_DESTROYER"/>
+			<Set Asset="sv_Missile_Destroyer.dds"/>
+		</Update>
+		<Update>
+			<Where StrategicViewType="ART_DEF_UNIT_CARRIER"/>
+			<Set Asset="sv_Fleet_Carrier.dds"/>
+		</Update>
+		<Row>
+			<StrategicViewType>ART_DEF_UNIT_SUPERCARRIER</StrategicViewType>
+			<TileType>Unit</TileType>
+			<Asset>SV_Supercarrier.dds</Asset>
+		</Row>
+	</ArtDefine_StrategicView>
+
+	<IconTextureAtlases>
+		<Row>
+			<Atlas>IESFMOD_ICON_ATLAS</Atlas>
+			<IconSize>256</IconSize>
+			<Filename>IESFmod_atlas_256.dds</Filename>
+			<IconsPerRow>3</IconsPerRow>
+			<IconsPerColumn>1</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>IESFMOD_ICON_ATLAS</Atlas>
+			<IconSize>128</IconSize>
+			<Filename>IESFmod_atlas_128.dds</Filename>
+			<IconsPerRow>3</IconsPerRow>
+			<IconsPerColumn>1</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>IESFMOD_ICON_ATLAS</Atlas>
+			<IconSize>80</IconSize>
+			<Filename>IESFmod_atlas_80.dds</Filename>
+			<IconsPerRow>3</IconsPerRow>
+			<IconsPerColumn>1</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>IESFMOD_ICON_ATLAS</Atlas>
+			<IconSize>64</IconSize>
+			<Filename>IESFmod_atlas_64.dds</Filename>
+			<IconsPerRow>3</IconsPerRow>
+			<IconsPerColumn>1</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>IESFMOD_ICON_ATLAS</Atlas>
+			<IconSize>45</IconSize>
+			<Filename>IESFmod_atlas_45.dds</Filename>
+			<IconsPerRow>3</IconsPerRow>
+			<IconsPerColumn>1</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>IESFMOD_FLAG_ATLAS</Atlas>
+			<IconSize>32</IconSize>
+			<Filename>IESFmod_flag_atlas_32.dds</Filename>
+			<IconsPerRow>3</IconsPerRow>
+			<IconsPerColumn>1</IconsPerColumn>
+		</Row>
+	</IconTextureAtlases>
+</GameData>

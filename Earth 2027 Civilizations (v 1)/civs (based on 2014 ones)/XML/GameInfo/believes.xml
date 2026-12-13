@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 4/1/2022 4:06:24 AM -->
+<GameData>
+
+	<Language_en_US>
+		<Row Tag="TXT_KEY_BELIEF_GURU_CUL_SHORT">
+			<Text>Guru cultures</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BELIEF_GURU_CUL">
+			<Text>+2 [ICON_CULTURE] Culture if city has a Specialist </Text>
+		</Row>
+		<Row Tag="TXT_KEY_BELIEF_WOND_SCI_SHORT">>
+			<Text>Divine wisdom</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BELIEF_WOND_SCI">
+			<Text>Each World Wonder provides +2 [ICON_RESEARCH] Science in city</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BELIEF_RELIGCOMM_FOOD_SHORT">
+			<Text>Religious communes</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BELIEF_RELIGCOMM_FOOD">
+			<Text>+1% [ICON_FOOD] Food for each follower (max +15%) </Text>
+		</Row>
+	</Language_en_US>
+
+	<Language_de_DE>
+		<Row Tag="TXT_KEY_BELIEF_GURU_CUL_SHORT">
+			<Text>Gurukulturen</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BELIEF_GURU_CUL">
+			<Text>+2 [ICON_CULTURE] Kultur, wenn die Stadt einen Spezialisten besitzt</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BELIEF_WOND_SCI_SHORT">
+			<Text>Göttliche Weisheit</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BELIEF_WOND_SCI">
+			<Text>Jedes Weltwunder bringt +2 [ICON_RESEARCH] Forschung in der Stadt</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BELIEF_RELIGCOMM_FOOD_SHORT">
+			<Text>Religiöse Kommunen</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BELIEF_RELIGCOMM_FOOD">
+			<Text>+1% [ICON_FOOD] Nahrung pro Anhänger (max +15%) </Text>
+		</Row>
+	</Language_de_DE>
+	
+	<!-- Believ type follower -->
+	<Beliefs>
+		<Row>
+			<Type>BELIEF_GURU_CUL</Type>
+			<Description>TXT_KEY_BELIEF_GURU_CUL</Description>
+			<ShortDescription>TXT_KEY_BELIEF_GURU_CUL_SHORT</ShortDescription>
+			<Follower>true</Follower>
+		</Row>
+		<Row>
+			<Type>BELIEF_WOND_SCI</Type>
+			<Description>TXT_KEY_BELIEF_WOND_SCI</Description>
+			<ShortDescription>TXT_KEY_BELIEF_WOND_SCI_SHORT</ShortDescription>
+			<Follower>true</Follower>
+		</Row>
+		<Row>
+			<Type>BELIEF_RELIGCOMM_FOOD</Type>
+			<Description>TXT_KEY_BELIEF_RELIGCOMM_FOOD</Description>
+			<ShortDescription>TXT_KEY_BELIEF_RELIGCOMM_FOOD_SHORT</ShortDescription>
+			<Follower>true</Follower>
+		</Row>
+	</Beliefs>
+		
+	<!-- Yields if city has Specialist -->
+	<Belief_YieldChangeAnySpecialist>
+		<Row>
+			<BeliefType>BELIEF_GURU_CUL</BeliefType>
+			<YieldType>YIELD_CULTURE</YieldType>
+			<Yield>2</Yield>
+		</Row>
+	</Belief_YieldChangeAnySpecialist>
+	
+	<!-- Yields Per world wonder -->
+	<Belief_YieldChangeWorldWonder>
+		<Row>
+			<BeliefType>BELIEF_WOND_SCI</BeliefType>
+			<YieldType>YIELD_SCIENCE</YieldType>
+			<Yield>2</Yield>
+		</Row>
+	</Belief_YieldChangeWorldWonder>
+
+	<!-- % Yields per follower  -->
+	<Belief_MaxYieldModifierPerFollower>
+		<Row>
+			<BeliefType>BELIEF_RELIGCOMM_FOOD</BeliefType>
+			<YieldType>YIELD_FOOD</YieldType>
+			<Max>15</Max>
+		</Row>
+	</Belief_MaxYieldModifierPerFollower>	
+</GameData>

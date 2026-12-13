@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 9/22/2013 6:49:53 PM -->
+<GameData>
+	<Language_en_US>
+		<Row Tag="TXT_KEY_LEADER_OBAMA_FIRSTGREETING_1">
+			<Text>Welcome! I extend to you the hand of friendship. Will you accept?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_OBAMA_DEFEATED_1">
+			<Text>Although you may have won this round, know that you are on the wrong side of history.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_XI_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_XI_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_PUTIN_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_PUTIN_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_SHINZO_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_SHINZO_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_MERKEL_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_MERKEL_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_CAMERON_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_CAMERON_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HOLLANDE_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HOLLANDE_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_SINGH_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_SINGH_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ROUSSEFF_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ROUSSEFF_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_YUDHOYONO_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_YUDHOYONO_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ABBOTT_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ABBOTT_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HARPER_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HARPER_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NIETO_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NIETO_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_KIRCHNER_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_KIRCHNER_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ZUMA_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ZUMA_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ALSAUD_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ALSAUD_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ERDOGAN_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ERDOGAN_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HUSSAIN_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_HUSSAIN_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ROUHANI_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_ROUHANI_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_PARK_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_PARK_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_KIM_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_KIM_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NETANYAHU_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_NETANYAHU_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_MANSOUR_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_MANSOUR_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_JONATHAN_FIRSTGREETING_1">
+			<Text>Welcome.  I hope our dealings will be fair and prosperous.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_JONATHAN_DEFEATED_1">
+			<Text>I am defeated.  Your actions are a black mark on the history of the world.</Text>
+		</Row>
+	</Language_en_US>
+</GameData>

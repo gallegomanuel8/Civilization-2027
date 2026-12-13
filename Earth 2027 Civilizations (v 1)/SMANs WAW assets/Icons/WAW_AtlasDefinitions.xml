@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 12/09/16 1:41:25 PM -->
+<GameData>
+
+	<IconTextureAtlases>
+
+		<!--    Building Atlases    -->
+		<Row>
+			<Atlas>WAW_BUILDING_ATLAS</Atlas>
+			<IconSize>32</IconSize>
+			<Filename>WorldAtWarBuildingAtlas032.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_BUILDING_ATLAS</Atlas>
+			<IconSize>45</IconSize>
+			<Filename>WorldAtWarBuildingAtlas045.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_BUILDING_ATLAS</Atlas>
+			<IconSize>64</IconSize>
+			<Filename>WorldAtWarBuildingAtlas064.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_BUILDING_ATLAS</Atlas>
+			<IconSize>80</IconSize>
+			<Filename>WorldAtWarBuildingAtlas080.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_BUILDING_ATLAS</Atlas>
+			<IconSize>128</IconSize>
+			<Filename>WorldAtWarBuildingAtlas128.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_BUILDING_ATLAS</Atlas>
+			<IconSize>256</IconSize>
+			<Filename>WorldAtWarBuildingAtlas256.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+
+		<Row>
+			<Atlas>WAW_BUILDING_ATLAS_2</Atlas>
+			<IconSize>32</IconSize>
+			<Filename>WorldAtWarBuildingAtlasB032.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_BUILDING_ATLAS_2</Atlas>
+			<IconSize>45</IconSize>
+			<Filename>WorldAtWarBuildingAtlasB045.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_BUILDING_ATLAS_2</Atlas>
+			<IconSize>64</IconSize>
+			<Filename>WorldAtWarBuildingAtlasB064.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_BUILDING_ATLAS_2</Atlas>
+			<IconSize>80</IconSize>
+			<Filename>WorldAtWarBuildingAtlasB080.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_BUILDING_ATLAS_2</Atlas>
+			<IconSize>128</IconSize>
+			<Filename>WorldAtWarBuildingAtlasB128.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_BUILDING_ATLAS_2</Atlas>
+			<IconSize>256</IconSize>
+			<Filename>WorldAtWarBuildingAtlasB256.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		
+		
+
+		<!--    Unit Atlases    -->
+		
+		<Row>
+			<Atlas>WAW_UNIT_ATLAS</Atlas>																<!--		Icons 'A'			-->
+			<IconSize>32</IconSize>
+			<Filename>WorldAtWarUnitAtlasA032.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_UNIT_ATLAS</Atlas>
+			<IconSize>45</IconSize>
+			<Filename>WorldAtWarUnitAtlasA045.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_UNIT_ATLAS</Atlas>
+			<IconSize>64</IconSize>
+			<Filename>WorldAtWarUnitAtlasA064.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_UNIT_ATLAS</Atlas>
+			<IconSize>80</IconSize>
+			<Filename>WorldAtWarUnitAtlasA080.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_UNIT_ATLAS</Atlas>
+			<IconSize>128</IconSize>
+			<Filename>WorldAtWarUnitAtlasA128.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_UNIT_ATLAS</Atlas>
+			<IconSize>256</IconSize>
+			<Filename>WorldAtWarUnitAtlasA256.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+
+
+		<Row>
+			<Atlas>WAW_UNIT_ATLAS_2</Atlas>																<!--		Icons 'B'			-->
+			<IconSize>32</IconSize>
+			<Filename>WorldAtWarUnitAtlasB032.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_UNIT_ATLAS_2</Atlas>
+			<IconSize>45</IconSize>
+			<Filename>WorldAtWarUnitAtlasB045.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_UNIT_ATLAS_2</Atlas>
+			<IconSize>64</IconSize>
+			<Filename>WorldAtWarUnitAtlasB064.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_UNIT_ATLAS_2</Atlas>
+			<IconSize>80</IconSize>
+			<Filename>WorldAtWarUnitAtlasB080.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_UNIT_ATLAS_2</Atlas>
+			<IconSize>128</IconSize>
+			<Filename>WorldAtWarUnitAtlasB128.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_UNIT_ATLAS_2</Atlas>
+			<IconSize>256</IconSize>
+			<Filename>WorldAtWarUnitAtlasB256.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+
+	
+
+		<!--    Unit Flag Atlases    -->		
+		<Row>
+			<Atlas>WAW_UNIT_FLAG_ATLAS_A</Atlas>
+			<IconSize>32</IconSize>
+			<Filename>WorldAtWarUnitFlagAtlasA032.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_UNIT_FLAG_ATLAS_B</Atlas>
+			<IconSize>32</IconSize>
+			<Filename>WorldAtWarUnitFlagAtlasB032.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_UNIT_FLAG_ATLAS_C</Atlas>
+			<IconSize>32</IconSize>
+			<Filename>WorldAtWarUnitFlagAtlasC032.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		
+		
+		<!--    Tech Atlas    -->		
+		<Row>
+			<Atlas>WAW_TECH_ATLAS</Atlas>
+			<IconSize>32</IconSize>
+			<Filename>WorldAtWarTechAtlas032.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_TECH_ATLAS</Atlas>
+			<IconSize>45</IconSize>
+			<Filename>WorldAtWarTechAtlas045.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_TECH_ATLAS</Atlas>
+			<IconSize>64</IconSize>
+			<Filename>WorldAtWarTechAtlas064.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_TECH_ATLAS</Atlas>
+			<IconSize>80</IconSize>
+			<Filename>WorldAtWarTechAtlas080.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_TECH_ATLAS</Atlas>
+			<IconSize>128</IconSize>
+			<Filename>WorldAtWarTechAtlas128.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_TECH_ATLAS</Atlas>
+			<IconSize>214</IconSize>
+			<Filename>WorldAtWarTechAtlas214.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_TECH_ATLAS</Atlas>
+			<IconSize>256</IconSize>
+			<Filename>WorldAtWarTechAtlas256.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>8</IconsPerColumn>
+		</Row>
+
+
+	
+
+		<!--    Promotion Atlas    -->		
+		<Row>
+			<Atlas>WAW_PROMOTION_ATLAS</Atlas>
+			<IconSize>32</IconSize>
+			<Filename>WorldAtWarPromotionAtlas032.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>2</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_PROMOTION_ATLAS</Atlas>
+			<IconSize>45</IconSize>
+			<Filename>WorldAtWarPromotionAtlas045.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>2</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_PROMOTION_ATLAS</Atlas>
+			<IconSize>64</IconSize>
+			<Filename>WorldAtWarPromotionAtlas064.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>2</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_PROMOTION_ATLAS</Atlas>
+			<IconSize>256</IconSize>
+			<Filename>WorldAtWarPromotionAtlas256.dds</Filename>
+			<IconsPerRow>8</IconsPerRow>
+			<IconsPerColumn>2</IconsPerColumn>
+		</Row>
+		
+
+		
+		<!--		New Resource/Luxury Icons			-->
+		<Row>
+			<Atlas>WAW_LUXURY_ATLAS</Atlas>
+			<IconSize>256</IconSize>
+			<Filename>WAW_NewLuxuries_ResourceAtlas256.dds</Filename>
+			<IconsPerRow>4</IconsPerRow>
+			<IconsPerColumn>4</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_LUXURY_ATLAS</Atlas>
+			<IconSize>80</IconSize>
+			<Filename>WAW_NewLuxuries_ResourceAtlas080.dds</Filename>
+			<IconsPerRow>4</IconsPerRow>
+			<IconsPerColumn>4</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_LUXURY_ATLAS</Atlas>
+			<IconSize>64</IconSize>
+			<Filename>WAW_NewLuxuries_ResourceAtlas064.dds</Filename>
+			<IconsPerRow>4</IconsPerRow>
+			<IconsPerColumn>4</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>WAW_LUXURY_ATLAS</Atlas>
+			<IconSize>45</IconSize>
+			<Filename>WAW_NewLuxuries_ResourceAtlas045.dds</Filename>
+			<IconsPerRow>4</IconsPerRow>
+			<IconsPerColumn>4</IconsPerColumn>
+		</Row>		
+		
+	</IconTextureAtlases>
+
+</GameData>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GameData>
+	
+	
+  <ArtDefine_UnitInfos>
+    <Row>
+      <Type>ART_DEF_UNIT_DASSAULT_MIRAGE_2000888</Type>
+      <DamageStates>1</DamageStates>
+      <Formation>BomberWing</Formation>
+    </Row>
+  </ArtDefine_UnitInfos>
+  <ArtDefine_UnitInfoMemberInfos>
+    <Row>
+      <UnitInfoType>ART_DEF_UNIT_DASSAULT_MIRAGE_2000888</UnitInfoType>
+      <UnitMemberInfoType>ART_DEF_UNIT_MEMBER_DASSAULT_MIRAGE_2000888</UnitMemberInfoType>
+      <NumMembers>2</NumMembers>
+    </Row>
+  </ArtDefine_UnitInfoMemberInfos>
+	<ArtDefine_UnitMemberInfos>
+		<Row>
+			<Type>ART_DEF_UNIT_MEMBER_DASSAULT_MIRAGE_2000888</Type>
+			<Scale>.1</Scale>
+			<Domain>Air</Domain>
+			<Model>JETS4/ART/Mirage2000.fxsxml</Model>
+			<MaterialTypeTag>METAL</MaterialTypeTag>
+			<MaterialTypeSoundOverrideTag>METALLRG</MaterialTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberInfos>
+	<ArtDefine_UnitMemberCombats>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_DASSAULT_MIRAGE_2000888</UnitMemberType>
+			<EnableActions>Idle Attack Bombard Death Run</EnableActions>
+			<AttackRadius>135.0</AttackRadius>
+			<MoveRate>2.2</MoveRate>
+			<TurnRateMin>0.25</TurnRateMin>
+			<TurnRateMax>0.5</TurnRateMax>
+			<HasRefaceAfterCombat>0</HasRefaceAfterCombat>
+		</Row>
+	</ArtDefine_UnitMemberCombats>
+	<ArtDefine_UnitMemberCombatWeapons>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_DASSAULT_MIRAGE_2000888</UnitMemberType>
+			<Index>0</Index>
+			<SubIndex>0</SubIndex>
+			<ProjectileSpeed>3.0</ProjectileSpeed>
+			<HitEffect>ART_DEF_VEFFECT_FIGHTER_MACHINE_GUN_HIT_$(TERRAIN)</HitEffect>
+			<HitRadius>15.0</HitRadius>
+			<WeaponTypeTag>BULLETHC</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>BULLETHC</WeaponTypeSoundOverrideTag>
+		</Row>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_DASSAULT_MIRAGE_2000888</UnitMemberType>
+			<Index>1</Index>
+			<SubIndex>0</SubIndex>
+			<VisKillStrengthMin>1.0</VisKillStrengthMin>
+			<VisKillStrengthMax>1.0</VisKillStrengthMax>
+			<HitEffect>ART_DEF_VEFFECT_FIGHTER_MACHINE_GUN_HIT_$(TERRAIN)</HitEffect>
+			<HitRadius>15.0</HitRadius>
+			<WeaponTypeTag>BULLETHC</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>BULLETHC</WeaponTypeSoundOverrideTag>
+		</Row>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_DASSAULT_MIRAGE_2000888</UnitMemberType>
+			<Index>1</Index>
+			<SubIndex>1</SubIndex>
+			<ID>PROJECTILE</ID>
+			<VisKillStrengthMin>25.0</VisKillStrengthMin>
+			<VisKillStrengthMax>50.0</VisKillStrengthMax>
+			<ProjectileSpeed>3.0</ProjectileSpeed>
+			<WeaponTypeTag>EXPLOSIVE</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>EXPLOSION200POUND</WeaponTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberCombatWeapons>
+  <UnitGameplay2DScripts>
+    <Row>
+      <UnitType>UNIT_DASSAULT_MIRAGE_2000888</UnitType>
+      <SelectionSound />
+      <FirstSelectionSound />
+    </Row>
+  </UnitGameplay2DScripts>
+  <IconTextureAtlases>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_DASSAULT_MIRAGE_2000888</Atlas>
+      <IconSize>256</IconSize>
+      <Filename>ICON_UNIT_DASSAULT_MIRAGE_2000888_256.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_DASSAULT_MIRAGE_2000888</Atlas>
+      <IconSize>128</IconSize>
+      <Filename>ICON_UNIT_DASSAULT_MIRAGE_2000888_128.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_DASSAULT_MIRAGE_2000888</Atlas>
+      <IconSize>80</IconSize>
+      <Filename>ICON_UNIT_DASSAULT_MIRAGE_2000888_80.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_DASSAULT_MIRAGE_2000888</Atlas>
+      <IconSize>64</IconSize>
+      <Filename>ICON_UNIT_DASSAULT_MIRAGE_2000888_64.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_DASSAULT_MIRAGE_2000888</Atlas>
+      <IconSize>45</IconSize>
+      <Filename>ICON_UNIT_DASSAULT_MIRAGE_2000888_45.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+  </IconTextureAtlases>
+  <ArtDefine_StrategicView>
+    <Row>
+      <StrategicViewType>ART_DEF_UNIT_DASSAULT_MIRAGE_2000888</StrategicViewType>
+      <TileType>Unit</TileType>
+      <Asset>SV_JetFighter.dds</Asset>
+    </Row>
+  </ArtDefine_StrategicView>
+  <Language_en_US>
+    <Row Tag="TXT_KEY_UNIT_DASSAULT_MIRAGE_2000888">
+      <Text>Dassault Mirage 2000</Text>
+    </Row>
+    <Row Tag="TXT_KEY_UNIT_DASSAULT_MIRAGE_2000888_STRATEGY">
+      <Text>The Dassault Mirage 2000 is a multi-role fighter/bomber aircraft designed to attack air and ground targets from land based airbases.</Text>
+    </Row>
+    <Row Tag="TXT_KEY_UNIT_DASSAULT_MIRAGE_2000888_HELP">
+      <Text>The Mirage 2000 is a land based multi-role fighter/bomber designed for interception or attack.  Attack power of 77 with a range of 11.</Text>
+    </Row>
+    <Row Tag="TXT_KEY_UNIT_DASSAULT_MIRAGE_2000888_PEDIA">
+      <Text>The Dassault Mirage 2000 is a French multirole, single-engine fourth-generation jet fighter manufactured by Dassault Aviation. It was designed in the late 1970s as a lightweight fighter based on the Mirage III for the French Air Force (Armée de l'Air). The Mirage 2000 evolved into a multirole aircraft with several variants developed, with sales to a number of nations. The variants include the Mirage 2000N and 2000D strike variants, the improved Mirage 2000-5 and several export variants. Over 600 aircraft were built[3] and it has been in service with nine nations.</Text>
+    </Row>
+  </Language_en_US>
+</GameData>
+

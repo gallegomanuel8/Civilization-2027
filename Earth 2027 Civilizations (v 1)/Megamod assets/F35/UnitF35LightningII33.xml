@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GameData>
+  
+  <IconTextureAtlases>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_F35_LIGHTNING_II55</Atlas>
+      <IconSize>256</IconSize>
+      <Filename>ICON_UNIT_F35_LIGHTNING_II_256.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_F35_LIGHTNING_II55</Atlas>
+      <IconSize>128</IconSize>
+      <Filename>ICON_UNIT_F35_LIGHTNING_II_128.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_F35_LIGHTNING_II55</Atlas>
+      <IconSize>80</IconSize>
+      <Filename>ICON_UNIT_F35_LIGHTNING_II_80.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_F35_LIGHTNING_II55</Atlas>
+      <IconSize>64</IconSize>
+      <Filename>ICON_UNIT_F35_LIGHTNING_II_64.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+    <Row>
+      <Atlas>ATLAS_ICON_UNIT_F35_LIGHTNING_II55</Atlas>
+      <IconSize>45</IconSize>
+      <Filename>ICON_UNIT_F35_LIGHTNING_II_45.dds</Filename>
+      <IconsPerRow>1</IconsPerRow>
+      <IconsPerColumn>1</IconsPerColumn>
+    </Row>
+  </IconTextureAtlases>
+  
+</GameData>
+

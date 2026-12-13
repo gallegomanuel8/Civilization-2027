@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GameData>
+	
+ 
+	<!-- ==============================	Art Defines	============================================	-->	
+  <ArtDefine_UnitInfos>
+    <Row>
+		<Type>ART_DEF_UNIT_WAW_CW_SUBMARINE_3</Type>
+		<DamageStates>3</DamageStates>
+		<Formation />
+	</Row>
+  </ArtDefine_UnitInfos>
+	
+  <ArtDefine_UnitInfoMemberInfos>
+    <Row>
+		<UnitInfoType>ART_DEF_UNIT_WAW_CW_SUBMARINE_3</UnitInfoType>
+		<UnitMemberInfoType>ART_DEF_UNIT_MEMBER_WAW_CW_SUBMARINE_3</UnitMemberInfoType>
+		<NumMembers>1</NumMembers>
+		</Row>
+	</ArtDefine_UnitInfoMemberInfos>
+
+	
+	<ArtDefine_UnitMemberInfos>
+		<Row>
+			<Type>ART_DEF_UNIT_MEMBER_WAW_CW_SUBMARINE_3</Type>
+			<Scale>.13</Scale>
+			<Domain>Sea</Domain>
+			<Model>WAW_CW_BallisticMissileSub.fxsxml</Model>
+			<ZOffset>-2</ZOffset>
+			<MaterialTypeTag>METAL</MaterialTypeTag>
+			<MaterialTypeSoundOverrideTag>METALLRG</MaterialTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberInfos>
+	
+	
+	<ArtDefine_UnitMemberCombats>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_WAW_CW_SUBMARINE_3</UnitMemberType>
+			<EnableActions>Idle Attack RunCharge AttackCity Bombard Death BombardDefend Run Fortify CombatReady AttackSurfaceToAir</EnableActions>
+			<HasShortRangedAttack>1</HasShortRangedAttack>
+			<HasLongRangedAttack>1</HasLongRangedAttack>
+			<!--
+			<AttackRadius>135.0</AttackRadius>
+			<MoveRate>2.2</MoveRate>
+			<TurnRateMin>0.25</TurnRateMin>
+			<TurnRateMax>0.5</TurnRateMax>
+			-->
+			<HasRefaceAfterCombat>0</HasRefaceAfterCombat>
+		</Row>
+	</ArtDefine_UnitMemberCombats>
+
+
+	<ArtDefine_UnitMemberCombatWeapons>
+		<Row>
+			<UnitMemberType>ART_DEF_UNIT_MEMBER_WAW_CW_SUBMARINE_3</UnitMemberType>
+			<Index>0</Index>
+			<SubIndex>0</SubIndex>			
+			<!--
+			<ProjectileSpeed>3.0</ProjectileSpeed>
+			<HitEffect>ART_DEF_VEFFECT_FIGHTER_MACHINE_GUN_HIT_$(TERRAIN)</HitEffect>
+			<HitRadius>15.0</HitRadius>
+			-->
+			<WeaponTypeTag>EXPLOSIVE</WeaponTypeTag>
+			<WeaponTypeSoundOverrideTag>EXPLOSION1TON</WeaponTypeSoundOverrideTag>
+		</Row>
+	</ArtDefine_UnitMemberCombatWeapons>
+	
+	
+	
+  <UnitGameplay2DScripts>
+    <Row>
+      <UnitType>UNIT_WAW_CW_SUBMARINE_3</UnitType>
+      <SelectionSound>AS2D_SELECT_NUCLEAR_SUBMARINE</SelectionSound>
+      <FirstSelectionSound>AS2D_BIRTH_NUCLEAR_SUBMARINE</FirstSelectionSound>
+    </Row>
+  </UnitGameplay2DScripts>
+  
+  <ArtDefine_StrategicView>
+    <Row>
+      <StrategicViewType>ART_DEF_UNIT_WAW_CW_SUBMARINE_3</StrategicViewType>
+      <TileType>Unit</TileType>
+      <Asset>SV_NuclearSubmarine.dds</Asset>
+    </Row>
+  </ArtDefine_StrategicView>
+
+
+	
+</GameData>
+

@@ -1,0 +1,1268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 9/21/2013 4:22:08 PM -->
+<GameData>
+	<Language_en_US>
+		<!-- Civ Names -->
+		<Row Tag="TXT_KEY_CIV_USA_DESC">
+			<Text>United States of America</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_USA_SHORT_DESC">
+			<Text>America</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_USA_ADJECTIVE">
+			<Text>American</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_CHINA_DESC">
+			<Text>People's Republic of China</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_CHINA_SHORT_DESC">
+			<Text>China</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_CHINA_ADJECTIVE">
+			<Text>Chinese</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_RUSSIA_DESC">
+			<Text>Russian Federation</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_RUSSIA_SHORT_DESC">
+			<Text>Russia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_RUSSIA_ADJECTIVE">
+			<Text>Russian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_JAPAN_DESC">
+			<Text>Japan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_JAPAN_SHORT_DESC">
+			<Text>Japan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_JAPAN_ADJECTIVE">
+			<Text>Japanese</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_GERMANY_DESC">
+			<Text>Federal Republic of Germany</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_GERMANY_SHORT_DESC">
+			<Text>Germany</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_GERMANY_ADJECTIVE">
+			<Text>German</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_UK_DESC">
+			<Text>United Kingdom</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_UK_SHORT_DESC">
+			<Text>United Kingdom</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_UK_ADJECTIVE">
+			<Text>UK</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_FRANCE_DESC">
+			<Text>French Republic</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_FRANCE_SHORT_DESC">
+			<Text>France</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_FRANCE_ADJECTIVE">
+			<Text>French</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_INDIA_DESC">
+			<Text>Republic of India</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_INDIA_SHORT_DESC">
+			<Text>India</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_INDIA_ADJECTIVE">
+			<Text>Indian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_BRAZIL_DESC">
+			<Text>Federative Republic of Brazil</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_BRAZIL_SHORT_DESC">
+			<Text>Brazil</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_BRAZIL_ADJECTIVE">
+			<Text>Brazilian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_INDONESIA_DESC">
+			<Text>Republic of Indonesia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_INDONESIA_SHORT_DESC">
+			<Text>Indonesia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_INDONESIA_ADJECTIVE">
+			<Text>Indonesian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_AUSTRALIA_DESC">
+			<Text>Commonwealth of Australia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_AUSTRALIA_SHORT_DESC">
+			<Text>Australia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_AUSTRALIA_ADJECTIVE">
+			<Text>Australian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_CANADA_DESC">
+			<Text>Canada</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_CANADA_SHORT_DESC">
+			<Text>Canada</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_CANADA_ADJECTIVE">
+			<Text>Canadian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MEXICO_DESC">
+			<Text>United Mexican States</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MEXICO_SHORT_DESC">
+			<Text>Mexico</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MEXICO_ADJECTIVE">
+			<Text>Mexican</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_ARGENTINA_DESC">
+			<Text>Argentine Republic</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_ARGENTINA_SHORT_DESC">
+			<Text>Argentina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_ARGENTINA_ADJECTIVE">
+			<Text>Argentine</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_SOUTH_AFRICA_DESC">
+			<Text>Republic of South Africa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_SOUTH_AFRICA_SHORT_DESC">
+			<Text>South Africa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_SOUTH_AFRICA_ADJECTIVE">
+			<Text>South African</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_SAUDI_ARABIA_DESC">
+			<Text>Kingdom of Saudi Arabia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_SAUDI_ARABIA_SHORT_DESC">
+			<Text>Saudi Arabia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_SAUDI_ARABIA_ADJECTIVE">
+			<Text>Saudi Arabian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_TURKEY_DESC">
+			<Text>Republic of Turkey</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_TURKEY_SHORT_DESC">
+			<Text>Turkey</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_TURKEY_ADJECTIVE">
+			<Text>Turkish</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_PAKISTAN_DESC">
+			<Text>Islamic Republic of Pakistan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_PAKISTAN_SHORT_DESC">
+			<Text>Pakistan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_PAKISTAN_ADJECTIVE">
+			<Text>Pakistani</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_IRAN_DESC">
+			<Text>Islamic Republic of Iran</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_IRAN_SHORT_DESC">
+			<Text>Iran</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_IRAN_ADJECTIVE">
+			<Text>Iranian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_S_KOREA_DESC">
+			<Text>Republic of Korea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_S_KOREA_SHORT_DESC">
+			<Text>South Korea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_S_KOREA_ADJECTIVE">
+			<Text>South Korean</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NORTH_KOREA_DESC">
+			<Text>Democratic People's Republic of Korea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NORTH_KOREA_SHORT_DESC">
+			<Text>North Korea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NORTH_KOREA_ADJECTIVE">
+			<Text>North Korean</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_ISRAEL_DESC">
+			<Text>State of Israel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_ISRAEL_SHORT_DESC">
+			<Text>Israel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_ISRAEL_ADJECTIVE">
+			<Text>Israeli</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_EGYPT_DESC">
+			<Text>Arab Republic of Egypt</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_EGYPT_SHORT_DESC">
+			<Text>Egypt</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_EGYPT_ADJECTIVE">
+			<Text>Egyptian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NIGERIA_DESC">
+			<Text>Federal Republic of Nigeria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NIGERIA_SHORT_DESC">
+			<Text>Nigeria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_NIGERIA_ADJECTIVE">
+			<Text>Nigerian</Text>
+		</Row>
+		
+		<!-- Minor Civs -->
+		<Row Tag="TXT_KEY_CITYSTATE_SPAIN">
+			<Text>Spain</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SPAIN_ADJ">
+			<Text>Spanish</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_PANAMA">
+			<Text>Panama</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_PANAMA_ADJ">
+			<Text>Panamanian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_KAZAKHSTAN">
+			<Text>Kazakhstan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_KAZAKHSTAN_ADJ">
+			<Text>Kazakh</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_PHILIPPINES">
+			<Text>The Phillipines</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_PHILIPPINES_ADJ">
+			<Text>Filipino</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_NEW_ZEALAND">
+			<Text>New-Zealand</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_NEW_ZEALAND_ADJ">
+			<Text>New-Zealand</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_MADAGASCAR">
+			<Text>Madagascar</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_MADAGASCAR_ADJ">
+			<Text>Madagascan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_VENEZUELA">
+			<Text>Venezuela</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_VENEZUELA_ADJ">
+			<Text>Venezuelan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_UKRAINE">
+			<Text>Ukraine</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_UKRAINE_ADJ">
+			<Text>Ukrainian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_AFGHANISTAN">
+			<Text>Afghanistan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_AFGHANISTAN_ADJ">
+			<Text>Afghan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SRI_LANKA">
+			<Text>Sri-Lanka</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SRI_LANKA_ADJ">
+			<Text>Sri-Lankan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_VIETNAM">
+			<Text>Vietnam</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_VIETNAM_ADJ">
+			<Text>Vietnamese</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_PERU">
+			<Text>Peru</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_PERU_ADJ">
+			<Text>Peruvian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_CHILE">
+			<Text>Chile</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_CHILE_ADJ">
+			<Text>Chilean</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_ARGENTINA">
+			<Text>Argentina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_ARGENTINA_ADJ">
+			<Text>Argentinian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_NORWAY">
+			<Text>Norway</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_NORWAY_ADJ">
+			<Text>Norwegian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SWEDEN">
+			<Text>Sweden</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SWEDEN_ADJ">
+			<Text>Swedish</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_DENMARK">
+			<Text>Denmark</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_DENMARK_ADJ">
+			<Text>Danish</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_NETHERLANDS">
+			<Text>The Netherlands</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_NETHERLANDS_ADJ">
+			<Text>Dutch</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SWITZERLAND">
+			<Text>Switzerland</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SWITZERLAND_ADJ">
+			<Text>Swiss</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_PORTUGAL">
+			<Text>Portugal</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_PORTUGAL_ADJ">
+			<Text>Portuguese</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_FINLAND">
+			<Text>Finland</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_FINLAND_ADJ">
+			<Text>Finnish</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_POLAND">
+			<Text>Poland</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_POLAND_ADJ">
+			<Text>Polish</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SERBIA">
+			<Text>Serbia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SERBIA_ADJ">
+			<Text>Serbian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_GREECE">
+			<Text>Greece</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_GREECE_ADJ">
+			<Text>Greek</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_ALGERIA">
+			<Text>Algeria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_ALGERIA_ADJ">
+			<Text>Algerian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_LIBYA">
+			<Text>Libya</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_LIBYA_ADJ">
+			<Text>Libyan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_NIGERIA">
+			<Text>Nigeria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_NIGERIA_ADJ">
+			<Text>Nigerian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_DRCONGO">
+			<Text>DR Congo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_DRCONGO_ADJ">
+			<Text>Kongolese</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_ANGOLA">
+			<Text>Angola</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_ANGOLA_ADJ">
+			<Text>Angolan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SOUTH_AFRICA">
+			<Text>South Africa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_SOUTH_AFRICA_ADJ">
+			<Text>South African</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_ETHIOPIA">
+			<Text>Ethiopia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_ETHIOPIA_ADJ">
+			<Text>Ethiopian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_YEMEN">
+			<Text>Yemen</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_YEMEN_ADJ">
+			<Text>Yemeni</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_IRAQ">
+			<Text>Iraq</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_IRAQ_ADJ">
+			<Text>Iraqi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_MONGOLIA">
+			<Text>Mongolia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_MONGOLIA_ADJ">
+			<Text>Mongolian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_THAILAND">
+			<Text>Thailand</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_THAILAND_ADJ">
+			<Text>Thai</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_TAIWAN">
+			<Text>Taiwan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_TAIWAN_ADJ">
+			<Text>Taiwanese</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_CZECH_REPUBLIC">
+			<Text>Czech Republic</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_CZECH_REPUBLIC_ADJ">
+			<Text>Czech</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_PAPUA_NEW_GUINEA">
+			<Text>Papua New Guinea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_PAPUA_NEW_GUINEA_ADJ">
+			<Text>Papuan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_MALAYSIA">
+			<Text>Malaysia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_MALAYSIA_ADJ">
+			<Text>Malaysian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_IRELAND">
+			<Text>Ireland</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_IRELAND_ADJ">
+			<Text>Irish</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_COTE_DIVOIRE">
+			<Text>Côte d'Ivoire</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITYSTATE_COTE_DIVOIRE_ADJ">
+			<Text>Côte d'Ivoire</Text>
+		</Row>
+		<!-- City Names -->
+	
+		<!-- Australia -->
+		<Row Tag="TXT_KEY_CITY_NAME_CANBERRA">
+			<Text>Canberra</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SYDNEY">
+			<Text>Sydney</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MELBOURNE">
+			<Text>Melbourne</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BRISBANE">
+			<Text>Brisbane</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PERTH">
+			<Text>Perth</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ADELAIDE">
+			<Text>Adelaide</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_HOBART">
+			<Text>Hobart</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DARWIN">
+			<Text>Darwin</Text>
+		</Row>
+		<!--<Row Tag="TXT_KEY_CITY_NAME_NEWCASTLE">
+			<Text>Newcastle</Text>
+		</Row>-->
+		<Row Tag="TXT_KEY_CITY_NAME_CAIRNS">
+			<Text>Cairns</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_GOLD_COAST">
+			<Text>Gold Coast</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TWEED_HEADS">
+			<Text>Tweed Heads</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MAITLAND">
+			<Text>Maitland</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SUNSHINE_COAST">
+			<Text>Sunshine Coast</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_WOLLONGONG">
+			<Text>Wollongong</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_GEELONG">
+			<Text>Geelong</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TOWNSVILLE">
+			<Text>Townsville</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TOOWOOMBA">
+			<Text>Toowoomba</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BALLARAT">
+			<Text>Ballarat</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BENDIGO">
+			<Text>Bendigo</Text>
+		</Row>
+		<!-- Canada -->
+		<Row Tag="TXT_KEY_CITY_NAME_OTTAWA">
+			<Text>Ottawa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TORONTO">
+			<Text>Toronto</Text>
+		</Row>
+		<!-- 
+		<Row Tag="TXT_KEY_CITY_NAME_MONTREAL">
+			<Text>Montreal</Text>
+		</Row> -->
+		<Row Tag="TXT_KEY_CITY_NAME_VANCOUVER">
+			<Text>Vancouver</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_CALGARY">
+			<Text>Calgary</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_EDMONTON">
+			<Text>Edmonton</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MISSISSAUGA">
+			<Text>Mississauga</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_WINNIPEG">
+			<Text>Winnipeg</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BRAMPTON">
+			<Text>Brampton</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_HALIFAX">
+			<Text>Halifax</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_QUEBEC_CITY">
+			<Text>Quebec City</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_HAMILTON">
+			<Text>Hamilton</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KITCHENER">
+			<Text>Kitchener</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_VICTORIA">
+			<Text>Victoria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ST_CATHARINES">
+			<Text>St Catherines</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_OSHAWA">
+			<Text>Oshawa</Text>
+		</Row>
+		<!--<Row Tag="TXT_KEY_CITY_NAME_WINDSOR">
+			<Text>Windsor</Text>
+		</Row>-->
+		<Row Tag="TXT_KEY_CITY_NAME_SASKATOON">
+			<Text>Saskatoon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_REGINA">
+			<Text>Regina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BARRIE">
+			<Text>Barrie</Text>
+		</Row>
+		<!-- Israel -->
+		<Row Tag="TXT_KEY_CITY_NAME_JERUSALEM">
+			<Text>Jerusalem</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TEL_AVIV">
+			<Text>Tel Aviv</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_HAIFA">
+			<Text>Haifa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_RISHON_LEZION">
+			<Text>Rishon LeZion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ASHDOD">
+			<Text>Ashdod</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PETAH_TIKVAH">
+			<Text>Petah Tikvah</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BEERSHEBA">
+			<Text>Beersheba</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NETANYA">
+			<Text>Netanya</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_HOLON">
+			<Text>Holon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BNEI_BRAK">
+			<Text>Bnei Brak</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BAT_YAM">
+			<Text>Bat Yam</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_REHOVOT">
+			<Text>Rehovot</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ASHKELON">
+			<Text>Ashkelon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BEIT_SHEMESH">
+			<Text>Beit Shemesh</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_HERZLIYA">
+			<Text>Herzliya</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KFAR_SABA">
+			<Text>Kfar Saba</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_HADERA">
+			<Text>Hadera</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODIIN">
+			<Text>Modi'in</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NAZARETH">
+			<Text>Nazareth</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_LOD">
+			<Text>Lod</Text>
+		</Row>
+		<!-- Mexico -->
+		<Row Tag="TXT_KEY_CITY_NAME_MEXICO_CITY">
+			<Text>Mexico City</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TIJUANA">
+			<Text>Tijuana</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_GUADALAJARA">
+			<Text>Guadalajara</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PUEBLA">
+			<Text>Puebla</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ZAPOPAN">
+			<Text>Zapopan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_JUAREZ">
+			<Text>Juárez</Text>
+		</Row>
+		<!--<Row Tag="TXT_KEY_CITY_NAME_ECATEPEC">
+			<Text>Ecatepec</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_LEON">
+			<Text>Leon</Text>
+		</Row> -->
+		<Row Tag="TXT_KEY_CITY_NAME_MONTERREY">
+			<Text>Monterrey</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NEZAHUALCOYOTL">
+			<Text>Nezahualcóyotl</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_CHIHUAHUA">
+			<Text>Chihuahua</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NAUCALPAN">
+			<Text>Naucalpan</Text>
+		</Row>
+		<!--<Row Tag="TXT_KEY_CITY_NAME_MERIDA">
+			<Text>Merída</Text>
+		</Row>-->
+		<Row Tag="TXT_KEY_CITY_NAME_SAN_LUIS_POTOSI">
+			<Text>San Luis Potosí</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_AGUASCALIENTES">
+			<Text>Aguascalientes</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_HERMOSILLO">
+			<Text>Hermosillo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SALTILLO">
+			<Text>Saltillo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MEXICALI">
+			<Text>Mexicali</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_CULIACAN">
+			<Text>Culiacán</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_GUADELUPE">
+			<Text>Guadelupe</Text>
+		</Row>
+	
+		<!-- North Korea -->
+		<Row Tag="TXT_KEY_CITY_NAME_CHONGJIN">
+			<Text>Chongjin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NAMPO">
+			<Text>Nampo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_WONSAN">
+			<Text>Wonsan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SINUIJU">
+			<Text>Sinuiju</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TANCHON">
+			<Text>Tanchon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KAECHON">
+			<Text>Kaechon</Text>
+		</Row>
+		<!--<Row Tag="TXT_KEY_CITY_NAME_KAESONG">
+			<Text>Kaesong</Text>
+		</Row>-->
+		<Row Tag="TXT_KEY_CITY_NAME_SARIWON">
+			<Text>Sariwon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SUNCHON">
+			<Text>Sunchon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PYONGSONG">
+			<Text>Pyongsong</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KANGGYE">
+			<Text>Kanggye</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TOKCHON">
+			<Text>Tokchon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KIMCHAEK">
+			<Text>Kimchaek</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KUSONG">
+			<Text>Kusong</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_HYESAN">
+			<Text>Hyesan</Text>
+		</Row>
+		<!-- Pakistan -->
+		<Row Tag="TXT_KEY_CITY_NAME_ISLAMABAD">
+			<Text>Islamabad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_FAISALABAD">
+			<Text>Faisalabad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_RAWALPINDI">
+			<Text>Rawalpindi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MULTAN">
+			<Text>Multan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_GUJRANWALA">
+			<Text>Gujranwala</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_QUETTA">
+			<Text>Quetta</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SARGODHA">
+			<Text>Sargodha</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BAHAWALPUR">
+			<Text>Bahawalpur</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SIALKOT">
+			<Text>Sialkot</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SUKKUR">
+			<Text>Sukkur</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_LARKANA">
+			<Text>Larkana</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_JHANG">
+			<Text>Jhang</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SHEIKHUPURA">
+			<Text>Sheikhupura</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MARDAN">
+			<Text>Mardan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_GUJRAT">
+			<Text>Gujrat</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KASUR">
+			<Text>Kasur</Text>
+		</Row>
+		<!-- South Africa -->
+		<Row Tag="TXT_KEY_CITY_NAME_PRETORIA">
+			<Text>Pretoria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_CAPE_TOWN">
+			<Text>Cape Town</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_JOHANNESBURG">
+			<Text>Johannesburg</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SOWETO">
+			<Text>Soweto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DURBAN">
+			<Text>Durban</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TEMBISA">
+			<Text>Tembisa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KATLEHONG">
+			<Text>Katlehong</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_UMLAZI">
+			<Text>Umlazi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SOSHANGUVE">
+			<Text>Soshanguve</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KHAYELITSHA">
+			<Text>Khayelitsha</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_GERMISTON">
+			<Text>Germiston</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NELSPRUIT">
+			<Text>Nelspruit</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_RUSTENBURG">
+			<Text>Rustenburg</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MIDDELBURG">
+			<Text>Middelburg</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_THOHOYANDOU">
+			<Text>Thohoyandou</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_POLOKWANE">
+			<Text>Polokwane</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_PORT_ELIZABETH">
+			<Text>Port Elizabeth</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_GIYANI">
+			<Text>Giyani</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_GROBLERSDAL">
+			<Text>Groblersdal</Text>
+		</Row>
+		<!-- Turkey -->
+		<Row Tag="TXT_KEY_CITY_NAME_MERSIN">
+			<Text>Mersin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SANLIURFA">
+			<Text>Sanliurfa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ADAPAZARI">
+			<Text>Adapazari</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KAHRAMANMARAS">
+			<Text>Kahramanmaras</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BATMAN">
+			<Text>Batman</Text>
+		
+		</Row>-->
+		<!-- City States -->
+		<Row Tag="TXT_KEY_CITY_NAME_CARACAS">
+			<Text>Caracas</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DAKAR">
+			<Text>Dakar</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KHARTOUM">
+			<Text>Khartoum</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NAIROBI">
+			<Text>Nairobi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_DAR_ES_SALAAM">
+			<Text>Dar es Salaam</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SUVA">
+			<Text>Suva</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_QUITO">
+			<Text>Quito</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_CAIRO">
+			<Text>Cairo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NUUK">
+			<Text>Nuuk</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TEMUCO">
+			<Text>Temuco</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_IQUIQUE">
+			<Text>Iquique</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_NDJAMENA">
+			<Text>N'Djamena</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_BAMAKO">
+			<Text>Bamako</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_KAMPALA">
+			<Text>Kampala</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MBUJI_MAYI">
+			<Text>Mbuji-Mayi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_LUBUMBASHI">
+			<Text>Lubumbashi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_RANGOON">
+			<Text>Rangoon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_HARARE">
+			<Text>Harare</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_TASHKENT">
+			<Text>Tashkent</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_ADDIS_ABABA">
+			<Text>Addis Ababa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_SUEZ">
+			<Text>Suez</Text>
+		</Row>
+		
+		
+		<!-- Spy Names -->
+		<!-- Australia -->
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_0">
+			<Text>Oliver</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_1">
+			<Text>Amelia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_2">
+			<Text>Lucas</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_3">
+			<Text>Lily</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_4">
+			<Text>Ethan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_5">
+			<Text>Isabella</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_6">
+			<Text>Thomas</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_7">
+			<Text>Emily</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_8">
+			<Text>Noah</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_AUSTRALIA_9">
+			<Text>Chloe</Text>
+		</Row> 
+		<!-- Canada -->
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_0">
+			<Text>William</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_1">
+			<Text>Mia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_2">
+			<Text>Jacob</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_3">
+			<Text>Sophia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_4">
+			<Text>Liam</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_5">
+			<Text>Olivia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_6">
+			<Text>Nathan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_7">
+			<Text>Emma</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_8">
+			<Text>Noah</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_CANADA_9">
+			<Text>Emilie</Text>
+		</Row>
+		<!-- Mexico -->
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_0">
+			<Text>Santiago</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_1">
+			<Text>Sofia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_2">
+			<Text>Diego</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_3">
+			<Text>Ximena</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_4">
+			<Text>Sebastian</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_5">
+			<Text>Camila</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_6">
+			<Text>Leonardo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_7">
+			<Text>Isabella</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_8">
+			<Text>Emiliano</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MEXICO_9">
+			<Text>Valentina</Text>
+		</Row>
+		<!-- Argentina -->
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_0">
+			<Text>Juan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_1">
+			<Text>Sofia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_2">
+			<Text>Benjamin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_3">
+			<Text>Mia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_4">
+			<Text>Santiago</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_5">
+			<Text>Martina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_6">
+			<Text>Thiago</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_7">
+			<Text>Valentina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_8">
+			<Text>Lucas</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ARGENTINA_9">
+			<Text>Maria</Text>
+		</Row>
+		<!-- South Africa -->
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_0">
+			<Text>Baruti</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_1">
+			<Text>Lerato</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_2">
+			<Text>Kefentse</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_3">
+			<Text>Dikeledi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_4">
+			<Text>Tau</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_5">
+			<Text>Mpho</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_6">
+			<Text>Paki</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_7">
+			<Text>Dominick</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_8">
+			<Text>Jewel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_SOUTH_AFRICA_9">
+			<Text>Lesedi</Text>
+		</Row>
+		<!-- Turkey -->
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_0">
+			<Text>Yusef</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_1">
+			<Text>Zeynep</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_2">
+			<Text>Mustafa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_3">
+			<Text>Elif</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_4">
+			<Text>Berat</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_5">
+			<Text>Ecrin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_6">
+			<Text>Emir</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_7">
+			<Text>Yagmur</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_8">
+			<Text>Mehmet</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_TURKEY_9">
+			<Text>Nisanur</Text>
+		</Row>
+		<!-- Pakistan -->
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_0">
+			<Text>Mohammad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_1">
+			<Text>Fatima</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_2">
+			<Text>Ali</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_3">
+			<Text>Fozia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_4">
+			<Text>Hussain</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_5">
+			<Text>Sadia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_6">
+			<Text>Omar</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_7">
+			<Text>Sobia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_8">
+			<Text>Bilal</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_PAKISTAN_9">
+			<Text>Nadia</Text>
+		</Row>
+		<!-- North Korea -->
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_0">
+			<Text>Min-jun</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_1">
+			<Text>Seo-yeon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_2">
+			<Text>Ji-hu</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_3">
+			<Text>Min-seo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_4">
+			<Text>Ji-hoon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_5">
+			<Text>Seo-hyeon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_6">
+			<Text>Jun-seo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_7">
+			<Text>Ji-woo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_8">
+			<Text>Hyun-woo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NORTH_KOREA_9">
+			<Text>Seo-yun</Text>
+		</Row>
+		<!-- Israel -->
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_0">
+			<Text>Noam</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_1">
+			<Text>Noa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_2">
+			<Text>Ariel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_3">
+			<Text>Shira</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_4">
+			<Text>Yonatan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_5">
+			<Text>Yael</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_6">
+			<Text>Yosef</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_7">
+			<Text>Tamar</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_8">
+			<Text>Moshe</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_ISRAEL_9">
+			<Text>Maya</Text>
+		</Row>
+		<!-- Nigeria -->
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_0">
+			<Text>Abassi</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_1">
+			<Text>Binah</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_2">
+			<Text>Gowon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_3">
+			<Text>Hazika</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_4">
+			<Text>Kosoko</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_5">
+			<Text>Lina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_6">
+			<Text>Madu</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_7">
+			<Text>Nnenia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_8">
+			<Text>Oluwa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_NIGERIA_9">
+			<Text>Urbi</Text>
+		</Row>
+
+
+	</Language_en_US>  
+</GameData>

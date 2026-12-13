@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 1/21/2022 9:49:18 PM -->
+<GameData>
+	<Language_en_US>
+		<Row Tag="TXT_KEY_UNIT_LAV25">
+			<Text>LAV-25</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_LAV25">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]This Unit starts with the amphibious promotion, unlike the Mechanized Infantry which it replaces. Due to its wheeled design, it is much faster than other IFVs, but slower in rough terrain.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_FA18">
+			<Text>F/A-18 Hornet</Text>
+		</Row>
+			<Row Tag="TXT_KEY_UNIT_HELP_FA18">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft. [NEWLINE][NEWLINE] This units starts with a bonus vs land and sea targets, unlike the Jet Fighter, however it is more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_F14">
+			<Text>F-14 Tomcat</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_F14">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft. [NEWLINE][NEWLINE] Due to its long-range phoenix missiles and high top-speed, it has a longer range and a bonus vs bombers. However it is more expensive due to its variable-sweep wing, and slightly weaker due to it being an older design.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ARIETE">
+			<Text>Ariete</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ARIETE">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]This Unit has a bonus when attacking due to its advanced fire control system, unlike the Modern Armor, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_DARDO">
+			<Text>Dardo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_DARDO">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]This Unit is faster than the Mechanized Infantry, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ADVANCED_MODERN_ARMOR">
+			<Text>Advanced Modern Armor</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ADVANCED_MODERN_ARMOR">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE] This unit replaces the Giant Death Robot.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_F5">
+			<Text>F-5 Tiger</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_F5">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]This Unit is weaker than the Jet Fighter, and cannot go on carriers. However, it is much cheaper to produce.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SCORPENE">
+			<Text>Scorpene-class</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_SCORPENE">
+			<Text>Invisible to all Units except Destroyers, Missile Cruisers, and other Submarines, or until it attacks or is adjacent to another Unit.  Can carry 2 Missiles, and is specialized in attacking Naval Units.[NEWLINE][NEWLINE]This unit is conventionally powered, so is slower in ocean tiles, and uses oil instead of uranium for fuel. Has a stronger defence than the normal diesel submarine.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_BM21">
+			<Text>BM-21 Grad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_BM21">
+			<Text>Fast Siege Unit of the late-game. Unlike other Siege Units, it does not need to set up prior to firing and can move afterwards. Unlike the Rocket Artillery, which it replaces, it doesn't cost aluminum and is cheaper to build, but is weaker. Due to its wheeled design, it is much faster generally, but slower in rough terrain.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_M270">
+			<Text>M270 MLRS</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_M270">
+			<Text>Fast Siege Unit of the late-game. Unlike other Siege Units, it does not need to set up prior to firing and can move afterwards. Unlike the Rocket Artillery, which it replaces, it is stronger but more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MBT">
+			<Text>MBT</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MBT">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE] This unit replaces the tank, which it is stronger but slower than.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SPG">
+			<Text>SPG</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_SPG">
+			<Text>Fast Siege Unit of the late-game. Unlike other Siege Units, it does not need to set up prior to firing and can move afterwards. Replaces the bazooka but functions like rocket artillery, which it has a weaker ranged attack than, and can't move after attack, but doesn't require aluminum.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_PZH2000">
+			<Text>PzH 2000</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_PZH2000">
+			<Text>Fast Siege Unit of the late-game. Unlike other Siege Units, it does not need to set up prior to firing and can move afterwards. Unlike the SPG, which it replaces, it can attack twice in one turn, but is more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_M109">
+			<Text>M109 Paladin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_M109">
+			<Text>Fast Siege Unit of the late-game. Unlike other Siege Units, it does not need to set up prior to firing and can move afterwards. Unlike the SPG, which it replaces, it is stronger but more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_DIESELSUB">
+			<Text>Diesel-Electric Submarine</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_DIESELSUB">
+			<Text>Invisible to all Units except Destroyers, Missile Cruisers, and other Submarines, or until it attacks or is adjacent to another Unit.  Can carry 2 Missiles, and is specialized in attacking Naval Units.[NEWLINE][NEWLINE]This unit is conventionally powered, so is slower in ocean tiles, is weaker, but uses oil instead of uranium for fuel. </Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ZTZ96">
+			<Text>ZTZ-96</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ZTZ96">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]This Unit starts with Cover 1 due to its explosive reactive armour, and is cheaper to build but weaker than other modern armour units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_M2020">
+			<Text>M2020</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_M2020">
+			<Text>Fast and powerful late-game Unit. Replaces the Advanced Modern Armor.[NEWLINE][NEWLINE]Tentatively given this name due to it being revealed at a military parade in 2020, this tank's true capabilities are a mystery. It is cheaper to build, and it's turret-mounted ATGMs may give it a bonus vs other tanks.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_CHONMAHO">
+			<Text>Chonma-ho</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_CHONMAHO">
+			<Text>Fast and powerful late-game Unit. Replaces the Modern Armor.[NEWLINE][NEWLINE] Based on the soviet T-62, this tank has undergone extensive upgrades, although most are shrouded in secret. It is weaker and slower than the Modern Armor, which it replaces, but is cheaper to build.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MODERN_INFANTRY">
+			<Text>Modern Infantry</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MODERN_INFANTRY">
+			<Text>Stronger version of the infantry unit.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ADVANCED_INFANTRY">
+			<Text>Advanced Infantry</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ADVANCED_INFANTRY">
+			<Text>Stronger version of the infantry unit. Equivalent to the modern infantry unit.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_BALLISTIC_MISSILE_SUBMARINE">
+			<Text>Ballistic Missile Submarine</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_BALLISTIC_MISSILE_SUBMARINE">
+			<Text>Invisible to all Units except Destroyers, Missile Cruisers, and other Submarines, or until it attacks or is adjacent to another Unit. [NEWLINE][NEWLINE] Can carry 4 Missiles, has a higher defence but weaker offence than other submarines, and is slower and more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_STEALTH_FIGHTER">
+			<Text>Stealth Fighter</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_STEALTH_FIGHTER">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Unlike the Jet Fighter, this Unit is stronger, and starts with evasion. However, it is more expensive, and cannot go on carriers.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_TACTICAL_JET_BOMBER">
+			<Text>Tactical Jet Bomber</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_TACTICAL_JET_BOMBER">
+			<Text>Air Unit designed to efficiently deliver precise strikes.[NEWLINE][NEWLINE]This unit is able to be based on carriers.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_NAVAL_FIGHTER">
+			<Text>Naval Fighter</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_NAVAL_FIGHTER">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Like the Jet Fighter, this Unit can go on carriers, but it has a bonus vs sea targets, is slightly weaker and with shorter range, and is more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ADVANCED_JET_FIGHTER">
+			<Text>Advanced Jet Fighter</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ADVANCED_JET_FIGHTER">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Unlike the Jet Fighter, this Unit is stronger, and has a longer range. However, it is more expensive, and cannot go on carriers.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_UTILITY_HELICOPTER">
+			<Text>Utility Helicopter</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_UTILITY_HELICOPTER">
+			<Text>Air Unit designed to be based on Helicopter carriers and Missile Destroyers.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_TACTICAL_BALLISTIC_MISSILE">
+			<Text>Tactical Ballistic Missile</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_TACTICAL_BALLISTIC_MISSILE">
+			<Text>Artillery unit designed to strike enemies from afar. Must set up before attack, and has no bonus vs cities. Can carry one missile.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELICOPTER_CARRIER">
+			<Text>Helicopter Carrier</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_HELICOPTER_CARRIER">
+			<Text>Cheaper but stronger carrier only capable of transporting helicopters.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_T15">
+			<Text>T-15 Armata</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_T15">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]It is stronger and faster than mechanized infantry units, and starts with cover 2 due to its active protection system. However, it is more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_S70">
+			<Text>S-70 Okhotnik</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_S70">
+			<Text>UAV, a modern recon and ranged unit. The S-70 is larger and more powerful than other drones, with a stealthy design. It is stronger, starts with Cover 1, has more moves, but is more expensive and requires aluminum and oil.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_T80">
+			<Text>T-80</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_T80">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]This Unit starts with Cover 1 due to its explosive reactive armour, is faster, and has bonuses in cold terrain due to its gas-turbine engine. However, it is more expensive to build than modern armour units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_UDALOY">
+			<Text>Udaloy-class</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_UDALOY">
+			<Text>Unit specialised in hunting submarines and defending vs air. Cheaper, and can see further than the Missile Destroyer, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_TYPHOON_CLASS">
+			<Text>Typhoon-class</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_TYPHOON_CLASS">
+			<Text>Invisible to all Units except Destroyers, Missile Cruisers, and other Submarines, or until it attacks or is adjacent to another Unit. [NEWLINE][NEWLINE] Can carry 2 more missiles than the ballistic missile submarine for a total of 6, has a higher defence, but is more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SU24">
+			<Text>Su-24 Fencer</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_SU24">
+			<Text>Air Unit designed to efficiently deliver precise strikes.[NEWLINE][NEWLINE]Has a bonus vs ground and armoured targets, but is unable to be based on carriers.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MIG31">
+			<Text>Mig-31 Foxhound</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MIG31">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Unlike the Jet Fighter, this Unit is weaker, cannot go on carriers and is more expensive. However, due to its extremely high speed it starts with Interception 2 and has a longer range.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_KILO_CLASS">
+			<Text>Kilo-class</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_KILO_CLASS">
+			<Text>Invisible to all Units except Destroyers, Missile Cruisers, and other Submarines, or until it attacks or is adjacent to another Unit.  Can carry 2 Missiles, and is specialized in attacking Naval Units.[NEWLINE][NEWLINE]This unit is conventionally powered, so is slower in ocean tiles than the Nuclear Submarine which it replaces, is weaker, but uses oil instead of uranium for fuel. [NEWLINE][NEWLINE] Cheaper than the normal diesel submarine.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_TU22M">
+			<Text>Tu-22M Backfire</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_TU22M">
+			<Text>Air Unit designed to rain death upon the enemy.[NEWLINE][NEWLINE]Unlike the Jet Bomber, it has a bonus vs sea targets.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SU34">
+			<Text>Su-34 Fullback</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_SU34">
+			<Text>Air Unit designed to efficiently deliver precise strikes.[NEWLINE][NEWLINE]Has a bonus vs ground targets and fighters, but is unable to be based on carriers.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SU35">
+			<Text>Su-35 Flanker-E</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_SU35">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Unlike the Advanced Jet Fighter, this Unit starts with a bonus vs fighters due to its supermaneuvrability.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_KA52K">
+			<Text>Ka-52K Mud Shark</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_KA52K">
+			<Text>Air Unit designed to be based on Helicopter carriers and Missile Destroyers. The Ka-52K is stronger, and has a bonus vs ground and armoured targets unlike the utility helicopter.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MGM140_ATACMS">
+			<Text>MGM-140 ATACMS</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MGM140_ATACMS">
+			<Text>Artillery unit designed to strike enemies from afar. Must set up before attack, and has no bonus vs cities. Can carry one missile. The MGM-140 has one more movement than the tactical ballistic missile and is stronger.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_OHIO_CLASS">
+			<Text>Ohio-class</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_OHIO_CLASS">
+			<Text>Invisible to all Units except Destroyers, Missile Cruisers, and other Submarines, or until it attacks or is adjacent to another Unit. [NEWLINE][NEWLINE] Can carry 1 more missile than the ballistic missile submarine for a total of 5, has a stronger defence and ranged attack, but is more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_AMERICA_CLASS">
+			<Text>America-class LHA</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_AMERICA_CLASS">
+			<Text>Cheaper but stronger carrier only capable of transporting helicopters. Unlike the helicopter carrier, this unit is stronger and can carry one more helicopter. However, it is more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_B1_LANCER">
+			<Text>B-1 Lancer</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_B1_LANCER">
+			<Text>Air Unit designed to rain death upon the enemy.[NEWLINE][NEWLINE]Stronger, but more expensive than the original Jet-Bomber.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_AH1">
+			<Text>AH-1</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_AH1">
+			<Text>Air Unit designed to be based on Helicopter carriers and Missile Destroyers. This unit is cheaper than the utility helicopter, and has a bonus vs ground targets.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_AC130">
+			<Text>AC-130J Ghostrider</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_AC130">
+			<Text>Hovering Unit designed to provide close-air-support for ground units. Has 1 range, logistics, bonus vs ground units, weakens adjacent enemy units, and will attempt to retreat when attacked. No custom animation yet.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ZBL08">
+			<Text>ZBL-08</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ZBL08">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]This Unit starts with the amphibious promotion, and due to its highly modular design it is cheaper to build than the Mechanized Infantry, which it replaces. It also has a short-ranged attack. However, it is weaker. Due to its wheeled design, it is much faster than other IFVs, but slower in rough terrain.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_Z10">
+			<Text>Z-10 Fierce Thunderbolt</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_Z10">
+			<Text>Unit specializing in fighting Modern Armor and Tanks.  It is capable of hovering over mountains, but takes damage if ending its turn on one.[NEWLINE][NEWLINE]Unlike the Helicopter Gunship, this unit will attempt to use its high agility to retreat when attacked.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_J10">
+			<Text>J-10 Vigorous Dragon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_J10">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Unlike the Jet Fighter, this Unit starts with a bonus vs fighters due to its high maneuverability. However, it has less range and cannot go on carriers.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MIG21">
+			<Text>Mig-21 Fishbed</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MIG21">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]An older Jet fighter that is cheaper and starts with Interception 1 due to its high speed, but is weaker and cannot go on carriers.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_PANAVIA_TORNADO">
+			<Text>Panavia Tornado</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_PANAVIA_TORNADO">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Has a bonus vs ground targets, but is weaker and unable to be based on carriers.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HARRIER">
+			<Text>AV-8B Harrier II</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_HARRIER">
+			<Text>Air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Able to be based on helicopter carriers (but not normal ones because I'm bad at coding), but is weaker and has shorter range.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_WILDCAT">
+			<Text>AW159 Wildcat HMA2</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_WILDCAT">
+			<Text>Air Unit designed to be based on Helicopter carriers and Missile Destroyers. Unlike the Utility Helicopter, this unit has a bonus vs sea targets, and can see submarines.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_TYPE89">
+			<Text>Mitsubishi Type 89</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_TYPE89">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]This Unit is slightly stronger, but is more expensive due to Japan's policies.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_TYPE12SSM">
+			<Text>Type 12 SSM</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_TYPE12SSM">
+			<Text>Artillery unit designed to strike enemies from afar. Must set up before attack, and has no bonus vs cities. Can carry one missile. Unlike the Tactical Ballistic Missile, this unit is weaker but is faster and starts with a strong bonus vs naval targets.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SORYU_CLASS">
+			<Text>Soryu-class</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_SORYU_CLASS">
+			<Text>Invisible to all Units except Destroyers, Missile Cruisers, and other Submarines, or until it attacks or is adjacent to another Unit.  Can carry 2 Missiles, and is specialized in attacking Naval Units.[NEWLINE][NEWLINE]This unit is conventionally powered, so is slower in ocean tiles than the Nuclear Submarine which it replaces, is weaker, but uses oil instead of uranium for fuel. [NEWLINE][NEWLINE] Stronger than the normal diesel submarine.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_K9THUNDER">
+			<Text>K-9 Thunder</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_K9THUNDER">
+			<Text>Fast Siege Unit of the late-game. Unlike other Siege Units, it does not need to set up prior to firing and can move afterwards. Unlike the SPG, which it replaces, it is stronger and can move after attack, but is more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_K21">
+			<Text>K21</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_K21">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]This Unit is stronger and is amphibious, but is more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SCUD">
+			<Text>'Scud' Missile Launcher</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_SCUD">
+			<Text>Artillery unit designed to strike enemies from afar. Must set up before attack, and has no bonus vs cities. Can carry one missile. Unlike the Tactical Ballistic Missile, this unit is weaker, but cheaper to produce.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MI8">
+			<Text>Mil Mi-8</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MI8">
+			<Text>Old air unit designed to be based on Helicopter carriers and Missile Destroyers. Unlike the Utility Helicopter, this unit is weaker, but is cheaper, only requires oil, and has a bonus vs sea targets.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MIG15">
+			<Text>Mig-15 Fagot</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MIG15">
+			<Text>Older air unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]This unit is weaker and has less range than other Jet Fighters. However, it is cheaper, and only requires oil.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MH60">
+			<Text>MH-60 Seahawk</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MH60">
+			<Text>Air Unit designed to be based on Helicopter carriers and Missile Destroyers. Unlike the Utility Helicopter, this unit is slightly weaker but has a longer range, has a bonus vs sea targets, and can see submarines.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_GRIPEN">
+			<Text>JAS-39 Gripen</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_GRIPEN">
+			<Text>Air unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Unlike other naval fighter units, this unit has a bonus vs fighters due to its high manoeuvrability, and is slightly cheaper. However, it has a shorter range.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_INFANTRY_MODERN">
+			<Text>Modern Infantry</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_INFANTRY_MODERN">
+			<Text>Stronger version of the infantry unit.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_VTT323">
+			<Text>VTT-323</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_VTT323">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]This Unit starts with the amphibious promotion, unlike the Mechanized Infantry which it replaces. It is also cheaper but weaker.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_SU75">
+			<Text>Su-75 Checkmate</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_SU75">
+			<Text>Stealthy air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Unlike the Stealth Fighter, this unit is able to be based on aircraft carriers and is cheaper. However, it is slightly weaker and has a shorter range.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_BMP3">
+			<Text>BMP-3</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_BMP3">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]This Unit is faster, starts with the amphibious promotion, has an extra attack before engaging in melee, and has a bonus vs gunpowder units, unlike the Mechanized Infantry. However, it is more expensive.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_BMP1">
+			<Text>BMP-1</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_BMP1">
+			<Text>Fast, basic unit of the late-game.[NEWLINE][NEWLINE]This Unit is faster, cheaper, and starts with the amphibious promotion, unlike the Mechanized Infantry. However, it is weaker.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_B52_STRATOFORTRESS">
+			<Text>B-52 Stratofortress</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_B52_STRATOFORTRESS">
+			<Text>Air Unit designed to rain death upon the enemy.[NEWLINE][NEWLINE]Starts with a bonus vs cities, unlike the Jet-Bomber.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_CAESAR">
+			<Text>CAESAR</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_CAESAR">
+			<Text>Fast Siege Unit of the late-game. Unlike other Siege Units, it does not need to set up prior to firing. [NEWLINE][NEWLINE]Unlike the SPG, which it replaces, it has a weaker defence. Due to its wheeled design, it is much faster generally, but slower in rough terrain.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_J31">
+			<Text>J-31 Gryfalcon</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_J31">
+			<Text>Stealthy air Unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]Unlike the Stealth Fighter, this unit is able to be based on aircraft carriers. However, it is slightly weaker and has a shorter range.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_A129">
+			<Text>A129 Mangusta</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_A129">
+			<Text>Unit specializing in fighting Modern Armor and Tanks.  It is capable of hovering over mountains, but takes damage if ending its turn on one.[NEWLINE][NEWLINE]Unlike the Helicopter Gunship, which it replaces, this unit is able to intercept incoming aircraft.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_VANGUARD_CLASS">
+			<Text>Vanguard-class</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_VANGUARD_CLASS">
+			<Text>Invisible to all Units except Destroyers, Missile Cruisers, and other Submarines, or until it attacks or is adjacent to another Unit. Can carry 4 Missiles, has a higher defence but weaker offence than other submarines, and is slower and more expensive.[NEWLINE][NEWLINE]This unit can see further than the ballistic missile submarine, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MSTA">
+			<Text>2S19 Msta-S</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MSTA">
+			<Text>Fast Siege Unit of the late-game. Unlike other Siege Units, it does not need to set up prior to firing. [NEWLINE][NEWLINE]It is faster than the SPG, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HOWITZER">
+			<Text>Howitzer</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_HOWITZER">
+			<Text>Relatively cheap 3 tile Ranged Siege unit that requires set-up prior to firing.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_MODERN_AT_GUN">
+			<Text>Modern AT Gun</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_MODERN_AT_GUN">
+			<Text>Relatively cheap 1 tile Ranged Unit specialized in fighting Tanks.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_AIRBORNE_IFV">
+			<Text>Airborne IFV</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_AIRBORNE_IFV">
+			<Text>Mechanized infantry Unit capable of paradropping up to 9 tiles from friendly territory. It can also move and pillage after paradropping, but cannot enter combat until the following turn.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_BMD3">
+			<Text>BMD-3</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_BMD3">
+			<Text>Mechanized infantry Unit capable of paradropping up to 9 tiles from friendly territory. It can also move and pillage after paradropping, but cannot enter combat until the following turn.[NEWLINE][NEWLINE]This unit is stronger than the Airborne IFV, which it replaces, and is Amphibious.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ARV">
+			<Text>Armoured Reconnaissance Vehicle</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ARV">
+			<Text>Fast ranged unit of the late-game. This unit has a 1 range attack and can move after attacking, making it suitable for hit and run tactics. However, due to its wheeled design it is much slower in rough terrain, and doesn't receive any defensive bonuses in it.[NEWLINE][NEWLINE]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_TYPE16">
+			<Text>Type 16 MCV</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_TYPE16">
+			<Text>Mechanized infantry Unit capable of paradropping up to 9 tiles from friendly territory. It can also move and pillage after paradropping, but cannot enter combat until the following turn.[NEWLINE][NEWLINE]This unit has a 1 range attack and can move after attacking, making it suitable for hit and run tactics. However, due to its wheeled design it is much slower in rough terrain, and doesn't receive any defensive bonuses in it. It is also more expensive due to Japan's policies.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_CENTAURO">
+			<Text>Centauro II</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_CENTAURO">
+			<Text>Fast ranged unit of the late-game. This unit has a 1 range attack and can move after attacking, making it suitable for hit and run tactics. However, due to its wheeled design it is much slower in rough terrain, and doesn't receive any defensive bonuses in it.[NEWLINE][NEWLINE] This unit is stronger than the ARV, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_AMX10">
+			<Text>AMX-10 RC</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_AMX10">
+			<Text>Fast ranged unit of the late-game. This unit has a 1 range attack and can move after attacking, making it suitable for hit and run tactics. However, due to its wheeled design it is much slower in rough terrain, and doesn't receive any defensive bonuses in it.[NEWLINE][NEWLINE] This unit is slower than the ARV, but starts with the amphibious promotion.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ZTL11">
+			<Text>ZTL-11</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ZTL11">
+			<Text>Fast ranged unit of the late-game. This unit has a 1 range attack and can move after attacking, making it suitable for hit and run tactics. However, due to its wheeled design it is much slower in rough terrain, and doesn't receive any defensive bonuses in it.[NEWLINE][NEWLINE] This unit is slightly cheaper than the ARV due to its part commonality with the ZBL-08, and starts with the amphibious promotion.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_LEOPARD1">
+			<Text>Leopard 1</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_LEOPARD1">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE] Weaker, but faster than the MBT, with a bonus when attacking.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_M60">
+			<Text>M60</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_M60">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]Stronger than the MBT, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_M48">
+			<Text>M48 Patton</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_M48">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_PATRIOT">
+			<Text>MIM-104 Patriot</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_PATRIOT">
+			<Text>Will intercept enemy aircraft which try to bomb nearby Units. Stronger than the Mobile SAM, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_THAAD">
+			<Text>THAAD</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_THAAD">
+			<Text>Terminal high altitude air defence. Stronger against, and when intercepting missiles, but is more expensive than the Mobile SAM, which it replaces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_TYPE74">
+			<Text>Type 74</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_TYPE74">
+			<Text>Fast and powerful late-game Unit.[NEWLINE][NEWLINE]This Unit starts with Drill 1 due to its hydropneumatic suspension, unlike other MBTs.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_GAFE">
+			<Text>GAFE</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_GAFE">
+			<Text>Information Era infantry units suited for unconventional warfare.[NEWLINE][NEWLINE] The Grupo Aeromóvil de Fuerzas Especiales, now known as Cuerpo de Fuerzas Especiales, start with a bonus when fighting in their own territory due to their numerous anti-cartel and anti-guerrila operations.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_GIGN">
+			<Text>GIGN</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_GIGN">
+			<Text>Information Era infantry units suited for unconventional warfare.[NEWLINE][NEWLINE] The Groupe d'intervention de la Gendarmerie nationale is an elite French police tactical unit. They are faster, and have a bonus when attacking due to their counter-terrorism and hostage-rescue experience.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_A29_SUPERTUCANO">
+			<Text>A-29 Super Tucano</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_A29_SUPERTUCANO">
+			<Text>Modern propeller-driven air unit designed to wrest control of the skies and intercept incoming enemy aircraft.[NEWLINE][NEWLINE]This unit is weaker, has less range, and is worse at interception than other Jet Fighters. However, it is cheaper, and only requires oil.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_JAVELIN">
+			<Text>FGM-148 Javelin</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_JAVELIN">
+			<Text>Relatively cheap 1 tile Ranged Unit specialized in fighting Tanks. This unit is stronger but more expensive than the Modern AT Gun, which it replaces.</Text>
+		</Row>
+	</Language_en_US>
+</GameData>

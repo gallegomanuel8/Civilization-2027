@@ -1,0 +1,952 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Created by ModBuddy on 08/20/18 8:58:56 AM -->
+<GameData>
+
+	<!--	New Promotions			-->
+	<UnitPromotions>
+		<Row>
+			<Type>PROMOTION_WAW_CARGO_I</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_CARGO_I</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_CARGO_I_HELP</Help>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_CARGO_I</PediaEntry>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>1</CannotBeChosen>
+			<LostWithUpgrade>1</LostWithUpgrade>
+			<CargoChange>1</CargoChange>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PortraitIndex>59</PortraitIndex>
+		</Row>
+		<Row>
+			<Type>PROMOTION_WAW_CARGO_II</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_CARGO_II</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_CARGO_II_HELP</Help>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_CARGO_II</PediaEntry>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>1</CannotBeChosen>
+			<LostWithUpgrade>1</LostWithUpgrade>
+			<CargoChange>2</CargoChange>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PortraitIndex>59</PortraitIndex>
+		</Row>
+		<Row>
+			<Type>PROMOTION_WAW_CARGO_III</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_CARGO_III</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_CARGO_III_HELP</Help>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_CARGO_III</PediaEntry>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>1</CannotBeChosen>
+			<LostWithUpgrade>1</LostWithUpgrade>
+			<CargoChange>3</CargoChange>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PortraitIndex>59</PortraitIndex>
+		</Row>
+		<Row>
+			<Type>PROMOTION_WAW_CARGO_IV</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_CARGO_IV</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_CARGO_IV_HELP</Help>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_CARGO_IV</PediaEntry>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>1</CannotBeChosen>
+			<LostWithUpgrade>1</LostWithUpgrade>
+			<CargoChange>4</CargoChange>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PortraitIndex>59</PortraitIndex>
+		</Row>
+		<Row>
+			<Type>PROMOTION_WAW_CARGO_VI</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_CARGO_VI</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_CARGO_VI_HELP</Help>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_CARGO_VI</PediaEntry>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>1</CannotBeChosen>
+			<LostWithUpgrade>1</LostWithUpgrade>
+			<CargoChange>6</CargoChange>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PortraitIndex>59</PortraitIndex>
+		</Row>
+		<Row>
+			<Type>PROMOTION_WAW_CARGO_VIII</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_CARGO_VIII</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_CARGO_VIII_HELP</Help>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_CARGO_VIII</PediaEntry>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>1</CannotBeChosen>
+			<LostWithUpgrade>1</LostWithUpgrade>
+			<CargoChange>8</CargoChange>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PortraitIndex>59</PortraitIndex>
+		</Row>
+		<Row>
+			<Type>PROMOTION_WAW_CARGO_XV</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_CARGO_XV</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_CARGO_XV_HELP</Help>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_CARGO_XV</PediaEntry>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>1</CannotBeChosen>
+			<LostWithUpgrade>1</LostWithUpgrade>
+			<CargoChange>15</CargoChange>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PortraitIndex>59</PortraitIndex>
+		</Row>
+
+
+		<!-- ==========================		Apocalypse Class Promotion 		========================================================= -->
+		<Row>
+			<Type>PROMOTION_WAW_APOCALYPSE_CLASS</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_APOCALYPSE_CLASS</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_APOCALYPSE_CLASS_HELP</Help>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_APOCALYPSE_CLASS</PediaEntry>
+			<Sound>AS2D_IF_LEVELUP</Sound>		
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+
+			<IconAtlas>WAW_PROMOTION_ATLAS</IconAtlas>
+			<PortraitIndex>0</PortraitIndex>
+
+			<!--<NoDefensiveBonus>1</NoDefensiveBonus>-->
+			<NearbyEnemyCombatMod>-33</NearbyEnemyCombatMod>			
+			<NearbyEnemyCombatRange>2</NearbyEnemyCombatRange>
+			<CargoChange>2</CargoChange>
+			<EnemyHealChange>10</EnemyHealChange>
+			<NeutralHealChange>10</NeutralHealChange>
+			<FriendlyHealChange>10</FriendlyHealChange>
+			<ExperiencePercent>100</ExperiencePercent>
+		</Row>
+
+
+		<!-- ==========================		Divine Wind Promotion (V4) 		========================================================= -->
+		<Row>
+			<Type>PROMOTION_WAW_DIVINE_WIND</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_DIVINE_WIND</Description>
+			<Help>TXT_KEY_PROMOTION_PROMOTION_WAW_DIVINE_WIND_HELP</Help>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_DIVINE_WIND</PediaEntry>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>1</CannotBeChosen>
+			<LostWithUpgrade>1</LostWithUpgrade>
+			
+			<GoldenAgeValueFromKills>100</GoldenAgeValueFromKills>			
+			
+			<IconAtlas>WAW_PROMOTION_ATLAS</IconAtlas>
+			<PortraitIndex>14</PortraitIndex>
+		</Row>
+
+
+
+		<!-- ==========================		Hovercraft Promotion 		========================================================= -->
+		<Row>
+			<Type>PROMOTION_WAW_HOVERCRAFT</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_HOVERCRAFT</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_HOVERCRAFT_HELP</Help>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_HOVERCRAFT</PediaEntry>
+			<Sound>AS2D_IF_LEVELUP</Sound>			
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+
+			<IconAtlas>WAW_PROMOTION_ATLAS</IconAtlas>
+			<PortraitIndex>1</PortraitIndex>
+
+			<FlatMovementCost>1</FlatMovementCost>
+			<HoveringUnit>1</HoveringUnit>
+			<CanMoveImpassable>1</CanMoveImpassable>
+			<NoDefensiveBonus>1</NoDefensiveBonus>
+			<NoCapture>1</NoCapture>		
+		</Row>
+
+
+		<!-- ==========================		Medic 1 Promotion		========================================================= -->		
+		<Row>
+			<Type>PROMOTION_WAW_MEDIC_1</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_MEDIC_1</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_MEDIC_1_HELP</Help>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_MEDIC_1</PediaEntry>
+			<PediaType>PEDIA_HEAL</PediaType>		
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+
+			<IconAtlas>WAW_PROMOTION_ATLAS</IconAtlas>
+			<PortraitIndex>2</PortraitIndex>
+			
+			<SameTileHealChange>10</SameTileHealChange>
+		
+		</Row>
+		
+
+		<!-- ==========================		Medic 2 Promotion		========================================================= -->		
+		<Row>
+			<Type>PROMOTION_WAW_MEDIC_2</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_MEDIC_2</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_MEDIC_2_HELP</Help>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_MEDIC_2</PediaEntry>
+			<PediaType>PEDIA_HEAL</PediaType>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+			<OrderPriority>1</OrderPriority>
+
+			<IconAtlas>WAW_PROMOTION_ATLAS</IconAtlas>
+			<PortraitIndex>3</PortraitIndex>
+
+			<SameTileHealChange>15</SameTileHealChange>
+			<AdjacentTileHealChange>10</AdjacentTileHealChange>
+			
+		</Row>
+		
+		
+		<!-- ==========================		Mercenary Promotion		========================================================= -->
+		<Row>
+			<Type>PROMOTION_WAW_MERCENARY</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_MERCENARY</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_MERCENARY_HELP</Help>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_MERCENARY</PediaEntry>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+
+			<IconAtlas>WAW_PROMOTION_ATLAS</IconAtlas>
+			<PortraitIndex>4</PortraitIndex>
+
+			<HealOnPillage>1</HealOnPillage>
+			<FreePillageMoves>1</FreePillageMoves>
+			<CityAttackPlunderModifier>25</CityAttackPlunderModifier>
+			<IgnoreGreatGeneralBenefit>TRUE</IgnoreGreatGeneralBenefit>
+		</Row>
+
+
+		<!-- ==========================		Mobile Scout Promotion		========================================================= -->
+		<Row>
+			<Type>PROMOTION_WAW_MOBILE_SCOUT</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_MOBILE_SCOUT</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_MOBILE_SCOUT_HELP</Help>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_MOBILE_SCOUT</PediaEntry>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+
+			<IconAtlas>WAW_PROMOTION_ATLAS</IconAtlas>
+			<PortraitIndex>5</PortraitIndex>
+
+			<IgnoreZOC>true</IgnoreZOC>
+			<EnemyRoute>1</EnemyRoute>
+			<ExtraWithdrawal>50</ExtraWithdrawal>
+			<NoCapture>1</NoCapture>
+			<CanMoveAfterAttacking>1</CanMoveAfterAttacking>
+			<NoDefensiveBonus>1</NoDefensiveBonus>			
+		</Row>
+
+
+		<!-- ==========================		Motorized Infantry Promotion (V4)		========================================================= -->
+		<Row>
+			<Type>PROMOTION_WAW_MOTORIZED_INFANTRY</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_MOTORIZED_INFANTRY</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_MOTORIZED_INFANTRY_HELP</Help>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_MOTORIZED_INFANTRY</PediaEntry>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>false</CannotBeChosen>
+			<LostWithUpgrade>false</LostWithUpgrade>
+			<PromotionPrereqOr1>PROM_UNLOCK_LVL_4</PromotionPrereqOr1>
+
+			<IconAtlas>WAW_PROMOTION_ATLAS</IconAtlas>
+			<PortraitIndex>13</PortraitIndex>
+
+			<EnemyRoute>1</EnemyRoute>
+		</Row>
+
+
+		<!-- ==========================		MOAB Promotion - Mother of All Bombs	========================================================= -->
+		<Row>
+			<Type>PROMOTION_WAW_MOAB</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_MOAB</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_MOAB_HELP</Help>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_MOAB</PediaEntry>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+
+			<IconAtlas>WAW_PROMOTION_ATLAS</IconAtlas>
+			<PortraitIndex>7</PortraitIndex>
+
+			<EvasionChange>50</EvasionChange>
+		</Row>
+
+
+		<!-- ==========================		Orbital/Suborbital Bomber Promotion 		========================================================= -->
+		<Row>
+			<Type>PROMOTION_WAW_SUBORBITAL_EVASION</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_SUBORBITAL_EVASION</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_SUBORBITAL_EVASION_HELP</Help>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_SUBORBITAL_EVASION</PediaEntry>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<LostWithUpgrade>true</LostWithUpgrade>
+			<CannotBeChosen>true</CannotBeChosen>
+
+			<IconAtlas>WAW_PROMOTION_ATLAS</IconAtlas>
+			<PortraitIndex>8</PortraitIndex>
+
+			<EvasionChange>100</EvasionChange>
+			<Recon>1</Recon>
+			<CityAttack>33</CityAttack>
+			<VisibilityChange>6</VisibilityChange>
+		</Row>
+		
+
+		<!-- ==========================		Plasma Fighter Promotion 		========================================================= -->
+		<Row>
+			<Type>PROMOTION_WAW_PLASMA_FIGHTER</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_PLASMA_FIGHTER</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_PLASMA_FIGHTER_HELP</Help>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_PLASMA_FIGHTER</PediaEntry>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+
+			<IconAtlas>WAW_PROMOTION_ATLAS</IconAtlas>
+			<PortraitIndex>9</PortraitIndex>
+
+			<AirSweepCapable>true</AirSweepCapable>
+			<AirSweepCombatModifier>100</AirSweepCombatModifier>
+			<InterceptChanceChange>100</InterceptChanceChange>
+			<Recon>true</Recon>
+			<InterceptionDefenseDamageModifier>-75</InterceptionDefenseDamageModifier>
+			<EvasionChange>100</EvasionChange>
+			<RangedDefenseMod>150</RangedDefenseMod>
+			<VisibilityChange>10</VisibilityChange>
+			<CanMoveAfterAttacking>1</CanMoveAfterAttacking>
+			<ExtraAttacks>1</ExtraAttacks>
+		</Row>
+
+
+		<!-- ==========================		Severe City Penalty Promotion (for naval melee units vs. cities)		========================================================= -->
+		<Row>
+			<Type>PROMOTION_WAW_SEVERE_CITY_PENALTY</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_SEVERE_CITY_PENALTY</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_SEVERE_CITY_PENALTY_HELP</Help>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_SEVERE_CITY_PENALTY</PediaEntry>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PortraitIndex>57</PortraitIndex>
+
+			<CityAttack>-90</CityAttack>
+		</Row>
+
+
+		<!-- ==========================		SF Promotion		========================================================= -->
+		<Row>
+			<Type>PROMOTION_WAW_SPECIAL_FORCES</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_SPECIAL_FORCES</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_SPECIAL_FORCES_HELP</Help>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_SPECIAL_FORCES</PediaEntry>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+
+			<IconAtlas>WAW_PROMOTION_ATLAS</IconAtlas>
+			<PortraitIndex>10</PortraitIndex>
+
+			<DropRange>15</DropRange>
+			<HealOnPillage>1</HealOnPillage>
+			<FreePillageMoves>1</FreePillageMoves>
+
+			<NearbyEnemyCombatMod>-15</NearbyEnemyCombatMod>
+			<NearbyEnemyCombatRange>1</NearbyEnemyCombatRange>
+		</Row>
+
+
+		<!-- ==========================		Stealth & 5th Gen Fighter Promotion 		========================================================= -->
+		<Row>
+			<Type>PROMOTION_WAW_STEALTH_FIGHTER</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_STEALTH_FIGHTER</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_STEALTH_FIGHTER_HELP</Help>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_STEALTH_FIGHTER</PediaEntry>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+
+			<IconAtlas>WAW_PROMOTION_ATLAS</IconAtlas>
+			<PortraitIndex>6</PortraitIndex>
+
+			<AirSweepCapable>true</AirSweepCapable>
+			<AirSweepCombatModifier>50</AirSweepCombatModifier>
+			<InterceptChanceChange>100</InterceptChanceChange>
+			<Recon>true</Recon>
+			<InterceptionDefenseDamageModifier>-75</InterceptionDefenseDamageModifier>
+			<EvasionChange>100</EvasionChange>
+			<RangedDefenseMod>125</RangedDefenseMod>
+			<VisibilityChange>5</VisibilityChange>
+			<CanMoveAfterAttacking>1</CanMoveAfterAttacking>
+			<ExtraAttacks>1</ExtraAttacks>
+		</Row>
+
+
+		<!-- ==========================		UAV Promotion 		========================================================= -->
+		<Row>
+			<Type>PROMOTION_WAW_UAV</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_UAV</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_UAV_HELP</Help>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_UAV</PediaEntry>
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+
+			<IconAtlas>WAW_PROMOTION_ATLAS</IconAtlas>
+			<PortraitIndex>11</PortraitIndex>
+
+			<NoCapture>1</NoCapture>														<!-- Specific UAV Abilities-->
+			<CanMoveAfterAttacking>1</CanMoveAfterAttacking>
+			<Recon>1</Recon>
+			<CanMoveAllTerrain>true</CanMoveAllTerrain>
+			<OnlyDefensive>1</OnlyDefensive>
+			<FlatMovementCost>true</FlatMovementCost>
+			<HoveringUnit>true</HoveringUnit>
+			<NoDefensiveBonus>true</NoDefensiveBonus>
+		</Row>
+		
+		<!-- ==========================		Wild Weasel Fighter Promotion 		========================================================= -->
+		<Row>
+			<Type>PROMOTION_WAW_WILD_WEASEL</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_WILD_WEASEL</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_WILD_WEASEL_HELP</Help>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_WILD_WEASEL</PediaEntry>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>true</CannotBeChosen>
+			<LostWithUpgrade>true</LostWithUpgrade>
+
+			<IconAtlas>WAW_PROMOTION_ATLAS</IconAtlas>
+			<PortraitIndex>12</PortraitIndex>
+
+			<AirSweepCapable>true</AirSweepCapable>
+			<InterceptChanceChange>100</InterceptChanceChange>
+			<Recon>true</Recon>
+			<InterceptionDefenseDamageModifier>-75</InterceptionDefenseDamageModifier>
+			<EvasionChange>100</EvasionChange>
+			<RangedDefenseMod>150</RangedDefenseMod>
+		</Row>
+
+
+		<!-- ==========================		Winter Warriors Promotion  (for Ski Troops)		========================================================= -->
+		<Row>
+			<Type>PROMOTION_WAW_SKI_TROOP</Type>
+			<Description>TXT_KEY_PROMOTION_WAW_SKI_TROOP</Description>
+			<Help>TXT_KEY_PROMOTION_WAW_SKI_TROOP_HELP</Help>
+			<PediaEntry>TXT_KEY_PROMOTION_WAW_SKI_TROOP</PediaEntry>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<CannotBeChosen>false</CannotBeChosen>
+			<LostWithUpgrade>false</LostWithUpgrade>
+			<OrderPriority>7</OrderPriority>
+			<PromotionPrereqOr1>PROM_UNLOCK_LVL_4</PromotionPrereqOr1>
+
+			<IconAtlas>WAW_PROMOTION_ATLAS</IconAtlas>
+			<PortraitIndex>15</PortraitIndex>
+
+			<IgnoreZOC>true</IgnoreZOC>
+			<!--<EnemyRoute>1</EnemyRoute>-->
+			<ExtraWithdrawal>50</ExtraWithdrawal>
+			<NoCapture>1</NoCapture>
+			<CanMoveAfterAttacking>1</CanMoveAfterAttacking>
+			<!--<NoDefensiveBonus>1</NoDefensiveBonus>-->
+		</Row>		
+	</UnitPromotions>
+
+
+	<UnitPromotions_CivilianUnitType>
+		<Row>
+			<PromotionType>PROMOTION_WAW_MEDIC_1</PromotionType>
+			<UnitType>UNIT_WAW_GW_SUPPORT_3_2</UnitType>
+		</Row>
+
+		<Row>
+			<PromotionType>PROMOTION_WAW_MEDIC_2</PromotionType>
+			<UnitType>UNIT_WAW_WW2_SUPPORT_2</UnitType>
+		</Row>
+	</UnitPromotions_CivilianUnitType>
+
+
+	<UnitPromotions_Domains>
+		<Row>
+			<PromotionType>PROMOTION_WAW_MOAB</PromotionType>
+			<DomainType>DOMAIN_LAND</DomainType>
+			<Modifier>33</Modifier>
+		</Row>
+
+		<Row>																	<!--	New Promotion (V4)	-->
+			<PromotionType>PROMOTION_WAW_DIVINE_WIND</PromotionType>
+			<DomainType>DOMAIN_SEA</DomainType>
+			<Modifier>100</Modifier>
+		</Row>
+	</UnitPromotions_Domains>
+
+
+	<UnitPromotions_Features>
+		<Row>
+			<PromotionType>PROMOTION_WAW_MOBILE_SCOUT</PromotionType>
+			<FeatureType>FEATURE_FOREST</FeatureType>
+			<DoubleMove>1</DoubleMove>
+		</Row>		
+		<Row>
+			<PromotionType>PROMOTION_WAW_MOBILE_SCOUT</PromotionType>
+			<FeatureType>FEATURE_JUNGLE</FeatureType>
+			<DoubleMove>1</DoubleMove>
+		</Row>
+
+		<Row>
+			<PromotionType>PROMOTION_WAW_SKI_TROOP</PromotionType>
+			<FeatureType>FEATURE_FOREST</FeatureType>
+			<Defense>25</Defense>
+		</Row>
+	</UnitPromotions_Features>
+	
+	
+	<UnitPromotions_Terrains>
+		<Row>
+			<PromotionType>PROMOTION_WAW_MOBILE_SCOUT</PromotionType>
+			<TerrainType>TERRAIN_HILL</TerrainType>
+			<DoubleMove>1</DoubleMove>
+		</Row>
+
+		<Row>
+			<PromotionType>PROMOTION_WAW_SKI_TROOP</PromotionType>
+			<TerrainType>TERRAIN_SNOW</TerrainType>
+			<Attack>25</Attack>
+			<Defense>50</Defense>
+			<DoubleMove>1</DoubleMove>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_SKI_TROOP</PromotionType>
+			<TerrainType>TERRAIN_TUNDRA</TerrainType>
+			<Attack>25</Attack>
+			<Defense>50</Defense>
+			<DoubleMove>1</DoubleMove>
+		</Row>		
+	</UnitPromotions_Terrains>
+
+
+	<UnitPromotions_UnitClasses>
+		<Row>
+			<PromotionType>PROMOTION_WAW_STEALTH_FIGHTER</PromotionType>
+			<UnitClassType>UNITCLASS_ANTI_AIRCRAFT_GUN</UnitClassType>
+			<Attack>200</Attack>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_STEALTH_FIGHTER</PromotionType>
+			<UnitClassType>UNITCLASS_MOBILE_SAM</UnitClassType>
+			<Attack>500</Attack>
+		</Row>		
+		
+		<Row>
+			<PromotionType>PROMOTION_WAW_STEALTH_FIGHTER</PromotionType>
+			<UnitClassType>UNITCLASS_WAW_FW_ANTIAIR_3</UnitClassType>
+			<Attack>200</Attack>
+		</Row>
+	
+		<Row>
+			<PromotionType>PROMOTION_WAW_PLASMA_FIGHTER</PromotionType>
+			<UnitClassType>UNITCLASS_ANTI_AIRCRAFT_GUN</UnitClassType>
+			<Attack>300</Attack>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_PLASMA_FIGHTER</PromotionType>
+			<UnitClassType>UNITCLASS_MOBILE_SAM</UnitClassType>
+			<Attack>400</Attack>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_PLASMA_FIGHTER</PromotionType>
+			<UnitClassType>UNITCLASS_WAW_FW_ANTIAIR_3</UnitClassType>
+			<Attack>250</Attack>
+		</Row>
+
+		<Row>																			<!--  Wild Weasel = +600% vs WW1 & WW2 units -->
+			<PromotionType>PROMOTION_WAW_WILD_WEASEL</PromotionType>
+			<UnitClassType>UNITCLASS_ANTI_AIRCRAFT_GUN</UnitClassType>
+			<Attack>600</Attack>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_WILD_WEASEL</PromotionType>
+			<UnitClassType>UNITCLASS_WAW_WW2_ANTIAIR_1</UnitClassType>
+			<Attack>600</Attack>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_WILD_WEASEL</PromotionType>
+			<UnitClassType>UNITCLASS_WAW_WW2_ANTIAIR_2</UnitClassType>
+			<Attack>600</Attack>
+		</Row>
+		
+		<Row>																			<!--  Wild Weasel = +800% vs Cold War units -->
+			<PromotionType>PROMOTION_WAW_WILD_WEASEL</PromotionType>
+			<UnitClassType>UNITCLASS_MOBILE_SAM</UnitClassType>
+			<Attack>800</Attack>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_WILD_WEASEL</PromotionType>
+			<UnitClassType>UNITCLASS_WAW_CW_ANTIAIR_1</UnitClassType>
+			<Attack>800</Attack>
+		</Row>
+		
+		<Row>																			<!--  Wild Weasel = +500% vs Future War units -->
+			<PromotionType>PROMOTION_WAW_WILD_WEASEL</PromotionType>
+			<UnitClassType>UNITCLASS_WAW_FW_ANTIAIR_3</UnitClassType>
+			<Attack>500</Attack>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_WILD_WEASEL</PromotionType>
+			<UnitClassType>UNITCLASS_WAW_FW_ANTIAIR_1</UnitClassType>
+			<Attack>500</Attack>
+		</Row>
+	</UnitPromotions_UnitClasses>
+
+
+	<UnitPromotions_UnitCombatMods>
+		<Row>
+			<PromotionType>PROMOTION_WAW_STEALTH_FIGHTER</PromotionType>
+			<UnitCombatType>UNITCOMBAT_BOMBER</UnitCombatType>
+			<Modifier>150</Modifier>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_STEALTH_FIGHTER</PromotionType>
+			<UnitCombatType>UNITCOMBAT_HELICOPTER</UnitCombatType>
+			<Modifier>150</Modifier>
+		</Row>
+
+		<Row>
+			<PromotionType>PROMOTION_WAW_MOAB</PromotionType>
+			<UnitCombatType>UNITCOMBAT_ARCHER</UnitCombatType>
+			<Modifier>33</Modifier>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_MOAB</PromotionType>
+			<UnitCombatType>UNITCOMBAT_GUN</UnitCombatType>
+			<Modifier>33</Modifier>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_MOAB</PromotionType>
+			<UnitCombatType>UNITCOMBAT_HELICOPTER</UnitCombatType>
+			<Modifier>33</Modifier>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_MOAB</PromotionType>
+			<UnitCombatType>UNITCOMBAT_MELEE</UnitCombatType>
+			<Modifier>33</Modifier>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_MOAB</PromotionType>
+			<UnitCombatType>UNITCOMBAT_MOUNTED</UnitCombatType>
+			<Modifier>33</Modifier>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_MOAB</PromotionType>
+			<UnitCombatType>UNITCOMBAT_SIEGE</UnitCombatType>
+			<Modifier>33</Modifier>
+		</Row>
+
+
+		<Row>																						<!--	New Promotion (V4)	-->
+			<PromotionType>PROMOTION_WAW_DIVINE_WIND</PromotionType>
+			<UnitCombatType>UNITCOMBAT_ARMOR</UnitCombatType>
+			<Modifier>50</Modifier>
+		</Row>
+		
+
+		<Row>
+			<PromotionType>PROMOTION_WAW_PLASMA_FIGHTER</PromotionType>
+			<UnitCombatType>UNITCOMBAT_BOMBER</UnitCombatType>
+			<Modifier>150</Modifier>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_PLASMA_FIGHTER</PromotionType>
+			<UnitCombatType>UNITCOMBAT_HELICOPTER</UnitCombatType>
+			<Modifier>150</Modifier>
+		</Row>
+
+		<Row>
+			<PromotionType>PROMOTION_WAW_WILD_WEASEL</PromotionType>
+			<UnitCombatType>UNITCOMBAT_BOMBER</UnitCombatType>
+			<Modifier>150</Modifier>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_WILD_WEASEL</PromotionType>
+			<UnitCombatType>UNITCOMBAT_HELICOPTER</UnitCombatType>
+			<Modifier>150</Modifier>
+		</Row>
+
+		<Row>
+			<PromotionType>PROMOTION_WAW_HOVERCRAFT</PromotionType>
+			<UnitCombatType>UNITCOMBAT_ARMOR</UnitCombatType>
+			<Modifier>200</Modifier>
+		</Row>
+	</UnitPromotions_UnitCombatMods>
+
+
+	<UnitPromotions_UnitCombats>
+		<Row>
+			<PromotionType>PROMOTION_WAW_CARGO_II</PromotionType>
+			<UnitCombatType>UNITCOMBAT_SUBMARINE</UnitCombatType>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_CARGO_IV</PromotionType>
+			<UnitCombatType>UNITCOMBAT_SUBMARINE</UnitCombatType>
+		</Row>
+		<Row>
+			<PromotionType>PROMOTION_WAW_CARGO_VIII</PromotionType>
+			<UnitCombatType>UNITCOMBAT_SUBMARINE</UnitCombatType>
+		</Row>
+
+		<Row>
+			<PromotionType>PROMOTION_WAW_MOTORIZED_INFANTRY</PromotionType>
+			<UnitCombatType>UNITCOMBAT_GUN</UnitCombatType>
+		</Row>
+	</UnitPromotions_UnitCombats>
+	
+
+	<Language_en_US>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_CARGO_I">
+			<Text>Can Carry 1 Cargo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_CARGO_I_HELP">
+			<Text>Can Carry 1 Cargo</Text>
+		</Row>
+		
+		<Row Tag="TXT_KEY_PROMOTION_WAW_CARGO_II">
+			<Text>Can Carry 2 Cargo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_CARGO_II_HELP">
+			<Text>Can Carry 2 Cargo</Text>
+		</Row>
+		
+		<Row Tag="TXT_KEY_PROMOTION_WAW_CARGO_III">
+			<Text>Can Carry 3 Cargo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_CARGO_III_HELP">
+			<Text>Can Carry 3 Cargo</Text>
+		</Row>
+	
+		<Row Tag="TXT_KEY_PROMOTION_WAW_CARGO_IV">
+			<Text>Can Carry 4 Cargo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_CARGO_IV_HELP">
+			<Text>Can Carry 4 Cargo</Text>
+		</Row>
+		
+		<Row Tag="TXT_KEY_PROMOTION_WAW_CARGO_VI">
+			<Text>Can Carry 6 Cargo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_CARGO_VI_HELP">
+			<Text>Can Carry 6 Cargo</Text>
+		</Row>
+	
+		<Row Tag="TXT_KEY_PROMOTION_WAW_CARGO_VIII">
+			<Text>Can Carry 8 Cargo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_CARGO_VIII_HELP">
+			<Text>Can Carry 8 Cargo</Text>
+		</Row>
+		
+		<Row Tag="TXT_KEY_PROMOTION_WAW_CARGO_XV">
+			<Text>Can Carry 15 Cargo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_CARGO_XV_HELP">
+			<Text>Can Carry 15 Cargo</Text>
+		</Row>
+		
+		<Row Tag="TXT_KEY_PROMOTION_SUBORBITAL_EVASION">
+			<Text>Suborbital Bomber Evasion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_SUBORBITAL_EVASION_HELP">
+			<Text>85% chance of evading interception.</Text>
+		</Row>
+		
+
+		<Update>
+			<Where Tag="TXT_KEY_UNIT_HELP_SUBMARINE"/>
+			<Set Text="Invisible to all Units except Destroyers, Missile Cruisers and other Submarines, or until it attacks or is adjacent to another unit. Can cause major damage to other ships if they get into range without being seen. Can carry 1 missile when Advanced Ballistics has been discovered."/>
+		</Update>
+
+
+		<!--     Apocalypse Class Promotion	    -->
+		<Row Tag="TXT_KEY_PROMOTION_WAW_APOCALYPSE_CLASS">
+			<Text>Apocalypse Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_APOCALYPSE_CLASS_HELP">
+			<Text>Terrifies nearby enemies, reducing their Combat Strength 33%. Increases healing rates of friendly units. Experience gain +100%. Can carry two missiles.</Text>
+		</Row>
+
+
+		<!--     Divine Wind Promotion (V4)	    -->
+		<Row Tag="TXT_KEY_PROMOTION_WAW_DIVINE_WIND">
+			<Text>Divine Wind Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_PROMOTION_WAW_DIVINE_WIND_HELP">
+			<Text>
+				Adds +100% Combat Strength vs Ships, +50% Combat Strength vs Armor Units. Earn points toward a Golden Age for each enemy unit killed.
+			</Text>
+		</Row>
+
+
+		<!--     Hovercraft Promotion	    -->
+		<Row Tag="TXT_KEY_PROMOTION_WAW_HOVERCRAFT">
+			<Text>Hovercraft Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_HOVERCRAFT_HELP">
+			<Text>Bonus vs. Tanks +200%. Ignores terrain costs, but receives no defensive bonus from terrain. Cannot capture Cities.</Text>
+		</Row>
+
+
+		<!--     Medic 1 Promotion    -->		
+		<Row Tag="TXT_KEY_PROMOTION_WAW_MEDIC_1">
+			<Text>Field Medic Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_MEDIC_1_HELP">
+			<Text>Units in the same tile heal 10 additional HP per turn.</Text>
+		</Row>
+		
+
+		<!--     Medic 2 Promotion    -->		
+		<Row Tag="TXT_KEY_PROMOTION_WAW_MEDIC_2">
+			<Text>Combat Medic Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_MEDIC_2_HELP">
+			<Text>Units in the same tile heal 15 additional HP per turn. Adjacent units heal an extra 10 HP per turn.</Text>
+		</Row>
+		
+		
+
+		<!--     Mercenary Promotion    -->
+		<Row Tag="TXT_KEY_PROMOTION_WAW_MERCENARY">
+			<Text>Non Olet Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_MERCENARY_HELP">
+			<Text>Pillaging does not take movement points and unit heals when Pillaging. Steal gold equal to 25% of the damage inflicted on a city.[NEWLINE][NEWLINE]Does not benefit from Great General bonuses.</Text>
+		</Row>
+
+
+		<!--     Mobile Scout Promotion    -->
+		<Row Tag="TXT_KEY_PROMOTION_WAW_MOBILE_SCOUT">
+			<Text>Saber Es Poder Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_MOBILE_SCOUT_HELP">
+			<Text>
+				Ignores enemy ZOC. May use enemy Roads and Railroads. Double movement on Forest, Hills, and Jungle. Unit will attempt to withdraw when faced with a melee attack. May move after attack. Unable to capture cities. No terrain defensive bonuses.
+			</Text>
+		</Row>
+
+
+		<!--     Stealth Fighter (F-35) Promotion	    -->
+		<Row Tag="TXT_KEY_PROMOTION_WAW_STEALTH_FIGHTER">
+			<Text>Nighthawk Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_STEALTH_FIGHTER_HELP">
+			<Text>Extra visibility and two attacks per turn. Significantly reduced damage from ground and air attacks. Extra damage against anti-air units: +200% vs. AA Gun and advanced SAMs, +500% vs. Mobile SAM units.</Text>
+		</Row>
+		
+
+		<!--     MOAB Promotion - Mother of All Bombs	    -->
+		<Row Tag="TXT_KEY_PROMOTION_WAW_MOAB">
+			<Text>Daisy Cutter Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_MOAB_HELP">
+			<Text>+66% Combat Strength against non-Armor Land Units, +33% vs Armor Units, and +33% VS Cities. Reduced damage taken from interception by 50%.</Text>
+		</Row>
+
+
+		<!--     Motorized Infantry Promotion (V4)    -->
+		<Row Tag="TXT_KEY_PROMOTION_WAW_MOTORIZED_INFANTRY">
+			<Text>Motorized Infantry</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_MOTORIZED_INFANTRY_HELP">
+			<Text>
+				Allows Infantry units to use enemy Roads and Railroads.
+			</Text>
+		</Row>
+
+
+		<!--     Suborbital Bomber Promotion	    -->
+		<Row Tag="TXT_KEY_PROMOTION_WAW_SUBORBITAL_EVASION">
+			<Text>Ad Astra Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_SUBORBITAL_EVASION_HELP">
+			<Text>+100% chance of evading interception. +33% bonus attacking cities. +6 sight range. 6 tiles in every direction always visible.</Text>
+		</Row>
+
+		
+		<!--     Plasma Fighter Promotion	    -->
+		<Row Tag="TXT_KEY_PROMOTION_WAW_PLASMA_FIGHTER">
+			<Text>Per Scintillam Flamma Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_PLASMA_FIGHTER_HELP">
+			<Text>Extra visibility, two attacks per turn, and greatly reduced damage from ground and air attacks. Provides extra damage against anti-air units: +300% vs. AA Gun, +400% vs. Mobile SAM, and +250% vs. advanced SAM units.</Text>
+		</Row>
+
+
+		<!--     Severe City Penalty Promotion	    -->
+		<Row Tag="TXT_KEY_PROMOTION_WAW_SEVERE_CITY_PENALTY">
+			<Text>Penalty Attacking Cities (90)</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_SEVERE_CITY_PENALTY_HELP">
+			<Text>90% Penalty Attacking Cities.</Text>
+		</Row>
+	
+
+		<!--     SF Promotion	    -->
+		<Row Tag="TXT_KEY_PROMOTION_WAW_SPECIAL_FORCES">
+			<Text>De Oppresso Liber Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_SPECIAL_FORCES_HELP">
+			<Text>Can Paradrop up to 15 Tiles. Enemy units receive -15% [ICON_STRENGTH] Combat Strength when adjacent to any unit with this promotion. Pillaging does not take movement points and unit heals when Pillaging.</Text>
+		</Row>
+		
+
+		<!--     UAV Promotion	    -->
+		<Row Tag="TXT_KEY_PROMOTION_WAW_UAV">
+			<Text>Videre Sine Videri Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_UAV_HELP">
+			<Text>May move after attacking, see 6 tiles in all directions, move over all terrain, and all tiles cost 1 move. It receives no defensive terrain bonuses and is unable to capture cities.</Text>
+		</Row>
+		
+
+		<!--     Wild Weasel Promotion	    -->
+		<Row Tag="TXT_KEY_PROMOTION_WAW_WILD_WEASEL">
+			<Text>YGBSM Promotion</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_WILD_WEASEL_HELP">
+			<Text>Provides extra damage against anti-air units: +600% vs. World War Eras AA Units, +800% vs. Cold War Era AA Units, and +500% vs. Future War Era AA Units. Greatly reduced damage from ground and air attacks.</Text>
+		</Row>
+
+
+		<!--     Ski Troops/Winter Warriors Promotion    -->
+		<Row Tag="TXT_KEY_PROMOTION_WAW_SKI_TROOP">
+			<Text>Winter Warriors</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_WAW_SKI_TROOP_HELP">
+			<Text>
+				Ignores enemy ZOC. Double movement, +25% attack and +50% defense strength in Snow and Tundra tiles. Additional +25% defense strength in Forest tiles. Unit will attempt to withdraw when faced with a melee attack. May move after attack. Unable to capture cities.
+			</Text>
+		</Row>
+	
+	</Language_en_US>
+
+
+</GameData>

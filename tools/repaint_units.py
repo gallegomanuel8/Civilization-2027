@@ -17,6 +17,9 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gr2_retexture as gr2
 import gr2_mesh as gm
+import gr2_build as gb
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "ships"))
+import shipgen as sg
 
 PROJ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MOD = os.path.join(PROJ, "Earth 2027 Civilizations (v 1)")
@@ -378,8 +381,11 @@ def ef18(t, frame):            # F/A-18 de la US Navy -> EF-18 del Ejercito del 
 
 # (nombre, funcion, art define original, textura original a sustituir)
 REPAINTS = [
-    ("ES_F100", f100, "ART_DEF_UNIT_AB_CLASS_DESTROYER888", "ArleighBurke_DIFF.dds"),
-    ("ES_F110", f110, "ART_DEF_UNIT_TYPE45_CLASS", "type45.dds"),
+    # F-100 y F-110: modelos propios generados con tools/shipgen.py (tools/ships/f100.py y f110.py) sobre el esqueleto
+    # y las animaciones de la plantilla. La F-100 usa la plantilla del Arleigh Burke, que el juego dibuja con Scale 0.1
+    # en vez de 0.12: se escala x1.2 y se centra como el original para que las dos fragatas salgan del mismo tamaño.
+    ("ES_F100", None, "ART_DEF_UNIT_AB_CLASS_DESTROYER888", "ArleighBurke_DIFF.dds", {"ship": ("f100", 1.2, 31.4)}),
+    ("ES_F110", None, "ART_DEF_UNIT_TYPE45_CLASS", "type45.dds", {"ship": ("f110", 1.0, None)}),
     ("ES_JCI", jci, "ART_DEF_UNIT_DDH_HYUGA", "AAS_diffJAPAN.dds"),
     ("ES_F35B", f35b, "ART_DEF_UNIT_F35_LIGHTNING_II55", "F-35_DIFF.dds"),
     ("ES_EUROFIGHTER", eurofighter, "ART_DEF_UNIT_FIGHTER_EUROFIGHTERUE", "EurofighterGermany.dds"),
@@ -467,7 +473,7 @@ def main():
         else:
             frame = lambda pt, g=gr2_src, s=tex.size, **kw: gm.text_frame(g, s, pt, **kw)[:2]
             frame.gr2, frame.tex = gr2_src, tex_name
-            res = fn(tex, frame)
+            res = fn(tex, frame) if fn else None
             if res is not None: tex = res                     # el repintado puede cambiar el tamano de la textura
         names = [os.path.basename(s.replace("\\", "/")) for s in gr2.strings(gr2_src) if s.lower().endswith(".dds")]
         # la textura que usa el motor es la del material FireGrafix (la misma que carga el .fxsxml);
@@ -476,6 +482,18 @@ def main():
         assert inner, (name, tex_name, names)
         dds = unique_name(name, len(inner))
         gr2.retexture(gr2_src, os.path.join(OUT, f"{name}.gr2"), inner, dds)
+        if ex.get("ship") and not PROBE:                  # modelo generado: malla y textura nuevas
+            import importlib
+            mod_name, k, yc = ex["ship"]; ship_mod = importlib.import_module(mod_name)
+            s = ship_mod.build()
+            verts, tris, charts, dens = sg.build_uv(s, 2048)
+            tex = sg.paint(s, charts, dens, 2048, extra=ship_mod.extra, colours=getattr(ship_mod, "COLOURS", None))
+            if k != 1.0 or yc is not None:
+                y0 = (-265.0 + 184.0) / 2
+                for v in verts:
+                    x, y, z = v["pos"]; v["pos"] = (x * k, (y - y0) * k + (yc if yc is not None else y0), z * k)
+            gb.replace_mesh(os.path.join(OUT, f"{name}.gr2"), os.path.join(OUT, f"{name}.gr2"), verts, tris)
+            print(f"    {name}: modelo generado ({len(tris)} triangulos, textura 2048)")
         save_dds_rgba(tex, os.path.join(OUT, dds))
         for old2, make in (ex.get("also") or {}).items():    # otras texturas del material (p. ej. el SREF)
             inner2 = next(n for n in names if n.lower() == old2.lower())

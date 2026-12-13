@@ -1,5 +1,5 @@
 <Asset>
-	<Mesh file="Rafale.gr2"/>
+	<Mesh file="E22_Rafale.gr2"/>
 	<Animation file="JetFighter_Run.gr2" ec="1400"/>
 	<Animation file="JetFighter_Idle.gr2" ec="1000"/>
 	<Animation file="JetFighter_Attack_Air.gr2" ec="1100"/>
@@ -8,7 +8,7 @@
 	<Animation file="JetFighter_DeathA_Idle.gr2" ec="1220"/>
 	<Animation file="JetFighter_DeathB.gr2" ec="2200"/>
 	<Animation file="JetFighter_DeathB_Idle.gr2" ec="2220"/>
-	<Texture file="E22_Rafale_diff.dds"/>
+	<Texture file="Rafale_dE22.dds"/>
 	<Texture file="Rafale_sref.dds"/>
 	<Texture file="Unit_Environment_Dull.dds"/>
 	<Texture file="Unit_Environment_Sharp.dds"/>

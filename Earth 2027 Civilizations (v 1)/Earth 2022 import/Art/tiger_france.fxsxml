@@ -18,7 +18,7 @@
 	<Animation file="HelicopterGunship_DeathA_Idle.gr2" ec="1220"/>
 	<Animation file="HelicopterGunship_DeathB.gr2" ec="2200"/>
 	<Animation file="HelicopterGunship_DeathB_Idle.gr2" ec="2220"/>
-	<Texture file="E22_Tiger_diff.dds"/>
+	<Texture file="Tiger_dE22.dds"/>
 	<Texture file="Tiger_SREF.dds"/>
 	<Texture file="Unit_Environment_Dull.dds"/>
 	<Texture file="Unit_Environment_Sharp.dds"/>

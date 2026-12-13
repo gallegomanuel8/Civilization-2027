@@ -57,7 +57,7 @@
 			<XPValueAttack>3</XPValueAttack>
 			<XPValueDefense>3</XPValueDefense>
 			<Conscription>7</Conscription>
-			<UnitArtInfo>ART_DEF_UNIT_FV510_WARRIOR</UnitArtInfo>
+			<UnitArtInfo>ART_DEF_UNIT_ES_PIZARRO</UnitArtInfo>
 			<UnitFlagIconOffset>73</UnitFlagIconOffset>
 			<IconAtlas>MODERN_SPAIN_UNIT_ATLAS</IconAtlas>
 			<PortraitIndex>1</PortraitIndex>
@@ -87,7 +87,7 @@
 			<XPValueAttack>3</XPValueAttack>
 			<XPValueDefense>3</XPValueDefense>
 			<Conscription>7</Conscription>
-			<UnitArtInfo>ART_DEF_UNIT_MECHANIZED_INFANTRY</UnitArtInfo>
+			<UnitArtInfo>ART_DEF_UNIT_ES_DRAGON</UnitArtInfo>
 			<UnitFlagIconOffset>73</UnitFlagIconOffset>
 			<PortraitIndex>2</PortraitIndex>
 			<IconAtlas>MODERN_SPAIN_UNIT_ATLAS</IconAtlas>
@@ -120,7 +120,7 @@
 			<XPValueAttack>3</XPValueAttack>
 			<XPValueDefense>3</XPValueDefense>
 			<Conscription>7</Conscription>
-			<UnitArtInfo>ART_DEF_UNIT_CENTAURO</UnitArtInfo>
+			<UnitArtInfo>ART_DEF_UNIT_ES_CENTAURO</UnitArtInfo>
 			<UnitFlagAtlas>WAW_UNIT_FLAG_ATLAS_C</UnitFlagAtlas>
 			<UnitFlagIconOffset>6</UnitFlagIconOffset>
 			<PortraitIndex>3</PortraitIndex>
@@ -159,7 +159,7 @@
 			<XPValueDefense>3</XPValueDefense>
 			<ShowInPedia>1</ShowInPedia>
 			<MoveRate>WHEELED</MoveRate>
-			<UnitArtInfo>ART_DEF_UNIT_WAW_CW_SUPPORT_1</UnitArtInfo>
+			<UnitArtInfo>ART_DEF_UNIT_ES_M109</UnitArtInfo>
 			<IconAtlas>MODERN_SPAIN_UNIT_ATLAS</IconAtlas>
 			<PortraitIndex>4</PortraitIndex>
 			<UnitFlagAtlas>WAW_UNIT_FLAG_ATLAS_B</UnitFlagAtlas>
@@ -352,7 +352,7 @@
 			<CombatLimit>0</CombatLimit>
 			<XPValueAttack>3</XPValueAttack>
 			<XPValueDefense>2</XPValueDefense>
-			<UnitArtInfo>ART_DEF_UNIT_EUROCOPTER</UnitArtInfo>
+			<UnitArtInfo>ART_DEF_UNIT_ES_NH90</UnitArtInfo>
 			<UnitFlagIconOffset>75</UnitFlagIconOffset>
 			<IconAtlas>MODERN_SPAIN_UNIT_ATLAS</IconAtlas>
 			<PortraitIndex>10</PortraitIndex>
@@ -380,7 +380,7 @@
 			<AdvancedStartCost>70</AdvancedStartCost>
 			<XPValueAttack>3</XPValueAttack>
 			<XPValueDefense>2</XPValueDefense>
-			<UnitArtInfo>ART_DEF_UNIT_UAV</UnitArtInfo>
+			<UnitArtInfo>ART_DEF_UNIT_ES_PREDATOR</UnitArtInfo>
 			<IconAtlas>MODERN_SPAIN_UNIT_ATLAS</IconAtlas>
 			<PortraitIndex>11</PortraitIndex>
 			<UnitFlagAtlas>WAW_UNIT_FLAG_ATLAS_C</UnitFlagAtlas>
@@ -584,7 +584,7 @@
 			<CombatLimit>0</CombatLimit>
 			<XPValueAttack>3</XPValueAttack>
 			<XPValueDefense>2</XPValueDefense>
-			<UnitArtInfo>ART_DEF_UNIT_UAV</UnitArtInfo>
+			<UnitArtInfo>ART_DEF_UNIT_ES_SCANEAGLE</UnitArtInfo>
 			<IconAtlas>MODERN_SPAIN_UNIT_ATLAS</IconAtlas>
 			<PortraitIndex>17</PortraitIndex>
 			<UnitFlagIconOffset>35</UnitFlagIconOffset>

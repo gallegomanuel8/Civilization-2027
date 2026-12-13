@@ -20,6 +20,8 @@ Genera "Earth 2027 Civilizations (v 1)/Earth 2022 import/" y lo registra en el .
 """
 import glob, hashlib, os, re, shutil, sys
 from xml.sax.saxutils import escape
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gr2_retexture as gr2
 
 PROJ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MOD = os.path.join(PROJ, "Earth 2027 Civilizations (v 1)")
@@ -98,11 +100,12 @@ ASSIGN = [
     # (art_only: solo el modelo 3D; se conservan los iconos con fotos reales espanolas)
     ("MODERN_SPAIN", "MODERN_ARMOR", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_LEOPARDO"}}),   # Leopard 2 real con banderas (tools/repaint_units.py)
     ("MODERN_SPAIN", "JET_FIGHTER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_EUROFIGHTER"}}),
-    ("MODERN_SPAIN", "HELICOPTER_GUNSHIP", "EUROCOPTER_TIGER22", None, {"art_only": True}),
+    ("MODERN_SPAIN", "HELICOPTER_GUNSHIP", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_TIGRE"}}),   # Tiger de Earth 2022 repintado como Tigre HAD-E
     ("MODERN_SPAIN", "STEALTH_FIGHTER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_F35B"}}),
     ("MODERN_SPAIN", "NAVAL_FIGHTER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_HARRIER"}}),
     ("MODERN_SPAIN", "EXTRA_JET_FIGHTER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_EF18"}}),
-    ("MODERN_SPAIN", "MOBILE_SAM", "MODERN_MOBILE_SAM888ALLIED", None, {"art_only": True}),
+    ("MODERN_SPAIN", "MOBILE_SAM", "MODERN_MOBILE_SAM888ALLIED", None, {"art_only": True, "art": "ART_DEF_UNIT_ES_ROLAND"}),   # unica antiaerea: Roland/AMX-30 repintado
+    ("MODERN_SPAIN", "MBT", None, None, {"art": "ART_DEF_UNIT_ES_M60"}),   # M60 compartido con otras civs: copia espanola con el M60 repintado
     ("MODERN_SPAIN", "MISSILE_DESTROYER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_F110"}}),  # F-110: Type 45 repintado (tools/repaint_units.py)
     ("MODERN_SPAIN", "MISSILE_CRUISER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_F100"}}),   # F-100: Arleigh Burke repintado (tools/repaint_units.py)
     ("MODERN_SPAIN", "HELICOPTER_CARRIER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_JCI"}}),  # Hyuga repintado como L-61
@@ -289,10 +292,31 @@ def main():
         if k.endswith((".fxsxml", ".ftsxml", ".fsmxml", ".xml")):
             for ref in re.findall(r'[\w\-. /\\]+?\.(?:gr2|dds|fxsxml|ftsxml|fsmxml|dge|tga)', rd(p), re.I):
                 todo.append(os.path.basename(ref.replace("\\", "/")).strip())
+        elif k.endswith(".gr2"):                                # texturas que nombra el propio modelo (p. ej. la del
+            for s in gr2.strings(p):                            # modelo danado, *_dmg_diff.dds, que el .fxsxml no lista)
+                if s.lower().endswith(".dds"): todo.append(os.path.basename(s.replace("\\", "/")).strip())
     rename_file = {}
     for k, p in files.items():
         if k in our_files and md5(our_files[k]) != md5(p):
             rename_file[k] = "E22_" + os.path.basename(p)
+    # una textura renombrada que nombra un .gr2 por dentro: el nombre nuevo debe tener la misma longitud
+    # (el .gr2 no admite cambiar la longitud) y se reescribe el .gr2 con tools/gr2_retexture.py
+    gr2_names = {f: {os.path.basename(s.replace("\\", "/")) for s in gr2.strings(q) if s.lower().endswith(".dds")}
+                 for f, q in files.items() if f.endswith(".gr2")}
+    taken = set(our_files) | set(files) | {v.lower() for v in rename_file.values()}
+    gr2_fix = {}                                               # gr2 -> [(nombre interno, nombre nuevo)]
+    for k in list(rename_file):
+        users = [f for f, ns in gr2_names.items() if k in {n.lower() for n in ns}]
+        if not k.endswith(".dds") or not users: continue
+        stem = os.path.basename(files[k])[:-4]
+        for i in range(100):
+            new = (stem[:-3] + "E%02d" % (22 + i) if len(stem) > 3 else stem) + ".dds"
+            if new.lower() not in taken: break
+        taken.add(new.lower()); rename_file[k] = new
+        for f in users:
+            inner = next(n for n in gr2_names[f] if n.lower() == k)
+            gr2_fix.setdefault(f, []).append((inner, new))
+            if f in our_files and f not in rename_file: rename_file[f] = "E22_" + os.path.basename(files[f])   # el modelo cambia: copia propia
     def fix_refs(t):
         for k, new in rename_file.items():
             t = re.sub(r'(?<![\w\-.])' + re.escape(k) + r'(?![\w])', new, t, flags=re.I)
@@ -305,6 +329,8 @@ def main():
             open(dst, "w", encoding="utf-8", newline="").write(fix_refs(open(p, encoding="utf-8", errors="ignore", newline="").read()))
         else:
             shutil.copyfile(p, dst)
+        for inner, new in gr2_fix.get(k, []):
+            gr2.retexture(dst, dst, inner, new)
         copied.append(dst)
 
     # --- 3. XML de arte y atlas
@@ -375,7 +401,7 @@ def main():
                 up_src = ours.classes.get(row["Class"], {}).get("DefaultUnit")
             rels += [("Unit_ClassUpgrades", dict(d, UnitType=new)) for tb, d in ours.rel.get(up_src or "", []) if tb == "Unit_ClassUpgrades"
                      and d.get("UnitClassType") != row["Class"]]
-            snd = [d for tb, d in e22.rel.get("UNIT_" + src, []) if tb == "UnitGameplay2DScripts"] or [d for tb, d in ours.rel.get(base, []) if tb == "UnitGameplay2DScripts"]
+            snd = [d for tb, d in e22.rel.get("UNIT_" + (src or ""), []) if tb == "UnitGameplay2DScripts"] or [d for tb, d in ours.rel.get(base, []) if tb == "UnitGameplay2DScripts"]
             rels += [("UnitGameplay2DScripts", dict(snd[0], UnitType=new))] if snd else []
             newunits.append((row, rels)); ovr.append((CIV, CLS, new))
             log.append(f"{civ:13} {cls:28} NUEVA {new} (stats de {base}, aspecto de {src}) = {nm}")

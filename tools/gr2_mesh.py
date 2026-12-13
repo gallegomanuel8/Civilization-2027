@@ -260,22 +260,22 @@ if __name__ == "__main__" and len(sys.argv) > 4 and sys.argv[1] == "--frame":
     pass
 
 # ----------------------------------------------------------------------------- vista previa
-def render(gr2_path, tex, view=(1, 0, 0), up=None, size=700, meshes=None, only=None):
+def render(gr2_path, tex, view=(1, 0, 0), up=None, size=700, meshes=None, only=None, uvbuf=False):
     """Dibuja el modelo con su textura (PIL.Image) en proyeccion ortografica, mirando desde la direccion 'view'
     (vector desde el modelo hacia la camara). 'only': filtro de mallas por nombre. Devuelve una imagen RGB."""
     import numpy as np
     from PIL import Image
     ms = meshes or Granny(gr2_path).meshes()
     ms = [m for m in ms if m["uv"] and (only is None or only(m))]
-    P = np.array([p for m in ms for p in m["pos"]], float)
+    P = np.array([p for m in ms for p in m["pos"]], float); P = P[np.isfinite(P).all(1)]
     ext = P.max(0) - P.min(0)
     if up is None: up = 2 if ext[2] < ext[1] else 1
     U = np.eye(3)[up]; V = np.array(view, float); V /= np.linalg.norm(V)
     R = np.cross(U, V); R /= np.linalg.norm(R); U = np.cross(V, R)
     pr = P @ np.stack([R, U]).T
-    lo, hi = pr.min(0), pr.max(0); sc = (size - 20) / max(hi - lo)
+    lo, hi = np.nanmin(pr, 0), np.nanmax(pr, 0); sc = (size - 20) / max(hi - lo)
     Wd, Ht = int((hi - lo)[0] * sc) + 20, int((hi - lo)[1] * sc) + 20
-    img = np.full((Ht, Wd, 3), 40, np.uint8); zb = np.full((Ht, Wd), -1e30)
+    img = np.full((Ht, Wd, 3), 40, np.uint8); zb = np.full((Ht, Wd), -1e30); ub = np.full((Ht, Wd, 2), np.nan)
     T = np.asarray(tex.convert("RGB")); th, tw = T.shape[:2]
     light = np.array([0.4, 0.8, 0.45]) @ np.stack([R, U, V]); light /= np.linalg.norm(light)
     for m in ms:
@@ -306,4 +306,7 @@ def render(gr2_path, tex, view=(1, 0, 0), up=None, size=700, meshes=None, only=N
             px = np.clip((u % 1) * tw, 0, tw - 1).astype(int); py = np.clip((v % 1) * th, 0, th - 1).astype(int)
             col = (T[py, px] * shade).astype(np.uint8)
             img[ya:yb, xa:xb][ok] = col[ok]; sub[ok] = z[ok]
-    return Image.fromarray(img)
+            ubs = ub[ya:yb, xa:xb]; ubs[ok] = np.stack([u % 1, v % 1], -1)[ok]
+    if uvbuf == "full":
+        return Image.fromarray(img), ub, zb
+    return (Image.fromarray(img), ub) if uvbuf else Image.fromarray(img)

@@ -271,6 +271,103 @@ def boinas(t, frame):    # Fuerzas especiales -> Boinas Verdes (MOE): boina verd
     flag_frame(out, pt, 12, 8, frame((pt[0] * t.width / N, pt[1] * t.height / N), up=2, want=lambda n, c: n[0] * c[0] > 0))
     return out
 
+def _tri_mask(gr2_path, tex_name, size, keep):
+    """Mascara (PIL 'L') de la textura: 255 donde caen triangulos del modelo para los que keep(altura_relativa) es cierto.
+    Solo mallas que usan 'tex_name'. Eje vertical Z."""
+    ms = [m for m in gm.Granny(gr2_path).meshes() if tex_name.lower() in m["textures"]]
+    zs = [p[2] for m in ms for p in m["pos"]]; lo, hi = min(zs), max(zs)
+    W, H = size; mk = Image.new("L", size, 0); d = ImageDraw.Draw(mk)
+    for m in ms:
+        for tri in m["tris"]:
+            h = (sum(m["pos"][i][2] for i in tri) / 3 - lo) / (hi - lo)
+            if keep(h): d.polygon([(m["uv"][i][0] * W, m["uv"][i][1] * H) for i in tri], fill=255)
+    return mk
+
+def _repaint(t, mask, colour_at, skip=lambda r, g, b: False):
+    """Sustituye el color de los pixeles de 'mask' por colour_at(x, y) conservando el detalle (relieve, paneles)
+    del original: luminancia / luminancia suavizada."""
+    from PIL import ImageFilter
+    W, H = t.size
+    L = t.convert("L"); Lb = L.filter(ImageFilter.GaussianBlur(max(2, W // 64)))
+    px, lp, lb, mp = t.load(), L.load(), Lb.load(), mask.load()
+    for y in range(H):
+        for x in range(W):
+            if not mp[x, y]: continue
+            r, g, b, a = px[x, y]; l = lp[x, y]
+            if l < 26 or l > 236 or skip(r, g, b): continue
+            k = max(0.55, min(1.45, l / max(1, lb[x, y]))) * max(0.75, min(1.12, (lb[x, y] / 120) ** 0.35))
+            c = colour_at(x, y)
+            px[x, y] = (min(255, int(c[0] * k)), min(255, int(c[1] * k)), min(255, int(c[2] * k)), a)
+
+def nato_camo(t, gr2_path, tex_name, min_h=0.3, seed=34):
+    """Camuflaje OTAN de tres colores del Ejercito de Tierra (verde, marron, negro) en casco y torre."""
+    import random
+    from PIL import ImageFilter
+    W, H = t.size; rnd = random.Random(seed)
+    def blobs(sd):
+        n = Image.new("L", (max(4, W // 20), max(4, H // 20)))
+        n.putdata([rnd.randrange(256) for _ in range(n.width * n.height)])
+        return n.resize((W, H), Image.BICUBIC).filter(ImageFilter.GaussianBlur(W // 90 + 1))
+    n1, n2 = blobs(1), blobs(2)
+    def q(img, f):
+        v = sorted(img.get_flattened_data()); return v[int(len(v) * f)]
+    t1, t2 = q(n1, 0.62), q(n2, 0.82)
+    p1, p2 = n1.load(), n2.load()
+    GREEN, BROWN, BLACK = (80, 88, 56), (96, 76, 50), (40, 40, 35)
+    mask = _tri_mask(gr2_path, tex_name, t.size, lambda h: h >= min_h)
+    _repaint(t, mask, lambda x, y: BLACK if p2[x, y] > t2 else BROWN if p1[x, y] > t1 else GREEN,
+             skip=lambda r, g, b: b > r + 25 and b > g + 10)           # cristales / opticas azuladas
+
+def vehiculo(min_h, flags, fw, fh):
+    def fn(t, frame):
+        nato_camo(t, frame.gr2, frame.tex, min_h)
+        for pt in flags: flag_frame(t, pt, fw, fh, frame(pt, up=2))
+    return fn
+
+def famet(t, frame, roundels, r, colour=(70, 78, 58), up=2):   # helicopteros de las FAMET: verde oliva y escarapela
+    mask = Image.new("L", t.size, 255)
+    _repaint(t, mask, lambda x, y: colour, skip=lambda r_, g, b: b > r_ + 12 or (r_ > 150 and g < 90 and b < 90 and False))
+    for pt in roundels: roundel(t, pt, r)
+
+def tigre(t, frame):     # Tiger frances -> Tigre HAD-E: verde oliva y escarapela espanola donde estaba la francesa
+    famet(t, frame, [(213, 211)], 9)
+
+def decal(t, frame, view, up, frac, radius, kind="roundel", size=900):
+    """Pinta una calcomania proyectandola desde una vista del modelo: se renderiza el modelo, y cada pixel de pantalla
+    dentro del circulo (centro 'frac' = fraccion del ancho/alto de la vista, 'radius' = fraccion del ancho) escribe su
+    color en el texel que ve. Asi sale redonda aunque las coordenadas de textura esten deformadas."""
+    import numpy as np
+    ms = [m for m in gm.Granny(frame.gr2).meshes() if frame.tex.lower() in m["textures"]]
+    img, ub, zb = gm.render(frame.gr2, t, view, up=up, size=size, meshes=ms, uvbuf="full")
+    Hs, Ws = ub.shape[:2]; cx, cy = frac[0] * Ws, frac[1] * Hs; R = radius * Ws
+    W, H = t.size; px = t.load(); votes = {}
+    for y in range(int(cy - R) - 1, int(cy + R) + 2):
+        for x in range(int(cx - R) - 1, int(cx + R) + 2):
+            if not (0 <= x < Ws and 0 <= y < Hs) or np.isnan(ub[y, x, 0]): continue
+            d = ((x + 0.5 - cx) ** 2 + (y + 0.5 - cy) ** 2) ** 0.5 / R
+            if kind == "roundel":
+                if d > 1: continue
+                col = RED if d > 0.66 or d < 0.33 else YELLOW
+            else:                                           # bandera: rectangulo 3:2 con franja amarilla central
+                fx, fy = (x + 0.5 - cx) / R, (y + 0.5 - cy) / R
+                if abs(fx) > 1 or abs(fy) > 0.667: continue
+                col = YELLOW if abs(fy) < 0.333 else RED
+            u, v = ub[y, x]
+            k = (min(W - 1, int(u * W)), min(H - 1, int(v * H)))
+            votes.setdefault(k, {}).setdefault(col, 0); votes[k][col] += 1
+    for k, vs in votes.items():                           # varios pixeles de pantalla por texel: gana el color mayoritario
+        px[k] = max(vs, key=vs.get)
+
+def nh90(t, frame):      # UH-60 -> NH90 Caiman de las FAMET
+    t = t.resize((t.width * 2, t.height * 2), Image.BICUBIC)   # el fuselaje tiene pocos texeles: el doble de resolucion
+    famet(t, frame, [], 0)
+    for view, fx in (((1, 0, 0.3), 0.36), ((-1, 0, 0.3), 0.64)):     # escarapela en los dos costados de la cabina
+        decal(t, frame, view, 2, (fx, 0.55), 0.028, size=1400)
+    return t
+
+def dron(t, frame):      # drones (Ejercito del Aire / Armada): escarapela en las alas (mismos pixeles en las dos)
+    roundel(t, (130, 70), 6)
+
 def ef18(t, frame):            # F/A-18 de la US Navy -> EF-18 del Ejercito del Aire
     for box in ((92, 89, 144, 108), (192, 89, 244, 108)): erase(t, box, keep_black=False)     # estrella y barras (negras)
     for box in ((438, 60, 450, 79), (259, 57, 270, 76), (458, 12, 505, 48), (440, 60, 492, 100), (486, 58, 508, 100),
@@ -292,6 +389,17 @@ REPAINTS = [
      {"fx": "Units/Art/Leopard2.fxsxml", "src": E22_SRC}),      # modelo que Earth 2022 trae pero no usa
     ("ES_S81", s81, "ART_DEF_UNIT_SCORPENE_CLASS_SUBMARINE888", "Scorpene_diff.dds"),
     ("ES_BOINAS", boinas, "ART_DEF_UNIT_WAW_USA_SPECIAL_FORCES", "WAWUU_USA_SpecialForces_diff.dds"),
+    ("ES_CENTAURO", vehiculo(0.42, [(25, 15)], 16, 11), "ART_DEF_UNIT_CENTAURO", "B1Centauro_hull_D.dds"),
+    ("ES_PIZARRO", vehiculo(0.3, [(111, 495), (326, 462)], 18, 12), "ART_DEF_UNIT_FV510_WARRIOR", "FV510Warrior_diff.dds"),
+    ("ES_M109", vehiculo(0.3, [(85, 150)], 10, 7), "ART_DEF_UNIT_WAW_CW_SUPPORT_1", "WAW_CW_SPArty_diff.dds"),
+    ("ES_M60", vehiculo(0.3, [(41, 192)], 10, 7), "ART_DEF_UNIT_M60", "M60.dds"),
+    ("ES_DRAGON", vehiculo(0.4, [(141, 92)], 13, 9), None, "Type08.dds",
+     {"fx": "DPurdy/ART/Type08/Type08.fxsxml", "sql": ("DPurdy/ART/Atlases/CHI_Art_Defines.sql", "CHINA_TYPE08", "Type08.fxsxml")}),
+    ("ES_ROLAND", vehiculo(0.3, [(367, 388), (212, 236)], 20, 13), "ART_DEF_UNIT_MODERN_MOBILE_SAM888ALLIED", "RolandFrance.dds"),
+    ("ES_TIGRE", tigre, "ART_DEF_UNIT_EUROCOPTER_TIGER22", "Tiger_dE22.dds"),
+    ("ES_NH90", nh90, "ART_DEF_UNIT_UH60M_BLACKHAWK888", "Blackhawk.dds"),
+    ("ES_PREDATOR", dron, "ART_DEF_UNIT_WAW_CW_RECON_2", "WAW_CW_Predator_diff.dds"),
+    ("ES_SCANEAGLE", dron, "ART_DEF_UNIT_UAV", "UAV.dds"),
 ]
 # Modelos que un mod trae pero no usa: (nombre, art define cuya animacion/escala se copia, ficheros a copiar, .fxsxml)
 REUSE = [
@@ -340,11 +448,14 @@ def main():
     os.makedirs(OUT)
     for old in OLD_RELS:
         if os.path.isdir(os.path.join(MOD, old)): shutil.rmtree(os.path.join(MOD, old))
-    rows = load_art(); tables = {}; files = []
+    rows = load_art(); tables = {}; files = []; sqls = []
     for name, fn, src_art, tex_name, *extra in REPAINTS:
         ex = extra[0] if extra else {}
-        art, src_member = clone_art(rows, src_art, name, f"{name}.fxsxml")
-        fx_path = os.path.join(ex["src"], ex["fx"]) if ex.get("fx") else mod_file(model_of(rows, src_member))
+        if src_art:
+            art, src_member = clone_art(rows, src_art, name, f"{name}.fxsxml")
+        else:                     # arte definido por SQL en el mod de origen: se copian esas sentencias (ver mas abajo)
+            art, src_member = {}, None
+        fx_path = os.path.join(ex.get("src", MOD), ex["fx"]) if ex.get("fx") else mod_file(model_of(rows, src_member))
         find = (lambda n: os.path.join(os.path.dirname(fx_path), n)) if ex.get("src") else mod_file
         tex = Image.open(find(tex_name)).convert("RGBA")
         # En Civ V la textura va grabada dentro del .gr2: se crea un .gr2 propio cuyo material apunta a una
@@ -354,7 +465,9 @@ def main():
         gr2_src = find(os.path.basename(mesh))
         if PROBE: tex = probe(tex.size)
         else:
-            res = fn(tex, lambda pt, g=gr2_src, s=tex.size, **kw: gm.text_frame(g, s, pt, **kw)[:2])
+            frame = lambda pt, g=gr2_src, s=tex.size, **kw: gm.text_frame(g, s, pt, **kw)[:2]
+            frame.gr2, frame.tex = gr2_src, tex_name
+            res = fn(tex, frame)
             if res is not None: tex = res                     # el repintado puede cambiar el tamano de la textura
         names = [os.path.basename(s.replace("\\", "/")) for s in gr2.strings(gr2_src) if s.lower().endswith(".dds")]
         # la textura que usa el motor es la del material FireGrafix (la misma que carga el .fxsxml);
@@ -379,6 +492,13 @@ def main():
             fxs = fxs.replace(f'<Mesh file="{name}.gr2"/>', f'<Mesh file="{name}.gr2"/>\n\t<Texture file="{dds}"/>', 1)
         open(os.path.join(OUT, f"{name}.fxsxml"), "w", encoding="utf-8", newline="").write(fxs)
         files += [dds, f"{name}.gr2", f"{name}.fxsxml"]
+        if ex.get("sql"):
+            sql_src, token, model = ex["sql"]
+            stm = [s.strip() for s in open(os.path.join(MOD, sql_src), encoding="utf-8", errors="ignore").read().split(";") if f"'{'ART_DEF_UNIT_' + token}'" in s or f"'ART_DEF_UNIT_MEMBER_{token}'" in s]
+            stm = [s.replace(f"_{token}'", f"_{name}'").replace(f"'{model}'", f"'{name}.fxsxml'") for s in stm]
+            sql_name = f"{name}_Art.sql"
+            open(os.path.join(OUT, sql_name), "w", encoding="utf-8").write("-- Generado por tools/repaint_units.py a partir de " + sql_src + "\n" + ";\n\n".join(stm) + ";\n")
+            sqls.append(sql_name)
         print(f"  {name}: {os.path.basename(gr2_src)} [{inner}] -> {name}.gr2 [{dds}]")
         for tb, rs in art.items(): tables.setdefault(tb, []).extend(rs)
     for name, src_art, srcs, fx in REUSE:
@@ -394,9 +514,10 @@ def main():
     for rel in [OUT_REL] + OLD_RELS:
         t = re.sub(r'[ \t]*<File md5="[^"]*" import="\d">' + re.escape(rel) + r'/[^<]*</File>\r?\n', "", t)
         t = re.sub(r'[ \t]*<UpdateDatabase>' + re.escape(rel) + r'/[^<]*</UpdateDatabase>\r?\n', "", t)
-    ent = "".join(f'    <File md5="" import="1">{OUT_REL}/{n}</File>{nl}' for n in files) + f'    <File md5="" import="0">{OUT_REL}/CustomArt.xml</File>{nl}'
+    ent = "".join(f'    <File md5="" import="1">{OUT_REL}/{n}</File>{nl}' for n in files) + "".join(f'    <File md5="" import="0">{OUT_REL}/{n}</File>{nl}' for n in ["CustomArt.xml"] + sqls)
     t = t.replace("  </Files>", ent + "  </Files>", 1)
-    t = t.replace("    </OnModActivated>", f"      <UpdateDatabase>{OUT_REL}/CustomArt.xml</UpdateDatabase>{nl}    </OnModActivated>", 1)
+    upd = "".join(f"      <UpdateDatabase>{OUT_REL}/{n}</UpdateDatabase>{nl}" for n in ["CustomArt.xml"] + sqls)
+    t = t.replace("    </OnModActivated>", upd + "    </OnModActivated>", 1)
     open(mi, "w", encoding="utf-8-sig", newline="").write(t)
     print("ok", "(texturas de prueba)" if PROBE else "", [r[0] for r in REPAINTS] + [r[0] for r in REUSE])
 

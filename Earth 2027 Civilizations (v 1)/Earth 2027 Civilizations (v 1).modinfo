@@ -1294,7 +1294,7 @@
     <File md5="7EA29985F6307E0F1C8B3E6DD5B04FF8" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas80.dds</File>
     <File md5="7967F36D432165582B1C1BCFC88BCFA7" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas64.dds</File>
     <File md5="DB5B86A185012AA5F9EDB0CCF2D9DC8C" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas45.dds</File>
-    <File md5="5F61F8D9DECFB2C1E3E888740387078F" import="0">Spain (Feijoo)/Units.xml</File>
+    <File md5="7C7D11051344D64511461E783A0054F3" import="0">Spain (Feijoo)/Units.xml</File>
     <File md5="18F4DF1B66919A1831F83F8029358D2A" import="0">Spain (Feijoo)/UnitText.xml</File>
     <File md5="BC8E2A06769401474EFDEAD9A8F5ED70" import="1">civs (based on 2014 ones)/art/Leaders2027/Albanese_DOM.dds</File>
     <File md5="ACD2106CC7C015AB93A5FDCA7169DF78" import="1">civs (based on 2014 ones)/art/Leaders2027/Albanese_Leader.dds</File>
@@ -1408,10 +1408,41 @@
     <File md5="06017416A9F6280726A7645E7A1F64B4" import="1">Modelos personalizados/ESBOINAS_tex0000000000000000.dds</File>
     <File md5="71A906872AC29A5AD6E8D96E349F6691" import="1">Modelos personalizados/ES_BOINAS.gr2</File>
     <File md5="105DDCA462139F3069829FBDC7416F99" import="1">Modelos personalizados/ES_BOINAS.fxsxml</File>
+    <File md5="29202FB0D3C278B51BB4158BAD0CEB5D" import="1">Modelos personalizados/ESCENTAURO_tex000.dds</File>
+    <File md5="12886B56A8BFCC0D80AB3D8692E7675C" import="1">Modelos personalizados/ES_CENTAURO.gr2</File>
+    <File md5="38A0A8E199B5956DB6F778AE2E2B9387" import="1">Modelos personalizados/ES_CENTAURO.fxsxml</File>
+    <File md5="98AD6BE250C95CE279232AFA23FE8F87" import="1">Modelos personalizados/ESPIZARRO_tex0000.dds</File>
+    <File md5="A9D2E1754E1B5B7705454D8AB5CDFFEB" import="1">Modelos personalizados/ES_PIZARRO.gr2</File>
+    <File md5="002A25F1DD1F0CE79D1CA05A65BA39B7" import="1">Modelos personalizados/ES_PIZARRO.fxsxml</File>
+    <File md5="D74712B098FB91438678D6FB909C5AA9" import="1">Modelos personalizados/ESM109_tex00000000.dds</File>
+    <File md5="DC010EDC7FFE4E1BB2E3FB20820F311E" import="1">Modelos personalizados/ES_M109.gr2</File>
+    <File md5="E5FEE6DA6AAEF88DFACBCD17820E5B35" import="1">Modelos personalizados/ES_M109.fxsxml</File>
+    <File md5="40D4FE759189AE8A6830D551D08B2D06" import="1">Modelos personalizados/ESM.dds</File>
+    <File md5="0B2A804926491B599B2795A4AF51BAE1" import="1">Modelos personalizados/ES_M60.gr2</File>
+    <File md5="1E923B3D047A121FB858341F5579F794" import="1">Modelos personalizados/ES_M60.fxsxml</File>
+    <File md5="8F15386DCED57D2919811D6B5FABB624" import="1">Modelos personalizados/ESDRAG.dds</File>
+    <File md5="C4687B0D377F7743C21549A362A50FDC" import="1">Modelos personalizados/ES_DRAGON.gr2</File>
+    <File md5="BB8B8BF6B7D4B0BDF286EF8DA9ECB125" import="1">Modelos personalizados/ES_DRAGON.fxsxml</File>
+    <File md5="1E179E4E011726D6DB7718E5CC91590B" import="1">Modelos personalizados/ESROLAND_tex.dds</File>
+    <File md5="F34238C510660E08924B7ACC8C78B2FC" import="1">Modelos personalizados/ES_ROLAND.gr2</File>
+    <File md5="BF8A0762219BB5848B5FDDAAD90A7F16" import="1">Modelos personalizados/ES_ROLAND.fxsxml</File>
+    <File md5="CABC99265B3B208E12DD623FA5E28FCB" import="1">Modelos personalizados/ESTIGRE_te.dds</File>
+    <File md5="CDD1602F82976E4B8C4F630A3DEC683E" import="1">Modelos personalizados/ES_TIGRE.gr2</File>
+    <File md5="47386B5EEFA68EB7651CBECDFFB6A001" import="1">Modelos personalizados/ES_TIGRE.fxsxml</File>
+    <File md5="F05A012B2AE4B3E9DDEFF3BC46262455" import="1">Modelos personalizados/ESNH90_te.dds</File>
+    <File md5="733E8870034FD30FF87E2029255D226C" import="1">Modelos personalizados/ES_NH90.gr2</File>
+    <File md5="292B0AF833A7D46A6728DA48EACDB697" import="1">Modelos personalizados/ES_NH90.fxsxml</File>
+    <File md5="0583A3F2F36335A6AE545B9E4F41ADDB" import="1">Modelos personalizados/ESPREDATOR_tex000000.dds</File>
+    <File md5="84C428F8317A06330A52C56B34CBBD7E" import="1">Modelos personalizados/ES_PREDATOR.gr2</File>
+    <File md5="1255BBD5731D540AC3C256D0E28FD003" import="1">Modelos personalizados/ES_PREDATOR.fxsxml</File>
+    <File md5="FCBBEB488A64AE4F6A57F0E4F22573E5" import="1">Modelos personalizados/ESS.dds</File>
+    <File md5="40531A67378339AF4488F867E4A914BA" import="1">Modelos personalizados/ES_SCANEAGLE.gr2</File>
+    <File md5="14EB09C1B39756886E244394AB9D47D7" import="1">Modelos personalizados/ES_SCANEAGLE.fxsxml</File>
     <File md5="1652C8394017AD482A03697F925C1055" import="1">Modelos personalizados/Leopard2.fxsxml</File>
     <File md5="0C0C199ACCBEF0604974D82C13605FB1" import="1">Modelos personalizados/Leopard2.gr2</File>
     <File md5="29C76A1A48414AA06833D30A7D7D8340" import="1">Modelos personalizados/Leopard2.dds</File>
-    <File md5="2D3F6D14846ACBA99703FD7B6C274A51" import="0">Modelos personalizados/CustomArt.xml</File>
+    <File md5="954F8CC5750990F8D0F1EF1DAD17DDEA" import="0">Modelos personalizados/CustomArt.xml</File>
+    <File md5="2B8585F3CA0E6F8873DBE424729FCB7F" import="0">Modelos personalizados/ES_DRAGON_Art.sql</File>
     <File md5="23B37C0BA2F67E46D2B3901CF8189D26" import="1">Earth 2022 import/Art/052d.dds</File>
     <File md5="94D863879892693B445D2400AE9CC3EE" import="1">Earth 2022 import/Art/052d.fxsxml</File>
     <File md5="25CC6CD86524994715DA975E38B6D215" import="1">Earth 2022 import/Art/052d.gr2</File>
@@ -1422,6 +1453,8 @@
     <File md5="691295FB2BA9399EBE6D73138C102EB7" import="1">Earth 2022 import/Art/AASJAPAN.fxsxml</File>
     <File md5="DEBB5FCF7890BE5F25CE40EC7E77224C" import="1">Earth 2022 import/Art/AASJAPAN.gr2</File>
     <File md5="D5CECC54EFF038248D4799C466D6D84F" import="1">Earth 2022 import/Art/AAS_diffJAPAN.dds</File>
+    <File md5="0BB41A0DC736C36F65E60B0C7B15F7CB" import="1">Earth 2022 import/Art/AAS_dmg_diffJAPAN.dds</File>
+    <File md5="FA80C24AA4C433D7927B4D095194BB41" import="1">Earth 2022 import/Art/AAS_dmg_srefJAPAN.dds</File>
     <File md5="76874F0BD47892C8F5A9174A2A446FF1" import="1">Earth 2022 import/Art/AAS_srefJAPAN.dds</File>
     <File md5="06035EE60A708DD49B7014B61882E465" import="1">Earth 2022 import/Art/AH64Britain.dds</File>
     <File md5="528FE3FAEB8850E74EA19A3FBFB8310A" import="1">Earth 2022 import/Art/AH64Britain.fxsxml</File>
@@ -1457,28 +1490,26 @@
     <File md5="FE019CE247FE5929B1A6521871B4480D" import="1">Earth 2022 import/Art/Borei_Diffuse.dds</File>
     <File md5="DA2FE90D1BB858C1DB4BE8A222AAF189" import="1">Earth 2022 import/Art/Borei_Spec.dds</File>
     <File md5="91493112FB1CA0DC037DA243DED1CF4A" import="1">Earth 2022 import/Art/CobraIran.fxsxml</File>
-    <File md5="CDF4958BBFD03828A077D41DCCADE73B" import="1">Earth 2022 import/Art/CobraIran.gr2</File>
+    <File md5="8602034966403FEDB762073EEDC38A0B" import="1">Earth 2022 import/Art/CobraIran.gr2</File>
     <File md5="AB16DE23E23798B2DF3CB9D464C5165C" import="1">Earth 2022 import/Art/E22_Blackhawk.fxsxml</File>
     <File md5="0DBAEC7E7D08A0D11E21EC916D7D6F69" import="1">Earth 2022 import/Art/E22_Blackhawk.gr2</File>
     <File md5="0FBEDA9169CBE541B1BD57BA8A0818DB" import="1">Earth 2022 import/Art/E22_ChallengerII.fxsxml</File>
     <File md5="F5635007FE4502FB70F52F4EFE8C6322" import="1">Earth 2022 import/Art/E22_EurofighterUK.fxsxml</File>
-    <File md5="442DDD229A3CF7DC0D1AB8036130EDD1" import="1">Earth 2022 import/Art/E22_FA-18_diff.dds</File>
-    <File md5="E6C8DC956C54FBBED05F2E59B64EA1F4" import="1">Earth 2022 import/Art/E22_Kuznetsov.gr2</File>
+    <File md5="B3F709F918613FB8D1279BFB16F9A120" import="1">Earth 2022 import/Art/E22_FA-18.gr2</File>
+    <File md5="07C76B5B85456EA6B2812BC0E16A3B3C" import="1">Earth 2022 import/Art/E22_Kuznetsov.gr2</File>
+    <File md5="D085FE0D53DB130A50CBC73A33B5FB94" import="1">Earth 2022 import/Art/E22_M1Abrams.gr2</File>
+    <File md5="517D76A38A9B2F4898DF91CF85FA0F3C" import="1">Earth 2022 import/Art/E22_Merkava.gr2</File>
     <File md5="7D691D7EAED270C3DA5357EE89A29C77" import="1">Earth 2022 import/Art/E22_MiG29Russia.fxsxml</File>
-    <File md5="169283BC5875D27CE218D669FFC3A000" import="1">Earth 2022 import/Art/E22_Rafale.fxsxml</File>
-    <File md5="323CAC112154D45FD2051BBC2A6E5480" import="1">Earth 2022 import/Art/E22_Rafale_diff.dds</File>
+    <File md5="39C8989CE4376BA834DBD7A29F08A903" import="1">Earth 2022 import/Art/E22_Queen_Elizabeth_Class_Carrier.gr2</File>
+    <File md5="9E3486FFB1813F1AFA441A6A0450D375" import="1">Earth 2022 import/Art/E22_Rafale.fxsxml</File>
+    <File md5="A3FBFB39767131BCC522B78F1E4E51DC" import="1">Earth 2022 import/Art/E22_Rafale.gr2</File>
     <File md5="4C406269BF23CBEAE82809D8B38DE52A" import="1">Earth 2022 import/Art/E22_Su-27_sref.dds</File>
-    <File md5="C9598665B7A45BDB6F4F9843128B669D" import="1">Earth 2022 import/Art/E22_Tiger_diff.dds</File>
-    <File md5="353EB1FF68751E6CAAAF052FEA7B87F9" import="1">Earth 2022 import/Art/E22_USS_Nimitz_diff.dds</File>
-    <File md5="DF6DA120472B16898D8DFDA5F3281B6B" import="1">Earth 2022 import/Art/E22_USS_Nimitz_sref.dds</File>
+    <File md5="FC3265920F60A836AAE0E91355C0CCA6" import="1">Earth 2022 import/Art/E22_USS_Nimitz.gr2</File>
     <File md5="28A205D2C04C9CA75DC65E59AE94BCB9" import="1">Earth 2022 import/Art/E22_UnitIconsModernAtlas128.dds</File>
     <File md5="B8ED9BFCC67B786161A0C067AE605553" import="1">Earth 2022 import/Art/E22_UnitIconsModernAtlas256.dds</File>
     <File md5="97F71B4262C6121ECB91908F709F4C32" import="1">Earth 2022 import/Art/E22_UnitIconsModernAtlas45.dds</File>
     <File md5="7B6CC079B5F7A4A98E283FB4A1698BC2" import="1">Earth 2022 import/Art/E22_UnitIconsModernAtlas64.dds</File>
     <File md5="48A793044E6C335AE677411926E81CA6" import="1">Earth 2022 import/Art/E22_UnitIconsModernAtlas80.dds</File>
-    <File md5="8E9BE1519DD51E4435253731CC7E0603" import="1">Earth 2022 import/Art/E22_kuznetsov_diff.dds</File>
-    <File md5="956B4573CE9BE8E2EA58904B4D0E9B01" import="1">Earth 2022 import/Art/E22_kuznetsov_sref.dds</File>
-    <File md5="927F003E2662E68FDB2C58AA7729CF4A" import="1">Earth 2022 import/Art/E22_mangusta_sref.dds</File>
     <File md5="8ACA13AD071B29D9A0C2FFCC368B5E44" import="1">Earth 2022 import/Art/EurofighterGermany.dds</File>
     <File md5="E021998BC7F5DC820F236E3CDE5DC4B5" import="1">Earth 2022 import/Art/EurofighterGermany33.fxsxml</File>
     <File md5="A05AA891564ED0AD5EEEA6C99D54D522" import="1">Earth 2022 import/Art/EurofighterGermany33.gr2</File>
@@ -1505,6 +1536,7 @@
     <File md5="1BFFED90FA01E4473822E7E3C22DCFBB" import="1">Earth 2022 import/Art/F18f.gr2</File>
     <File md5="BFD821674C59298A5CFF315A8938343E" import="1">Earth 2022 import/Art/F22.fxsxml</File>
     <File md5="47D717A1FAB6FED30BFC16A651BB1DA6" import="1">Earth 2022 import/Art/F22.gr2</File>
+    <File md5="442DDD229A3CF7DC0D1AB8036130EDD1" import="1">Earth 2022 import/Art/FA-18_dE22.dds</File>
     <File md5="760CC687BA2E45342B474C8B90B0330E" import="1">Earth 2022 import/Art/FREMM.fxsxml</File>
     <File md5="51059D43934DEA8BDBF9E358128D12E7" import="1">Earth 2022 import/Art/FREMM.gr2</File>
     <File md5="AD0E76A7A19475C07B77EF8F54637C62" import="1">Earth 2022 import/Art/H6K.fxsxml</File>
@@ -1521,11 +1553,13 @@
     <File md5="E17611EB4F9A75AA0C6F2818C934E10B" import="1">Earth 2022 import/Art/JAS39gripensouth.dds</File>
     <File md5="A2EA2CD4FC526CBA01C247F21C2906BA" import="1">Earth 2022 import/Art/JAS39gripensouth.fxsxml</File>
     <File md5="A87807085605D3BA118BD4CAEC1C73F5" import="1">Earth 2022 import/Art/JAS39gripensouth.gr2</File>
+    <File md5="7ED72C895253ACC2C1DEF3E221487E05" import="1">Earth 2022 import/Art/JetFighter_Generic.dds</File>
     <File md5="62F9189AC27F20A5F212181152F42512" import="1">Earth 2022 import/Art/JetFighter_Generic.fxsxml</File>
     <File md5="B05D0D1042DDBB6EBCB6C3CE3BF57572" import="1">Earth 2022 import/Art/JetFighter_Generic.gr2</File>
     <File md5="F875B8E2489EB545B719EB6B854BE5E8" import="1">Earth 2022 import/Art/JetFighter_GenericJapan.dds</File>
     <File md5="5EA79E149531A4D85E07B0D00D2CBA74" import="1">Earth 2022 import/Art/JetFighter_GenericJapan.fxsxml</File>
     <File md5="AFE4630B5CEB06EB9B6EDACCA7534B68" import="1">Earth 2022 import/Art/JetFighter_GenericJapan.gr2</File>
+    <File md5="21BC62B1C16F8763D56BCA5BDDE8C89D" import="1">Earth 2022 import/Art/JetFighter_Generic_gloss.dds</File>
     <File md5="02AF93EDCB46F4C46D9FD304BD440695" import="1">Earth 2022 import/Art/JetFighter_Genericisrael.dds</File>
     <File md5="A4BEA0A49C7E55A944F7E3B3D7426119" import="1">Earth 2022 import/Art/JetFighter_Genericisrael.fxsxml</File>
     <File md5="180239F59126D90F72895C685BD9FA93" import="1">Earth 2022 import/Art/JetFighter_Genericisrael.gr2</File>
@@ -1540,6 +1574,7 @@
     <File md5="67091B8A450D5AA177379D77CB4CA3E1" import="1">Earth 2022 import/Art/M109SaudiArabia.dds</File>
     <File md5="4CA29184398CE4AF759947FFD6D0F839" import="1">Earth 2022 import/Art/M109SaudiArabia.fxsxml</File>
     <File md5="ED5CD6F388416DE6DD46E84B16B497FA" import="1">Earth 2022 import/Art/M109SaudiArabia.gr2</File>
+    <File md5="D5F9D43134F62CEA828B74D7632B4B62" import="1">Earth 2022 import/Art/M1AbrE22.dds</File>
     <File md5="3D8DF45EDBD63CD25EBAAC2D4384C080" import="1">Earth 2022 import/Art/Mi8India.dds</File>
     <File md5="9B7F72FAF4E8B4E7E9077D0366F2F29D" import="1">Earth 2022 import/Art/Mi8India.fxsxml</File>
     <File md5="8CEEBAE9EDC0018BFF266633C164D678" import="1">Earth 2022 import/Art/Mi8India.gr2</File>
@@ -1562,6 +1597,7 @@
     <File md5="C78A444DDC1BBE3E66C35608CCAB28FA" import="1">Earth 2022 import/Art/MiG29Ukraine.dds</File>
     <File md5="00B13C18D519E405473AD99574CCDFB1" import="1">Earth 2022 import/Art/MiG29Ukraine.fxsxml</File>
     <File md5="4E7C55F4387959ECA32304EF1A31C066" import="1">Earth 2022 import/Art/MiG29Ukraine.gr2</File>
+    <File md5="265216EA3691DF3864E9A5E664BEC336" import="1">Earth 2022 import/Art/Mistral.dds</File>
     <File md5="A838072B1A07497D6FC1A6F9E8112D7E" import="1">Earth 2022 import/Art/Mistral.fxsxml</File>
     <File md5="02DC89087DBCE3425478C514472C5489" import="1">Earth 2022 import/Art/Mistral.gr2</File>
     <File md5="FD2F22463CDC747A81D0C682C822D40F" import="1">Earth 2022 import/Art/Mistral_sref.dds</File>
@@ -1571,12 +1607,15 @@
     <File md5="0AD54A462D462881E9156935B1061ECB" import="1">Earth 2022 import/Art/Olifant.gr2</File>
     <File md5="43F9C94707D8ED30DFE9BFA646825C25" import="1">Earth 2022 import/Art/Olifant_diff.dds</File>
     <File md5="3DB173C18AACA136ACE15BF60398E320" import="1">Earth 2022 import/Art/Olifant_sref.dds</File>
+    <File md5="E9F9CC9413E374D02C9783718F6DB0D6" import="1">Earth 2022 import/Art/Queen_Elizabeth_Class_CarrE22.dds</File>
+    <File md5="8050ECB37B0E441843BE66F982F9FF75" import="1">Earth 2022 import/Art/Queen_Elizabeth_Class_Carrier_glE22.dds</File>
     <File md5="6E406BA591EA47FD130EC861C7A10D36" import="1">Earth 2022 import/Art/RafaleEgypt.dds</File>
     <File md5="7A98020D0D8B742E650DBC8357B7D5A1" import="1">Earth 2022 import/Art/RafaleEgypt.fxsxml</File>
     <File md5="105E3D5A595AC561D6859E2EEB82D3AE" import="1">Earth 2022 import/Art/RafaleEgypt.gr2</File>
     <File md5="A86DC32ED745D45568BC41E3655E75C5" import="1">Earth 2022 import/Art/RafaleIndian.dds</File>
     <File md5="EA083292584966F36B70AFD247CAD49B" import="1">Earth 2022 import/Art/RafaleIndian.fxsxml</File>
     <File md5="A47994AB298DE876F2850D022D865199" import="1">Earth 2022 import/Art/RafaleIndian.gr2</File>
+    <File md5="323CAC112154D45FD2051BBC2A6E5480" import="1">Earth 2022 import/Art/Rafale_dE22.dds</File>
     <File md5="DC9EE2CD68CC59BAF0084AADE5D2D4B9" import="1">Earth 2022 import/Art/RolandFrance.dds</File>
     <File md5="4CA6838B5BEE939D71F9E90C44539645" import="1">Earth 2022 import/Art/RolandFrance.fxsxml</File>
     <File md5="7C6FA45A98458D474C7FF9ECB225F534" import="1">Earth 2022 import/Art/RolandFrance.gr2</File>
@@ -1587,6 +1626,7 @@
     <File md5="08255F8928D2FB07DB981037113A051F" import="1">Earth 2022 import/Art/RolandTanTeamColor.dds</File>
     <File md5="A9BBB0808F36A280616AFE5C96F9DA84" import="1">Earth 2022 import/Art/RolandTanTeamColor.fxsxml</File>
     <File md5="4E0641A3BD2A253968164A601722C198" import="1">Earth 2022 import/Art/RolandTanTeamColor.gr2</File>
+    <File md5="12AD19AD367209ADE8E711A40686784C" import="1">Earth 2022 import/Art/Su-27_diffukr.dds</File>
     <File md5="24386C5632AF69D5789B697B5ACE6627" import="1">Earth 2022 import/Art/Su-27ukr.fxsxml</File>
     <File md5="A64228A35CCAF58F6E1E97A028DB1AEB" import="1">Earth 2022 import/Art/Su-27ukr.gr2</File>
     <File md5="2EA57A01F22616D510933FF96AD75DFF" import="1">Earth 2022 import/Art/Su-33.fxsxml</File>
@@ -1597,8 +1637,8 @@
     <File md5="59414EC5230A538263C6299A32B687CB" import="1">Earth 2022 import/Art/Su-35_sref.dds</File>
     <File md5="6365729EA67A7A4218BC009AAC74F9C5" import="1">Earth 2022 import/Art/Su30MKA.fxsxml</File>
     <File md5="BF3D00BBD80059241EFFC06BE6653A68" import="1">Earth 2022 import/Art/Su30MKA.gr2</File>
-    <File md5="A60539A0DA96D833DF8CDD3A46E8E855" import="1">Earth 2022 import/Art/T129.fxsxml</File>
-    <File md5="EF0B9DC434DAF0DB74B5EEE03CAEFCA6" import="1">Earth 2022 import/Art/T129.gr2</File>
+    <File md5="D8B489AB64D2926D22F7894484242509" import="1">Earth 2022 import/Art/T129.fxsxml</File>
+    <File md5="036EA5FE270368A66EA9EFE0177CA3AC" import="1">Earth 2022 import/Art/T129.gr2</File>
     <File md5="51259358DEBB5F2700EEA6ED44BC1973" import="1">Earth 2022 import/Art/T72Algeria.fxsxml</File>
     <File md5="025370308982593A7202F159F326B69A" import="1">Earth 2022 import/Art/T72Algeria.gr2</File>
     <File md5="DFE33BBDAFDDB5D9FFD301E6397C1651" import="1">Earth 2022 import/Art/T72India.dds</File>
@@ -1619,10 +1659,13 @@
     <File md5="6DE1BC3C8A96B6B160CC859D432F4520" import="1">Earth 2022 import/Art/T72USSR2.gr2</File>
     <File md5="8D1098E62760CE6BE6A746BE2AA63723" import="1">Earth 2022 import/Art/T72_Algeria.dds</File>
     <File md5="380819C6C9F18D4FFED057F8838B64B6" import="1">Earth 2022 import/Art/T72_AlgeriaSREF.dds</File>
-    <File md5="E6E5C1DDD430182FABEE28C94B5E3723" import="1">Earth 2022 import/Art/Tiger_France.gr2</File>
+    <File md5="DDC111D2EA52752F925B296FC010CA41" import="1">Earth 2022 import/Art/Tiger_France.gr2</File>
+    <File md5="C9598665B7A45BDB6F4F9843128B669D" import="1">Earth 2022 import/Art/Tiger_dE22.dds</File>
     <File md5="4CF844510F94303D179E8E4031BA2CB7" import="1">Earth 2022 import/Art/Triomphant.dds</File>
     <File md5="AAAD241982114520E1B85AF6F60D390D" import="1">Earth 2022 import/Art/Triomphant.fxsxml</File>
     <File md5="70EDC68E7C714D706D4D967A3FA88B92" import="1">Earth 2022 import/Art/Triomphant.gr2</File>
+    <File md5="353EB1FF68751E6CAAAF052FEA7B87F9" import="1">Earth 2022 import/Art/USS_Nimitz_dE22.dds</File>
+    <File md5="DF6DA120472B16898D8DFDA5F3281B6B" import="1">Earth 2022 import/Art/USS_Nimitz_sE22.dds</File>
     <File md5="2241FFFB63FAB3464425E785609D8EFF" import="1">Earth 2022 import/Art/UnitIconsModernAtlas256part2_128.dds</File>
     <File md5="49EA5CB792A5A5B9D88C4BB660028DD8" import="1">Earth 2022 import/Art/UnitIconsModernAtlas256part2_256.dds</File>
     <File md5="AB213309BB5983B46EB0D36042ACAEA7" import="1">Earth 2022 import/Art/UnitIconsModernAtlas256part2_45.dds</File>
@@ -1644,6 +1687,7 @@
     <File md5="B348F6856CA1E8EEC65A50B144864491" import="1">Earth 2022 import/Art/f18.dds</File>
     <File md5="A96C6DBC807423A51939B082AFCFBF2A" import="1">Earth 2022 import/Art/fx_triggers_B-1_Lancer.ftsxml</File>
     <File md5="55C4B0AF6CD7D217E3BD4F92A9AB12FC" import="1">Earth 2022 import/Art/gunship_128Iran.dds</File>
+    <File md5="4731CA435D31C23C5813104845E03890" import="1">Earth 2022 import/Art/gunship_128_glE22.dds</File>
     <File md5="9A90AE1D81D082105645A46B23E59466" import="1">Earth 2022 import/Art/h6k_d.dds</File>
     <File md5="55EEBC2BBB3744F30365DF428A3C64B6" import="1">Earth 2022 import/Art/helicoptergunship_sref.dds</File>
     <File md5="70141C59E7731E639D392EBF9A5B4BE0" import="1">Earth 2022 import/Art/helicoptergunshipalgeria.dds</File>
@@ -1664,10 +1708,14 @@
     <File md5="744A8E2E5225C2970D20595F153A75AC" import="1">Earth 2022 import/Art/j16.dds</File>
     <File md5="560040C33A77FD9D02227005F6239949" import="1">Earth 2022 import/Art/jetfighterusa_diff.dds</File>
     <File md5="D003FDF970D474D092710117077D6FA8" import="1">Earth 2022 import/Art/jetfighterusa_sref.dds</File>
+    <File md5="8E9BE1519DD51E4435253731CC7E0603" import="1">Earth 2022 import/Art/kuznetsov_dE22.dds</File>
+    <File md5="956B4573CE9BE8E2EA58904B4D0E9B01" import="1">Earth 2022 import/Art/kuznetsov_sE22.dds</File>
     <File md5="B7E561CD64ED53B309A2B33C78E60BD4" import="1">Earth 2022 import/Art/lafayette.dds</File>
     <File md5="0B01D4F403EFDFF8CA0A657C7E3478E5" import="1">Earth 2022 import/Art/lafayette.gr2</File>
     <File md5="070854BEF6231FF43DB849A53CC29279" import="1">Earth 2022 import/Art/lambert2SG_DiffuseColor.dds</File>
+    <File md5="927F003E2662E68FDB2C58AA7729CF4A" import="1">Earth 2022 import/Art/mangusta_sE22.dds</File>
     <File md5="AD89753D25B88851640B56F1ECA9D0FE" import="1">Earth 2022 import/Art/mangusta_turk.dds</File>
+    <File md5="B9A80EF7D2305934320001193DCD7DD8" import="1">Earth 2022 import/Art/merkE22.dds</File>
     <File md5="C7FF0C3E569161386E0DA33A8B5614DB" import="1">Earth 2022 import/Art/modernarmor.fxsxml</File>
     <File md5="3D611EF885307376961BCACFE70F9EDC" import="1">Earth 2022 import/Art/modernarmor.gr2</File>
     <File md5="3A2A44BC7FE6D358A210A2DDC39F5D74" import="1">Earth 2022 import/Art/modernarmor_diff.dds</File>
@@ -1681,9 +1729,11 @@
     <File md5="D2D41BD780575DFF0A39334062349DDF" import="1">Earth 2022 import/Art/nuclearsubmarine_sref.dds</File>
     <File md5="ED076F81B76C8155F4D3E28EE8FED4DD" import="1">Earth 2022 import/Art/soryu.fxsxml</File>
     <File md5="2227E19888230284C363DB253D0E9EBB" import="1">Earth 2022 import/Art/soryu.gr2</File>
+    <File md5="083C2DBCDD2D67435AB77FA154DFD149" import="1">Earth 2022 import/Art/soryu_diff.dds</File>
+    <File md5="BFD49953D0C88E88FCA6069D2A7B4CF8" import="1">Earth 2022 import/Art/soryu_sref.dds</File>
     <File md5="9C1C3229BD15D33971297B59D375CFF8" import="1">Earth 2022 import/Art/su30algeria.dds</File>
     <File md5="3F1327553367F32F8C2B1650BD1D926B" import="1">Earth 2022 import/Art/su33.dds</File>
-    <File md5="0B5D621795C5F58FD68D6A8815E41573" import="1">Earth 2022 import/Art/tiger_france.fxsxml</File>
+    <File md5="910D189E72F4E7D25139D8D62E42D89F" import="1">Earth 2022 import/Art/tiger_france.fxsxml</File>
     <File md5="7BC7E52E9DBEC16C9527FE05006364F9" import="1">Earth 2022 import/Art/tu160.dds</File>
     <File md5="5C97501E128C35CA7E667D2F261ADAB8" import="1">Earth 2022 import/Art/tu160.fxsxml</File>
     <File md5="A61C2AD738D90C2B23169C122029C57F" import="1">Earth 2022 import/Art/tu160.gr2</File>
@@ -1698,7 +1748,7 @@
     <File md5="27C28A6ECA5D6F8D60D46323A6DA03E9" import="1">Earth 2022 import/Art/type45.gr2</File>
     <File md5="3F38729E54677D062E9084EC720903CA" import="1">Earth 2022 import/Art/vanguard_diff.dds</File>
     <File md5="252E6B86AEFCC7009E917A6380EFE8FF" import="0">Earth 2022 import/E22_Art.xml</File>
-    <File md5="6C80D365A7999211D3D7D1CDF3B3A439" import="0">Earth 2022 import/E22_Units.xml</File>
+    <File md5="BBCE136E75852D25E6D1953B03A29336" import="0">Earth 2022 import/E22_Units.xml</File>
   </Files>
   <Actions>
     <OnModActivated>
@@ -1909,6 +1959,7 @@
       <UpdateDatabase>Nuevas civilizaciones/Traits.xml</UpdateDatabase>
       <UpdateDatabase>Nuevas civilizaciones/Text.xml</UpdateDatabase>
       <UpdateDatabase>Modelos personalizados/CustomArt.xml</UpdateDatabase>
+      <UpdateDatabase>Modelos personalizados/ES_DRAGON_Art.sql</UpdateDatabase>
       <UpdateDatabase>Earth 2022 import/E22_Art.xml</UpdateDatabase>
       <UpdateDatabase>Earth 2022 import/E22_Units.xml</UpdateDatabase>
     </OnModActivated>

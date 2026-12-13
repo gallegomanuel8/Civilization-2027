@@ -1288,14 +1288,14 @@
     <File md5="1C41D6084363A03D6837160B1F284CA9" import="0">Spain (Feijoo)/Civilization.xml</File>
     <File md5="1D5C1520DA9D3DCF6E2CC7AB53529D0F" import="0">Spain (Feijoo)/Leader.xml</File>
     <File md5="ADAEC1088189B9EF3FD42A07FF1CEC6A" import="0">Spain (Feijoo)/Trait.xml</File>
-    <File md5="BA45D1E019E132F0E43A7D9133E03950" import="0">Spain (Feijoo)/Text.xml</File>
+    <File md5="D54D30A8144908C21FAC9590C42C995B" import="0">Spain (Feijoo)/Text.xml</File>
     <File md5="9C9CB0BFB75CE7B8A681AE7CCBFF8494" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas256.dds</File>
     <File md5="BAEDBB6BA19498B1495F7250E7D28AE9" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas128.dds</File>
     <File md5="7EA29985F6307E0F1C8B3E6DD5B04FF8" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas80.dds</File>
     <File md5="7967F36D432165582B1C1BCFC88BCFA7" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas64.dds</File>
     <File md5="DB5B86A185012AA5F9EDB0CCF2D9DC8C" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas45.dds</File>
-    <File md5="7C7D11051344D64511461E783A0054F3" import="0">Spain (Feijoo)/Units.xml</File>
-    <File md5="18F4DF1B66919A1831F83F8029358D2A" import="0">Spain (Feijoo)/UnitText.xml</File>
+    <File md5="2F54BF1F298A73EFCB14C988AF900E27" import="0">Spain (Feijoo)/Units.xml</File>
+    <File md5="49424A434F3F250FDCA5012D23E6C3EC" import="0">Spain (Feijoo)/UnitText.xml</File>
     <File md5="BC8E2A06769401474EFDEAD9A8F5ED70" import="1">civs (based on 2014 ones)/art/Leaders2027/Albanese_DOM.dds</File>
     <File md5="ACD2106CC7C015AB93A5FDCA7169DF78" import="1">civs (based on 2014 ones)/art/Leaders2027/Albanese_Leader.dds</File>
     <File md5="159810420B3CFB9D3541979D5DF27F91" import="1">civs (based on 2014 ones)/art/Leaders2027/Burnham_DOM.dds</File>
@@ -1378,71 +1378,6 @@
     <File md5="8910D1F336EA7F6EB5732388C5815520" import="0">Nuevas civilizaciones/Leaders.xml</File>
     <File md5="B7084CCD1A635E064F76856E8818F799" import="0">Nuevas civilizaciones/Traits.xml</File>
     <File md5="6967EFABFAB10308D0A4AE43735C6A59" import="0">Nuevas civilizaciones/Text.xml</File>
-    <File md5="983ED657E22D20DB146F08E519B65E30" import="1">Modelos personalizados/ESF100_tex0000000.dds</File>
-    <File md5="E1D6577AC0B1DD801F2A22C535430F6C" import="1">Modelos personalizados/ES_F100.gr2</File>
-    <File md5="F470926BCEBE0FA18D13909FCF6CDC2F" import="1">Modelos personalizados/ES_F100.fxsxml</File>
-    <File md5="1E449C78C06F3658FDCCC7802B6DFEB5" import="1">Modelos personalizados/ESF110.dds</File>
-    <File md5="4E3BA3B5480AA0222D1DC103E53B6E74" import="1">Modelos personalizados/ES_F110.gr2</File>
-    <File md5="45FE504F2BC60F2DF6C95B8DC9E14446" import="1">Modelos personalizados/ES_F110.fxsxml</File>
-    <File md5="2D707E94D0E68493C04B7717AE29965E" import="1">Modelos personalizados/ESJCI_tex0000.dds</File>
-    <File md5="B7EF46A6937B09380E56889ACE21F5B7" import="1">Modelos personalizados/ES_JCI.gr2</File>
-    <File md5="B56BB296776DEE9B776D36CF1D3B3062" import="1">Modelos personalizados/ES_JCI.fxsxml</File>
-    <File md5="645838775B31CC0936FA6257E0B853C5" import="1">Modelos personalizados/ESF35B_te.dds</File>
-    <File md5="3F20DF1046B2952166B38BA738F6C207" import="1">Modelos personalizados/ES_F35B.gr2</File>
-    <File md5="74A186C08FE838ACA239A7371B52653D" import="1">Modelos personalizados/ES_F35B.fxsxml</File>
-    <File md5="2E843AAB32E8EC211E4CE8E2B7AD4447" import="1">Modelos personalizados/ESEUROFIGHTER_tex0.dds</File>
-    <File md5="D23732C332A1A24DB6276627B263EB21" import="1">Modelos personalizados/ES_EUROFIGHTER.gr2</File>
-    <File md5="54EE0249480B2711A4AD11436F36BF3F" import="1">Modelos personalizados/ES_EUROFIGHTER.fxsxml</File>
-    <File md5="720F9625906D520E5D592498CB0279ED" import="1">Modelos personalizados/ESHARRIER_te.dds</File>
-    <File md5="7E533DAE03E76A254E543F17BD0B22DA" import="1">Modelos personalizados/ES_HARRIER.gr2</File>
-    <File md5="1178A1AF4B0BD0D59F9AD1AAE36C74FE" import="1">Modelos personalizados/ES_HARRIER.fxsxml</File>
-    <File md5="5B3FE0C44279178877F608279A62C15B" import="1">Modelos personalizados/ESEF18_tex.dds</File>
-    <File md5="3D8B55D301CB7873D018B680B9807B24" import="1">Modelos personalizados/ES_EF18.gr2</File>
-    <File md5="4811C84FB75E327162A371D2B0AB5F27" import="1">Modelos personalizados/ES_EF18.fxsxml</File>
-    <File md5="E429D2628DA4A42E2B96D1C90D2B51D5" import="1">Modelos personalizados/ESLEOPAR.dds</File>
-    <File md5="2A73DDC89E312F45AA43415FF6499C99" import="1">Modelos personalizados/ES_LEOPARDO.gr2</File>
-    <File md5="D8DE599781EB619EB46818B0ED1AE2E7" import="1">Modelos personalizados/ES_LEOPARDO.fxsxml</File>
-    <File md5="07532EB89C81856890B8992E0615F74D" import="1">Modelos personalizados/ESS81_tex0000.dds</File>
-    <File md5="DD08F8F971E2FCF0564AC9F082A87AA3" import="1">Modelos personalizados/ES_S81.gr2</File>
-    <File md5="F218ED41F0FEA2B50E06B3C523F618C1" import="1">Modelos personalizados/ES_S81.fxsxml</File>
-    <File md5="06017416A9F6280726A7645E7A1F64B4" import="1">Modelos personalizados/ESBOINAS_tex0000000000000000.dds</File>
-    <File md5="71A906872AC29A5AD6E8D96E349F6691" import="1">Modelos personalizados/ES_BOINAS.gr2</File>
-    <File md5="105DDCA462139F3069829FBDC7416F99" import="1">Modelos personalizados/ES_BOINAS.fxsxml</File>
-    <File md5="29202FB0D3C278B51BB4158BAD0CEB5D" import="1">Modelos personalizados/ESCENTAURO_tex000.dds</File>
-    <File md5="12886B56A8BFCC0D80AB3D8692E7675C" import="1">Modelos personalizados/ES_CENTAURO.gr2</File>
-    <File md5="38A0A8E199B5956DB6F778AE2E2B9387" import="1">Modelos personalizados/ES_CENTAURO.fxsxml</File>
-    <File md5="98AD6BE250C95CE279232AFA23FE8F87" import="1">Modelos personalizados/ESPIZARRO_tex0000.dds</File>
-    <File md5="A9D2E1754E1B5B7705454D8AB5CDFFEB" import="1">Modelos personalizados/ES_PIZARRO.gr2</File>
-    <File md5="002A25F1DD1F0CE79D1CA05A65BA39B7" import="1">Modelos personalizados/ES_PIZARRO.fxsxml</File>
-    <File md5="D74712B098FB91438678D6FB909C5AA9" import="1">Modelos personalizados/ESM109_tex00000000.dds</File>
-    <File md5="DC010EDC7FFE4E1BB2E3FB20820F311E" import="1">Modelos personalizados/ES_M109.gr2</File>
-    <File md5="E5FEE6DA6AAEF88DFACBCD17820E5B35" import="1">Modelos personalizados/ES_M109.fxsxml</File>
-    <File md5="40D4FE759189AE8A6830D551D08B2D06" import="1">Modelos personalizados/ESM.dds</File>
-    <File md5="0B2A804926491B599B2795A4AF51BAE1" import="1">Modelos personalizados/ES_M60.gr2</File>
-    <File md5="1E923B3D047A121FB858341F5579F794" import="1">Modelos personalizados/ES_M60.fxsxml</File>
-    <File md5="8F15386DCED57D2919811D6B5FABB624" import="1">Modelos personalizados/ESDRAG.dds</File>
-    <File md5="C4687B0D377F7743C21549A362A50FDC" import="1">Modelos personalizados/ES_DRAGON.gr2</File>
-    <File md5="BB8B8BF6B7D4B0BDF286EF8DA9ECB125" import="1">Modelos personalizados/ES_DRAGON.fxsxml</File>
-    <File md5="1E179E4E011726D6DB7718E5CC91590B" import="1">Modelos personalizados/ESROLAND_tex.dds</File>
-    <File md5="F34238C510660E08924B7ACC8C78B2FC" import="1">Modelos personalizados/ES_ROLAND.gr2</File>
-    <File md5="BF8A0762219BB5848B5FDDAAD90A7F16" import="1">Modelos personalizados/ES_ROLAND.fxsxml</File>
-    <File md5="CABC99265B3B208E12DD623FA5E28FCB" import="1">Modelos personalizados/ESTIGRE_te.dds</File>
-    <File md5="CDD1602F82976E4B8C4F630A3DEC683E" import="1">Modelos personalizados/ES_TIGRE.gr2</File>
-    <File md5="47386B5EEFA68EB7651CBECDFFB6A001" import="1">Modelos personalizados/ES_TIGRE.fxsxml</File>
-    <File md5="F05A012B2AE4B3E9DDEFF3BC46262455" import="1">Modelos personalizados/ESNH90_te.dds</File>
-    <File md5="733E8870034FD30FF87E2029255D226C" import="1">Modelos personalizados/ES_NH90.gr2</File>
-    <File md5="292B0AF833A7D46A6728DA48EACDB697" import="1">Modelos personalizados/ES_NH90.fxsxml</File>
-    <File md5="0583A3F2F36335A6AE545B9E4F41ADDB" import="1">Modelos personalizados/ESPREDATOR_tex000000.dds</File>
-    <File md5="84C428F8317A06330A52C56B34CBBD7E" import="1">Modelos personalizados/ES_PREDATOR.gr2</File>
-    <File md5="1255BBD5731D540AC3C256D0E28FD003" import="1">Modelos personalizados/ES_PREDATOR.fxsxml</File>
-    <File md5="FCBBEB488A64AE4F6A57F0E4F22573E5" import="1">Modelos personalizados/ESS.dds</File>
-    <File md5="40531A67378339AF4488F867E4A914BA" import="1">Modelos personalizados/ES_SCANEAGLE.gr2</File>
-    <File md5="14EB09C1B39756886E244394AB9D47D7" import="1">Modelos personalizados/ES_SCANEAGLE.fxsxml</File>
-    <File md5="1652C8394017AD482A03697F925C1055" import="1">Modelos personalizados/Leopard2.fxsxml</File>
-    <File md5="0C0C199ACCBEF0604974D82C13605FB1" import="1">Modelos personalizados/Leopard2.gr2</File>
-    <File md5="29C76A1A48414AA06833D30A7D7D8340" import="1">Modelos personalizados/Leopard2.dds</File>
-    <File md5="954F8CC5750990F8D0F1EF1DAD17DDEA" import="0">Modelos personalizados/CustomArt.xml</File>
-    <File md5="2B8585F3CA0E6F8873DBE424729FCB7F" import="0">Modelos personalizados/ES_DRAGON_Art.sql</File>
     <File md5="23B37C0BA2F67E46D2B3901CF8189D26" import="1">Earth 2022 import/Art/052d.dds</File>
     <File md5="94D863879892693B445D2400AE9CC3EE" import="1">Earth 2022 import/Art/052d.fxsxml</File>
     <File md5="25CC6CD86524994715DA975E38B6D215" import="1">Earth 2022 import/Art/052d.gr2</File>
@@ -1749,6 +1684,75 @@
     <File md5="3F38729E54677D062E9084EC720903CA" import="1">Earth 2022 import/Art/vanguard_diff.dds</File>
     <File md5="252E6B86AEFCC7009E917A6380EFE8FF" import="0">Earth 2022 import/E22_Art.xml</File>
     <File md5="BBCE136E75852D25E6D1953B03A29336" import="0">Earth 2022 import/E22_Units.xml</File>
+    <File md5="B7A0CD1FF8B078AAA059EF0DDB0F66D8" import="1">Modelos personalizados/ESF100_tex0000000.dds</File>
+    <File md5="DA25F263CF0D2DD2F8B14F0C63063A41" import="1">Modelos personalizados/ES_F100.gr2</File>
+    <File md5="F470926BCEBE0FA18D13909FCF6CDC2F" import="1">Modelos personalizados/ES_F100.fxsxml</File>
+    <File md5="4023B9A97B742ACBB611B1BBDAFE24B7" import="1">Modelos personalizados/ESF110.dds</File>
+    <File md5="D670D6C1B338A208E0E6A363EDE2751B" import="1">Modelos personalizados/ES_F110.gr2</File>
+    <File md5="45FE504F2BC60F2DF6C95B8DC9E14446" import="1">Modelos personalizados/ES_F110.fxsxml</File>
+    <File md5="22B8CB4A33C9483C10575C3FADD14781" import="1">Modelos personalizados/ESJCID_tex0000000.dds</File>
+    <File md5="7EBA810CC1429A33DE83F3ACD7613CFB" import="1">Modelos personalizados/ESJCI_tex0000.dds</File>
+    <File md5="840F0443D9A62B0603FEB33AEA93E3E0" import="1">Modelos personalizados/ES_JCI.gr2</File>
+    <File md5="9C0F49CE60248A94BD32F0C85E62B484" import="1">Modelos personalizados/ES_JCI.fxsxml</File>
+    <File md5="645838775B31CC0936FA6257E0B853C5" import="1">Modelos personalizados/ESF35B_te.dds</File>
+    <File md5="3F20DF1046B2952166B38BA738F6C207" import="1">Modelos personalizados/ES_F35B.gr2</File>
+    <File md5="74A186C08FE838ACA239A7371B52653D" import="1">Modelos personalizados/ES_F35B.fxsxml</File>
+    <File md5="2E843AAB32E8EC211E4CE8E2B7AD4447" import="1">Modelos personalizados/ESEUROFIGHTER_tex0.dds</File>
+    <File md5="D23732C332A1A24DB6276627B263EB21" import="1">Modelos personalizados/ES_EUROFIGHTER.gr2</File>
+    <File md5="54EE0249480B2711A4AD11436F36BF3F" import="1">Modelos personalizados/ES_EUROFIGHTER.fxsxml</File>
+    <File md5="720F9625906D520E5D592498CB0279ED" import="1">Modelos personalizados/ESHARRIER_te.dds</File>
+    <File md5="7E533DAE03E76A254E543F17BD0B22DA" import="1">Modelos personalizados/ES_HARRIER.gr2</File>
+    <File md5="1178A1AF4B0BD0D59F9AD1AAE36C74FE" import="1">Modelos personalizados/ES_HARRIER.fxsxml</File>
+    <File md5="5B3FE0C44279178877F608279A62C15B" import="1">Modelos personalizados/ESEF18_tex.dds</File>
+    <File md5="3D8B55D301CB7873D018B680B9807B24" import="1">Modelos personalizados/ES_EF18.gr2</File>
+    <File md5="4811C84FB75E327162A371D2B0AB5F27" import="1">Modelos personalizados/ES_EF18.fxsxml</File>
+    <File md5="E429D2628DA4A42E2B96D1C90D2B51D5" import="1">Modelos personalizados/ESLEOPAR.dds</File>
+    <File md5="2A73DDC89E312F45AA43415FF6499C99" import="1">Modelos personalizados/ES_LEOPARDO.gr2</File>
+    <File md5="D8DE599781EB619EB46818B0ED1AE2E7" import="1">Modelos personalizados/ES_LEOPARDO.fxsxml</File>
+    <File md5="4DDD9282A9ED7E71DC6605DB5D689953" import="1">Modelos personalizados/ESS81D_tex0000000.dds</File>
+    <File md5="4492181D3A8DF098A8D8DDA5C2B5DC38" import="1">Modelos personalizados/ESS81_tex0001.dds</File>
+    <File md5="F6A14181DAA7B146F5A108FBF5545C05" import="1">Modelos personalizados/ESS81_tex00000000.dds</File>
+    <File md5="4C5F293D5746532FB2B9E59107B67CC1" import="1">Modelos personalizados/ESS81_tex0000.dds</File>
+    <File md5="7E88FB4AC5D05D0870165EB4FF140E06" import="1">Modelos personalizados/ES_S81.gr2</File>
+    <File md5="F0A67269E4422C3777A8F3C887AB7335" import="1">Modelos personalizados/ES_S81.fxsxml</File>
+    <File md5="06017416A9F6280726A7645E7A1F64B4" import="1">Modelos personalizados/ESBOINAS_tex0000000000000000.dds</File>
+    <File md5="71A906872AC29A5AD6E8D96E349F6691" import="1">Modelos personalizados/ES_BOINAS.gr2</File>
+    <File md5="105DDCA462139F3069829FBDC7416F99" import="1">Modelos personalizados/ES_BOINAS.fxsxml</File>
+    <File md5="29202FB0D3C278B51BB4158BAD0CEB5D" import="1">Modelos personalizados/ESCENTAURO_tex000.dds</File>
+    <File md5="12886B56A8BFCC0D80AB3D8692E7675C" import="1">Modelos personalizados/ES_CENTAURO.gr2</File>
+    <File md5="38A0A8E199B5956DB6F778AE2E2B9387" import="1">Modelos personalizados/ES_CENTAURO.fxsxml</File>
+    <File md5="98AD6BE250C95CE279232AFA23FE8F87" import="1">Modelos personalizados/ESPIZARRO_tex0000.dds</File>
+    <File md5="A9D2E1754E1B5B7705454D8AB5CDFFEB" import="1">Modelos personalizados/ES_PIZARRO.gr2</File>
+    <File md5="002A25F1DD1F0CE79D1CA05A65BA39B7" import="1">Modelos personalizados/ES_PIZARRO.fxsxml</File>
+    <File md5="D74712B098FB91438678D6FB909C5AA9" import="1">Modelos personalizados/ESM109_tex00000000.dds</File>
+    <File md5="DC010EDC7FFE4E1BB2E3FB20820F311E" import="1">Modelos personalizados/ES_M109.gr2</File>
+    <File md5="E5FEE6DA6AAEF88DFACBCD17820E5B35" import="1">Modelos personalizados/ES_M109.fxsxml</File>
+    <File md5="40D4FE759189AE8A6830D551D08B2D06" import="1">Modelos personalizados/ESM.dds</File>
+    <File md5="0B2A804926491B599B2795A4AF51BAE1" import="1">Modelos personalizados/ES_M60.gr2</File>
+    <File md5="1E923B3D047A121FB858341F5579F794" import="1">Modelos personalizados/ES_M60.fxsxml</File>
+    <File md5="8F15386DCED57D2919811D6B5FABB624" import="1">Modelos personalizados/ESDRAG.dds</File>
+    <File md5="C4687B0D377F7743C21549A362A50FDC" import="1">Modelos personalizados/ES_DRAGON.gr2</File>
+    <File md5="BB8B8BF6B7D4B0BDF286EF8DA9ECB125" import="1">Modelos personalizados/ES_DRAGON.fxsxml</File>
+    <File md5="1E179E4E011726D6DB7718E5CC91590B" import="1">Modelos personalizados/ESROLAND_tex.dds</File>
+    <File md5="F34238C510660E08924B7ACC8C78B2FC" import="1">Modelos personalizados/ES_ROLAND.gr2</File>
+    <File md5="BF8A0762219BB5848B5FDDAAD90A7F16" import="1">Modelos personalizados/ES_ROLAND.fxsxml</File>
+    <File md5="CABC99265B3B208E12DD623FA5E28FCB" import="1">Modelos personalizados/ESTIGRE_te.dds</File>
+    <File md5="CDD1602F82976E4B8C4F630A3DEC683E" import="1">Modelos personalizados/ES_TIGRE.gr2</File>
+    <File md5="47386B5EEFA68EB7651CBECDFFB6A001" import="1">Modelos personalizados/ES_TIGRE.fxsxml</File>
+    <File md5="F05A012B2AE4B3E9DDEFF3BC46262455" import="1">Modelos personalizados/ESNH90_te.dds</File>
+    <File md5="733E8870034FD30FF87E2029255D226C" import="1">Modelos personalizados/ES_NH90.gr2</File>
+    <File md5="292B0AF833A7D46A6728DA48EACDB697" import="1">Modelos personalizados/ES_NH90.fxsxml</File>
+    <File md5="0583A3F2F36335A6AE545B9E4F41ADDB" import="1">Modelos personalizados/ESPREDATOR_tex000000.dds</File>
+    <File md5="84C428F8317A06330A52C56B34CBBD7E" import="1">Modelos personalizados/ES_PREDATOR.gr2</File>
+    <File md5="1255BBD5731D540AC3C256D0E28FD003" import="1">Modelos personalizados/ES_PREDATOR.fxsxml</File>
+    <File md5="FCBBEB488A64AE4F6A57F0E4F22573E5" import="1">Modelos personalizados/ESS.dds</File>
+    <File md5="40531A67378339AF4488F867E4A914BA" import="1">Modelos personalizados/ES_SCANEAGLE.gr2</File>
+    <File md5="14EB09C1B39756886E244394AB9D47D7" import="1">Modelos personalizados/ES_SCANEAGLE.fxsxml</File>
+    <File md5="1652C8394017AD482A03697F925C1055" import="1">Modelos personalizados/Leopard2.fxsxml</File>
+    <File md5="0C0C199ACCBEF0604974D82C13605FB1" import="1">Modelos personalizados/Leopard2.gr2</File>
+    <File md5="29C76A1A48414AA06833D30A7D7D8340" import="1">Modelos personalizados/Leopard2.dds</File>
+    <File md5="954F8CC5750990F8D0F1EF1DAD17DDEA" import="0">Modelos personalizados/CustomArt.xml</File>
+    <File md5="2B8585F3CA0E6F8873DBE424729FCB7F" import="0">Modelos personalizados/ES_DRAGON_Art.sql</File>
   </Files>
   <Actions>
     <OnModActivated>
@@ -1958,10 +1962,10 @@
       <UpdateDatabase>Nuevas civilizaciones/Leaders.xml</UpdateDatabase>
       <UpdateDatabase>Nuevas civilizaciones/Traits.xml</UpdateDatabase>
       <UpdateDatabase>Nuevas civilizaciones/Text.xml</UpdateDatabase>
-      <UpdateDatabase>Modelos personalizados/CustomArt.xml</UpdateDatabase>
-      <UpdateDatabase>Modelos personalizados/ES_DRAGON_Art.sql</UpdateDatabase>
       <UpdateDatabase>Earth 2022 import/E22_Art.xml</UpdateDatabase>
       <UpdateDatabase>Earth 2022 import/E22_Units.xml</UpdateDatabase>
+      <UpdateDatabase>Modelos personalizados/CustomArt.xml</UpdateDatabase>
+      <UpdateDatabase>Modelos personalizados/ES_DRAGON_Art.sql</UpdateDatabase>
     </OnModActivated>
   </Actions>
   <EntryPoints>

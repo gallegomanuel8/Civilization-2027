@@ -335,6 +335,19 @@ def famet(t, frame, roundels, r, colour=(70, 78, 58), up=2):   # helicopteros de
 def tigre(t, frame):     # Tiger frances -> Tigre HAD-E: verde oliva y escarapela espanola donde estaba la francesa
     famet(t, frame, [(213, 211)], 9)
 
+def damaged(t, seed=13):
+    """Textura del modelo dañado: mas oscura, con manchas de hollin y quemaduras."""
+    import random
+    from PIL import ImageFilter, ImageChops
+    rnd = random.Random(seed); W, H = t.size
+    n = Image.new("L", (W // 32, H // 32)); n.putdata([rnd.randrange(256) for _ in range(n.width * n.height)])
+    n = n.resize((W, H), Image.BICUBIC).filter(ImageFilter.GaussianBlur(W // 128))
+    soot = n.point(lambda v: max(0, min(255, (v - 150) * 4))).filter(ImageFilter.GaussianBlur(W // 256 + 1))
+    base = t.convert("RGB").point(lambda v: int(v * 0.8))
+    dark = Image.new("RGB", t.size, (34, 31, 28))
+    out = Image.composite(dark, base, soot.point(lambda v: int(v * 0.55)))
+    return out.convert("RGBA")
+
 def decal(t, frame, view, up, frac, radius, kind="roundel", size=900):
     """Pinta una calcomania proyectandola desde una vista del modelo: se renderiza el modelo, y cada pixel de pantalla
     dentro del circulo (centro 'frac' = fraccion del ancho/alto de la vista, 'radius' = fraccion del ancho) escribe su
@@ -386,14 +399,23 @@ REPAINTS = [
     # en vez de 0.12: se escala x1.2 y se centra como el original para que las dos fragatas salgan del mismo tamaño.
     ("ES_F100", None, "ART_DEF_UNIT_AB_CLASS_DESTROYER888", "ArleighBurke_DIFF.dds", {"ship": ("f100", 1.2, 31.4)}),
     ("ES_F110", None, "ART_DEF_UNIT_TYPE45_CLASS", "type45.dds", {"ship": ("f110", 1.0, None)}),
-    ("ES_JCI", jci, "ART_DEF_UNIT_DDH_HYUGA", "AAS_diffJAPAN.dds"),
+    # L-61 Juan Carlos I y S-81 Isaac Peral: modelos propios (tools/ships/jci.py y s81.py) sobre las plantillas del
+    # Hyuga y del Scorpene, que tienen Y arriba y la proa hacia +Z; tambien se sustituyen sus mallas dañadas
+    ("ES_JCI", None, "ART_DEF_UNIT_DDH_HYUGA", "AAS_diffJAPAN.dds",
+     {"ship": ("jci", 1.0, None), "ship_frame": -24.0, "ship_scale": (0.8, 0.0),   # 80 %: algo menor que un superportaaviones
+      "ship_meshes": ["Carrier", "Carrier_DMG"], "ship_dmg": ["AAS_dmg_diffJAPAN.dds"]}),
     ("ES_F35B", f35b, "ART_DEF_UNIT_F35_LIGHTNING_II55", "F-35_DIFF.dds"),
     ("ES_EUROFIGHTER", eurofighter, "ART_DEF_UNIT_FIGHTER_EUROFIGHTERUE", "EurofighterGermany.dds"),
     ("ES_HARRIER", harrier, "ART_DEF_UNIT_AV8B_SEA_HARRIER_II", "Harrier_DIFF.dds"),
     ("ES_EF18", ef18, "ART_DEF_UNIT_FA-18", "FA-18_DIFF.dds"),
     ("ES_LEOPARDO", leopardo, "ART_DEF_UNIT_LEOPARD2A5_BATTLETANK", "Leopard2.dds",
      {"fx": "Units/Art/Leopard2.fxsxml", "src": E22_SRC}),      # modelo que Earth 2022 trae pero no usa
-    ("ES_S81", s81, "ART_DEF_UNIT_SCORPENE_CLASS_SUBMARINE888", "Scorpene_diff.dds"),
+    ("ES_S81", None, "ART_DEF_UNIT_SCORPENE_CLASS_SUBMARINE888", "Scorpene_diff.dds",
+     {"ship": ("s81", 1.0, None), "ship_frame": 0.0, "ship_dmg": ["Scorpene_DMG_diff.dds"], "ship_scale": (0.78, 72.0),
+      # brillo mate propio: el SREF del Scorpene no corresponde a la nueva textura y daba reflejos extraños
+      "also": {"Scorpene_sref.dds": lambda im: Image.new("RGBA", im.size, (10, 10, 10, 255)),
+               "Scorpene_DMG_sref.dds": lambda im: Image.new("RGBA", im.size, (8, 8, 8, 255))},
+      "ship_meshes": ["NuclearSubmarine", "NuclearSubmarine_ICE", "NuclearSubmarine_DMG", "NuclearSubmarine_DMG_ICE"]}),
     ("ES_BOINAS", boinas, "ART_DEF_UNIT_WAW_USA_SPECIAL_FORCES", "WAWUU_USA_SpecialForces_diff.dds"),
     ("ES_CENTAURO", vehiculo(0.42, [(25, 15)], 16, 11), "ART_DEF_UNIT_CENTAURO", "B1Centauro_hull_D.dds"),
     ("ES_PIZARRO", vehiculo(0.3, [(111, 495), (326, 462)], 18, 12), "ART_DEF_UNIT_FV510_WARRIOR", "FV510Warrior_diff.dds"),
@@ -487,12 +509,32 @@ def main():
             mod_name, k, yc = ex["ship"]; ship_mod = importlib.import_module(mod_name)
             s = ship_mod.build()
             verts, tris, charts, dens = sg.build_uv(s, 2048)
-            tex = sg.paint(s, charts, dens, 2048, extra=ship_mod.extra, colours=getattr(ship_mod, "COLOURS", None))
-            if k != 1.0 or yc is not None:
+            tex = sg.paint(s, charts, dens, 2048, extra=ship_mod.extra, colours=getattr(ship_mod, "COLOURS", None),
+                           plain=getattr(ship_mod, "PLAIN", None))
+            if ex.get("ship_scale"):                      # tamaño en el juego: escala alrededor del centro de la eslora y de z0
+                ks, z0s = ex["ship_scale"]
+                ys_ = [v["pos"][1] for v in verts]; ycs = (min(ys_) + max(ys_)) / 2
+                for v in verts:
+                    x, y, z = v["pos"]; v["pos"] = (x * ks, ycs + (y - ycs) * ks, z0s + (z - z0s) * ks)
+            if ex.get("ship_frame") is not None:          # plantilla con Y arriba y proa hacia +Z: giro (x, y, z) -> (x, z, zc - y)
+                zc = ex["ship_frame"]
+                for v in verts:
+                    x, y, z = v["pos"]; v["pos"] = (x, z, zc - y)
+                    nx, ny, nz = v["normal"]; v["normal"] = (nx, nz, -ny)
+            elif k != 1.0 or yc is not None:
                 y0 = (-265.0 + 184.0) / 2
                 for v in verts:
                     x, y, z = v["pos"]; v["pos"] = (x * k, (y - y0) * k + (yc if yc is not None else y0), z * k)
-            gb.replace_mesh(os.path.join(OUT, f"{name}.gr2"), os.path.join(OUT, f"{name}.gr2"), verts, tris)
+            out_gr2 = os.path.join(OUT, f"{name}.gr2")
+            for mesh_name in ex.get("ship_meshes") or [None]:
+                gb.replace_mesh(out_gr2, out_gr2, verts, tris, mesh=mesh_name, bone="Bone_Root")
+            for dmg in ex.get("ship_dmg") or []:          # version dañada: la misma textura, quemada y sucia
+                inner_d = next(n for n in names if n.lower() == dmg.lower())
+                dds_d = unique_name(name + "D", len(inner_d))
+                gr2.retexture(out_gr2, out_gr2, inner_d, dds_d)
+                save_dds_rgba(damaged(tex), os.path.join(OUT, dds_d)); files.append(dds_d)
+                fxs, nd = re.subn(r'(?<![\w\-.])' + re.escape(dmg) + r'(?![\w])', dds_d, fxs, flags=re.I)
+                if not nd: fxs = fxs.replace(f'<Mesh file="{mesh}"/>', f'<Mesh file="{mesh}"/>\n\t<Texture file="{dds_d}"/>', 1)
             print(f"    {name}: modelo generado ({len(tris)} triangulos, textura 2048)")
         save_dds_rgba(tex, os.path.join(OUT, dds))
         for old2, make in (ex.get("also") or {}).items():    # otras texturas del material (p. ej. el SREF)

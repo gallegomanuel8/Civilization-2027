@@ -11,6 +11,7 @@ import shipgen as sg
 
 NUMERAL = "F-111"
 Y_BOW, Y_STERN, HB, DRAFT = -265.0, 184.0, 29.0, 16.0
+W = 31.6                              # semimanga a paño con el costado del casco (sin pasillos laterales)
 D = 17.0                              # cubierta principal: a ras de la cubierta de vuelo desde la popa hasta el mastil
 
 def deck(y):                          # plana a la altura de la cubierta de vuelo hasta el mastil; desde ahi sube hacia la proa
@@ -53,9 +54,6 @@ def flag(s, base, length=8.0, height=5.4):
 def build():
     s = sg.Ship()
     platform(s)
-    # --- proa: rompeolas en V
-    s.wall((-15, -170, deck(-170)), (0, -186, deck(-186)), 2.6, 0.8, "super")
-    s.wall((0, -186, deck(-186)), (15, -170, deck(-170)), 2.6, 0.8, "super")
     # --- cañon de 127 mm: pequeño y adelantado. Va atado al casco (hueso 0): los huesos del cañon de la plantilla
     #     estan mas a popa y al animarse lo harian girar alrededor de otro punto
     yg = -155.0; zg = deck(yg)
@@ -66,7 +64,7 @@ def build():
     # --- VLS Mk41 (16 celdas) con su brazola, separado del puente
     s.prism(-11, 11, -134, -113, deck(-123) - 1, deck(-123) + 2.0, "vls", inset=0.0, faces_kind={"top": "vls_top"})
     # --- bloque del puente: dos cubiertas, alerones y ventanas
-    s.prism(-24, 24, -82, -22, D, D + 12, "super", inset=0.06, inset_y=0.02)
+    s.prism(-W, W, -82, -22, D, D + 12, "super", inset=0.06, inset_y=0.02, faces_kind={"left": "flush", "right": "flush"})
     s.prism(-22, 22, -80, -26, D + 12, D + 22, "super", inset=0.10, inset_y=0.04, faces_kind={"front": "bridge_front"})
     for sx in (-1, 1):                                                                           # alerones del puente
         s.prism(min(sx * 22, sx * 29), max(sx * 22, sx * 29), -80, -72, D + 17, D + 21, "super", top=True)
@@ -80,11 +78,13 @@ def build():
     zf_ = D + 80; yr = -32 - 12.04 * (zf_ - (D + 22)) / 78                                   # cara de popa de la aguja
     flag(s, (0, yr, zf_))
     # --- superestructura central (dos niveles) y bandas de botes
-    s.prism(-26, 26, -22, 92, D, D + 10, "super", inset=0.04, inset_y=0.0)
+    s.prism(-W, W, -22, -8, D, D + 10, "super", inset=0.04, inset_y=0.0, faces_kind={"left": "flush", "right": "flush"})
+    s.prism(-24, 24, -8, 16, D, D + 10, "super", inset=0.0, inset_y=0.0)                     # nicho de los botes
+    s.prism(-W, W, 16, 92, D, D + 10, "super", inset=0.04, inset_y=0.0, faces_kind={"left": "flush", "right": "flush"})
     s.prism(-22, 22, -20, 88, D + 10, D + 18, "super", inset=0.08, inset_y=0.02)
     for sx in (-1, 1):
-        s.boat((sx * 22.5, 4, D + 3.5), 22, 7, 3.2)                                              # semirrigidos en su banda
-        s.obox((sx * 24.5, -4, D + 9), (0.6, 0.6, 4), "dark"); s.obox((sx * 24.5, 12, D + 9), (0.6, 0.6, 4), "dark")   # pescantes
+        s.boat((sx * 27.8, 4, D + 3.5), 20, 6.5, 3.2)                                            # semirrigidos en su nicho
+        s.obox((sx * 29.5, -4, D + 9), (0.6, 0.6, 4), "dark"); s.obox((sx * 29.5, 12, D + 9), (0.6, 0.6, 4), "dark")   # pescantes
         for k in range(3):                                                                       # balsas salvavidas
             y = 54 + k * 8
             s.cylinder((sx * 26.5, y - 2.5, D + 13), (sx * 26.5, y + 2.5, D + 13), 2.0, "raft", seg=6)
@@ -100,7 +100,7 @@ def build():
     s.obox((0, 67, D + 37), (6, 1.2, 2.5), "dark")
     s.dome((0, 67, D + 40), 2.8, "radome", seg=8)
     # --- hangar con sistema de armas en el techo
-    s.prism(-24, 24, 92, 124, 17.0, D + 18, "hangar", inset=0.06, inset_y=0.0, faces_kind={"back": "hangar_door"})
+    s.prism(-W, W, 92, 124, 17.0, D + 18, "hangar", inset=0.06, inset_y=0.0, faces_kind={"back": "hangar_door", "left": "flush", "right": "flush"})
     s.cylinder((0, 108, D + 18), (0, 108, D + 21), 3.6, "super", seg=8)
     s.obox((0, 108, D + 24), (3.2, 4, 3), "gun", inset=0.2)
     s.cylinder((0, 104, D + 24), (0, 94, D + 24.5), 0.6, "dark", seg=4)
@@ -197,8 +197,12 @@ def make_extra(numeral, deck_number, vls_grid=(4, 4)):
       for sx in (-1, 1):                                  # franjas de seguridad en los bordes
           d.line((*to_px(t, (sx * 26.5, 125, 17)), *to_px(t, (sx * 26.5, 182, 17))), fill=(200, 200, 196, 255), width=max(1, int(density * 0.6)))
       d.text(to_px(t, (0, 178.5, 17)), deck_number, fill=WHITE, font=font(4.5 * density), anchor="mm")
+      c = sg.chart(charts, "transom")                     # numero en el espejo de popa
+      tx, ty = to_px(c, (0, Y_STERN, 9.0))
+      d.text((tx, ty), numeral, fill=(28, 28, 30, 255), font=font(7.5 * density), anchor="mm")
       for key in ("flag_s", "flag_p"):                    # rojo - amarillo (doble) - rojo
-          c = sg.chart(charts, key)
+          c = next((c for c in charts if c["key"] == key), None)
+          if c is None: continue
           x0, y0, w, h = c["px"], c["py"], c["w"], c["h"]
           d.rectangle((x0 - 1, y0 - 1, x0 + w + 1, y0 + h + 1), fill=(198, 11, 30, 255))
           d.rectangle((x0 - 1, y0 + h * 0.25, x0 + w + 1, y0 + h * 0.75), fill=(255, 196, 0, 255))

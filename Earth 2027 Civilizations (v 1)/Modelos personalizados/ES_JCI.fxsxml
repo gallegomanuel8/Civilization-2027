@@ -1,5 +1,6 @@
 <Asset>
 	<Mesh file="ES_JCI.gr2"/>
+	<Texture file="ESJCID_tex0000000.dds"/>
 	<Animation file="Carrier_Aim_Left.gr2" ec="1700"/>
 	<Animation file="Carrier_Aim_Right.gr2" ec="1705"/>
 	<Animation file="Carrier_Aim_Center.gr2" ec="1710"/>

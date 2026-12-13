@@ -114,7 +114,7 @@
 			<Text>F-100 Alvaro de Bazan Frigate</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_F100">
-			<Text>Spanish Aegis frigate specialised in land attack and air defence: +66% against land units, +33% against aircraft and stronger interceptions.</Text>
+			<Text>Spanish Aegis frigate specialised in land attack, air defence and shore bombardment: +100% against land units, +40% against cities, +33% against aircraft and the strongest interceptions. Carries 4 missiles, no aircraft.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F100_TEXT">
 			<Text>The Álvaro de Bazán class frigates (F-100) are the air-defence backbone of the Spanish Navy. Built by Navantia in Ferrol and equipped with the Aegis combat system and SPY-1D radar, they protect the fleet against aircraft and missiles and can strike targets ashore.</Text>
@@ -123,7 +123,7 @@
 			<Text>F-110 Bonifaz Frigate</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_F110">
-			<Text>New Spanish frigate specialised in anti-submarine and anti-ship warfare: +100% to +133% against submarines and +30% against naval units, but weaker air defence than the F-100.</Text>
+			<Text>Spanish frigate, the same kind of ship as the F-100 (ranged, carries missiles), specialised in anti-submarine and anti-ship warfare: +100% to +133% against submarines, +45% against naval units, extra sight from its helicopter, sees submarines. Carries 2 missiles.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F110_TEXT">
 			<Text>The Bonifaz class frigates (F-110) are the new generation of escorts of the Spanish Navy, built by Navantia in Ferrol. With the SPY-7 radar, an integrated mast and advanced sonar systems, they are designed above all for anti-submarine and anti-surface warfare, replacing the Santa María class.</Text>
@@ -287,7 +287,7 @@
 			<Text>Fragata F-100 Álvaro de Bazán</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_F100">
-			<Text>Fragata española con sistema Aegis especializada en ataque a tierra y defensa aérea: +66% contra unidades terrestres, +33% contra aviones e intercepciones más potentes.</Text>
+			<Text>Fragata española con sistema Aegis especializada en ataque a tierra, defensa aérea y bombardeo de costa: +100% contra unidades terrestres, +40% contra ciudades, +33% contra aviones y las intercepciones más potentes. Lleva 4 misiles y ninguna aeronave.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F100_TEXT">
 			<Text>Las fragatas de la clase Álvaro de Bazán (F-100) son la columna vertebral de la defensa aérea de la Armada. Construidas por Navantia en Ferrol y equipadas con el sistema de combate Aegis y el radar SPY-1D, protegen a la flota frente a aviones y misiles y pueden atacar objetivos en tierra.</Text>
@@ -296,7 +296,7 @@
 			<Text>Fragata F-110 Bonifaz</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_F110">
-			<Text>Nueva fragata española especializada en guerra antisubmarina y antibuque: entre +100% y +133% contra submarinos y +30% contra unidades navales, pero con menos defensa aérea que la F-100.</Text>
+			<Text>Fragata española del mismo tipo que la F-100 (ataque a distancia, lleva misiles), especializada en guerra antisubmarina y antibuque: de +100% a +133% contra submarinos, +45% contra unidades navales, más visión gracias a su helicóptero y detecta submarinos. Lleva 2 misiles.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F110_TEXT">
 			<Text>Las fragatas de la clase Bonifaz (F-110) son la nueva generación de escoltas de la Armada, construidas por Navantia en Ferrol. Con el radar SPY-7, un mástil integrado y sistemas de sonar avanzados, están pensadas sobre todo para la guerra antisubmarina y antisuperficie, y sustituyen a las fragatas de la clase Santa María.</Text>

@@ -50,6 +50,31 @@ class Ship:
         if top: self.face(t, names.get("top", kind + "_top"), c, bone=bone)
         if bottom: self.face(b, kind, c, bone=bone)
 
+    def lathe(self, profile, axis_z, kind, seg=16, bone=0, bone_name=None, prefix="sub", flat_top=None):
+        """Cuerpo de revolucion alrededor del eje Y (a la altura axis_z): profile = [(y, radio), ...] de proa a popa.
+        Las caras se agrupan en cuatro zonas de textura segun hacia donde miran (arriba, abajo, cada banda)."""
+        def ring(y, r):
+            pts = []
+            for k in range(seg):
+                a = 2 * math.pi * k / seg; x, z = r * math.cos(a), r * math.sin(a)
+                if flat_top is not None and z > flat_top * r:          # lomo plano (cubierta del casco)
+                    z = flat_top * r + (z - flat_top * r) * 0.4     # lomo aplanado pero con una ligera curva
+                pts.append((x, y, axis_z + z))
+            return pts
+        rings = [ring(y, r) for y, r in profile]
+        for i in range(len(profile) - 1):
+            ins = (0, (profile[i][0] + profile[i + 1][0]) / 2, axis_z)
+            for k in range(seg):
+                j = (k + 1) % seg
+                a, b, c, d = rings[i][k], rings[i][j], rings[i + 1][j], rings[i + 1][k]
+                if profile[i][1] < 1e-6: P = [a, c, d]
+                elif profile[i + 1][1] < 1e-6: P = [a, b, c]
+                else: P = [a, b, c, d]
+                ang = 2 * math.pi * (k + 0.5) / seg; nz, nx = math.sin(ang), math.cos(ang)
+                key = prefix + ("_top" if nz > 0.72 else "_bot" if nz < -0.72 else "_xp" if nx > 0 else "_xn")
+                self.face(P, kind, ins, chart=key, bone=bone)
+                if bone_name: self.faces[-1]["bone_name"] = bone_name
+
     def poly_prism(self, foot, z0, z1, kind, shrink=0.0, edge_kinds=None, top_kind=None, bone=0):
         """Bloque de planta poligonal (lista de (x, y) en orden) con los costados inclinados: la tapa se encoge
         'shrink' (fraccion) hacia el centro. edge_kinds: {indice de arista: tipo} para caras especiales."""
@@ -211,7 +236,7 @@ def build_uv(ship, size=1024):
             for p in f["pts"]:
                 px = c["px"] + (dot(p, c["R"]) - c["x0"]) * lo
                 py = c["py"] + (c["y1"] - dot(p, c["U"])) * lo
-                verts.append(dict(pos=p, normal=f["n"], uv=(px / size, py / size), bone=f["bone"]))
+                verts.append(dict(pos=p, normal=f["n"], uv=(px / size, py / size), bone=f["bone"], bone_name=f.get("bone_name")))
             for k in range(1, len(f["pts"]) - 1):
                 tris.append((base, base + k, base + k + 1))
     return verts, tris, charts, lo
@@ -220,7 +245,7 @@ def build_uv(ship, size=1024):
 NAVY = (138, 141, 138)          # gris de la Armada (casco y superestructura)
 DECK = (86, 89, 90)
 
-def paint(ship, charts, density, size, extra=None, seed=7, colours=None):
+def paint(ship, charts, density, size, extra=None, seed=7, colours=None, plain=None):
     """Pinta el atlas: color base por tipo de cara y despues, cara a cara, detalle procedimental en coordenadas del
     mundo (juntas de paneles, oclusion en la base, borde superior iluminado, regueros de suciedad, antideslizante)."""
     import numpy as np
@@ -248,25 +273,49 @@ def paint(ship, charts, density, size, extra=None, seed=7, colours=None):
             # coordenadas del mundo en el plano de la cara (unidades del modelo)
             r = (gx - c["px"]) / density + c["x0"]; u = c["y1"] - (gy - c["py"]) / density
             vert = abs(f["n"][2]) < 0.6
-            val = np.ones(gx.shape, np.float32) * (1.0 + f["n"][0] * 0.025 + f["n"][1] * 0.02)
-            if vert and k not in ("antenna", "radome"):
+            if plain and k in plain:                          # acabado sencillo (sin chapas ni suciedad marcadas)
+                val = np.ones(gx.shape, np.float32) * (1.0 + f["n"][0] * 0.025 + f["n"][1] * 0.02)
+                if vert:
+                    fu0, fu1 = min(dot(p, c["U"]) for p in f["pts"]), max(dot(p, c["U"]) for p in f["pts"])
+                    rel = (u - fu0) / max(1e-3, fu1 - fu0)
+                    val *= 0.80 + 0.20 * np.clip(rel * 2.5, 0, 1)
+                    val *= np.where(fu1 - u < 0.7, 1.10, 1.0)
+                    val *= np.where((np.abs(((r + 3) % 23.0) - 0) < 0.2), 0.95, 1.0)
+                    val *= np.where((np.abs((u % 9.0)) < 0.15) & (rel > 0.05), 0.965, 1.0)
+                col = np.array(col, np.float32); reg = A[y0:y1, x0:x1]
+                reg[M] = np.clip(col[None, :] * val[M][:, None], 0, 255)
+                continue
+            # luz pintada: segun hacia donde mira la cara (luz alta, de proa y de babor)
+            L = norm((-0.35, -0.45, 0.82)); ndl = dot(f["n"], L)
+            val = np.ones(gx.shape, np.float32) * float(min(1.15, max(0.70, 0.80 + 0.28 * ndl)))
+            matte = k in ("antenna", "radome", "flag", "prop")
+            if not matte:
+                # retícula de chapas con tonos ligeramente distintos
+                ci, cj = np.floor(r / 11.0), np.floor(u / 7.0)
+                hsh = np.modf(np.abs(np.sin(ci * 12.9898 + cj * 78.233 + len(c["faces"])) * 43758.5453))[0]
+                val *= 0.95 + 0.10 * hsh
+            if vert and not matte:
                 fu0, fu1 = min(dot(p, c["U"]) for p in f["pts"]), max(dot(p, c["U"]) for p in f["pts"])
                 h = max(1e-3, fu1 - fu0); rel = (u - fu0) / h
-                val *= 0.80 + 0.20 * np.clip(rel * 2.5, 0, 1)                    # oclusion en la base
-                val *= np.where(fu1 - u < 0.7, 1.10, 1.0)                         # borde superior iluminado
-                # juntas de paneles verticales y horizontales
-                val *= np.where((np.abs(((r + 3) % 23.0) - 0) < 0.2), 0.95, 1.0)
-                val *= np.where((np.abs((u % 9.0)) < 0.15) & (rel > 0.05), 0.965, 1.0)
-                # regueros: franjas verticales aleatorias que se desvanecen hacia abajo
+                val *= 0.66 + 0.34 * np.clip(rel * 2.2, 0, 1)                    # oclusion en la base
+                val *= np.where(fu1 - u < 0.8, 1.15, 1.0)                         # borde superior iluminado
+                val *= np.where(np.abs(r % 11.0) < 0.22, 0.84, 1.0)               # juntas verticales
+                val *= np.where((np.abs(u % 7.0) < 0.2) & (rel > 0.04), 0.88, 1.0)  # juntas horizontales
+                # regueros de suciedad que bajan desde arriba
                 srnd = np.random.default_rng(rnd.randrange(1 << 30))
-                cols = srnd.random(int(max(2, (max(xs) - min(xs)) / 3)))
-                idx = np.clip(((gx - min(xs)) / 3).astype(int), 0, len(cols) - 1)
-                streak = np.where(cols[idx] > 0.82, 1.0, 0.0) * np.clip(rel, 0, 1) ** 2
-                val *= 1 - 0.07 * streak
-            elif k in ("deck",) or k.endswith("_top"):
+                cols = srnd.random(int(max(2, (max(xs) - min(xs)) / 2.5)))
+                idx = np.clip(((gx - min(xs)) / 2.5).astype(int), 0, len(cols) - 1)
+                streak = np.where(cols[idx] > 0.78, 1.0, 0.0) * np.clip(rel, 0, 1) ** 1.5
+                val *= 1 - 0.13 * streak
+                if k.startswith("hull"):                                          # franja sucia sobre la flotacion
+                    val *= np.where(u < 10.0, 0.80 + 0.20 * np.clip((u - 2.0) / 8.0, 0, 1), 1.0)
+            elif k in ("deck", "fdeck") or k.endswith("_top"):
                 srnd = np.random.default_rng(rnd.randrange(1 << 30))
-                val *= 0.96 + 0.06 * srnd.random(gx.shape)                       # antideslizante
-                val *= np.where(np.abs((u % 16.0)) < 0.2, 0.96, 1.0)
+                val *= 0.92 + 0.12 * srnd.random(gx.shape)                       # antideslizante
+                val *= np.where((np.abs(u % 14.0) < 0.25) | (np.abs(r % 18.0) < 0.25), 0.88, 1.0)
+                blot = np.random.default_rng(rnd.randrange(1 << 30)).random((max(2, int((max(ys) - min(ys)) / 20) + 2), max(2, int((max(xs) - min(xs)) / 20) + 2)))
+                bi = np.clip(((gy - min(ys)) / 20).astype(int), 0, blot.shape[0] - 1); bj = np.clip(((gx - min(xs)) / 20).astype(int), 0, blot.shape[1] - 1)
+                val *= 0.93 + 0.10 * blot[bi, bj]                                 # manchas de uso
             col = np.array(col, np.float32)
             reg = A[y0:y1, x0:x1]
             reg[M] = np.clip(col[None, :] * val[M][:, None], 0, 255)

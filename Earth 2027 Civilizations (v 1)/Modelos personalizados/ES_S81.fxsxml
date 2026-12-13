@@ -26,9 +26,9 @@
 	<Texture file="Unit_Environment_Sharp.dds"/>
 	<Texture file="Unit_Irradiance.dds"/>
 	<Texture file="ESS81_tex0000.dds"/>
-	<Texture file="Scorpene_DMG_DIFF.dds"/>
-	<Texture file="Scorpene_DMG_SREF.dds"/>
-	<Texture file="Scorpene_SREF.dds"/>
+	<Texture file="ESS81D_tex0000000.dds"/>
+	<Texture file="ESS81_tex00000000.dds"/>
+	<Texture file="ESS81_tex0001.dds"/>
 	<BoneUsage>
 		<Bone name="Bone_Root"/>
 		<Bone name="World_Center"/>

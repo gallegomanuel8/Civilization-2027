@@ -428,14 +428,16 @@
 		<Row>
 			<Class>UNITCLASS_MISSILE_DESTROYER</Class>
 			<Type>UNIT_ES_F110</Type>
+			<Range>3</Range>
+			<RangedCombat>100</RangedCombat>
 			<PrereqTech>TECH_LASERS</PrereqTech>
-			<Combat>100</Combat>
+			<Combat>80</Combat>
 			<Cost>425</Cost>
 			<Moves>8</Moves>
 			<AirInterceptRange>3</AirInterceptRange>
-			<CombatClass>UNITCOMBAT_NAVALMELEE</CombatClass>
+			<CombatClass>UNITCOMBAT_NAVALRANGED</CombatClass>
 			<Domain>DOMAIN_SEA</Domain>
-			<DefaultUnitAI>UNITAI_ATTACK_SEA</DefaultUnitAI>
+			<DefaultUnitAI>UNITAI_ASSAULT_SEA</DefaultUnitAI>
 			<Description>TXT_KEY_UNIT_ES_F110</Description>
 			<Civilopedia>TXT_KEY_CIVILOPEDIA_UNITS_ES_F110_TEXT</Civilopedia>
 			<Strategy>TXT_KEY_UNIT_MISSILE_DESTROYER_STRATEGY</Strategy>
@@ -449,7 +451,7 @@
 			<MinAreaSize>10</MinAreaSize>
 			<XPValueAttack>3</XPValueAttack>
 			<XPValueDefense>3</XPValueDefense>
-			<SpecialCargo>SPECIALUNIT_UTILITYHELICOPTER</SpecialCargo>
+			<SpecialCargo>SPECIALUNIT_MISSILE</SpecialCargo>
 			<DomainCargo>DOMAIN_AIR</DomainCargo>
 			<UnitArtInfo>ART_DEF_UNIT_MISSILE_CRUISER</UnitArtInfo>
 			<UnitFlagAtlas>UNIT_FLAG_ATLAS</UnitFlagAtlas>
@@ -484,8 +486,6 @@
 			<RangeAttackOnlyInDomain>true</RangeAttackOnlyInDomain>
 			<XPValueAttack>3</XPValueAttack>
 			<XPValueDefense>3</XPValueDefense>
-			<SpecialCargo>SPECIALUNIT_MISSILE</SpecialCargo>
-			<DomainCargo>DOMAIN_AIR</DomainCargo>
 			<UnitArtInfo>ART_DEF_UNIT_ES_S81</UnitArtInfo>
 			<IconAtlas>MODERN_SPAIN_UNIT_ATLAS</IconAtlas>
 			<PortraitIndex>14</PortraitIndex>
@@ -762,7 +762,7 @@
 		</Row>
 		<Row>
 			<UnitType>UNIT_ES_F110</UnitType>
-			<UnitAIType>UNITAI_ATTACK_SEA</UnitAIType>
+			<UnitAIType>UNITAI_ASSAULT_SEA</UnitAIType>
 		</Row>
 		<Row>
 			<UnitType>UNIT_ES_F110</UnitType>
@@ -778,7 +778,7 @@
 		</Row>
 		<Row>
 			<UnitType>UNIT_ES_F110</UnitType>
-			<UnitAIType>UNITAI_CARRIER_SEA</UnitAIType>
+			<UnitAIType>UNITAI_MISSILE_CARRIER_SEA</UnitAIType>
 		</Row>
 		<Row>
 			<UnitType>UNIT_ES_S81</UnitType>
@@ -791,10 +791,6 @@
 		<Row>
 			<UnitType>UNIT_ES_S81</UnitType>
 			<UnitAIType>UNITAI_EXPLORE_SEA</UnitAIType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_S81</UnitType>
-			<UnitAIType>UNITAI_MISSILE_CARRIER_SEA</UnitAIType>
 		</Row>
 		<Row>
 			<UnitType>UNIT_ES_JUAN_CARLOS_I</UnitType>
@@ -1064,8 +1060,8 @@
 		</Row>
 		<Row>
 			<UnitType>UNIT_ES_F110</UnitType>
-			<FlavorType>FLAVOR_AIR_CARRIER</FlavorType>
-			<Flavor>25</Flavor>
+			<FlavorType>FLAVOR_RANGED</FlavorType>
+			<Flavor>12</Flavor>
 		</Row>
 		<Row>
 			<UnitType>UNIT_ES_S81</UnitType>
@@ -1342,88 +1338,12 @@
 			<PromotionType>PROMOTION_AIR_RECON</PromotionType>
 		</Row>
 		<Row>
-			<UnitType>UNIT_ES_F100</UnitType>
-			<PromotionType>PROMOTION_SEE_INVISIBLE_SUBMARINE</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F100</UnitType>
-			<PromotionType>PROMOTION_CARGO_III</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F100</UnitType>
-			<PromotionType>PROMOTION_INTERCEPTION_IV</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F100</UnitType>
-			<PromotionType>PROMOTION_ONLY_DEFENSIVE</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F100</UnitType>
-			<PromotionType>PROMOTION_INDIRECT_FIRE</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F100</UnitType>
-			<PromotionType>PROMOTION_BOMBARDMENT_1</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F100</UnitType>
-			<PromotionType>PROMOTION_BOMBARDMENT_2</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F100</UnitType>
-			<PromotionType>PROMOTION_INTERCEPTION_1</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F100</UnitType>
-			<PromotionType>PROMOTION_ANTI_AIR_1</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F110</UnitType>
-			<PromotionType>PROMOTION_SEE_INVISIBLE_SUBMARINE</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F110</UnitType>
-			<PromotionType>PROMOTION_ANTI_SUBMARINE_II</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F110</UnitType>
-			<PromotionType>PROMOTION_WITHDRAW_BEFORE_MELEE</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F110</UnitType>
-			<PromotionType>PROMOTION_CARGO_I</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F110</UnitType>
-			<PromotionType>PROMOTION_EXTRA_SIGHT_I</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F110</UnitType>
-			<PromotionType>PROMOTION_ANTI_SUBMARINE_I</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F110</UnitType>
-			<PromotionType>PROMOTION_TARGETING_1</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F110</UnitType>
-			<PromotionType>PROMOTION_TARGETING_2</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_F110</UnitType>
-			<PromotionType>PROMOTION_INTERCEPTION_II</PromotionType>
-		</Row>
-		<Row>
 			<UnitType>UNIT_ES_S81</UnitType>
 			<PromotionType>PROMOTION_INVISIBLE_SUBMARINE</PromotionType>
 		</Row>
 		<Row>
 			<UnitType>UNIT_ES_S81</UnitType>
 			<PromotionType>PROMOTION_SEE_INVISIBLE_SUBMARINE</PromotionType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_S81</UnitType>
-			<PromotionType>PROMOTION_CARGO_II</PromotionType>
 		</Row>
 		<Row>
 			<UnitType>UNIT_ES_S81</UnitType>
@@ -1492,6 +1412,95 @@
 		<Row>
 			<UnitType>UNIT_ES_F35B</UnitType>
 			<PromotionType>PROMOTION_BOMBARDMENT_1</PromotionType>
+		</Row>
+	
+		<Row>
+			<UnitType>UNIT_ES_F110</UnitType>
+			<PromotionType>PROMOTION_SEE_INVISIBLE_SUBMARINE</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F110</UnitType>
+			<PromotionType>PROMOTION_ANTI_SUBMARINE_I</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F110</UnitType>
+			<PromotionType>PROMOTION_ANTI_SUBMARINE_II</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F110</UnitType>
+			<PromotionType>PROMOTION_TARGETING_1</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F110</UnitType>
+			<PromotionType>PROMOTION_TARGETING_2</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F110</UnitType>
+			<PromotionType>PROMOTION_TARGETING_3</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F110</UnitType>
+			<PromotionType>PROMOTION_EXTRA_SIGHT_I</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F110</UnitType>
+			<PromotionType>PROMOTION_INTERCEPTION_II</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F110</UnitType>
+			<PromotionType>PROMOTION_ONLY_DEFENSIVE</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F110</UnitType>
+			<PromotionType>PROMOTION_CARGO_II</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F100</UnitType>
+			<PromotionType>PROMOTION_SEE_INVISIBLE_SUBMARINE</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F100</UnitType>
+			<PromotionType>PROMOTION_INTERCEPTION_IV</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F100</UnitType>
+			<PromotionType>PROMOTION_ONLY_DEFENSIVE</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F100</UnitType>
+			<PromotionType>PROMOTION_INDIRECT_FIRE</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F100</UnitType>
+			<PromotionType>PROMOTION_BOMBARDMENT_1</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F100</UnitType>
+			<PromotionType>PROMOTION_BOMBARDMENT_2</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F100</UnitType>
+			<PromotionType>PROMOTION_INTERCEPTION_1</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F100</UnitType>
+			<PromotionType>PROMOTION_ANTI_AIR_1</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F100</UnitType>
+			<PromotionType>PROMOTION_CARGO_IV</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F100</UnitType>
+			<PromotionType>PROMOTION_BOMBARDMENT_3</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F100</UnitType>
+			<PromotionType>PROMOTION_COASTAL_RAIDER_1</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_F100</UnitType>
+			<PromotionType>PROMOTION_COASTAL_RAIDER_2</PromotionType>
 		</Row>
 	</Unit_FreePromotions>
 	<Unit_ResourceQuantityRequirements>

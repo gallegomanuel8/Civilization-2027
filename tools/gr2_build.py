@@ -27,7 +27,7 @@ def _field(g, obj, name):
     off, m = _offset_of(g, obj["_type"], name)
     return (obj["_at"][0], obj["_at"][1] + off), m
 
-def _pack_vertex(g, vtype, v, bone):
+def _pack_vertex(g, vtype, v, bone, names=None):
     out = b""
     for m in g.members(vtype):
         n, t, k = m["name"], m["type"], m["asize"]
@@ -35,7 +35,10 @@ def _pack_vertex(g, vtype, v, bone):
         elif n == "Normal": vals = list(v.get("normal", (0, 0, 1)))
         elif n.startswith("TextureCoordinates"): vals = list(v.get("uv", (0, 0)))
         elif n == "BoneWeights": vals = [255] + [0] * (k - 1)
-        elif n == "BoneIndices": vals = [v.get("bone", bone)] * k
+        elif n == "BoneIndices":
+            b = v.get("bone", bone)
+            if v.get("bone_name") and names and v["bone_name"] in names: b = names.index(v["bone_name"])
+            vals = [b] * k
         elif n == "Tangent" or n == "Binormal": vals = [1, 0, 0] + [0] * (k - 3)
         else: raise ValueError(f"componente de vertice no soportado: {n}")
         if t not in gm.PRIM: raise ValueError(f"tipo {t} en {n}")
@@ -69,7 +72,9 @@ def replace_mesh(src, dst, verts, tris, mesh=None, bone=0):
     vd = m["PrimaryVertexData"]
     at, fm = _field(g, vd, "Vertices")
     vtype = vd["Vertices"][0]["_type"]
-    blob = b"".join(_pack_vertex(g, vtype, v, bone) for v in verts)
+    names = [bb.get("BoneName") for bb in m.get("BoneBindings") or []]
+    if isinstance(bone, str): bone = names.index(bone)               # hueso por nombre (p. ej. "Bone_Root")
+    blob = b"".join(_pack_vertex(g, vtype, v, bone, names) for v in verts)
     old = g.p((at[0], at[1] + 8))
     off = append(old[0], blob)
     struct.pack_into("<I", data[at[0]], at[1] + 4, len(verts))

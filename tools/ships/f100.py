@@ -17,9 +17,6 @@ W = 31.6                    # semimanga de la superestructura a paño con el cos
 def build():
     s = sg.Ship()
     f110.platform(s)
-    # --- proa: rompeolas
-    s.wall((-14, -190, deck(-190)), (0, -204, deck(-204)), 2.6, 0.8, "super")
-    s.wall((0, -204, deck(-204)), (14, -190, deck(-190)), 2.6, 0.8, "super")
     # --- cañon Mk45 de 127 mm (atado al casco), tubo corto
     yg = -173.0; zg = deck(yg)
     s.cylinder((0, yg, zg - 1), (0, yg, zg + 2.0), 7.2, "super", seg=10)
@@ -27,8 +24,9 @@ def build():
     s.cylinder((0, yg - 9, zg + 4.7), (0, yg - 24, zg + 5.3), 1.0, "gun", seg=6)
     # --- VLS Mk41 de 48 celdas (6 x 8)
     s.prism(-13, 13, -156, -124, deck(-140) - 1, deck(-140) + 2.0, "vls", inset=0.0, faces_kind={"top": "vls_top"})
+    n0 = len(s.faces)                                     # desde aqui, la superestructura (se acorta al final)
     # --- bloque de proa: a paño con el costado, costados inclinados y frente plano
-    s.prism(-W, W, -118, -18, D, D + 23, "super", inset=0.08, inset_y=0.03)
+    s.prism(-W, W, -118, -18, D, D + 23, "super", inset=0.08, inset_y=0.03, faces_kind={"left": "flush", "right": "flush"})
     # puente con ventanas y alerones
     s.prism(-24, 24, -112, -58, D + 23, D + 32, "super", inset=0.10, inset_y=0.06, faces_kind={"front": "bridge_front"})
     for sx in (-1, 1):
@@ -53,7 +51,7 @@ def build():
     s.dome((0, yc + 6, top + 19), 2.2, "radome", seg=8)
     f110.flag(s, (0, yc + 2, top + 23))                                                        # bandera en la verga
     # --- bloque central: a paño, con los botes y la chimenea
-    s.prism(-W, W, -18, 30, D, D + 15, "super", inset=0.08, inset_y=0.0)
+    s.prism(-W, W, -18, 30, D, D + 15, "super", inset=0.08, inset_y=0.0, faces_kind={"left": "flush", "right": "flush"})
     for sx in (-1, 1):
         s.boat((sx * 22, 2, D + 15), 20, 7, 3.0)
         s.obox((sx * 26, -6, D + 18), (0.6, 0.6, 3), "dark"); s.obox((sx * 26, 10, D + 18), (0.6, 0.6, 3), "dark")
@@ -64,7 +62,7 @@ def build():
     for sx, yaw in ((-1, 28), (1, -28)):
         s.obox((sx * 9, 22, D + 18), (6.2, 8.5, 2.4), "dark", yaw=yaw, pitch=10)
     # --- bloque de popa con hangar (mas largo): a paño, caras de popa del SPY-1D y direcciones de tiro
-    s.prism(-W, W, 30, 124, D, D + 18, "super", inset=0.08, inset_y=0.0, faces_kind={"back": "hangar_door"})
+    s.prism(-W, W, 30, 124, D, D + 18, "super", inset=0.08, inset_y=0.0, faces_kind={"back": "hangar_door", "left": "flush", "right": "flush"})
     s.poly_prism([(-22, 34), (22, 34), (22, 68), (10, 80), (-10, 80), (-22, 68)], D + 18, D + 32, "super", shrink=0.10,
                  edge_kinds={2: "spy", 4: "spy"})
     for sx in (-1, 1):
@@ -77,6 +75,13 @@ def build():
     s.obox((0, 106, D + 23.5), (3.0, 3.8, 2.6), "gun", inset=0.2)
     for k in range(3):
         s.cylinder((-1 + k, 102, D + 23.5), (-1 + k, 93, D + 24), 0.35, "dark", seg=4)
+    # superestructura mas corta sobre el casco: el frente del puente retrocede y el hangar avanza, con lo que crecen
+    # el castillo de proa y la cubierta de vuelo
+    Y0, Y1, N0, N1 = -118.0, 124.0, -106.0, 110.0
+    for f in s.faces[n0:]:
+        f["pts"] = [(x, N0 + (y - Y0) * (N1 - N0) / (Y1 - Y0), z) for x, y, z in f["pts"]]
+        p0, p1, p2 = f["pts"][:3]
+        f["n"] = sg.norm(sg.cross(sg.sub(p1, p0), sg.sub(p2, p0)))
     return s
 
 extra = f110.make_extra(NUMERAL, "101", vls_grid=(6, 8))

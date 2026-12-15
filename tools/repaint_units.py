@@ -403,7 +403,7 @@ REPAINTS = [
     # Hyuga y del Scorpene, que tienen Y arriba y la proa hacia +Z; tambien se sustituyen sus mallas dañadas
     ("ES_JCI", None, "ART_DEF_UNIT_DDH_HYUGA", "AAS_diffJAPAN.dds",
      {"ship": ("jci", 1.0, None), "ship_frame": -24.0, "ship_scale": (0.8, 0.0),   # 80 %: algo menor que un superportaaviones
-      "ship_meshes": ["Carrier", "Carrier_DMG"], "ship_dmg": ["AAS_dmg_diffJAPAN.dds"]}),
+      "ship_meshes": ["Carrier", "Carrier_DMG"], "ship_hide": ["Carrier2"], "ship_dmg": ["AAS_dmg_diffJAPAN.dds"]}),
     # R-11 Principe de Asturias: modelo propio (tools/ships/r11.py) sobre la misma plantilla y escala que el L-61
     ("ES_R11", None, "ART_DEF_UNIT_DDH_HYUGA", "AAS_diffJAPAN.dds",
      {"ship": ("r11", 1.0, None), "ship_frame": -24.0, "ship_scale": (0.8, 0.0),
@@ -532,6 +532,9 @@ def main():
             out_gr2 = os.path.join(OUT, f"{name}.gr2")
             for mesh_name in ex.get("ship_meshes") or [None]:
                 gb.replace_mesh(out_gr2, out_gr2, verts, tris, mesh=mesh_name, bone="Bone_Root")
+            for mesh_name in ex.get("ship_hide") or []:   # piezas sobrantes de la plantilla: un triangulo diminuto dentro del casco
+                hidden = [dict(pos=(0.01 * k, 10.0, 0.01 * (k == 2)), normal=(0, 1, 0), uv=(0, 0)) for k in range(3)]
+                gb.replace_mesh(out_gr2, out_gr2, hidden, [(0, 1, 2)], mesh=mesh_name)
             for dmg in ex.get("ship_dmg") or []:          # version dañada: la misma textura, quemada y sucia
                 inner_d = next(n for n in names if n.lower() == dmg.lower())
                 dds_d = unique_name(name + "D", len(inner_d))

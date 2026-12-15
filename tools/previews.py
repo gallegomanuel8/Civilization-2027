@@ -3,7 +3,7 @@
 Cada imagen junta tres vistas del modelo tal como esta en el mod: desde proa, desde popa y de costado. Se dibujan
 sobre fondo claro y con sobremuestreo (ver gr2_mesh.render).
 
-uso: python3 tools/previews.py [F-111 F-101 L-61 R-11 S-81]
+uso: python3 tools/previews.py [F-111 F-101 L-61 R-11 S-81 Leopardo-2E]
 """
 import os, sys
 from PIL import Image
@@ -19,7 +19,8 @@ SHIPS = {"F-111": ("ES_F110.gr2", "ESF110.dds", Z_UP, 2),
          "F-101": ("ES_F100.gr2", "ESF100_tex0000000.dds", Z_UP, 2),
          "L-61": ("ES_JCI.gr2", "ESJCI_tex0000.dds", Y_UP, 1),
          "R-11": ("ES_R11.gr2", "ESR11_tex0000.dds", Y_UP, 1),
-         "S-81": ("ES_S81.gr2", "ESS81_tex0000.dds", Y_UP, 1)}
+         "S-81": ("ES_S81.gr2", "ESS81_tex0000.dds", Y_UP, 1),
+         "Leopardo-2E": ("ES_LEOPARDO.gr2", "ESLEOPAR.dds", Z_UP, 2)}
 SKIP = ("DMG", "ICE", "CARRIER2")                                    # mallas de daño, hielo y auxiliares
 
 def preview(name, width=1200, gap=20):

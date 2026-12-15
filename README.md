@@ -15,13 +15,13 @@ Parte de *Earth 2021 Civilizations* e incorpora las unidades de *Earth 2022 (v2)
     - Portaaviones *Príncipe de Asturias*.
     - Submarino S-81 *Isaac Peral*.
   - **Aire:** F-35B, Eurofighter, Harrier, EF-18.
-  - **Tierra:** Leopardo 2E y Boinas Verdes (MOE).
+  - **Tierra:** Leopardo 2E (modelo propio) y Boinas Verdes (MOE).
 - **Nuevas civilizaciones:** Ucrania, Sudáfrica, Argelia y Palestina.
 - **Unidades de Earth 2022** asignadas a cada país.
 
 ## Modelos 3D propios
 
-Estos cinco barcos tienen modelos 3D generados por código para este mod (`tools/shipgen.py` y `tools/ships/`). Son vistas previas del modelo tal como está en el mod: desde proa, desde popa y de costado. Las fragatas F-101 y F-111 están rehechas a partir de fotos de los buques reales.
+Estos cinco barcos y el carro Leopardo 2E tienen modelos 3D generados por código para este mod (`tools/shipgen.py` y `tools/ships/`). Son vistas previas del modelo tal como está en el mod: desde proa, desde popa y de costado. Las fragatas F-101 y F-111 están rehechas a partir de fotos de los buques reales.
 
 ### Fragata F-110 *Bonifaz* (F-111)
 
@@ -42,6 +42,10 @@ Estos cinco barcos tienen modelos 3D generados por código para este mod (`tools
 ### Submarino S-81 *Isaac Peral*
 
 ![S-81](docs/previews/S-81.png)
+
+### Carro de combate Leopardo 2E
+
+![Leopardo 2E](docs/previews/Leopardo-2E.png)
 
 ## Requisitos
 

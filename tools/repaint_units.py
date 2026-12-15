@@ -226,10 +226,6 @@ def harrier(t, frame):         # AV-8B de los Marines -> Armada espanola
     stamp(t, "ARMADA", (157, 301), 11, (180, True), INK)             # costado espejado en la textura
     stamp(t, "ARMADA", (157, 378), 11, (0, False), INK)
 
-def leopardo(t, frame):  # Leopard 2 (camuflaje OTAN de tres tonos, como el Leopardo 2E) con banderas de Espana
-    for pt in ((51, 99), (73, 123)):                                   # laterales de la torre
-        flag_frame(t, pt, 16, 10, frame(pt))
-
 def s81(t, frame):       # Scorpene -> S-81 Isaac Peral: casco negro antracita y bandera en la vela
     px = t.load(); W, H = t.size                       # (los dos costados de la vela comparten textura en espejo:
     for y in range(H):                                 #  la bandera, simetrica, se ve bien por ambos lados; un numeral no)
@@ -412,8 +408,11 @@ REPAINTS = [
     ("ES_EUROFIGHTER", eurofighter, "ART_DEF_UNIT_FIGHTER_EUROFIGHTERUE", "EurofighterGermany.dds"),
     ("ES_HARRIER", harrier, "ART_DEF_UNIT_AV8B_SEA_HARRIER_II", "Harrier_DIFF.dds"),
     ("ES_EF18", ef18, "ART_DEF_UNIT_FA-18", "FA-18_DIFF.dds"),
-    ("ES_LEOPARDO", leopardo, "ART_DEF_UNIT_LEOPARD2A5_BATTLETANK", "Leopard2.dds",
-     {"fx": "Units/Art/Leopard2.fxsxml", "src": E22_SRC}),      # modelo que Earth 2022 trae pero no usa
+    # Leopardo 2E: modelo propio (tools/ships/leo2e.py) sobre el Leopard 2 que Earth 2022 trae pero no usa; conserva
+    # su esqueleto (torre y cañon animados) y su escala; el brillo (gloss) de la plantilla se cambia por uno mate
+    ("ES_LEOPARDO", None, "ART_DEF_UNIT_LEOPARD2A5_BATTLETANK", "Leopard2.dds",
+     {"fx": "Units/Art/Leopard2.fxsxml", "src": E22_SRC, "ship": ("leo2e", 1.0, None), "ship_bone": "tank_bone_body",
+      "also": {"gloss.dds": lambda im: Image.new("RGBA", im.size, (24, 24, 24, 255))}}),
     ("ES_S81", None, "ART_DEF_UNIT_SCORPENE_CLASS_SUBMARINE888", "Scorpene_diff.dds",
      {"ship": ("s81", 1.0, None), "ship_frame": 0.0, "ship_dmg": ["Scorpene_DMG_diff.dds"], "ship_scale": (0.78, 72.0),
       # brillo mate propio: el SREF del Scorpene no corresponde a la nueva textura y daba reflejos extraños
@@ -488,7 +487,9 @@ def main():
         else:                     # arte definido por SQL en el mod de origen: se copian esas sentencias (ver mas abajo)
             art, src_member = {}, None
         fx_path = os.path.join(ex.get("src", MOD), ex["fx"]) if ex.get("fx") else mod_file(model_of(rows, src_member))
-        find = (lambda n: os.path.join(os.path.dirname(fx_path), n)) if ex.get("src") else mod_file
+        def find_src(n, d=os.path.dirname(fx_path)):          # el sistema de ficheros distingue mayusculas
+            return next((os.path.join(d, f) for f in os.listdir(d) if f.lower() == n.lower()), os.path.join(d, n))
+        find = find_src if ex.get("src") else mod_file
         tex = Image.open(find(tex_name)).convert("RGBA")
         # En Civ V la textura va grabada dentro del .gr2: se crea un .gr2 propio cuyo material apunta a una
         # textura con nombre exclusivo de la misma longitud (tools/gr2_retexture.py), y el .fxsxml apunta a ambos.
@@ -531,7 +532,7 @@ def main():
                     x, y, z = v["pos"]; v["pos"] = (x * k, (y - y0) * k + (yc if yc is not None else y0), z * k)
             out_gr2 = os.path.join(OUT, f"{name}.gr2")
             for mesh_name in ex.get("ship_meshes") or [None]:
-                gb.replace_mesh(out_gr2, out_gr2, verts, tris, mesh=mesh_name, bone="Bone_Root")
+                gb.replace_mesh(out_gr2, out_gr2, verts, tris, mesh=mesh_name, bone=ex.get("ship_bone", "Bone_Root"))
             for mesh_name in ex.get("ship_hide") or []:   # piezas sobrantes de la plantilla: un triangulo diminuto dentro del casco
                 hidden = [dict(pos=(0.01 * k, 10.0, 0.01 * (k == 2)), normal=(0, 1, 0), uv=(0, 0)) for k in range(3)]
                 gb.replace_mesh(out_gr2, out_gr2, hidden, [(0, 1, 2)], mesh=mesh_name)

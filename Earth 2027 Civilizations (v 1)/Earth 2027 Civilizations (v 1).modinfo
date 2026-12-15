@@ -1704,9 +1704,10 @@
     <File md5="2E843AAB32E8EC211E4CE8E2B7AD4447" import="1">Modelos personalizados/ESEUROFIGHTER_tex0.dds</File>
     <File md5="D23732C332A1A24DB6276627B263EB21" import="1">Modelos personalizados/ES_EUROFIGHTER.gr2</File>
     <File md5="54EE0249480B2711A4AD11436F36BF3F" import="1">Modelos personalizados/ES_EUROFIGHTER.fxsxml</File>
-    <File md5="720F9625906D520E5D592498CB0279ED" import="1">Modelos personalizados/ESHARRIER_te.dds</File>
-    <File md5="7E533DAE03E76A254E543F17BD0B22DA" import="1">Modelos personalizados/ES_HARRIER.gr2</File>
-    <File md5="1178A1AF4B0BD0D59F9AD1AAE36C74FE" import="1">Modelos personalizados/ES_HARRIER.fxsxml</File>
+    <File md5="AB22E4A9B29F727D5949F2EB3C543410" import="1">Modelos personalizados/ESHARRIER_t1.dds</File>
+    <File md5="3178D20739D5C0FB8034DA5140F67306" import="1">Modelos personalizados/ESHARRIER_te.dds</File>
+    <File md5="B323EE019268B2D66BEB557B39ADC28F" import="1">Modelos personalizados/ES_HARRIER.gr2</File>
+    <File md5="1C949AEC425ABE8269A40DF1EB43EB0F" import="1">Modelos personalizados/ES_HARRIER.fxsxml</File>
     <File md5="5B3FE0C44279178877F608279A62C15B" import="1">Modelos personalizados/ESEF18_tex.dds</File>
     <File md5="3D8B55D301CB7873D018B680B9807B24" import="1">Modelos personalizados/ES_EF18.gr2</File>
     <File md5="4811C84FB75E327162A371D2B0AB5F27" import="1">Modelos personalizados/ES_EF18.fxsxml</File>

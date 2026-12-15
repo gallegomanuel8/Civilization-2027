@@ -21,7 +21,7 @@ Parte de *Earth 2021 Civilizations* e incorpora las unidades de *Earth 2022 (v2)
 
 ## Modelos 3D propios
 
-Estos cinco barcos y el carro Leopardo 2E tienen modelos 3D generados por código para este mod (`tools/shipgen.py` y `tools/ships/`). Son vistas previas del modelo tal como está en el mod: desde proa, desde popa y de costado. Todos están hechos a partir de fotos, planos y datos publicados de las unidades reales.
+Estos cinco barcos, el carro Leopardo 2E y el avión AV-8B+ tienen modelos 3D generados por código para este mod (`tools/shipgen.py` y `tools/ships/`). Son vistas previas del modelo tal como está en el mod: desde proa, desde popa y de costado. Todos están hechos a partir de fotos, planos y datos publicados de las unidades reales.
 
 ### Fragata F-110 *Bonifaz* (F-111)
 
@@ -46,6 +46,10 @@ Estos cinco barcos y el carro Leopardo 2E tienen modelos 3D generados por códig
 ### Carro de combate Leopardo 2E
 
 ![Leopardo 2E](docs/previews/Leopardo-2E.png)
+
+### Avión AV-8B+ *Harrier II Plus*
+
+![AV-8B](docs/previews/AV-8B.png)
 
 ## Requisitos
 

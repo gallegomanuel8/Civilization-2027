@@ -9,7 +9,7 @@
 	<Animation file="JetFighter_DeathB.gr2" ec="2200"/>
 	<Animation file="JetFighter_DeathB_Idle.gr2" ec="2220"/>
 	<Texture file="ESHARRIER_te.dds"/>
-	<Texture file="Harrier_SREF.dds"/>
+	<Texture file="ESHARRIER_t1.dds"/>
 	<Texture file="Unit_Environment_Dull.dds"/>
 	<Texture file="Unit_Environment_Sharp.dds"/>
 	<Texture file="Unit_Irradiance.dds"/>

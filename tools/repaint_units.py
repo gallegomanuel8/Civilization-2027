@@ -406,7 +406,10 @@ REPAINTS = [
       "ship_meshes": ["Carrier", "Carrier_DMG"], "ship_hide": ["Carrier2"], "ship_dmg": ["AAS_dmg_diffJAPAN.dds"]}),
     ("ES_F35B", f35b, "ART_DEF_UNIT_F35_LIGHTNING_II55", "F-35_DIFF.dds"),
     ("ES_EUROFIGHTER", eurofighter, "ART_DEF_UNIT_FIGHTER_EUROFIGHTERUE", "EurofighterGermany.dds"),
-    ("ES_HARRIER", harrier, "ART_DEF_UNIT_AV8B_SEA_HARRIER_II", "Harrier_DIFF.dds"),
+    # AV-8B+ Harrier II Plus: modelo propio (tools/ships/av8b.py) sobre el esqueleto y las animaciones del Harrier de la plantilla
+    ("ES_HARRIER", None, "ART_DEF_UNIT_AV8B_SEA_HARRIER_II", "Harrier_DIFF.dds",
+     {"ship": ("av8b", 1.0, None), "ship_bone": "bone_BODY",
+      "also": {"Harrier_SREF.dds": lambda im: Image.new("RGBA", im.size, (22, 22, 22, 255))}}),
     ("ES_EF18", ef18, "ART_DEF_UNIT_FA-18", "FA-18_DIFF.dds"),
     # Leopardo 2E: modelo propio (tools/ships/leo2e.py) sobre el Leopard 2 que Earth 2022 trae pero no usa; conserva
     # su esqueleto (torre y cañon animados) y su escala; el brillo (gloss) de la plantilla se cambia por uno mate
@@ -514,6 +517,7 @@ def main():
             mod_name, k, yc = ex["ship"]; ship_mod = importlib.import_module(mod_name)
             s = ship_mod.build()
             verts, tris, charts, dens = sg.build_uv(s, 2048)
+            if hasattr(ship_mod, "normales"): ship_mod.normales(verts)      # luz suave en las piezas curvas (aviones)
             tex = sg.paint(s, charts, dens, 2048, extra=ship_mod.extra, colours=getattr(ship_mod, "COLOURS", None),
                            plain=getattr(ship_mod, "PLAIN", None), grime=getattr(ship_mod, "GRIME", 1.0))
             if ex.get("ship_scale"):                      # tamaño en el juego: escala alrededor del centro de la eslora y de z0

@@ -19,6 +19,26 @@ Parte de *Earth 2021 Civilizations* e incorpora las unidades de *Earth 2022 (v2)
 - **Nuevas civilizaciones:** Ucrania, Sudáfrica, Argelia y Palestina.
 - **Unidades de Earth 2022** asignadas a cada país.
 
+## Modelos 3D propios
+
+Estos cuatro barcos tienen modelos 3D generados por código para este mod (`tools/shipgen.py` y `tools/ships/`). Son vistas previas del modelo tal como está en el mod: desde proa, desde popa y de costado.
+
+### Fragata F-110 *Bonifaz* (F-111)
+
+![F-111](docs/previews/F-111.png)
+
+### Fragata F-100 *Álvaro de Bazán* (F-101)
+
+![F-101](docs/previews/F-101.png)
+
+### LHD *Juan Carlos I* (L-61)
+
+![L-61](docs/previews/L-61.png)
+
+### Submarino S-81 *Isaac Peral*
+
+![S-81](docs/previews/S-81.png)
+
 ## Requisitos
 
 - Civilization V con las expansiones **Gods & Kings** y **Brave New World**. El mod usa las eras Atómica y de la Información.

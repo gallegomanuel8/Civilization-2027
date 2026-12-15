@@ -51,40 +51,105 @@ def flag(s, base, length=8.0, height=5.4):
         x = sx * 0.15
         s.face([(x, fy0, fz1), (x, fy1, fz1), (x, fy1, fz0), (x, fy0, fz0)], "flag", (-sx, (fy0 + fy1) / 2, (fz0 + fz1) / 2), chart=key)
 
+def hex_frustum(s, foot, ym, z0, z1, kb, kx, ky, kinds, top_kind, lean=0.0):
+    """Bloque de planta poligonal (lista de (x, y)) que se estrecha con la altura: la base se ensancha 'kb' en X y la
+    tapa se escala 'kx' en X y 'ky' en Y respecto a 'ym'; 'lean' desplaza la tapa a popa. kinds: tipo o lista (una por cara)."""
+    kinds = kinds if isinstance(kinds, list) else [kinds] * len(foot)
+    bot = [(x * kb, y, z0) for x, y in foot]
+    tp = [(x * kx, ym + lean + (y - ym) * ky, z1) for x, y in foot]
+    c = (0, ym, (z0 + z1) / 2)
+    for i in range(len(foot)):
+        j = (i + 1) % len(foot)
+        s.face([bot[i], bot[j], tp[j], tp[i]], kinds[i], c)
+    s.face(tp, top_kind, c)
+
+def bulwark(s, y0=-262.0, y1=-140.0, h=3.2, th=0.9, step=5.0):
+    """Amurada (reborde que hace de barandilla) a lo largo del borde de la cubierta de proa, desde la roda hasta la
+    superestructura: sigue la curva del casco a la altura de la cubierta y el arrufo."""
+    import math
+    def edge(y):                                          # semimanga del casco a la altura de la cubierta (como shipgen.hull)
+        tb = (y - Y_BOW) / 165.0
+        fb = 1.0 if tb >= 1 else max(0.0, math.sin(max(0.0, tb) * math.pi / 2)) ** 0.95
+        return HB * 1.10 * fb
+    ys = [y0 + k * step for k in range(int((y1 - y0) / step) + 1)] + [y1]
+    for ya, yb in zip(ys, ys[1:]):
+        for sx in (1, -1):
+            xa, xb = sx * edge(ya), sx * edge(yb); za, zb = deck(ya), deck(yb)
+            ia, ib = xa - sx * th, xb - sx * th
+            oa, ob = xa + sx * 0.25, xb + sx * 0.25           # ligera caida hacia fuera
+            ins = (sx * max(0.0, edge((ya + yb) / 2) - th / 2), (ya + yb) / 2, (za + zb) / 2 + h / 2)
+            s.face([(xa, ya, za), (xb, yb, zb), (ob, yb, zb + h), (oa, ya, za + h)], "flush", ins)          # cara exterior
+            s.face([(ia, ya, za), (ib, yb, zb), (ib - sx * 0.0, yb, zb + h), (ia, ya, za + h)], "super", ins) # cara interior
+            s.face([(oa, ya, za + h), (ob, yb, zb + h), (ib, yb, zb + h), (ia, ya, za + h)], "super_top", ins)  # remate
+
+def ensign(s, y, z, staff=13.0, length=9.0, height=6.0):
+    """Bandera de popa: asta vertical en (0, y) desde la cubierta z, con la bandera de España colgada de ella hacia
+    popa por su lado del mastil (dos caras, una por banda)."""
+    s.cylinder((0, y, z), (0, y, z + staff), 0.4, "antenna", seg=5)
+    s.dome((0, y, z + staff), 0.7, "antenna", seg=5)                                           # perilla
+    fy0, fy1, fz0, fz1 = y + 0.4, y + 0.4 + length, z + staff - 0.6, z + staff - 0.6 - height
+    for sx, key in ((1, "flag_s"), (-1, "flag_p")):
+        x = sx * 0.15
+        s.face([(x, fy0, fz1), (x, fy1, fz1), (x, fy1, fz0), (x, fy0, fz0)], "flag", (-sx, (fy0 + fy1) / 2, (fz0 + fz1) / 2), chart=key)
+
+def oto127(s, yg, zg, k=1.0):
+    """Cañon Leonardo OTO 127/64 LW: base circular baja, torre furtiva facetada (planta en punta hacia proa, costados
+    inclinados hacia dentro y frente muy tumbado), mantelete con la ranura del tubo y tubo largo y fino sin freno de
+    boca, con su manguito en la raiz, en negro. Proa hacia -Y; 'k' escala el conjunto. Atado al casco (hueso 0)."""
+    s.cylinder((0, yg + 1.0 * k, zg - 1), (0, yg + 1.0 * k, zg + 1.0 * k), 6.0 * k, "super", seg=12)     # anillo de la base
+    # planta de la torre: popa ancha y recta, costados paralelos y morro en punta truncada
+    foot = [(-3.0, -9.5), (3.0, -9.5), (6.4, -3.0), (6.4, 6.5), (4.8, 8.5), (-4.8, 8.5), (-6.4, 6.5), (-6.4, -3.0)]
+    top = [(-2.0, -4.0), (2.0, -4.0), (4.4, -1.2), (4.4, 5.6), (3.4, 7.2), (-3.4, 7.2), (-4.4, 5.6), (-4.4, -1.2)]
+    z0, z1 = zg + 1.0 * k, zg + 6.2 * k
+    B = [(x * k, yg + y * k, z0) for x, y in foot]; T = [(x * k, yg + y * k, z1) for x, y in top]
+    c = (0, yg, (z0 + z1) / 2)
+    for i in range(len(B)):
+        j = (i + 1) % len(B)
+        s.face([B[i], B[j], T[j], T[i]], "gun", c)
+    s.face(T, "gun_top", c)
+    # mantelete (ranura del tubo) sobre el frente tumbado, tubo largo y fino con manguito en la raiz
+    zt = zg + 3.4 * k
+    s.obox((0, yg - 6.6 * k, zt), (1.3 * k, 1.2 * k, 1.5 * k), "dark", pitch=-35)
+    s.cylinder((0, yg - 7.0 * k, zt), (0, yg - 11.5 * k, zt + 0.22 * k), 0.95 * k, "barrel", seg=8)
+    s.cylinder((0, yg - 11.5 * k, zt + 0.22 * k), (0, yg - 22.0 * k, zt + 0.75 * k), 0.6 * k, "barrel", seg=8)
+
 def build():
     s = sg.Ship()
     platform(s)
-    # --- cañon de 127 mm: pequeño y adelantado. Va atado al casco (hueso 0): los huesos del cañon de la plantilla
+    # --- cañon OTO 127/64 LW, adelantado. Va atado al casco (hueso 0): los huesos del cañon de la plantilla
     #     estan mas a popa y al animarse lo harian girar alrededor de otro punto
     yg = -155.0; zg = deck(yg)
-    s.cylinder((0, yg, zg - 1), (0, yg, zg + 1.8), 6.5, "super", seg=10)                        # pedestal
-    s.obox((0, yg + 0.5, zg + 4.6), (5.4, 8.2, 2.9), "gun", inset=0.3)                          # torre facetada
-    s.cylinder((0, yg - 8, zg + 4.3), (0, yg - 22, zg + 4.8), 0.9, "gun", seg=6)                 # tubo (corto)
-    s.cylinder((0, yg - 12, zg + 4.4), (0, yg - 16, zg + 4.5), 1.3, "gun", seg=6)                # freno de boca
+    oto127(s, yg, zg)                                                                           # OTO 127/64 LW
     # --- VLS Mk41 (16 celdas) con su brazola, separado del puente
     s.prism(-11, 11, -134, -113, deck(-123) - 1, deck(-123) + 2.0, "vls", inset=0.0, faces_kind={"top": "vls_top"})
     # --- bloque del puente: dos cubiertas, alerones y ventanas
     s.prism(-W, W, -82, -22, D, D + 12, "super", inset=0.06, inset_y=0.02, faces_kind={"left": "flush", "right": "flush"})
     s.prism(-22, 22, -80, -26, D + 12, D + 22, "super", inset=0.10, inset_y=0.04, faces_kind={"front": "bridge_front"})
-    for sx in (-1, 1):                                                                           # alerones del puente
-        s.prism(min(sx * 22, sx * 29), max(sx * 22, sx * 29), -80, -72, D + 17, D + 21, "super", top=True)
     # --- mastil integrado (como en la F-111): la aguja arranca de abajo y su cara de popa sube de un tiron hasta el
     #     remate; por delante, un bloque mas bajo y ancho con las caras del SPY-7 forma el escalon
-    s.prism(-11, 11, -60, -32, D + 22, D + 100, "spire", inset=0.84, inset_y=0.86, faces_kind={"top": "dark_top"})
-    s.prism(-15.5, 15.5, -75, -41, D + 22, D + 57, "mast", inset=0.22, inset_y=0.20, faces_kind={"top": "super_top", "back": "spire"})
+    # aguja de planta octogonal (3 caras a proa, 3 a popa y un costado estrecho a cada banda) que sube de un tiron
+    spire = [(-6, -60), (6, -60), (11, -49), (11, -43), (6, -32), (-6, -32), (-11, -43), (-11, -49)]
+    hex_frustum(s, spire, -46, D + 22, D + 100, 1.0, 0.16, 0.14, "spire", "dark_top")
+    # bloque del radar SPY-7, sin inclinacion; la base llega al borde del puente sobre el que se
+    # apoya y la tapa conserva su tamaño. Rejillas en las dos caras delanteras y las dos traseras en diagonal
+    #     planta octogonal: 3 caras a proa, 3 a popa y un costado estrecho a cada banda; la tapa, algo mas estrecha
+    mast = [(-8, -75), (8, -75), (15.5, -61), (15.5, -55), (8, -41), (-8, -41), (-15.5, -55), (-15.5, -61)]
+    hex_frustum(s, mast, -58, D + 22, D + 57, (22 * 0.95 - 0.3) / 15.5, 0.58, 0.72,
+                ["tower", "vent_r", "tower", "vent_r", "tower", "vent_r", "tower", "vent_r"], "super_top")
+    for sx in (-1, 1):                                    # pequeño voladizo en cada costado, al pie de la torre
+        s.prism(min(sx * 20.0, sx * 26.5), max(sx * 20.0, sx * 26.5), -62.5, -53.5, D + 19.5, D + 22.5, "super", inset=0.0)
     s.prism(-2.2, 2.2, -48.5, -43.5, D + 100, D + 102, "dark", inset=0.0, inset_y=0.0)            # remate
-    s.prism(-4.9, 4.9, -51.9, -40.1, D + 76, D + 77.5, "dark", inset=0.0, inset_y=0.0)           # franja oscura de la aguja (a ras)
-    # --- bandera de España: pequeña, en un pico a popa de la aguja (dos caras, una por banda)
-    zf_ = D + 80; yr = -32 - 12.04 * (zf_ - (D + 22)) / 78                                   # cara de popa de la aguja
-    flag(s, (0, yr, zf_))
-    # --- superestructura central (dos niveles) y bandas de botes
-    s.prism(-W, W, -22, -8, D, D + 10, "super", inset=0.04, inset_y=0.0, faces_kind={"left": "flush", "right": "flush"})
-    s.prism(-24, 24, -8, 16, D, D + 10, "super", inset=0.0, inset_y=0.0)                     # nicho de los botes
-    s.prism(-W, W, 16, 92, D, D + 10, "super", inset=0.04, inset_y=0.0, faces_kind={"left": "flush", "right": "flush"})
+    # franja oscura de la aguja: anillo a ras
+    zs0, zs1 = D + 76, D + 77.5
+    ring = lambda z: [(x * (1 - 0.84 * (z - D - 22) / 78) * 1.04, -46 + (y + 46) * (1 - 0.86 * (z - D - 22) / 78) * 1.04) for x, y in spire]
+    a0, a1 = ring(zs0), ring(zs1)
+    for i in range(len(spire)):
+        j = (i + 1) % len(spire)
+        s.face([(*a0[i], zs0), (*a0[j], zs0), (*a1[j], zs1), (*a1[i], zs1)], "dark", (0, -46, (zs0 + zs1) / 2))
+    # --- superestructura central (dos niveles), continua a paño
+    s.prism(-W, W, -22, 92, D, D + 10, "super", inset=0.04, inset_y=0.0, faces_kind={"left": "flush", "right": "flush"})
     s.prism(-22, 22, -20, 88, D + 10, D + 18, "super", inset=0.08, inset_y=0.02)
     for sx in (-1, 1):
-        s.boat((sx * 27.8, 4, D + 3.5), 20, 6.5, 3.2)                                            # semirrigidos en su nicho
-        s.obox((sx * 29.5, -4, D + 9), (0.6, 0.6, 4), "dark"); s.obox((sx * 29.5, 12, D + 9), (0.6, 0.6, 4), "dark")   # pescantes
         for k in range(3):                                                                       # balsas salvavidas
             y = 54 + k * 8
             s.cylinder((sx * 26.5, y - 2.5, D + 13), (sx * 26.5, y + 2.5, D + 13), 2.0, "raft", seg=6)
@@ -104,6 +169,10 @@ def build():
     s.cylinder((0, 108, D + 18), (0, 108, D + 21), 3.6, "super", seg=8)
     s.obox((0, 108, D + 24), (3.2, 4, 3), "gun", inset=0.2)
     s.cylinder((0, 104, D + 24), (0, 94, D + 24.5), 0.6, "dark", seg=4)
+    # bandera de España al final de la popa, en su asta
+    ensign(s, Y_STERN - 3.0, D)
+    # amurada de proa fina, desde la roda hasta la altura del cañon
+    bulwark(s, y0=-262.0, y1=yg, h=2.6, th=0.45)
     return s
 
 def make_extra(numeral, deck_number, vls_grid=(4, 4)):
@@ -128,6 +197,16 @@ def make_extra(numeral, deck_number, vls_grid=(4, 4)):
                   d.polygon(oct_, fill=(78, 82, 86, 255), outline=(52, 54, 58, 255))
                   for i in range(1, 5):
                       d.line((cx - r * 0.8, cy - r + i * r * 0.4, cx + r * 0.8, cy - r + i * r * 0.4), fill=(66, 70, 74, 255))
+              elif k == "vent_r":                           # rejilla rectangular negra, alta en la cara
+                  P = f["pts"]                                   # [base i, base j, tapa j, tapa i]
+                  def at(u, v):
+                      lo = [P[0][q] + (P[1][q] - P[0][q]) * u for q in range(3)]
+                      hi = [P[3][q] + (P[2][q] - P[3][q]) * u for q in range(3)]
+                      return to_px(c, tuple(lo[q] + (hi[q] - lo[q]) * v for q in range(3)))
+                  d.polygon([at(0.18, 0.50), at(0.82, 0.50), at(0.82, 0.86), at(0.18, 0.86)], fill=(18, 19, 21, 255), outline=(60, 62, 64, 255))
+                  for i in range(1, 6):
+                      v = 0.50 + 0.36 * i / 6
+                      d.line([at(0.20, v), at(0.80, v)], fill=(46, 48, 50, 255))
               elif k == "vls_top":                           # 16 celdas
                   for i in range(4):
                       for j in range(4):

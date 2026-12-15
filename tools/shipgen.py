@@ -252,7 +252,7 @@ def paint(ship, charts, density, size, extra=None, seed=7, colours=None, plain=N
     rnd = random.Random(seed)
     base_cols = {"deck": DECK, "funnel_top": (35, 35, 37), "vls_top": (74, 76, 78), "mast_top": (64, 66, 68),
                  "boat": (60, 62, 64), "boat_top": (40, 40, 42), "raft": (168, 170, 166), "raft_top": (168, 170, 166),
-                 "dark": (48, 50, 52), "dark_top": (48, 50, 52), "radome": (210, 212, 210), "antenna": (60, 60, 62)}
+                 "dark": (48, 50, 52), "dark_top": (48, 50, 52), "barrel": (24, 24, 26), "radome": (210, 212, 210), "antenna": (60, 60, 62)}
     base_cols.update(colours or {})
     img = Image.new("RGB", (size, size), NAVY); A = np.asarray(img).astype(np.float32).copy()
     yy, xx = np.mgrid[0:size, 0:size].astype(np.float32) + 0.5

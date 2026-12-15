@@ -1,9 +1,9 @@
 """F-110 clase Bonifaz (F-111), para tools/shipgen.py.
 
 Unidades del modelo plantilla (Type 45): eslora 450 (~3,1 por metro, 145 m), proa en -Y, flotacion z = 0.
-Perfil de la F-110: cañón de 127 mm a proa, VLS Mk41 delante del puente, puente con el mastil integrado
-(radar SPY-7 de cuatro caras) encima, lanzadores NSM en el centro, chimenea, botes en bandas laterales,
-hangar con sistema de armas en el techo y cubierta de vuelo a popa.
+Perfil de la F-111: casco propio con proa ancha y redondeada, cañón OTO 127/64 y VLS Mk41 a proa, costado liso e
+inclinado del puente al hangar, torre con rejillas en las diagonales y aguja lisa, NSM, chimenea, mastil de popa,
+dos Sentinel sobre el hangar y cubierta de vuelo a popa.
 """
 import math, random
 from PIL import ImageFont
@@ -191,68 +191,130 @@ def oto127(s, yg, zg, k=1.0):
     s.cylinder((0, yg - 7.0 * k, zt), (0, yg - 11.5 * k, zt + 0.22 * k), 0.95 * k, "barrel", seg=8)
     s.cylinder((0, yg - 11.5 * k, zt + 0.22 * k), (0, yg - 22.0 * k, zt + 0.75 * k), 0.6 * k, "barrel", seg=8)
 
+# --- casco propio de la F-111: proa ancha y redondeada a la altura de la cubierta y estrecha en la flotacion
+# (altura relativa, retraso de la roda, exponente de la proa, longitud de la proa); -1 = quilla, 0 = flotacion, 1 = cubierta
+NIVELES = [(-1, 85.3, 0.95, 165), (-0.55, 66.0, 0.95, 165), (0, 42.7, 0.95, 165),
+           (0.33, 28.6, 0.85, 152), (0.66, 14.5, 0.68, 140), (1, 0.0, 0.50, 130)]
+
+def semimanga(j, y):
+    f, off, p, L = NIVELES[j]
+    t = (y - (Y_BOW + off)) / L
+    fb = 1.0 if t >= 1 else max(0.0, math.sin(max(0.0, t) * math.pi / 2)) ** p
+    sec = 0.05 + 0.95 * math.sin((1 + f) * math.pi / 2) ** 0.55 if f < 0 else 1 + 0.10 * f
+    e = Y_STERN - Y_BOW
+    fs = 1 - 0.12 * max(0.0, (y - (Y_STERN - 0.25 * e)) / (0.25 * e))
+    return HB * fb * fs * sec
+
+def casco_f111(s, n=34):
+    g = []
+    for k in range(n + 1):
+        t = (k / n) ** 1.7; fila = []
+        for j, (f, off, p, L) in enumerate(NIVELES):
+            y = Y_BOW + off + t * (Y_STERN - Y_BOW - off)
+            fila.append((semimanga(j, y), y, f * DRAFT if f < 0 else f * deck(y)))
+        g.append(fila)
+    for sx, clave in ((1, "hull_s"), (-1, "hull_p")):
+        for i in range(n):
+            for j in range(5):
+                a, b, c, d = [(sx * x, y, z) for x, y, z in (g[i][j], g[i][j + 1], g[i + 1][j + 1], g[i + 1][j])]
+                for tri in ((a, b, c), (a, c, d)):            # triangulos: las caras de la proa no son planas
+                    s.face(list(tri), clave, (0, (a[1] + c[1]) / 2 + 3, (a[2] + b[2]) / 2), chart=clave)
+    for i in range(n):                                        # cubierta
+        a, b = g[i][-1], g[i + 1][-1]
+        P = [a, b, (-b[0], b[1], b[2]), (-a[0], a[1], a[2])]
+        s.face(P[:3] if a[0] < 1e-6 else P, "deck", (0, a[1], -100), chart="deck")
+    for a, b in zip(g[-1], g[-1][1:]):                        # espejo de popa
+        s.face([a, b, (-b[0], b[1], b[2]), (-a[0], a[1], a[2])], "transom", (0, Y_STERN - 10, 0), chart="transom")
+
+def borda_f111(s, y_fin=-222.0, y_puente=-146.0, paso=7.0):
+    """Amurada maciza en la punta de la proa (prolonga el casco y va bajando) y barandilla fina hasta el puente."""
+    borde = lambda y: semimanga(5, y)
+    alto = lambda y: 3.6 * (1 - 0.75 * (y - Y_BOW) / (y_fin - Y_BOW))
+    ys = [Y_BOW + (y_fin - Y_BOW) * (k / 14) ** 1.8 for k in range(15)]
+    for ya, yb in zip(ys, ys[1:]):                            # amurada maciza: prolonga el casco
+        for sx in (1, -1):
+            sup = lambda p, y: (p[0] + sx * 0.45, p[1] - (0.9 if y < -255 else 0), p[2] + alto(y))
+            den = lambda p: (p[0] * 0.97, p[1] + 0.6, p[2])
+            a, b = (sx * borde(ya), ya, deck(ya)), (sx * borde(yb), yb, deck(yb)); ta, tb = sup(a, ya), sup(b, yb)
+            clave = "hull_s" if sx > 0 else "hull_p"; ym = (ya + yb) / 2
+            s.face([a, b, tb, ta], clave, (0, ym + 4, a[2] + 1), chart=clave)          # cara exterior
+            s.face([den(a), den(b), den(tb), den(ta)], "super", (sx * 200, ym, a[2] + 1))   # cara interior
+            s.face([ta, tb, den(tb), den(ta)], "super_top", (0, ya, 0))                # remate
+    y = y_fin
+    while y <= y_puente:                                      # barandilla fina hasta el puente
+        for sx in (1, -1):
+            x = sx * (borde(y) - 0.6); s.cylinder((x, y, deck(y)), (x, y, deck(y) + 3.4), 0.16, "rail", seg=4)
+            if y + paso <= y_puente:
+                y2 = y + paso; x2 = sx * (borde(y2) - 0.6)
+                for h in (1.8, 3.4): s.cylinder((x, y, deck(y) + h), (x2, y2, deck(y2) + h), 0.12, "rail", seg=4)
+        y += paso
+
 def build():
     s = sg.Ship()
-    platform(s)
-    # --- cañon OTO 127/64 LW, adelantado. Va atado al casco (hueso 0): los huesos del cañon de la plantilla
-    #     estan mas a popa y al animarse lo harian girar alrededor de otro punto
-    yg = -155.0; zg = deck(yg)
-    oto127(s, yg, zg)                                                                           # OTO 127/64 LW
-    # --- VLS Mk41 (16 celdas) con su brazola, separado del puente
-    s.prism(-11, 11, -134, -113, deck(-123) - 1, deck(-123) + 2.0, "vls", inset=0.0, faces_kind={"top": "vls_top"})
-    # --- bloque del puente: dos cubiertas, alerones y ventanas
-    s.prism(-W, W, -82, -22, D, D + 12, "super", inset=0.06, inset_y=0.02, faces_kind={"left": "flush", "right": "flush"})
-    s.prism(-22, 22, -80, -26, D + 12, D + 22, "super", inset=0.10, inset_y=0.04, faces_kind={"front": "bridge_front"})
-    # --- mastil integrado (como en la F-111): la aguja arranca de abajo y su cara de popa sube de un tiron hasta el
-    #     remate; por delante, un bloque mas bajo y ancho con las caras del SPY-7 forma el escalon
-    # aguja de planta octogonal (3 caras a proa, 3 a popa y un costado estrecho a cada banda) que sube de un tiron
-    spire = [(-6, -60), (6, -60), (11, -49), (11, -43), (6, -32), (-6, -32), (-11, -43), (-11, -49)]
-    hex_frustum(s, spire, -46, D + 22, D + 100, 1.0, 0.16, 0.14, "spire", "dark_top")
-    # bloque del radar SPY-7, sin inclinacion; la base llega al borde del puente sobre el que se
-    # apoya y la tapa conserva su tamaño. Rejillas en las dos caras delanteras y las dos traseras en diagonal
-    #     planta octogonal: 3 caras a proa, 3 a popa y un costado estrecho a cada banda; la tapa, algo mas estrecha
-    mast = [(-8, -75), (8, -75), (15.5, -61), (15.5, -55), (8, -41), (-8, -41), (-15.5, -55), (-15.5, -61)]
-    hex_frustum(s, mast, -58, D + 22, D + 57, (22 * 0.95 - 0.3) / 15.5, 0.58, 0.72,
-                ["tower", "spy7", "tower", "spy7", "tower", "spy7", "tower", "spy7"], "super_top")
-    for sx in (-1, 1):                                    # pequeño voladizo en cada costado, al pie de la torre
-        s.prism(min(sx * 20.0, sx * 26.5), max(sx * 20.0, sx * 26.5), -62.5, -53.5, D + 19.5, D + 22.5, "super", inset=0.0)
-    s.prism(-2.2, 2.2, -48.5, -43.5, D + 100, D + 102, "dark", inset=0.0, inset_y=0.0)            # remate
-    # franja oscura de la aguja: anillo a ras
-    zs0, zs1 = D + 76, D + 77.5
-    ring = lambda z: [(x * (1 - 0.84 * (z - D - 22) / 78) * 1.04, -46 + (y + 46) * (1 - 0.86 * (z - D - 22) / 78) * 1.04) for x, y in spire]
-    a0, a1 = ring(zs0), ring(zs1)
-    for i in range(len(spire)):
-        j = (i + 1) % len(spire)
-        s.face([(*a0[i], zs0), (*a0[j], zs0), (*a1[j], zs1), (*a1[i], zs1)], "dark", (0, -46, (zs0 + zs1) / 2))
-    # --- superestructura central (dos niveles), continua a paño
-    s.prism(-W, W, -22, 92, D, D + 10, "super", inset=0.04, inset_y=0.0, faces_kind={"left": "flush_mid", "right": "flush_mid"})
-    s.prism(-22, 22, -20, 88, D + 10, D + 18, "super", inset=0.08, inset_y=0.02)
+    # --- casco propio, bulbo, bolardos, cabrestantes y ancla
+    casco_f111(s)
+    bulb(s)
+    for x in (-12, 12):
+        for y in (-235, -215):
+            s.cylinder((x, y, deck(y)), (x, y, deck(y) + 1.6), 0.9, "dark", seg=6)
+    for x in (-6, 6):
+        s.cylinder((x, -220, deck(-220)), (x, -220, deck(-220) + 2.2), 2.0, "super", seg=8)
+    for x in (-20, 20):
+        for y in (130, 172):
+            s.cylinder((x, y, 17), (x, y, 18.4), 0.9, "dark", seg=6)
+    s.obox((0, -241.5, 15), (4.2, 2.6, 2.6), "super")                                      # ancla en la roda
+    borda_f111(s)
+    # --- cañon OTO 127/64 LW (atado al casco, hueso 0) y VLS Mk41 de 16 celdas
+    yg = -203.0; zg = deck(yg)
+    oto127(s, yg, zg)
+    zv = deck(-173.5)
+    s.prism(-11, 11, -184, -163, zv - 1, zv + 2.0, "vls", inset=0.0, faces_kind={"top": "vls_top"})
+    # --- costado: una sola pared lisa e inclinada, del puente al hangar
+    s.prism(-27.6, 27.6, -122, 124, D, D + 22, "super", inset=1 - 24.2 / 27.6, inset_y=0.035,
+            faces_kind={"left": "wall", "right": "wall", "back": "hangar_door"})
+    # --- puente
+    planta = [(-17, -144), (17, -144), (26.5, -135), (27.4, -116), (-27.4, -116), (-26.5, -135)]
+    s.poly_prism(planta, D, D + 18, "wall", shrink=0.10, top_kind="super_top")
+    s.poly_prism([(x * 0.90, -128 + (y + 128) * 0.97) for x, y in planta], D + 18, D + 26, "super", shrink=0.05,
+                 edge_kinds={0: "bridge_front", 1: "bridge_front", 5: "bridge_front"})
+    s.prism(-11, 11, -134, -110, D + 26, D + 35, "super", inset=0.2, inset_y=0.25)
     for sx in (-1, 1):
-        for k in range(3):                                                                       # balsas salvavidas
-            y = 54 + k * 8
-            s.cylinder((sx * 24.6, y - 2.5, D + 13), (sx * 24.6, y + 2.5, D + 13), 2.0, "raft", seg=6)
-    # --- lanzadores NSM: dos bloques de cuatro tubos cruzados, inclinados
-    for sx, yaw in ((-1, 25), (1, -25)):
-        launcher(s, (sx * 9, 2, D + 22), yaw, 12)
-    # --- chimenea con escapes
-    s.prism(-11, 11, 18, 50, D + 18, D + 38, "funnel", inset=0.25, inset_y=0.15, faces_kind={"top": "funnel_top"})
-    for y in (28, 40):
-        s.cylinder((0, y, D + 37), (0, y, D + 42), 2.4, "dark", seg=8)
-    # --- mastil de popa con radar y cupula
-    s.prism(-7, 7, 60, 74, D + 18, D + 34, "tower", inset=0.4, inset_y=0.4, faces_kind={"top": "mast_top"})
-    s.obox((0, 67, D + 37), (6, 1.2, 2.5), "dark")
-    s.dome((0, 67, D + 40), 2.8, "radome", seg=8)
-    # --- hangar con sistema de armas en el techo
-    s.prism(-W, W, 92, 124, 17.0, D + 18, "hangar", inset=0.06, inset_y=0.0, faces_kind={"back": "hangar_door", "left": "flush", "right": "flush"})
-    for sx in (-1, 1):                                    # dos montajes Sentinel de 30 mm
-        sentinel(s, sx * 12, 108, D + 18)
-    # bandera de España al final de la popa, en su asta
+        s.prism(min(sx * 23, sx * 30), max(sx * 23, sx * 30), -134, -92, D + 13.5, D + 17.5, "super")
+        s.prism(min(sx * 20, sx * 27.5), max(sx * 20, sx * 27.5), 108, 121, D + 16, D + 20, "super")
+    # --- torre: nace del borde de la pared lateral y la continua
+    cuerpo = [(-12, -126), (12, -126), (24.2, -111.5), (24.2, -82.5), (12, -68), (-12, -68), (-24.2, -82.5), (-24.2, -111.5)]
+    hex_frustum(s, cuerpo, -97, D + 21.5, D + 71, 1.0, 0.5, 0.5, ["tower", "rad"] * 4, "super_top")
+    for sx in (-1, 1):                                        # repisas laterales en cuña
+        A = [(sx * 15, -101, D + 48), (sx * 28, -98, D + 47), (sx * 28, -86, D + 47), (sx * 15, -83, D + 48)]
+        M = [(x, y, D + 42) for x, y, z in A]; B = [(sx * 20, -96, D + 37), (sx * 20, -88, D + 37)]; c = (sx * 18, -92, D + 43)
+        s.face(A, "super_top", c)
+        for k in range(3): s.face([A[k], A[k + 1], M[k + 1], M[k]], "super", c)
+        s.face([M[1], M[2], B[1], B[0]], "super", c); s.face([M[0], M[1], B[0]], "super", c); s.face([M[2], M[3], B[1]], "super", c)
+        s.obox((sx * 8.5, -92.5, D + 77), (2.5, 0.8, 0.8), "super")                    # soportes de la aguja
+    s.obox((0, -122, D + 45.5), (0.9, 6, 0.9), "super")                                # brazo a proa
+    # --- aguja: cono liso y estrecho, dos aros oscuros finos y nada encima
+    cono = [(-4, -101), (4, -101), (8.4, -96), (8.4, -89), (4, -84), (-4, -84), (-8.4, -89), (-8.4, -96)]
+    hex_frustum(s, cono, -92.5, D + 71, D + 107, 1.0, 0.32, 0.35, "spire", "dark_top")
+    for z in (D + 89, D + 91):                                # aros oscuros casi a ras
+        t = (z - D - 71) / 36
+        a = [(x * (1 - 0.68 * t) * 1.06, -92.5 + (y + 92.5) * (1 - 0.65 * t) * 1.06) for x, y in cono]
+        for p, q in zip(a, a[1:] + a[:1]): s.face([(*p, z), (*q, z), (*q, z + 0.8), (*p, z + 0.8)], "dark", (0, -92.5, z))
+    s.prism(-1.6, 1.6, -94.5, -90.5, D + 107, D + 108.5, "dark")
+    # --- cubierta superior: NSM, chimenea, mastil de popa, Sentinel y balsas
+    for y, yaw in ((-61, 82), (-54, -98)): launcher(s, (0, y, D + 26), yaw, 12)
+    s.prism(-11, 11, -46, -14, D + 18, D + 38, "funnel", inset=0.25, inset_y=0.15, faces_kind={"top": "funnel_top"})
+    for y in (-36, -24): s.cylinder((0, y, D + 37), (0, y, D + 42), 2.4, "dark", seg=8)
+    s.prism(-9, 9, -16, 8, D + 22, D + 30, "super", inset=0.15, inset_y=0.08)
+    s.prism(-16, 16, 27, 91, D + 22, D + 30, "super", inset=0.12, inset_y=0.06)
+    s.prism(-7, 7, 31, 45, D + 30, D + 46, "tower", inset=0.4, inset_y=0.4, faces_kind={"top": "mast_top"})
+    s.obox((0, 38, D + 49), (6, 1.2, 2.5), "dark"); s.dome((0, 38, D + 52), 2.8, "radome", seg=8)
+    for sx in (-1, 1):
+        sentinel(s, sx * 12, 108, D + 22)
+        for y in (50, 58, 66): s.cylinder((sx * 21.5, y - 2.5, D + 24), (sx * 21.5, y + 2.5, D + 24), 2.0, "raft", seg=6)
     ensign(s, Y_STERN - 3.0, D)
-    # amurada de proa fina, desde la roda hasta la altura del cañon
-    bulwark(s, y0=-262.0, y1=yg, h=2.6, th=0.45)
     return s
 
-def make_extra(numeral, deck_number, vls_grid=(4, 4), hangar_doors=1):
+def make_extra(numeral, deck_number, vls_grid=(4, 4), hangar_doors=1, no_ports=None):
   def extra(img, d, charts, density, to_px):
       font = lambda h: ImageFont.truetype(sg.FONT, max(6, int(h)))
       rnd = random.Random(111)
@@ -343,7 +405,7 @@ def make_extra(numeral, deck_number, vls_grid=(4, 4), hangar_doors=1):
                   d.line((px - density, py, px + density, py), fill=WHITE, width=max(1, int(density * 0.5)))
           # junta de la cubierta y fila de portillos a media altura
           for yk in range(int(Y_BOW + 150), int(Y_STERN - 110), 12):
-              if rnd.random() < 0.4:
+              if rnd.random() < 0.4 and not (no_ports and no_ports[0] <= yk <= no_ports[1]):
                   px, py = to_px(c, (X, yk, 11.0)); r = 0.55 * density
                   d.ellipse((px - r, py - r, px + r, py + r), fill=(40, 44, 48, 255))
       # --- cubierta: pasillos, cubierta de vuelo con circulo, linea, trincas y nombre
@@ -374,5 +436,45 @@ def make_extra(numeral, deck_number, vls_grid=(4, 4), hangar_doors=1):
           d.rectangle((x0 - 1, y0 + h * 0.25, x0 + w + 1, y0 + h * 0.75), fill=(255, 196, 0, 255))
   return extra
 
-extra = make_extra(NUMERAL, "111", hangar_doors=2)
-COLOURS = {"launcher": (92, 96, 90), "launcher_top": (92, 96, 90), "dish": (196, 198, 196)}
+def rejillas(d, c, f, to_px):
+    """Radares y rejillas de la torre: 'rad' = caras en diagonal; 'tower' = caras a proa y a popa del cuerpo."""
+    b = [p for p in f["pts"] if p[2] < D + 30]; t = [p for p in f["pts"] if p[2] > D + 60]
+    if len(b) != 2 or len(t) != 2 or abs(t[0][2] - (D + 71)) > 0.5: return            # solo el cuerpo de la torre
+    if math.dist(b[0][:2], t[0][:2]) > math.dist(b[0][:2], t[1][:2]): t = t[::-1]
+    en = lambda u, v: to_px(c, tuple((b[0][q] + (b[1][q] - b[0][q]) * u) * (1 - v) + (t[0][q] + (t[1][q] - t[0][q]) * u) * v for q in range(3)))
+    if f["kind"] == "rad": R = [(.14, .86, .79, .97, 5, 5), (.10, .90, .70, .765, 7, 3)]
+    elif abs(f["n"][1]) > 0.5: R = [(.25, .75, .93, .965, 5, 2), (.25, .75, .86, .895, 5, 2)]
+    else: return
+    for u0, u1, v0, v1, nx, ny in R:                          # u = fraccion del ancho; v = fraccion de la altura
+        d.polygon([en(u0, v0), en(u1, v0), en(u1, v1), en(u0, v1)], fill=(62, 65, 66, 255), outline=(40, 42, 44, 255))
+        for k in range(1, nx): x = u0 + (u1 - u0) * k / nx; d.line([en(x, v0), en(x, v1)], fill=(88, 91, 92, 255), width=2)
+        for k in range(1, ny): v = v0 + (v1 - v0) * k / ny; d.line([en(u0, v), en(u1, v)], fill=(88, 91, 92, 255), width=2)
+
+def compuertas(d, c, f, to_px, density):
+    """Contorno de las compuertas en la pared lateral ('wall')."""
+    P = f["pts"]
+    if abs(f["n"][0]) < 0.8 or max(p[1] for p in P) < 0: return                       # las caras del puente no
+    sx = 1 if P[0][0] > 0 else -1; X = lambda z: sx * (27.6 - 3.4 * z / 22)
+    for ya, yb, za, zb in ((-34, -6, 2, 19), (46, 82, 2, 19), (-58, -40, 3, 9)):
+        d.line([to_px(c, (X(z), y, D + z)) for y, z in ((ya, za), (yb, za), (yb, zb), (ya, zb), (ya, za))],
+               fill=(84, 87, 86, 255), width=max(1, int(density * 0.35)))
+
+_base_extra = make_extra(" ", "111", hangar_doors=2, no_ports=(-145, -100))   # el numeral negro no se pinta
+
+def extra(img, d, charts, density, to_px):
+    _base_extra(img, d, charts, density, to_px)
+    for c in charts:
+        for f in c["faces"]:
+            if f["kind"] in ("rad", "tower"): rejillas(d, c, f, to_px)
+            elif f["kind"] == "wall": compuertas(d, c, f, to_px, density)
+    font = lambda h: ImageFont.truetype(sg.FONT, max(6, int(h)))
+    GRIS = (178, 182, 182, 255)
+    for key, side in (("hull_s", 1), ("hull_p", -1)):         # numeral F 111 en gris claro bajo el puente
+        c = sg.chart(charts, key)
+        d.text(to_px(c, (side * HB, -123, 9.6)), "F 111", fill=GRIS, font=font(8.5 * density), anchor="mm")
+    c = sg.chart(charts, "transom")
+    d.text(to_px(c, (0, Y_STERN, 9.5)), "F 111", fill=GRIS, font=font(7.5 * density), anchor="mm")
+
+COLOURS = {"launcher": (92, 96, 90), "launcher_top": (92, 96, 90), "dish": (196, 198, 196),
+           "rail": (140, 143, 141), "wall": sg.NAVY}
+PLAIN = {"wall"}          # pared lateral sin rejilla de chapas ni chorretones

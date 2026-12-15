@@ -92,6 +92,84 @@ def ensign(s, y, z, staff=13.0, length=9.0, height=6.0):
         x = sx * 0.15
         s.face([(x, fy0, fz1), (x, fy1, fz1), (x, fy1, fz0), (x, fy0, fz0)], "flag", (-sx, (fy0 + fy1) / 2, (fz0 + fz1) / 2), chart=key)
 
+def _tr(center, yaw=0.0, pitch=0.0):
+    """Transformacion de un punto local (como obox): giro 'pitch' sobre X y 'yaw' sobre Z, y traslado."""
+    cy, sy = math.cos(math.radians(yaw)), math.sin(math.radians(yaw))
+    cp, sp = math.cos(math.radians(pitch)), math.sin(math.radians(pitch))
+    def tr(p):
+        x, y, z = p
+        y, z = y * cp - z * sp, y * sp + z * cp
+        x, y = x * cy - y * sy, x * sy + y * cy
+        return (center[0] + x, center[1] + y, center[2] + z)
+    return tr
+
+def mk45(s, yg, zg, k=1.0):
+    """Cañon Mk 45 Mod 2 de 127/54: escudo redondeado de planta eliptica que se estrecha y retrasa al subir (frente
+    tumbado y techo bombeado), mantelete y tubo negro de 54 calibres sin freno de boca. Proa hacia -Y."""
+    s.cylinder((0, yg + 0.5 * k, zg - 1), (0, yg + 0.5 * k, zg + 1.0 * k), 6.2 * k, "super", seg=12)
+    rings = [(1.0, 5.6, 8.0, 0.5), (3.8, 5.4, 7.4, 1.0), (5.6, 4.6, 6.0, 1.8), (6.6, 3.2, 4.2, 2.4)]
+    N = 16
+    pts = [[(a * k * math.cos(2 * math.pi * i / N), yg + (yc + b * math.sin(2 * math.pi * i / N)) * k, zg + z * k) for i in range(N)] for z, a, b, yc in rings]
+    c = (0, yg + 1.2 * k, zg + 3.5 * k)
+    for r0, r1 in zip(pts, pts[1:]):
+        for i in range(N):
+            j = (i + 1) % N
+            s.face([r0[i], r0[j], r1[j], r1[i]], "gun", c)
+    s.face(pts[-1], "gun_top", c)
+    zt = zg + 3.4 * k
+    s.obox((0, yg - 6.4 * k, zt), (1.2 * k, 1.0 * k, 1.4 * k), "dark", pitch=-30)
+    s.cylinder((0, yg - 6.0 * k, zt), (0, yg - 10.0 * k, zt + 0.2 * k), 0.95 * k, "barrel", seg=8)
+    s.cylinder((0, yg - 10.0 * k, zt + 0.2 * k), (0, yg - 24.0 * k, zt + 0.85 * k), 0.62 * k, "barrel", seg=8)
+
+def dish(s, c, n, r, depth=1.2, seg=12):
+    """Antena parabolica (iluminador): plato concavo de radio 'r' mirando hacia 'n', con su dorso oscuro."""
+    n = sg.norm(n); a = sg.norm(sg.cross(n, (0, 0, 1) if abs(n[2]) < 0.9 else (1, 0, 0))); b = sg.cross(n, a)
+    rim = [tuple(c[q] + r * (math.cos(2 * math.pi * i / seg) * a[q] + math.sin(2 * math.pi * i / seg) * b[q]) for q in range(3)) for i in range(seg)]
+    mid = [tuple(c[q] + 0.55 * r * (math.cos(2 * math.pi * i / seg) * a[q] + math.sin(2 * math.pi * i / seg) * b[q]) - 0.7 * depth * n[q] for q in range(3)) for i in range(seg)]
+    apex = tuple(c[q] - depth * n[q] for q in range(3))
+    front = tuple(c[q] - 10 * n[q] for q in range(3)); back = tuple(c[q] + 10 * n[q] for q in range(3))
+    for i in range(seg):
+        j = (i + 1) % seg
+        s.face([rim[i], rim[j], mid[j], mid[i]], "dish", front); s.face([mid[i], mid[j], apex], "dish", front)
+        o = lambda P_: tuple(P_[q] - 0.25 * n[q] for q in range(3))               # dorso algo separado (sin parpadeo)
+        s.face([o(rim[i]), o(mid[i]), o(mid[j]), o(rim[j])], "dark", back); s.face([o(mid[i]), o(apex), o(mid[j])], "dark", back)
+    s.cylinder(apex, tuple(apex[q] - 1.2 * n[q] for q in range(3)), 0.9, "dark", seg=6)
+
+def sentinel(s, x, y, z):
+    """Montaje Sentinel de 30 mm: base, torreta facetada, tubo negro y sensor a un costado."""
+    s.cylinder((x, y, z), (x, y, z + 1.2), 2.6, "super", seg=10)
+    s.obox((x, y + 0.4, z + 2.9), (2.3, 3.0, 1.7), "gun", inset=0.28)
+    s.cylinder((x, y - 2.6, z + 2.9), (x, y - 11.0, z + 3.1), 0.36, "barrel", seg=6)
+    s.obox((x + 2.6, y - 0.5, z + 3.6), (0.7, 0.9, 0.8), "dark")
+
+def launcher(s, center, yaw, pitch, L=17.0, r=1.45, gap=3.3):
+    """Lanzador de cuatro tubos (2 x 2) en su cuna, orientado como obox."""
+    tr = _tr(center, yaw, pitch)
+    s.obox((center[0], center[1], center[2] - 2.4), (1.0, 2.5, 1.2), "dark", yaw=yaw)            # pedestal
+    for ix in (-0.5, 0.5):
+        for iz in (-0.5, 0.5):
+            p0 = tr((ix * gap, -L / 2, iz * gap)); p1 = tr((ix * gap, L / 2, iz * gap))
+            s.cylinder(p0, p1, r, "launcher", seg=8)
+    for yy in (-L * 0.3, L * 0.3):                                                                # abrazaderas
+        q = tr((0, yy, 0)); s.obox(q, (gap + 0.4, 0.5, gap + 0.4), "dark", yaw=yaw, pitch=pitch)
+
+def face_octagon(d, c, f, to_px, size=0.62, v=0.55, fill=(84, 88, 92, 255), outline=(52, 54, 58, 255), grid=0, grid_col=None):
+    """Dibuja un octogono regular sobre una cara (en sus coordenadas del mundo): centrado a lo ancho, a la altura
+    relativa 'v'; 'size' = diametro respecto al menor de ancho y alto de la cara. 'grid' lineas de rejilla."""
+    P = f["pts"]; nrm = f["n"]
+    lo = [(P[0][q] + P[1][q]) / 2 for q in range(3)]; hi = [(P[2][q] + P[3][q]) / 2 for q in range(3)]
+    C = [lo[q] + (hi[q] - lo[q]) * v for q in range(3)]
+    R = sg.norm(sg.sub(P[1], P[0])); U = sg.norm(sg.cross(nrm, R))
+    if sg.dot(U, sg.sub(hi, lo)) < 0: U = tuple(-u for u in U)
+    wb = math.dist(P[0], P[1]); wt = math.dist(P[2], P[3]); hh = math.dist(lo, hi)
+    rad = size * min(min(wb, wt), hh) / 2
+    pt = lambda a, b: to_px(c, tuple(C[q] + a * R[q] + b * U[q] for q in range(3)))
+    d.polygon([pt(rad * math.cos(math.pi / 8 + i * math.pi / 4), rad * math.sin(math.pi / 8 + i * math.pi / 4)) for i in range(8)], fill=fill, outline=outline)
+    for i in range(1, grid + 1):
+        bb = -rad * 0.85 + 1.7 * rad * i / (grid + 1); w = math.sqrt(max(0.0, rad * rad * 0.85 - bb * bb))
+        d.line([pt(-w, bb), pt(w, bb)], fill=grid_col or outline)
+        d.line([pt(bb, -w), pt(bb, w)], fill=grid_col or outline)
+
 def oto127(s, yg, zg, k=1.0):
     """Cañon Leonardo OTO 127/64 LW: base circular baja, torre furtiva facetada (planta en punta hacia proa, costados
     inclinados hacia dentro y frente muy tumbado), mantelete con la ranura del tubo y tubo largo y fino sin freno de
@@ -135,7 +213,7 @@ def build():
     #     planta octogonal: 3 caras a proa, 3 a popa y un costado estrecho a cada banda; la tapa, algo mas estrecha
     mast = [(-8, -75), (8, -75), (15.5, -61), (15.5, -55), (8, -41), (-8, -41), (-15.5, -55), (-15.5, -61)]
     hex_frustum(s, mast, -58, D + 22, D + 57, (22 * 0.95 - 0.3) / 15.5, 0.58, 0.72,
-                ["tower", "vent_r", "tower", "vent_r", "tower", "vent_r", "tower", "vent_r"], "super_top")
+                ["tower", "spy7", "tower", "spy7", "tower", "spy7", "tower", "spy7"], "super_top")
     for sx in (-1, 1):                                    # pequeño voladizo en cada costado, al pie de la torre
         s.prism(min(sx * 20.0, sx * 26.5), max(sx * 20.0, sx * 26.5), -62.5, -53.5, D + 19.5, D + 22.5, "super", inset=0.0)
     s.prism(-2.2, 2.2, -48.5, -43.5, D + 100, D + 102, "dark", inset=0.0, inset_y=0.0)            # remate
@@ -147,7 +225,7 @@ def build():
         j = (i + 1) % len(spire)
         s.face([(*a0[i], zs0), (*a0[j], zs0), (*a1[j], zs1), (*a1[i], zs1)], "dark", (0, -46, (zs0 + zs1) / 2))
     # --- superestructura central (dos niveles), continua a paño
-    s.prism(-W, W, -22, 92, D, D + 10, "super", inset=0.04, inset_y=0.0, faces_kind={"left": "flush", "right": "flush"})
+    s.prism(-W, W, -22, 92, D, D + 10, "super", inset=0.04, inset_y=0.0, faces_kind={"left": "flush_mid", "right": "flush_mid"})
     s.prism(-22, 22, -20, 88, D + 10, D + 18, "super", inset=0.08, inset_y=0.02)
     for sx in (-1, 1):
         for k in range(3):                                                                       # balsas salvavidas
@@ -155,27 +233,26 @@ def build():
             s.cylinder((sx * 26.5, y - 2.5, D + 13), (sx * 26.5, y + 2.5, D + 13), 2.0, "raft", seg=6)
     # --- lanzadores NSM: dos bloques de cuatro tubos cruzados, inclinados
     for sx, yaw in ((-1, 25), (1, -25)):
-        s.obox((sx * 9, 2, D + 22), (6.5, 9, 2.6), "dark", yaw=yaw, pitch=12)
+        launcher(s, (sx * 9, 2, D + 22), yaw, 12)
     # --- chimenea con escapes
     s.prism(-11, 11, 18, 50, D + 18, D + 38, "funnel", inset=0.25, inset_y=0.15, faces_kind={"top": "funnel_top"})
     for y in (28, 40):
         s.cylinder((0, y, D + 37), (0, y, D + 42), 2.4, "dark", seg=8)
     # --- mastil de popa con radar y cupula
-    s.prism(-7, 7, 60, 74, D + 18, D + 34, "mast", inset=0.4, inset_y=0.4, faces_kind={"top": "mast_top"})
+    s.prism(-7, 7, 60, 74, D + 18, D + 34, "tower", inset=0.4, inset_y=0.4, faces_kind={"top": "mast_top"})
     s.obox((0, 67, D + 37), (6, 1.2, 2.5), "dark")
     s.dome((0, 67, D + 40), 2.8, "radome", seg=8)
     # --- hangar con sistema de armas en el techo
     s.prism(-W, W, 92, 124, 17.0, D + 18, "hangar", inset=0.06, inset_y=0.0, faces_kind={"back": "hangar_door", "left": "flush", "right": "flush"})
-    s.cylinder((0, 108, D + 18), (0, 108, D + 21), 3.6, "super", seg=8)
-    s.obox((0, 108, D + 24), (3.2, 4, 3), "gun", inset=0.2)
-    s.cylinder((0, 104, D + 24), (0, 94, D + 24.5), 0.6, "dark", seg=4)
+    for sx in (-1, 1):                                    # dos montajes Sentinel de 30 mm
+        sentinel(s, sx * 12, 108, D + 18)
     # bandera de España al final de la popa, en su asta
     ensign(s, Y_STERN - 3.0, D)
     # amurada de proa fina, desde la roda hasta la altura del cañon
     bulwark(s, y0=-262.0, y1=yg, h=2.6, th=0.45)
     return s
 
-def make_extra(numeral, deck_number, vls_grid=(4, 4)):
+def make_extra(numeral, deck_number, vls_grid=(4, 4), hangar_doors=1):
   def extra(img, d, charts, density, to_px):
       font = lambda h: ImageFont.truetype(sg.FONT, max(6, int(h)))
       rnd = random.Random(111)
@@ -197,26 +274,31 @@ def make_extra(numeral, deck_number, vls_grid=(4, 4)):
                   d.polygon(oct_, fill=(78, 82, 86, 255), outline=(52, 54, 58, 255))
                   for i in range(1, 5):
                       d.line((cx - r * 0.8, cy - r + i * r * 0.4, cx + r * 0.8, cy - r + i * r * 0.4), fill=(66, 70, 74, 255))
-              elif k == "vent_r":                           # rejilla rectangular negra, alta en la cara
-                  P = f["pts"]                                   # [base i, base j, tapa j, tapa i]
-                  def at(u, v):
-                      lo = [P[0][q] + (P[1][q] - P[0][q]) * u for q in range(3)]
-                      hi = [P[3][q] + (P[2][q] - P[3][q]) * u for q in range(3)]
-                      return to_px(c, tuple(lo[q] + (hi[q] - lo[q]) * v for q in range(3)))
-                  d.polygon([at(0.18, 0.50), at(0.82, 0.50), at(0.82, 0.86), at(0.18, 0.86)], fill=(18, 19, 21, 255), outline=(60, 62, 64, 255))
-                  for i in range(1, 6):
-                      v = 0.50 + 0.36 * i / 6
-                      d.line([at(0.20, v), at(0.80, v)], fill=(46, 48, 50, 255))
-              elif k == "vls_top":                           # 16 celdas
-                  for i in range(4):
-                      for j in range(4):
-                          cx = x0 + (i + 0.5) * w / 4; cy = y0 + (j + 0.5) * h / 4; rr = min(w, h) / 10
+              elif k == "spy7":                             # panel octogonal del radar SPY-7 (cuatro caras)
+                  face_octagon(d, c, f, to_px, size=0.80, v=0.56, fill=(78, 82, 86, 255), outline=(50, 52, 56, 255), grid=4, grid_col=(68, 72, 76, 255))
+              elif k == "flush_mid" and vert:                # aberturas laterales de las embarcaciones (cerradas)
+                  P = f["pts"]
+                  ya_, yb_ = min(p[1] for p in P), max(p[1] for p in P); za_, zb_ = min(p[2] for p in P), max(p[2] for p in P)
+                  X_ = sum(p[0] for p in P) / len(P)
+                  for yc_ in (-4.0, 22.0):
+                      pa, pb = to_px(c, (X_, yc_ - 10, zb_ - 1.2)), to_px(c, (X_, yc_ + 10, za_ + 1.2))
+                      box = (min(pa[0], pb[0]), min(pa[1], pb[1]), max(pa[0], pb[0]), max(pa[1], pb[1]))
+                      d.rectangle(box, fill=(110, 113, 112, 255), outline=(52, 54, 56, 255), width=max(1, int(density * 0.5)))
+                      mx = (box[0] + box[2]) / 2; d.line((mx, box[1], mx, box[3]), fill=(70, 72, 74, 255), width=max(1, int(density * 0.35)))
+              elif k == "vls_top":                           # celdas del VLS (vls_grid = columnas x filas)
+                  nx_, ny_ = vls_grid
+                  if (w > h) != (nx_ > ny_): nx_, ny_ = ny_, nx_
+                  for i in range(nx_):
+                      for j in range(ny_):
+                          cx = x0 + (i + 0.5) * w / nx_; cy = y0 + (j + 0.5) * h / ny_; rr = min(w / nx_, h / ny_) * 0.36
                           d.rectangle((cx - rr, cy - rr, cx + rr, cy + rr), fill=(92, 95, 98, 255), outline=(48, 50, 52, 255))
-              elif k == "hangar_door":                       # puerta de persiana
-                  a, b = x0 + w * 0.14, x1 - w * 0.14
-                  d.rectangle((a, y0 + h * 0.12, b, y1 - 1), fill=(118, 121, 121, 255), outline=(70, 72, 74, 255))
-                  for i in range(1, 9):
-                      yy = y0 + h * 0.12 + (h * 0.88) * i / 9; d.line((a, yy, b, yy), fill=(98, 101, 101, 255))
+              elif k == "hangar_door":                       # puerta(s) de persiana: una por hangar
+                  spans = [(0.14, 0.86)] if hangar_doors == 1 else [(0.07, 0.47), (0.53, 0.93)]
+                  for ua, ub in spans:
+                      a, b = x0 + w * ua, x0 + w * ub
+                      d.rectangle((a, y0 + h * 0.12, b, y1 - 1), fill=(118, 121, 121, 255), outline=(70, 72, 74, 255))
+                      for i in range(1, 9):
+                          yy = y0 + h * 0.12 + (h * 0.88) * i / 9; d.line((a, yy, b, yy), fill=(98, 101, 101, 255))
               elif k == "dark_top" or k == "funnel_top":
                   d.polygon(poly, fill=(32, 32, 34, 255))
               elif k in ("super", "hangar", "funnel") and vert and w > 14 * density / 2 and h > 6 * density / 2:
@@ -287,4 +369,5 @@ def make_extra(numeral, deck_number, vls_grid=(4, 4)):
           d.rectangle((x0 - 1, y0 + h * 0.25, x0 + w + 1, y0 + h * 0.75), fill=(255, 196, 0, 255))
   return extra
 
-extra = make_extra(NUMERAL, "111")
+extra = make_extra(NUMERAL, "111", hangar_doors=2)
+COLOURS = {"launcher": (92, 96, 90), "launcher_top": (92, 96, 90), "dish": (196, 198, 196)}

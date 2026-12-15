@@ -18,8 +18,9 @@ PROP_Y = 209.0                    # helice (sobre el hueso de la plantilla)
 
 def profile():
     pts = []
-    for k in range(9):                                     # proa roma y redondeada (semielipsoide corto)
-        a = k / 8; y = Y_BOW + 34 * a
+    N = 14                                                 # proa roma y redondeada (semielipsoide corto): anillos
+    for k in range(N + 1):                                 # repartidos por angulo, muy juntos en la punta
+        a = 1 - math.cos(math.pi / 2 * k / N); y = Y_BOW + 34 * a
         pts.append((y, R * (1 - (1 - a) ** 2.2) ** 0.5))
     pts += [(-120.0, R), (0.0, R), (130.0, R)]             # cuerpo cilindrico
     for k in range(1, 7):                                  # popa: se estrecha rapido al final
@@ -56,19 +57,17 @@ def build():
             P = [(sx * w0, y0, zd), (sx * w1, y1, zd), (0, y1, zd + h1), (0, y0, zd + h0)]
             if w1 < 1e-3 and h1 < 1e-3: P = [P[0], P[1], P[3]]
             s.face(P, "sail", (0, (y0 + y1) / 2, zd + 0.1))
-    # mastiles: dos de celosia (tres montantes con travesaños) y dos solidos
+    # mastiles: tubos lisos de distinta altura (periscopios y antenas izables), con la cabeza algo mas gruesa
     zb = top + SH
-    def lattice(x, y, h, w=1.1):
-        pts = [(x - w, y - w * 0.6), (x + w, y - w * 0.6), (x, y + w)]
-        for px, py in pts:
-            s.cylinder((px, py, zb), (px, py, zb + h), 0.22, "mast", seg=4)
-        for k in range(1, int(h / 2.5)):
-            s.obox((x, y - w * 0.1, zb + k * 2.5), (w, w * 0.8, 0.15), "mast")
-        s.cylinder((x, y, zb + h), (x, y, zb + h + 3), 0.25, "mast", seg=4)
-    lattice(0.0, SY0 + 14, 18); lattice(0.0, SY0 + 22, 13, 0.9)
-    s.cylinder((-1.6, SY0 + 30, zb), (-1.6, SY0 + 30, zb + 9), 0.8, "mast", seg=6)
-    s.cylinder((1.6, SY0 + 36, zb), (1.6, SY0 + 36, zb + 6), 0.9, "mast", seg=6)
-    s.obox((1.6, SY0 + 36, zb + 7), (1.6, 1.2, 1.0), "mast")
+    def tube(x, y, h, r, head=None):
+        s.cylinder((x, y, zb), (x, y, zb + h), r, "mast", seg=8)
+        if head: s.cylinder((x, y, zb + h), (x, y, zb + h + head[1]), head[0], "mast", seg=8)
+    tube(0.0, SY0 + 14, 19.0, 0.75, (0.95, 2.2))           # periscopio de ataque (lleva la bandera)
+    tube(0.0, SY0 + 21, 14.0, 0.9, (1.15, 2.6))            # periscopio optronico
+    tube(-1.6, SY0 + 29, 10.0, 0.7, (0.9, 1.6))            # antena de comunicaciones
+    tube(1.6, SY0 + 35, 7.0, 0.95)                          # snorkel
+    s.obox((1.6, SY0 + 35, zb + 7.8), (1.5, 1.2, 0.9), "mast")
+    tube(-1.4, SY0 + 41, 5.0, 0.6, (0.75, 1.2))            # radar
     # --- timones de la vela (horizontales, a dos tercios de la altura y en la parte delantera)
     for sx in (1, -1):
         zt = top + SH * 0.5                               # a media altura, grandes: casi hasta el ancho del casco
@@ -86,7 +85,8 @@ def build():
         x = xp + sx * 0.12                              # una sola bandera: dos caras pegadas, una por banda
         s.face([(x, yp + 1.6, zp - 4.2), (x, yp + 8.6, zp - 4.2), (x, yp + 8.6, zp), (x, yp + 1.6, zp)], "flag", (xp - sx, yp + 4, zp - 2), chart=key)
     # --- timones en cruz (vertical arriba y abajo, horizontales a cada banda)
-    yf0, yf1 = 178.0, 196.0                              # cuerda corta, pegados a la helice
+    yf0, yf1 = 166.0, 196.0                              # timones grandes, pegados a la helice
+    TIP_R = 30.0                                          # radio de la punta de los timones (11,68 m de envergadura)
     def fin(p_root0, p_root1, p_tip1, p_tip0):
         c = tuple((a + b) / 2 for a, b in zip(p_root0, p_tip1))
         n = len(s.faces)
@@ -97,27 +97,37 @@ def build():
             if ya <= y <= yb: return ra + (rb - ra) * (y - ya) / (yb - ya)
         return 2.0
     for d in ((0, 1), (0, -1), (1, 0), (-1, 0)):
-        span = 11.0 if d[1] > 0 else (7.0 if d[1] < 0 else 7.5)         # pequeños: el superior ~0,3 del diametro
+        span = TIP_R - r_at(yf1)                          # 11,68 m de punta a punta (mas que el diametro del casco)
         dx, dz = d
         for off in (-0.8, 0.8):                            # dos caras separadas (grosor)
             ox, oz = (off, 0) if dz else (0, off)
             r0, r1 = r_at(yf0), r_at(yf1)
             p0 = (dx * r0 + ox, yf0, AXIS + dz * r0 + oz); p1 = (dx * r1 + ox, yf1, AXIS + dz * r1 + oz)
-            p2 = (dx * (r1 + span) + ox, yf1 + 2, AXIS + dz * (r1 + span) + oz); p3 = (dx * (r0 + span * 0.85) + ox, yf0 + 7, AXIS + dz * (r0 + span * 0.75) + oz)
+            p2 = (dx * (r1 + span) + ox, yf1 + 1, AXIS + dz * (r1 + span) + oz); p3 = (dx * (r1 + span) + ox, yf0 + 12, AXIS + dz * (r1 + span) + oz)
             s.face([p0, p1, p2, p3], "fin", (-dx * 50 + ox * 30, (yf0 + yf1) / 2, AXIS - dz * 50 + oz * 30))
     # --- helice de siete palas sobre el hueso de la helice
     n0 = len(s.faces)
     s.cylinder((0, Y_TAIL - 1, AXIS), (0, PROP_Y + 3, AXIS), 2.4, "prop", seg=8)
-    # palas: planchas radiales ligeramente inclinadas
+    # palas en cimitarra: el eje de cada pala se curva hacia atras (sesgo) a medida que se aleja del cubo; la pala
+    # es ancha en el centro y afilada en la punta, con paso (borde de ataque adelantado)
+    r0, r1, NS = 2.2, 9.5, 6
     for k in range(7):
-        a = 2 * math.pi * k / 7; ca, sa = math.cos(a), math.sin(a)
-        ta = (-sa, ca)                                     # tangente
-        r0, r1, w = 2.2, 9.0, 2.2
-        P = lambda r, t, y: (r * ca + t * ta[0], y, AXIS + r * sa + t * ta[1])
-        for sgn in (1, -1):
-            s.face([P(r0, -w * 0.6, PROP_Y - 0.6 * sgn), P(r1, -w, PROP_Y + 0.4 * sgn), P(r1, w, PROP_Y + 0.4 * sgn), P(r0, w * 0.6, PROP_Y - 0.6 * sgn)],
-                   "prop", (0, PROP_Y - 3 * sgn, AXIS))
-            s.faces[-1]["bone_name"] = "Bone_Prop"
+        a0 = 2 * math.pi * k / 7
+        st = []
+        for i in range(NS + 1):
+            u = i / NS; r = r0 + (r1 - r0) * u
+            phi = a0 + 0.75 * u ** 1.6                          # sesgo creciente hacia la punta
+            w = 3.4 * math.sin(math.pi * (0.18 + 0.72 * u)) * (1 - 0.55 * u) + 0.25   # ancho de la pala
+            tp = 0.65                                             # angulo de paso (rad)
+            c, sn = math.cos(phi), math.sin(phi); T = (-sn, c)
+            def pt(off):
+                return (r * c + off * math.cos(tp) * T[0], PROP_Y + off * math.sin(tp), AXIS + r * sn + off * math.cos(tp) * T[1])
+            st.append((pt(-w / 2), pt(w / 2)))
+        for (a1, b1), (a2, b2) in zip(st, st[1:]):
+            for sgn in (1, -1):
+                Q = [a1, b1, b2, a2] if sgn > 0 else [a1, a2, b2, b1]
+                s.face(Q, "prop", (0, PROP_Y - 4 * sgn, AXIS))
+                s.faces[-1]["bone_name"] = "Bone_Prop"
     return s
 
 COLOURS = {"hull_sub": (30, 31, 33), "sail": (30, 31, 33), "sail_s": (30, 31, 33), "sail_p": (30, 31, 33), "sail_top": (27, 28, 30), "flank": (24, 25, 27), "flank_top": (24, 25, 27),
@@ -138,6 +148,20 @@ def extra(img, d, charts, density, to_px):
     if c is not None:
         for y in range(-150, 150, 34):
             d.line((*to_px(c, (-R, y, AXIS + R)), *to_px(c, (R, y, AXIS + R))), fill=SEAM, width=lw)
+    # aberturas de inundacion: hileras de ranuras oscuras en la parte alta de los costados, por tramos
+    SLOT = (12, 12, 13, 255)
+    for key, X in (("sub_xp", R), ("sub_xn", -R)):
+        c = next((c for c in charts if c["key"] == key), None)
+        if c is None: continue
+        for ya, yb in ((-176, -100), (-10, 60), (96, 150)):
+            for y in range(ya, yb, 5):
+                for zz in (AXIS + R * 0.62, AXIS + R * 0.50):
+                    p, q = to_px(c, (X, y, zz + 0.9)), to_px(c, (X, y + 2.6, zz - 0.9))
+                    d.rectangle((min(p[0], q[0]), min(p[1], q[1]), max(p[0], q[0]), max(p[1], q[1])), fill=SLOT)
+        # tubos lanzatorpedos: tres compuertas por banda en la proa, en dos alturas
+        for y, zz in ((Y_BOW + 13, AXIS + 3.5), (Y_BOW + 13, AXIS - 4.5), (Y_BOW + 19, AXIS - 0.5)):
+            p, q = to_px(c, (X, y - 3.4, zz + 1.9)), to_px(c, (X, y + 3.4, zz - 1.9))
+            d.ellipse((min(p[0], q[0]), min(p[1], q[1]), max(p[0], q[0]), max(p[1], q[1])), fill=(14, 14, 15, 255), outline=(70, 71, 73, 255))
     WHITE = (205, 205, 200, 255)
     for key, X in (("sub_xp", R), ("sub_xn", -R)):
         c = next((c for c in charts if c["key"] == key), None)

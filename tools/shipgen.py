@@ -245,7 +245,7 @@ def build_uv(ship, size=1024):
 NAVY = (138, 141, 138)          # gris de la Armada (casco y superestructura)
 DECK = (86, 89, 90)
 
-def paint(ship, charts, density, size, extra=None, seed=7, colours=None, plain=None):
+def paint(ship, charts, density, size, extra=None, seed=7, colours=None, plain=None, grime=1.0, bleed=8):
     """Pinta el atlas: color base por tipo de cara y despues, cara a cara, detalle procedimental en coordenadas del
     mundo (juntas de paneles, oclusion en la base, borde superior iluminado, regueros de suciedad, antideslizante)."""
     import numpy as np
@@ -256,7 +256,13 @@ def paint(ship, charts, density, size, extra=None, seed=7, colours=None, plain=N
     base_cols.update(colours or {})
     img = Image.new("RGB", (size, size), NAVY); A = np.asarray(img).astype(np.float32).copy()
     yy, xx = np.mgrid[0:size, 0:size].astype(np.float32) + 0.5
+    MALL = np.zeros((size, size), bool)                       # pixeles cubiertos por alguna cara (para el sangrado)
     for c in charts:
+        # sombreado de los costados calculado sobre toda la pieza (p. ej. el casco entero), no cara a cara: si no,
+        # cada tira de caras se oscurece por abajo y se ilumina por arriba y el casco parece hecho de lamas
+        cu0 = min(dot(p, c["U"]) for f in c["faces"] for p in f["pts"]); cu1 = max(dot(p, c["U"]) for f in c["faces"] for p in f["pts"])
+        srnd_c = np.random.default_rng(rnd.randrange(1 << 30))
+        streak_cols = srnd_c.random(int(max(2, c["w"] / 2.5)) + 2)
         for f in c["faces"]:
             k = f["kind"]
             col = base_cols.get(k)
@@ -269,6 +275,7 @@ def paint(ship, charts, density, size, extra=None, seed=7, colours=None, plain=N
             ImageDraw.Draw(m).polygon([(px - x0, py - y0) for px, py in poly], fill=255)
             M = np.asarray(m) > 0
             if not M.any(): continue
+            MALL[y0:y1, x0:x1] |= M
             gx, gy = xx[y0:y1, x0:x1], yy[y0:y1, x0:x1]
             # coordenadas del mundo en el plano de la cara (unidades del modelo)
             r = (gx - c["px"]) / density + c["x0"]; u = c["y1"] - (gy - c["py"]) / density
@@ -276,7 +283,7 @@ def paint(ship, charts, density, size, extra=None, seed=7, colours=None, plain=N
             if plain and k in plain:                          # acabado sencillo (sin chapas ni suciedad marcadas)
                 val = np.ones(gx.shape, np.float32) * (1.0 + f["n"][0] * 0.025 + f["n"][1] * 0.02)
                 if vert:
-                    fu0, fu1 = min(dot(p, c["U"]) for p in f["pts"]), max(dot(p, c["U"]) for p in f["pts"])
+                    fu0, fu1 = cu0, cu1
                     rel = (u - fu0) / max(1e-3, fu1 - fu0)
                     val *= 0.80 + 0.20 * np.clip(rel * 2.5, 0, 1)
                     val *= np.where(fu1 - u < 0.7, 1.10, 1.0)
@@ -295,18 +302,16 @@ def paint(ship, charts, density, size, extra=None, seed=7, colours=None, plain=N
                 hsh = np.modf(np.abs(np.sin(ci * 12.9898 + cj * 78.233 + len(c["faces"])) * 43758.5453))[0]
                 val *= 0.95 + 0.10 * hsh
             if vert and not matte:
-                fu0, fu1 = min(dot(p, c["U"]) for p in f["pts"]), max(dot(p, c["U"]) for p in f["pts"])
+                fu0, fu1 = cu0, cu1
                 h = max(1e-3, fu1 - fu0); rel = (u - fu0) / h
-                val *= 0.66 + 0.34 * np.clip(rel * 2.2, 0, 1)                    # oclusion en la base
+                val *= 1 - 0.34 * grime * (1 - np.clip(rel * 2.2, 0, 1))         # oclusion en la base
                 val *= np.where(fu1 - u < 0.8, 1.15, 1.0)                         # borde superior iluminado
                 val *= np.where(np.abs(r % 11.0) < 0.22, 0.84, 1.0)               # juntas verticales
                 val *= np.where((np.abs(u % 7.0) < 0.2) & (rel > 0.04), 0.88, 1.0)  # juntas horizontales
                 # regueros de suciedad que bajan desde arriba
-                srnd = np.random.default_rng(rnd.randrange(1 << 30))
-                cols = srnd.random(int(max(2, (max(xs) - min(xs)) / 2.5)))
-                idx = np.clip(((gx - min(xs)) / 2.5).astype(int), 0, len(cols) - 1)
-                streak = np.where(cols[idx] > 0.78, 1.0, 0.0) * np.clip(rel, 0, 1) ** 1.5
-                val *= 1 - 0.13 * streak
+                idx = np.clip(((gx - c["px"]) / 2.5).astype(int), 0, len(streak_cols) - 1)
+                streak = np.where(streak_cols[idx] > 0.78, 1.0, 0.0) * np.clip(rel, 0, 1) ** 1.5
+                val *= 1 - 0.13 * grime * streak
                 if k.startswith("hull"):                                          # franja sucia sobre la flotacion
                     val *= np.where(u < 10.0, 0.80 + 0.20 * np.clip((u - 2.0) / 8.0, 0, 1), 1.0)
             elif k in ("deck", "fdeck") or k.endswith("_top"):
@@ -324,6 +329,16 @@ def paint(ship, charts, density, size, extra=None, seed=7, colours=None, plain=N
     def to_px(c, p):
         return (c["px"] + (dot(p, c["R"]) - c["x0"]) * density, c["py"] + (c["y1"] - dot(p, c["U"])) * density)
     if extra: extra(img, d, charts, density, to_px)
+    if bleed:                                                 # sangrado: el color de cada pieza se extiende mas alla
+        arr = np.asarray(img.convert("RGB")).astype(np.float32)   # de su borde para que no se cuele el fondo del atlas
+        mask = MALL.copy()
+        for _ in range(bleed):
+            acc = np.zeros_like(arr); cnt = np.zeros(mask.shape, np.float32)
+            for dy, dx in ((1, 0), (-1, 0), (0, 1), (0, -1), (1, 1), (1, -1), (-1, 1), (-1, -1)):
+                sm = np.roll(mask, (dy, dx), (0, 1)); acc += np.roll(arr, (dy, dx), (0, 1)) * sm[..., None]; cnt += sm
+            new = (~mask) & (cnt > 0)
+            arr[new] = acc[new] / cnt[new][:, None]; mask |= new
+        img = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert("RGBA")
     return img
 
 def chart(charts, key):

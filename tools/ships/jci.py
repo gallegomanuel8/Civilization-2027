@@ -14,15 +14,22 @@ import shipgen as sg
 
 NUMERAL = "L-61"
 Y_BOW, Y_STERN, HB, DRAFT = -500.0, 470.0, 64.0, 28.0
-HD = 108.0                         # altura del casco (apoyo de la cubierta de vuelo)
-FD = 112.0                         # cubierta de vuelo
+HD = 80.0                          # altura del casco (apoyo de la cubierta de vuelo)
+FD = 84.0                          # cubierta de vuelo: ~20 m sobre el agua
 T = 4.0                            # grosor de la cubierta de vuelo
 RAMP0, RAMP_H = -280.0, 36.0       # la rampa de despegue empieza en y = RAMP0 y sube RAMP_H hasta la punta
 TIP = Y_BOW                        # la punta de la rampa es la roda (la proa sube y se integra en la rampa)
 BOW_LEN, FLARE, FINE = 300.0, 0.04, 1.1
-FD_END = 422.0                     # la cubierta de vuelo acaba antes que el casco: debajo, la cubierta de popa
+FD_END = 348.0                     # la cubierta de vuelo (~202 m) acaba antes que el casco: debajo, la cubierta de popa
 AFT_DECK = HD - 26.0               # cubierta de popa (un nivel mas abajo)
-NOTCH = (18.0, 372.0)              # hueco del ascensor de popa: semiancho y donde empieza
+NOTCH = (18.0, 298.0)              # hueco del ascensor de popa: semiancho y donde empieza
+ELEV_F = (-58.0, -6.0, -212.0, -156.0)  # ascensor de proa, a proa de la isla (x0, x1, y0, y1)
+DOCK_HW = 35.0                     # semiancho de la puerta del dique (16,8 m)
+RHIB_Y = (-60.0, 40.0)             # nichos de las RHIB (dos por banda)
+NICHE_Z = (46.0, 62.0)
+RAFT_Y = (120.0, -150.0)           # grupos de balsas (cuatro por grupo)
+RAFT_Z = 70.0
+WALKS = ((-300.0, -200.0), (-110.0, 90.0), (180.0, 300.0))   # pasarelas bajo el borde de la cubierta de vuelo
 CUT0, CUT1 = -285.0, -400.0    # a estribor la proa no tiene rampa: corte en diagonal entre estas esloras
 
 def deck(y):
@@ -46,7 +53,8 @@ def xl(y):                         # borde de estribor: la mitad de estribor aca
     W = HB + 4
     if y >= CUT0: return -W
     a = min(1.0, (CUT0 - y) / (CUT0 - CUT1))
-    return -W * math.sqrt(max(0.0, 1 - a * a))
+    e = a * a * (3 - 2 * a)                       # curva suave: el borde llega tangente al costado de la rampa
+    return -W * (1 - e)
 
 def flight_deck(s, stations=34):
     ys = [FD_END - (FD_END - TIP) * (k / stations) ** 1.25 for k in range(stations + 1)]
@@ -60,9 +68,7 @@ def flight_deck(s, stations=34):
     def edge(x0, y0, z0, x1, y1, z1, out, key, h=T):
         s.face([(x0, y0, z0 - h), (x1, y1, z1 - h), (x1, y1, z1), (x0, y0, z0)], "fd_edge", (x0 - out * 20, (y0 + y1) / 2, z0 - 2), chart=key)
     for y0, y1 in zip(ys, ys[1:]):
-        if y0 > ny + 0.01:                                # tramo con el hueco del ascensor de popa
-            piece(y0, y1, xl(y0), -nh, xl(y1), -nh, FD, FD); piece(y0, y1, nh, xr(y0), nh, xr(y1), FD, FD)
-        elif y0 > RAMP0 + 0.01:                           # cubierta plana a todo lo ancho
+        if y0 > RAMP0 + 0.01:                           # cubierta plana a todo lo ancho
             piece(y0, y1, xl(y0), xr(y0), xl(y1), xr(y1), FD, FD)
         else:                                             # proa: mitad de babor = rampa; mitad de estribor = plana
             z0, z1 = fd_z(y0), fd_z(y1)
@@ -79,21 +85,19 @@ def flight_deck(s, stations=34):
         if y0 <= Y_BOW + BOW_LEN + 0.01:                  # proa: el casco se abre hacia arriba hasta los bordes
             b0, b1 = hull_hw(y0), hull_hw(y1)
             s.face([(b0, y0, HD), (b1, y1, HD), (xr(y1), y1, zr1 - T), (xr(y0), y0, zr0 - T)], "hullup", (0, (y0 + y1) / 2, HD - 40), chart="hullup_p")
-            def top_s(y):                                 # estribor: hasta la cubierta plana o, sin ella, hasta el borde de la rampa
-                return (xl(y), FD - T) if xl(y) < -0.01 or y > RAMP0 else (0.0, fd_z(y) - T)
-            (x0, z0_), (x1, z1_) = top_s(y0), top_s(y1)
-            s.face([(-b0, y0, HD), (x0, y0, z0_), (x1, y1, z1_), (-b1, y1, HD)], "hullup", (0, (y0 + y1) / 2, HD - 40), chart="hullup_s")
+            if xl(y0) < -0.01 or xl(y1) < -0.01 or y0 > RAMP0:   # estribor bajo la cubierta plana: franja a ras
+                x0, x1 = min(xl(y0), -0.01), min(xl(y1), -0.01)
+                s.face([(-b0, y0, HD), (x0, y0, FD - T), (x1, y1, FD - T), (-b1, y1, HD)], "fcdeck", (0, (y0 + y1) / 2, HD - 40), chart="fcdeck")
+            else:                                         # sin cubierta: castillo a la altura del casco y, encima, el
+                za0, za1 = fd_z(y0) - T, fd_z(y1) - T     # costado vertical de la rampa hasta su borde
+                s.face([(0, y0, HD), (0, y1, HD), (0, y1, za1), (0, y0, za0)], "hullup", (20, (y0 + y1) / 2, HD), chart="ramp_wall")
     zt = fd_z(TIP)
     s.face([(0, TIP, HD), (xr(TIP), TIP, zt - T), (0, TIP, zt - T)], "hullup", (0, TIP + 30, HD), chart="hullup_front")
     s.face([(0, TIP, zt - T), (xr(TIP), TIP, zt - T), (xr(TIP), TIP, zt), (0, TIP, zt)], "fd_edge", (0, TIP + 10, zt - 2))
-    # canto de popa de la cubierta de vuelo (con el hueco) y del hueco del ascensor
+    # canto de popa de la cubierta de vuelo (el ascensor de popa va a ras de cubierta)
     zf = FD
-    for a, b in ((xl(FD_END), -nh), (nh, xr(FD_END))):
-        s.face([(a, FD_END, zf - T), (b, FD_END, zf - T), (b, FD_END, zf), (a, FD_END, zf)], "fd_edge", (0, FD_END - 10, zf - 2))
-    for x in (-nh, nh):
-        s.face([(x, ny, zf - T), (x, FD_END, zf - T), (x, FD_END, zf), (x, ny, zf)], "fd_edge", (0, (ny + FD_END) / 2, zf - 2))
-    s.face([(-nh, ny, zf - T), (nh, ny, zf - T), (nh, ny, zf), (-nh, ny, zf)], "fd_edge", (0, ny + 10, zf - 2))
-    s.face([(-nh, ny, zf - 14), (nh, ny, zf - 14), (nh, FD_END, zf - 14), (-nh, FD_END, zf - 14)], "elevator", (0, (ny + FD_END) / 2, zf - 30))
+    a, b = xl(FD_END), xr(FD_END)
+    s.face([(a, FD_END, zf - T), (b, FD_END, zf - T), (b, FD_END, zf), (a, FD_END, zf)], "fd_edge", (0, FD_END - 10, zf - 2))
     # mamparo de popa del hangar bajo la cubierta de vuelo, sobre la cubierta de popa
     hw = hull_hw(FD_END) - 1
     s.face([(-hw, FD_END - 0.5, AFT_DECK), (hw, FD_END - 0.5, AFT_DECK), (hw, FD_END - 0.5, zf - T), (-hw, FD_END - 0.5, zf - T)], "hangar_back", (0, FD_END - 30, (AFT_DECK + zf) / 2))
@@ -124,9 +128,46 @@ def build():
     s.cylinder((-40, 122, FD + 62), (-40, 122, FD + 98), 1.0, "antenna", seg=5)
     s.obox((-40, 122, FD + 86), (10, 0.6, 0.6), "antenna")
     s.dome((-40, 122, FD + 62), 3.2, "radome", seg=8)
-    # grua a proa de la isla
-    s.cylinder((-28, -160, FD), (-28, -160, FD + 10), 2.6, "super", seg=8)
-    s.obox((-28, -150, FD + 14), (1.6, 14, 1.6), "crane", pitch=28)
+    # grua a popa de la isla (a proa va el ascensor)
+    s.cylinder((-28, 172, FD), (-28, 172, FD + 10), 2.6, "super", seg=8)
+    s.obox((-28, 182, FD + 14), (1.6, 14, 1.6), "crane", pitch=28)
+    # --- costados: nichos con las cuatro RHIB, balsas salvavidas y pasarelas bajo el borde de la cubierta de vuelo
+    for sx in (1, -1):
+        for y in RHIB_Y:
+            s.boat((sx * (HB + 1.0), y, NICHE_Z[0] + 4), 24, 7.5, 4.0, kind="rhib")
+        for y0 in RAFT_Y:                                 # repisa con cuatro balsas
+            s.obox((sx * (HB + 2.5), y0 + 12, RAFT_Z - 2.6), (3.0, 15, 0.4), "super")
+            for k in range(4):
+                yy = y0 + k * 8
+                s.cylinder((sx * (HB + 2.5), yy, RAFT_Z), (sx * (HB + 2.5), yy + 6, RAFT_Z), 2.2, "raft", seg=6)
+        for ya, yb in WALKS:                              # pasarela con barandilla
+            s.obox((sx * (HB + 5.5), (ya + yb) / 2, FD - T - 2.2), (3.5, (yb - ya) / 2, 0.35), "super")
+            s.obox((sx * (HB + 8.8), (ya + yb) / 2, FD - T - 0.4), (0.25, (yb - ya) / 2, 0.25), "super")
+            for yy in range(int(ya), int(yb) + 1, 12):
+                s.obox((sx * (HB + 8.8), yy, FD - T - 1.3), (0.2, 0.2, 0.9), "super")
+    # --- cubierta de popa: barandillas, bolardos y cabrestantes
+    def aft_hw(y):
+        L = Y_STERN - Y_BOW
+        fs = 1 - (1 - 0.97) * max(0.0, (y - (Y_STERN - 0.25 * L)) / (0.25 * L))
+        return HB * fs * (1 + FLARE) - 1.5
+    zr = AFT_DECK
+    ys_ = [FD_END + 4 + k * (Y_STERN - 2 - FD_END - 4) / 8 for k in range(9)]
+    for sx in (1, -1):
+        for ya, yb in zip(ys_, ys_[1:]):                     # barandilla en los costados
+            s.cylinder((sx * aft_hw(ya), ya, zr + 4.5), (sx * aft_hw(yb), yb, zr + 4.5), 0.3, "super", seg=4)
+        for y in ys_:
+            s.cylinder((sx * aft_hw(y), y, zr), (sx * aft_hw(y), y, zr + 4.5), 0.25, "super", seg=4)
+    xs_ = [-aft_hw(Y_STERN - 2) + k * 2 * aft_hw(Y_STERN - 2) / 10 for k in range(11)]
+    for xa, xb in zip(xs_, xs_[1:]):                         # barandilla de popa
+        s.cylinder((xa, Y_STERN - 2, zr + 4.5), (xb, Y_STERN - 2, zr + 4.5), 0.3, "super", seg=4)
+    for x in xs_:
+        s.cylinder((x, Y_STERN - 2, zr), (x, Y_STERN - 2, zr + 4.5), 0.25, "super", seg=4)
+    for sx in (1, -1):
+        for y in (FD_END + 22, Y_STERN - 26):                # bolardos dobles junto a la borda
+            for dy in (-2.5, 2.5):
+                s.cylinder((sx * (aft_hw(y) - 6), y + dy, zr), (sx * (aft_hw(y) - 6), y + dy, zr + 2.6), 1.3, "dark", seg=8)
+        s.cylinder((sx * 24, Y_STERN - 50, zr), (sx * 24, Y_STERN - 50, zr + 3.2), 3.6, "dark", seg=10)   # cabrestantes
+        s.cylinder((sx * 24, Y_STERN - 50, zr + 3.2), (sx * 24, Y_STERN - 50, zr + 4.4), 2.4, "dark", seg=10)
     # bandera de España en el mastil de proa
     s.cylinder((-43, -78, FD + 108), (-43, -66, FD + 109), 0.4, "antenna", seg=4)
     for sx, key in ((1, "flag_s"), (-1, "flag_p")):
@@ -134,9 +175,11 @@ def build():
         s.face([(x, -66, FD + 102), (x, -54, FD + 102), (x, -54, FD + 109), (x, -66, FD + 109)], "flag", (-43 - sx, -60, FD + 105), chart=key)
     return s
 
-PLAIN = {"hull_s", "hull_p", "hullup", "transom"}       # costados sin el detalle de chapas y suciedad
+PLAIN = {"hull_s", "hull_p", "hullup", "transom"}
+GRIME = 0.5                                             # suciedad (oclusion y regueros) a la mitad, como el casco       # costados sin el detalle de chapas y suciedad
 COLOURS = {"hull_s": (172, 175, 173), "hull_p": (172, 175, 173), "transom": (166, 169, 167),   # costados en gris claro
-           "fdeck": (74, 76, 78), "elevator": (70, 72, 74), "hangar_back": (78, 80, 82), "under": (96, 99, 100), "fd_edge": (160, 163, 162), "hullup": (168, 171, 169),
+           "fdeck": (74, 76, 78), "elevator": (70, 72, 74), "hangar_back": (78, 80, 82), "under": (96, 99, 100), "fd_edge": (160, 163, 162), "hullup": (168, 171, 169), "fcdeck": (104, 107, 108),
+           "super": (160, 163, 161), "rhib": (214, 214, 208), "rhib_top": (92, 94, 96),
            "crane": (210, 200, 60), "crane_top": (210, 200, 60)}
 
 def extra(img, d, charts, density, to_px):
@@ -169,19 +212,33 @@ def extra(img, d, charts, density, to_px):
                 d.polygon([to_px(c, p) for p in f["pts"]], fill=(148, 46, 40, 255))
         d.rectangle((c["px"], to_px(c, (0, 0, 3.0))[1], c["px"] + c["w"], to_px(c, (0, 0, 0))[1]), fill=(30, 30, 32, 255))
         X = side * HB
-        cx, cy = to_px(c, (X, Y_BOW + 0.26 * (Y_STERN - Y_BOW), 62))
-        d.text((cx, cy), NUMERAL, fill=(96, 99, 102, 255), font=font(46 * density), anchor="mm")
-        ax, ay = to_px(c, (X, Y_BOW + 0.1 * (Y_STERN - Y_BOW), 70)); r = 6 * density
+        cx, cy = to_px(c, (X, Y_BOW + 0.26 * (Y_STERN - Y_BOW), 44))
+        d.text((cx, cy), NUMERAL, fill=(96, 99, 102, 255), font=font(38 * density), anchor="mm")
+        ax, ay = to_px(c, (X, Y_BOW + 0.1 * (Y_STERN - Y_BOW), 54)); r = 6 * density
         d.rectangle((ax - r, ay - r * 0.7, ax + r, ay + r * 0.7), fill=(52, 54, 56, 255))
         for yk in range(int(Y_BOW + 380), int(Y_STERN - 60), 46):              # aberturas y portillos
-            if rnd.random() < 0.55:
-                px, py = to_px(c, (X, yk, 78 + rnd.choice((0, 12)))); d.rectangle((px - 2.5 * density, py - 2 * density, px + 2.5 * density, py + 2 * density), fill=(44, 46, 48, 255))
+            if rnd.random() < 0.55 and all(abs(yk - yb) > 22 for yb in RHIB_Y):
+                px, py = to_px(c, (X, yk, 56 + rnd.choice((0, 10)))); d.rectangle((px - 2.5 * density, py - 2 * density, px + 2.5 * density, py + 2 * density), fill=(44, 46, 48, 255))
         for yk in range(int(Y_BOW + 200), int(Y_STERN - 20), 70):              # juntas verticales de bloques
             px, py0 = to_px(c, (X, yk, HD - 4)); _, py1 = to_px(c, (X, yk, 8))
             d.line((px, py0, px, py1), fill=(120, 123, 122, 255), width=max(1, int(density * 0.4)))
+        for yb in RHIB_Y:                                                       # nichos de las RHIB (encima de las juntas)
+            a, b = to_px(c, (X, yb - 16, NICHE_Z[1])), to_px(c, (X, yb + 16, NICHE_Z[0]))
+            d.rectangle((min(a[0], b[0]), min(a[1], b[1]), max(a[0], b[0]), max(a[1], b[1])), fill=(70, 72, 74, 255), outline=(48, 50, 52, 255))
     # --- espejo de popa: puerta del dique con lamas
     c = sg.chart(charts, "transom")
-    a, b = to_px(c, (-26, Y_STERN, 40)), to_px(c, (26, Y_STERN, 6))
+    for f in c["faces"]:                                    # espejo: obra viva roja y flotacion negra, como el casco
+        if max(p[2] for p in f["pts"]) <= 0.01:
+            d.polygon([to_px(c, p) for p in f["pts"]], fill=(148, 46, 40, 255))
+        elif min(p[2] for p in f["pts"]) < -0.01:            # cara que cruza la flotacion: su parte sumergida
+            lo = [p for p in f["pts"] if p[2] < 0]
+            if lo:
+                xa_ = min(p[0] for p in f["pts"]); xb_ = max(p[0] for p in f["pts"])
+                pa, pb = to_px(c, (xa_, Y_STERN, 0)), to_px(c, (xb_, Y_STERN, min(p[2] for p in f["pts"])))
+                d.rectangle((min(pa[0], pb[0]), min(pa[1], pb[1]), max(pa[0], pb[0]), max(pa[1], pb[1])), fill=(148, 46, 40, 255))
+    pa, pb = to_px(c, (-HB * 1.2, Y_STERN, 3.0)), to_px(c, (HB * 1.2, Y_STERN, 0.0))
+    d.rectangle((min(pa[0], pb[0]) - 2, min(pa[1], pb[1]), max(pa[0], pb[0]) + 2, max(pa[1], pb[1])), fill=(30, 30, 32, 255))
+    a, b = to_px(c, (-DOCK_HW, Y_STERN, 38)), to_px(c, (DOCK_HW, Y_STERN, 6))
     xa, xb = sorted((a[0], b[0])); ya, yb = sorted((a[1], b[1]))
     d.rectangle((xa, ya, xb, yb), fill=(112, 116, 118, 255), outline=(70, 72, 74, 255))
     for i in range(1, 8):
@@ -212,8 +269,17 @@ def extra(img, d, charts, density, to_px):
         d.line((*P(17, y0), *P(39, y0)), fill=WHITE, width=lw)
     pa, pb = P(12, TIP + 3), P(46, TIP + 12)                                   # barra amarilla al final de la pista (babor)
     d.rectangle((min(pa[0], pb[0]), min(pa[1], pb[1]), max(pa[0], pb[0]), max(pa[1], pb[1])), fill=YEL)
-    # contorno amarillo del hueco del ascensor de popa
-    a, b = P(-NOTCH[0] - 1, NOTCH[1] - 1), P(NOTCH[0] + 1, FD_END)
+    # ascensor de proa (a proa de la isla): plataforma con junta oscura y contorno amarillo
+    ex0, ex1, ey0, ey1 = ELEV_F
+    a, b = P(ex0, ey0), P(ex1, ey1)
+    box = (min(a[0], b[0]), min(a[1], b[1]), max(a[0], b[0]), max(a[1], b[1]))
+    d.rectangle(box, fill=(66, 68, 70, 255), outline=(36, 38, 40, 255), width=max(1, int(density * 0.8)))
+    a, b = P(ex0 - 1.5, ey0 - 1.5), P(ex1 + 1.5, ey1 + 1.5)
+    d.rectangle((min(a[0], b[0]), min(a[1], b[1]), max(a[0], b[0]), max(a[1], b[1])), outline=YEL, width=max(1, int(density)))
+    # ascensor de popa: a ras de cubierta, junto al canto de popa, con su contorno amarillo cerrado
+    a, b = P(-NOTCH[0], NOTCH[1]), P(NOTCH[0], FD_END - 3)
+    d.rectangle((min(a[0], b[0]), min(a[1], b[1]), max(a[0], b[0]), max(a[1], b[1])), fill=(66, 68, 70, 255), outline=(36, 38, 40, 255), width=max(1, int(density * 0.8)))
+    a, b = P(-NOTCH[0] - 1.5, NOTCH[1] - 1.5), P(NOTCH[0] + 1.5, FD_END - 1.5)
     d.rectangle((min(a[0], b[0]), min(a[1], b[1]), max(a[0], b[0]), max(a[1], b[1])), outline=YEL, width=max(1, int(density)))
     for key in ("flag_s", "flag_p"):
         c = next((c for c in charts if c["key"] == key), None)

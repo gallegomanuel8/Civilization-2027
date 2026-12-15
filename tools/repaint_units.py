@@ -510,7 +510,7 @@ def main():
             s = ship_mod.build()
             verts, tris, charts, dens = sg.build_uv(s, 2048)
             tex = sg.paint(s, charts, dens, 2048, extra=ship_mod.extra, colours=getattr(ship_mod, "COLOURS", None),
-                           plain=getattr(ship_mod, "PLAIN", None))
+                           plain=getattr(ship_mod, "PLAIN", None), grime=getattr(ship_mod, "GRIME", 1.0))
             if ex.get("ship_scale"):                      # tamaño en el juego: escala alrededor del centro de la eslora y de z0
                 ks, z0s = ex["ship_scale"]
                 ys_ = [v["pos"][1] for v in verts]; ycs = (min(ys_) + max(ys_)) / 2

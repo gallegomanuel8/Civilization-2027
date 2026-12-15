@@ -1,7 +1,7 @@
 """F-100 clase Alvaro de Bazan (F-101), para tools/shipgen.py.
 
 Reutiliza la plataforma (casco, bulbo, proa) de la F-110 (tools/ships/f110.py) y le pone la superestructura de la
-F-100: costados a paño con el casco (sin pasillos laterales), con una ligera inclinacion hacia dentro; cañon OTO 127/64 LW a proa,
+F-100: costados a paño con el casco (sin pasillos laterales), con una ligera inclinacion hacia dentro; cañon Mk 45 Mod 2 a proa,
 VLS Mk41 de 48 celdas, bloque del puente con las dos caras de proa del radar SPY-1D en las esquinas, mastil de celosia
 con vergas y radar, chimenea, lanzadores Harpoon, bloque de popa con las caras de popa del SPY-1D y las direcciones de
 tiro (cupulas), mastil de popa, hangar con el CIWS en el techo y cubierta de vuelo.
@@ -19,9 +19,9 @@ W = 31.6                    # semimanga de la superestructura a paño con el cos
 def build():
     s = sg.Ship()
     f110.platform(s)
-    # --- cañon OTO 127/64 LW (atado al casco)
+    # --- cañon Mk 45 Mod 2 (atado al casco)
     yg = -173.0; zg = deck(yg)
-    f110.oto127(s, yg, zg, k=1.1)                                                       # OTO 127/64 LW
+    f110.mk45(s, yg, zg, k=1.1)                                                         # Mk 45 Mod 2 de 127/54
     # --- VLS Mk41 de 48 celdas (6 x 8)
     s.prism(-13, 13, -156, -124, deck(-140) - 1, deck(-140) + 2.0, "vls", inset=0.0, faces_kind={"top": "vls_top"})
     n0 = len(s.faces)                                     # desde aqui, la superestructura (se acorta al final)
@@ -37,7 +37,7 @@ def build():
     dy = -22.0; zb = D + 23; HT = 35.0                    # desplazamiento respecto a la F-110, base y altura del bloque
     ya, yb, ym = -75 + dy, -41 + dy, -58 + dy; a = 8.0; kx, ky = 0.89, 0.90
     foot = [(-a, ya), (a, ya), (15.5, ym), (a, yb), (-a, yb), (-15.5, ym)]
-    kinds = ["tower", "vent", "tower", "tower", "tower", "vent"]       # 0 frente, 1 y 5 diagonales de proa
+    kinds = ["tower", "spy1", "spy1", "tower", "spy1", "spy1"]       # las cuatro caras en diagonal llevan el SPY-1D
     # la base se ensancha hasta el borde del bloque del puente sobre el que se apoya (semimanga de su tapa); la
     # tapa superior conserva su tamaño
     WB = W * (1 - 0.08 / 2) - 0.3; kb = WB / 15.5
@@ -72,10 +72,10 @@ def build():
         s.obox((sx * 9, 22, D + 18), (6.2, 8.5, 2.4), "dark", yaw=yaw, pitch=10)
     # --- bloque de popa con hangar (mas largo): a paño, caras de popa del SPY-1D y direcciones de tiro
     s.prism(-W, W, 30, 124, D, D + 18, "super", inset=0.08, inset_y=0.0, faces_kind={"back": "hangar_door", "left": "flush", "right": "flush"})
-    s.poly_prism([(-22, 34), (22, 34), (22, 68), (10, 80), (-10, 80), (-22, 68)], D + 18, D + 32, "super", shrink=0.10,
-                 edge_kinds={2: "spy", 4: "spy"})
-    for sx in (-1, 1):
-        s.dome((sx * 10, 44, D + 32), 2.8, "radome", seg=8)
+    s.poly_prism([(-22, 34), (22, 34), (22, 68), (10, 80), (-10, 80), (-22, 68)], D + 18, D + 32, "super", shrink=0.10)
+    for sx in (-1, 1):                                    # iluminadores SPG-62: antenas parabolicas sobre pedestal
+        s.cylinder((sx * 10, 44, D + 32), (sx * 10, 44, D + 35), 1.4, "super", seg=8)
+        f110.dish(s, (sx * 10, 42.0, D + 38.5), (sx * 0.35, -0.75, 0.55), 3.4, depth=1.3)
     s.dome((0, 72, D + 32), 2.8, "radome", seg=8)
     s.cylinder((0, 56, D + 32), (0, 56, D + 60), 0.32, "antenna", seg=5)                         # antena de popa recta y fina
     s.cylinder((0, 64, D + 32), (0, 64, D + 36), 1.8, "super", seg=8)                            # radomo detras de la antena
@@ -149,19 +149,9 @@ def extra(img, d, charts, density, to_px):
     m = Image.new("L", img.size, 0); ImageDraw.Draw(m).polygon(pts, fill=255)
     dark = img.point(lambda v: int(v * 0.62))
     img.paste(Image.composite(dark, img, m))
-    # respiraderos de las caras delanteras en diagonal de la torre: gris algo mas oscuro que la estructura, con lamas
+    # radar SPY-1D: octogonos lisos en las cuatro caras en diagonal de la torre
     for c in charts:
         for f in c["faces"]:
-            if f["kind"] != "vent": continue
-            poly = [to_px(c, p) for p in f["pts"]]
-            xs = [p[0] for p in poly]; ys = [p[1] for p in poly]
-            cx, cy = (min(xs) + max(xs)) / 2, min(ys) + (max(ys) - min(ys)) * 0.45
-            r = min(max(xs) - min(xs), max(ys) - min(ys)) * 0.32
-            oct_ = [(cx + r * math.cos(math.pi / 8 + i * math.pi / 4), cy + r * math.sin(math.pi / 8 + i * math.pi / 4)) for i in range(8)]
-            d.polygon(oct_, fill=(112, 115, 113, 255), outline=(88, 91, 90, 255))
-            for i in range(1, 8):
-                yy = cy - r + i * r / 4
-                if abs(yy - cy) < r * 0.9:
-                    w = r * 0.92 * math.sqrt(max(0.0, 1 - ((yy - cy) / r) ** 2))
-                    d.line((cx - w, yy, cx + w, yy), fill=(94, 97, 96, 255))
-COLOURS = {"tower": sg.NAVY, "vent": sg.NAVY, "lattice": (150, 153, 150), "lattice_top": (150, 153, 150), "spy": (112, 116, 118), "spy_top": (112, 116, 118)}
+            if f["kind"] == "spy1":
+                f110.face_octagon(d, c, f, to_px, size=0.78, v=0.55, fill=(110, 113, 112, 255), outline=(86, 89, 88, 255))
+COLOURS = {"tower": sg.NAVY, "spy1": sg.NAVY, "dish": (196, 198, 196), "lattice": (150, 153, 150), "lattice_top": (150, 153, 150), "spy": (112, 116, 118), "spy_top": (112, 116, 118)}

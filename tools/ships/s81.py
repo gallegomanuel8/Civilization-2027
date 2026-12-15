@@ -102,7 +102,7 @@ def build():
         for off in (-0.8, 0.8):                            # dos caras separadas (grosor)
             ox, oz = (off, 0) if dz else (0, off)
             r0, r1 = r_at(yf0), r_at(yf1)
-            p0 = (dx * r0 + ox, yf0, AXIS + dz * r0 + oz); p1 = (dx * r1 + ox, yf1, AXIS + dz * r1 + oz)
+            p0 = (dx * r0 * 0.75 + ox, yf0, AXIS + dz * r0 * 0.75 + oz); p1 = (dx * r1 * 0.75 + ox, yf1, AXIS + dz * r1 * 0.75 + oz)   # raiz metida en el casco
             p2 = (dx * (r1 + span) + ox, yf1 + 1, AXIS + dz * (r1 + span) + oz); p3 = (dx * (r1 + span) + ox, yf0 + 12, AXIS + dz * (r1 + span) + oz)
             s.face([p0, p1, p2, p3], "fin", (-dx * 50 + ox * 30, (yf0 + yf1) / 2, AXIS - dz * 50 + oz * 30))
     # --- helice de siete palas sobre el hueso de la helice
@@ -130,8 +130,8 @@ def build():
                 s.faces[-1]["bone_name"] = "Bone_Prop"
     return s
 
-COLOURS = {"hull_sub": (30, 31, 33), "sail": (30, 31, 33), "sail_s": (30, 31, 33), "sail_p": (30, 31, 33), "sail_top": (27, 28, 30), "flank": (24, 25, 27), "flank_top": (24, 25, 27),
-           "fin": (28, 29, 31), "mast": (22, 22, 24), "mast_top": (22, 22, 24), "prop": (58, 60, 62), "prop_top": (58, 60, 62)}
+COLOURS = {"hull_sub": (44, 46, 49), "sail": (42, 44, 47), "sail_s": (42, 44, 47), "sail_p": (42, 44, 47), "sail_top": (50, 52, 55), "flank": (24, 25, 27), "flank_top": (24, 25, 27),
+           "fin": (40, 42, 45), "mast": (22, 22, 24), "mast_top": (22, 22, 24), "prop": (58, 60, 62), "prop_top": (58, 60, 62)}
 
 def extra(img, d, charts, density, to_px):
     SEAM = (60, 61, 63, 255)

@@ -260,11 +260,17 @@ if __name__ == "__main__" and len(sys.argv) > 4 and sys.argv[1] == "--frame":
     pass
 
 # ----------------------------------------------------------------------------- vista previa
-def render(gr2_path, tex, view=(1, 0, 0), up=None, size=700, meshes=None, only=None, uvbuf=False):
+BG = (176, 188, 198)             # fondo claro de las vistas previas
+
+def render(gr2_path, tex, view=(1, 0, 0), up=None, size=700, meshes=None, only=None, uvbuf=False, bg=BG, ss=3):
     """Dibuja el modelo con su textura (PIL.Image) en proyeccion ortografica, mirando desde la direccion 'view'
-    (vector desde el modelo hacia la camara). 'only': filtro de mallas por nombre. Devuelve una imagen RGB."""
+    (vector desde el modelo hacia la camara). 'only': filtro de mallas por nombre. Devuelve una imagen RGB.
+    'ss': sobremuestreo (se dibuja a 'ss' veces el tamaño y se reduce, sin dientes de sierra en las lineas finas)."""
     import numpy as np
     from PIL import Image
+    if ss > 1 and not uvbuf:
+        big = render(gr2_path, tex, view, up, size * ss, meshes, only, False, bg, 1)
+        return big.resize((max(1, big.width // ss), max(1, big.height // ss)), Image.LANCZOS)
     ms = meshes or Granny(gr2_path).meshes()
     ms = [m for m in ms if m["uv"] and (only is None or only(m))]
     P = np.array([p for m in ms for p in m["pos"]], float); P = P[np.isfinite(P).all(1)]
@@ -275,7 +281,7 @@ def render(gr2_path, tex, view=(1, 0, 0), up=None, size=700, meshes=None, only=N
     pr = P @ np.stack([R, U]).T
     lo, hi = np.nanmin(pr, 0), np.nanmax(pr, 0); sc = (size - 20) / max(hi - lo)
     Wd, Ht = int((hi - lo)[0] * sc) + 20, int((hi - lo)[1] * sc) + 20
-    img = np.full((Ht, Wd, 3), 40, np.uint8); zb = np.full((Ht, Wd), -1e30); ub = np.full((Ht, Wd, 2), np.nan)
+    img = np.empty((Ht, Wd, 3), np.uint8); img[:] = bg; zb = np.full((Ht, Wd), -1e30); ub = np.full((Ht, Wd, 2), np.nan)
     T = np.asarray(tex.convert("RGB")); th, tw = T.shape[:2]
     light = np.array([0.4, 0.8, 0.45]) @ np.stack([R, U, V]); light /= np.linalg.norm(light)
     for m in ms:

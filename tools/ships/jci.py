@@ -87,7 +87,8 @@ def flight_deck(s, stations=34):
             s.face([(b0, y0, HD), (b1, y1, HD), (xr(y1), y1, zr1 - T), (xr(y0), y0, zr0 - T)], "hullup", (0, (y0 + y1) / 2, HD - 40), chart="hullup_p")
             if xl(y0) < -0.01 or xl(y1) < -0.01 or y0 > RAMP0:   # estribor bajo la cubierta plana: franja a ras
                 x0, x1 = min(xl(y0), -0.01), min(xl(y1), -0.01)
-                s.face([(-b0, y0, HD), (x0, y0, FD - T), (x1, y1, FD - T), (-b1, y1, HD)], "fcdeck", (0, (y0 + y1) / 2, HD - 40), chart="fcdeck")
+                if x0 < -b0 - 0.01 or x1 < -b1 - 0.01:      # solo donde la cubierta de vuelo sobresale del casco
+                  s.face([(-b0, y0, HD), (x0, y0, FD - T), (x1, y1, FD - T), (-b1, y1, HD)], "fcdeck", (0, (y0 + y1) / 2, HD - 40), chart="fcdeck")
             else:                                         # sin cubierta: castillo a la altura del casco y, encima, el
                 za0, za1 = fd_z(y0) - T, fd_z(y1) - T     # costado vertical de la rampa hasta su borde
                 s.face([(0, y0, HD), (0, y1, HD), (0, y1, za1), (0, y0, za0)], "hullup", (20, (y0 + y1) / 2, HD), chart="ramp_wall")
@@ -236,8 +237,8 @@ def extra(img, d, charts, density, to_px):
                 xa_ = min(p[0] for p in f["pts"]); xb_ = max(p[0] for p in f["pts"])
                 pa, pb = to_px(c, (xa_, Y_STERN, 0)), to_px(c, (xb_, Y_STERN, min(p[2] for p in f["pts"])))
                 d.rectangle((min(pa[0], pb[0]), min(pa[1], pb[1]), max(pa[0], pb[0]), max(pa[1], pb[1])), fill=(148, 46, 40, 255))
-    pa, pb = to_px(c, (-HB * 1.2, Y_STERN, 3.0)), to_px(c, (HB * 1.2, Y_STERN, 0.0))
-    d.rectangle((min(pa[0], pb[0]) - 2, min(pa[1], pb[1]), max(pa[0], pb[0]) + 2, max(pa[1], pb[1])), fill=(30, 30, 32, 255))
+    pa, pb = to_px(c, (0, Y_STERN, 3.0)), to_px(c, (0, Y_STERN, 0.0))
+    d.rectangle((c["px"], min(pa[1], pb[1]), c["px"] + c["w"], max(pa[1], pb[1])), fill=(30, 30, 32, 255))
     a, b = to_px(c, (-DOCK_HW, Y_STERN, 38)), to_px(c, (DOCK_HW, Y_STERN, 6))
     xa, xb = sorted((a[0], b[0])); ya, yb = sorted((a[1], b[1]))
     d.rectangle((xa, ya, xb, yb), fill=(112, 116, 118, 255), outline=(70, 72, 74, 255))

@@ -14,7 +14,7 @@ from f110 import deck, D
 bulwark = f110.bulwark       # amurada de proa (compartida con la F-110)
 
 NUMERAL = "F-101"
-W = 31.6                    # semimanga de la superestructura a paño con el costado (casco a la altura de la cubierta)
+W = 28.5                    # semimanga de la superestructura a paño con el costado (casco a la altura de la cubierta)
 
 def build():
     s = sg.Ship()
@@ -62,14 +62,14 @@ def build():
     # --- bloque central: a paño, con los botes y la chimenea
     s.prism(-W, W, -18, 30, D, D + 15, "super", inset=0.08, inset_y=0.0, faces_kind={"left": "flush", "right": "flush"})
     for sx in (-1, 1):
-        s.boat((sx * 22, 2, D + 15), 20, 7, 3.0)
-        s.obox((sx * 26, -6, D + 18), (0.6, 0.6, 3), "dark"); s.obox((sx * 26, 10, D + 18), (0.6, 0.6, 3), "dark")
+        s.boat((sx * 21.5, 2, D + 15), 20, 7, 3.0)
+        s.obox((sx * 25.8, -6, D + 18), (0.6, 0.6, 3), "dark"); s.obox((sx * 25.8, 10, D + 18), (0.6, 0.6, 3), "dark")
     s.prism(-10, 10, -14, 14, D + 15, D + 36, "funnel", inset=0.30, inset_y=0.20, faces_kind={"top": "funnel_top"})
     for y in (-5, 5):
         s.cylinder((0, y, D + 35), (0, y, D + 40), 2.3, "dark", seg=8)
     # --- lanzadores Harpoon (dos bloques de cuatro, cruzados) delante del bloque de popa
     for sx, yaw in ((-1, 28), (1, -28)):
-        s.obox((sx * 9, 22, D + 18), (6.2, 8.5, 2.4), "dark", yaw=yaw, pitch=10)
+        f110.launcher(s, (sx * 9, 22, D + 19), yaw, 14)
     # --- bloque de popa con hangar (mas largo): a paño, caras de popa del SPY-1D y direcciones de tiro
     s.prism(-W, W, 30, 124, D, D + 18, "super", inset=0.08, inset_y=0.0, faces_kind={"back": "hangar_door", "left": "flush", "right": "flush"})
     s.poly_prism([(-22, 34), (22, 34), (22, 68), (10, 80), (-10, 80), (-22, 68)], D + 18, D + 32, "super", shrink=0.10)
@@ -154,4 +154,4 @@ def extra(img, d, charts, density, to_px):
         for f in c["faces"]:
             if f["kind"] == "spy1":
                 f110.face_octagon(d, c, f, to_px, size=0.78, v=0.55, fill=(110, 113, 112, 255), outline=(86, 89, 88, 255))
-COLOURS = {"tower": sg.NAVY, "spy1": sg.NAVY, "dish": (196, 198, 196), "lattice": (150, 153, 150), "lattice_top": (150, 153, 150), "spy": (112, 116, 118), "spy_top": (112, 116, 118)}
+COLOURS = {"launcher": (92, 96, 90), "launcher_top": (92, 96, 90), "boat": (168, 170, 166), "boat_top": (84, 86, 88), "tower": sg.NAVY, "spy1": sg.NAVY, "dish": (196, 198, 196), "lattice": (150, 153, 150), "lattice_top": (150, 153, 150), "spy": (112, 116, 118), "spy_top": (112, 116, 118)}

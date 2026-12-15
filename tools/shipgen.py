@@ -27,6 +27,7 @@ FONT = "/usr/share/fonts/TTF/DejaVuSans-Bold.ttf"
 class Ship:
     def __init__(self):
         self.faces = []          # dict(pts, kind, chart, bone)
+        self.ncyl = 0            # contador de cilindros: nombre estable de sus trozos de textura
 
     def face(self, pts, kind, inside=None, chart=None, bone=0):
         """Poligono convexo plano. 'inside': punto interior de la pieza para orientar la normal hacia fuera."""
@@ -139,9 +140,10 @@ class Ship:
         ax = norm(sub(p1, p0)); a = norm(cross(ax, (0, 0, 1) if abs(ax[2]) < 0.9 else (1, 0, 0))); b = cross(ax, a)
         ring = lambda p: [add(p, add(mul(a, r * math.cos(2 * math.pi * k / seg)), mul(b, r * math.sin(2 * math.pi * k / seg)))) for k in range(seg)]
         r0, r1 = ring(p0), ring(p1); c = mul(add(p0, p1), 0.5)
+        self.ncyl += 1
         for k in range(seg):
             j = (k + 1) % seg
-            self.face([r0[k], r0[j], r1[j], r1[k]], kind, c, chart=f"cyl{id(r0)}_{k}", bone=bone)
+            self.face([r0[k], r0[j], r1[j], r1[k]], kind, c, chart=f"cyl{self.ncyl}_{k}", bone=bone)
         self.face(r1, kind, c, bone=bone)
 
     # ---------------------------------------------------------------- casco

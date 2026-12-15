@@ -90,6 +90,7 @@ Son scripts en Python 3 para mantener el mod; no hacen falta para jugar. Algunos
 | `import_earth2022.py` | Importa y asigna las unidades de Earth 2022. |
 | `gr2_retexture.py` | Lee y escribe modelos Granny `.gr2` (descompresor Oodle1 en Python). |
 | `gr2_mesh.py` | Lee la geometría de los modelos y genera vistas previas. |
+| `previews.py` | Genera las vistas previas del README en `docs/previews/`. |
 | `update_md5.py` | Recalcula las sumas MD5 del `.modinfo` después de cambiar archivos. |
 | `validate_mod.py` | Busca referencias rotas y filas duplicadas en el XML. |
 | `sync_samba.py` | Copia el mod a una carpeta compartida de la red local. |

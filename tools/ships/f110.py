@@ -10,8 +10,8 @@ from PIL import ImageFont
 import shipgen as sg
 
 NUMERAL = "F-111"
-Y_BOW, Y_STERN, HB, DRAFT = -265.0, 184.0, 29.0, 16.0
-W = 31.6                              # semimanga a paño con el costado del casco (sin pasillos laterales)
+Y_BOW, Y_STERN, HB, DRAFT = -265.0, 184.0, 26.2, 16.0
+W = 28.5                              # semimanga a paño con el costado del casco (sin pasillos laterales)
 D = 17.0                              # cubierta principal: a ras de la cubierta de vuelo desde la popa hasta el mastil
 
 def deck(y):                          # plana a la altura de la cubierta de vuelo hasta el mastil; desde ahi sube hacia la proa
@@ -230,7 +230,7 @@ def build():
     for sx in (-1, 1):
         for k in range(3):                                                                       # balsas salvavidas
             y = 54 + k * 8
-            s.cylinder((sx * 26.5, y - 2.5, D + 13), (sx * 26.5, y + 2.5, D + 13), 2.0, "raft", seg=6)
+            s.cylinder((sx * 24.6, y - 2.5, D + 13), (sx * 24.6, y + 2.5, D + 13), 2.0, "raft", seg=6)
     # --- lanzadores NSM: dos bloques de cuatro tubos cruzados, inclinados
     for sx, yaw in ((-1, 25), (1, -25)):
         launcher(s, (sx * 9, 2, D + 22), yaw, 12)
@@ -348,17 +348,22 @@ def make_extra(numeral, deck_number, vls_grid=(4, 4), hangar_doors=1):
                   d.ellipse((px - r, py - r, px + r, py + r), fill=(40, 44, 48, 255))
       # --- cubierta: pasillos, cubierta de vuelo con circulo, linea, trincas y nombre
       t = sg.chart(charts, "deck")
-      cx, cy = to_px(t, (0, 150, 17)); r = 20 * density
+      cx, cy = to_px(t, (0, 147, 17)); r = 18 * density
       d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=WHITE, width=max(2, int(density * 1.1)))
-      d.line((*to_px(t, (0, 124, 17)), *to_px(t, (0, 182, 17))), fill=WHITE, width=max(2, int(density)))
-      d.line((*to_px(t, (-12, 177, 17)), *to_px(t, (12, 177, 17))), fill=WHITE, width=max(2, int(density)))
+      d.line((*to_px(t, (0, 124, 17)), *to_px(t, (0, 168, 17))), fill=WHITE, width=max(2, int(density)))
+      d.line((*to_px(t, (-12, 168, 17)), *to_px(t, (12, 168, 17))), fill=WHITE, width=max(2, int(density)))
       for gx in range(-18, 19, 6):
           for gy in range(130, 176, 6):
               px, py = to_px(t, (gx, gy, 17)); d.point((px, py), fill=(60, 62, 64, 255))
       for sx in (-1, 1):                                  # franjas de seguridad en los bordes
-          d.line((*to_px(t, (sx * 26.5, 125, 17)), *to_px(t, (sx * 26.5, 182, 17))), fill=(200, 200, 196, 255), width=max(1, int(density * 0.6)))
-      d.text(to_px(t, (0, 178.5, 17)), deck_number, fill=WHITE, font=font(4.5 * density), anchor="mm")
-      c = sg.chart(charts, "transom")                     # numero en el espejo de popa
+          d.line((*to_px(t, (sx * 23.2, 125, 17)), *to_px(t, (sx * 23.2, 182, 17))), fill=(200, 200, 196, 255), width=max(1, int(density * 0.6)))
+      d.text(to_px(t, (0, 174.5, 17)), deck_number, fill=WHITE, font=font(9 * density), anchor="mm")
+      c = sg.chart(charts, "transom")                     # espejo: obra viva roja y franja negra de flotacion
+      for f in c["faces"]:
+          if max(p[2] for p in f["pts"]) <= 0.01:
+              d.polygon([to_px(c, p) for p in f["pts"]], fill=(148, 46, 40, 255))
+      d.rectangle((c["px"], to_px(c, (0, Y_STERN, 2.2))[1], c["px"] + c["w"], to_px(c, (0, Y_STERN, 0))[1]), fill=(30, 30, 32, 255))
+                                                          # numero en el espejo de popa
       tx, ty = to_px(c, (0, Y_STERN, 9.0))
       d.text((tx, ty), numeral, fill=(28, 28, 30, 255), font=font(7.5 * density), anchor="mm")
       for key in ("flag_s", "flag_p"):                    # rojo - amarillo (doble) - rojo

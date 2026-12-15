@@ -21,7 +21,7 @@ Parte de *Earth 2021 Civilizations* e incorpora las unidades de *Earth 2022 (v2)
 
 ## Modelos 3D propios
 
-Estos cuatro barcos tienen modelos 3D generados por código para este mod (`tools/shipgen.py` y `tools/ships/`). Son vistas previas del modelo tal como está en el mod: desde proa, desde popa y de costado. Las fragatas F-101 y F-111 están rehechas a partir de fotos de los buques reales.
+Estos cinco barcos tienen modelos 3D generados por código para este mod (`tools/shipgen.py` y `tools/ships/`). Son vistas previas del modelo tal como está en el mod: desde proa, desde popa y de costado. Las fragatas F-101 y F-111 están rehechas a partir de fotos de los buques reales.
 
 ### Fragata F-110 *Bonifaz* (F-111)
 
@@ -34,6 +34,10 @@ Estos cuatro barcos tienen modelos 3D generados por código para este mod (`tool
 ### LHD *Juan Carlos I* (L-61)
 
 ![L-61](docs/previews/L-61.png)
+
+### Portaaviones R-11 *Príncipe de Asturias*
+
+![R-11](docs/previews/R-11.png)
 
 ### Submarino S-81 *Isaac Peral*
 

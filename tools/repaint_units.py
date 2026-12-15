@@ -404,6 +404,10 @@ REPAINTS = [
     ("ES_JCI", None, "ART_DEF_UNIT_DDH_HYUGA", "AAS_diffJAPAN.dds",
      {"ship": ("jci", 1.0, None), "ship_frame": -24.0, "ship_scale": (0.8, 0.0),   # 80 %: algo menor que un superportaaviones
       "ship_meshes": ["Carrier", "Carrier_DMG"], "ship_dmg": ["AAS_dmg_diffJAPAN.dds"]}),
+    # R-11 Principe de Asturias: modelo propio (tools/ships/r11.py) sobre la misma plantilla y escala que el L-61
+    ("ES_R11", None, "ART_DEF_UNIT_DDH_HYUGA", "AAS_diffJAPAN.dds",
+     {"ship": ("r11", 1.0, None), "ship_frame": -24.0, "ship_scale": (0.8, 0.0),
+      "ship_meshes": ["Carrier", "Carrier_DMG"], "ship_dmg": ["AAS_dmg_diffJAPAN.dds"]}),
     ("ES_F35B", f35b, "ART_DEF_UNIT_F35_LIGHTNING_II55", "F-35_DIFF.dds"),
     ("ES_EUROFIGHTER", eurofighter, "ART_DEF_UNIT_FIGHTER_EUROFIGHTERUE", "EurofighterGermany.dds"),
     ("ES_HARRIER", harrier, "ART_DEF_UNIT_AV8B_SEA_HARRIER_II", "Harrier_DIFF.dds"),

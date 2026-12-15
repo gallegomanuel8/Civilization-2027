@@ -84,7 +84,7 @@
 		</Update>
 		<Update>
 			<Where Type="UNIT_ES_PRINCIPE_ASTURIAS"/>
-			<Set><UnitArtInfo>ART_DEF_UNIT_CARRIER</UnitArtInfo></Set>
+			<Set><UnitArtInfo>ART_DEF_UNIT_ES_R11</UnitArtInfo></Set>
 		</Update>
 		<Update>
 			<Where Type="UNIT_MERKAVA"/>

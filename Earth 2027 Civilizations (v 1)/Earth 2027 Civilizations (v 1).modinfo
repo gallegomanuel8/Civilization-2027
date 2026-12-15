@@ -1683,7 +1683,7 @@
     <File md5="27C28A6ECA5D6F8D60D46323A6DA03E9" import="1">Earth 2022 import/Art/type45.gr2</File>
     <File md5="3F38729E54677D062E9084EC720903CA" import="1">Earth 2022 import/Art/vanguard_diff.dds</File>
     <File md5="252E6B86AEFCC7009E917A6380EFE8FF" import="0">Earth 2022 import/E22_Art.xml</File>
-    <File md5="BBCE136E75852D25E6D1953B03A29336" import="0">Earth 2022 import/E22_Units.xml</File>
+    <File md5="FDF944E5257643787C3EDEBC3E71BD3B" import="0">Earth 2022 import/E22_Units.xml</File>
     <File md5="3155275F40373F78A7F74385EA6F1558" import="1">Modelos personalizados/ESF100_tex0000000.dds</File>
     <File md5="96E8648B6E3019D50A4E345F3DD6468D" import="1">Modelos personalizados/ES_F100.gr2</File>
     <File md5="F470926BCEBE0FA18D13909FCF6CDC2F" import="1">Modelos personalizados/ES_F100.fxsxml</File>
@@ -1694,6 +1694,10 @@
     <File md5="7A2F647430D9B257959B5E6D54C0706D" import="1">Modelos personalizados/ESJCI_tex0000.dds</File>
     <File md5="B7D6898D1C973E9E7CADD08247C80F76" import="1">Modelos personalizados/ES_JCI.gr2</File>
     <File md5="9C0F49CE60248A94BD32F0C85E62B484" import="1">Modelos personalizados/ES_JCI.fxsxml</File>
+    <File md5="D8707A91A20A31195DF0776BB6A28B17" import="1">Modelos personalizados/ESR11D_tex0000000.dds</File>
+    <File md5="D4D732A81876CDB55BF742D299328DBF" import="1">Modelos personalizados/ESR11_tex0000.dds</File>
+    <File md5="813164D89F89C5B03D0612F7BB5462E3" import="1">Modelos personalizados/ES_R11.gr2</File>
+    <File md5="2E20928C63B1A8B6A6F03C263E05C0FA" import="1">Modelos personalizados/ES_R11.fxsxml</File>
     <File md5="645838775B31CC0936FA6257E0B853C5" import="1">Modelos personalizados/ESF35B_te.dds</File>
     <File md5="3F20DF1046B2952166B38BA738F6C207" import="1">Modelos personalizados/ES_F35B.gr2</File>
     <File md5="74A186C08FE838ACA239A7371B52653D" import="1">Modelos personalizados/ES_F35B.fxsxml</File>
@@ -1751,7 +1755,7 @@
     <File md5="1652C8394017AD482A03697F925C1055" import="1">Modelos personalizados/Leopard2.fxsxml</File>
     <File md5="0C0C199ACCBEF0604974D82C13605FB1" import="1">Modelos personalizados/Leopard2.gr2</File>
     <File md5="29C76A1A48414AA06833D30A7D7D8340" import="1">Modelos personalizados/Leopard2.dds</File>
-    <File md5="954F8CC5750990F8D0F1EF1DAD17DDEA" import="0">Modelos personalizados/CustomArt.xml</File>
+    <File md5="E2DD315AD8800F8455678C6F6BF8DC8D" import="0">Modelos personalizados/CustomArt.xml</File>
     <File md5="2B8585F3CA0E6F8873DBE424729FCB7F" import="0">Modelos personalizados/ES_DRAGON_Art.sql</File>
   </Files>
   <Actions>

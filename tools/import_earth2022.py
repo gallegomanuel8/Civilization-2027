@@ -109,7 +109,7 @@ ASSIGN = [
     ("MODERN_SPAIN", "MISSILE_DESTROYER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_F110"}}),  # F-110: Type 45 repintado (tools/repaint_units.py)
     ("MODERN_SPAIN", "MISSILE_CRUISER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_F100"}}),   # F-100: Arleigh Burke repintado (tools/repaint_units.py)
     ("MODERN_SPAIN", "HELICOPTER_CARRIER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_JCI"}}),  # Hyuga repintado como L-61
-    ("MODERN_SPAIN", "FLEET_CARRIER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_CARRIER"}}),  # Principe de Asturias: portaaviones basico del juego
+    ("MODERN_SPAIN", "FLEET_CARRIER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_R11"}}),  # Principe de Asturias: modelo propio (tools/ships/r11.py)
     # --- India
     ("INDIA", "JET_FIGHTER", "INDIAMIG29", None, {}),
     ("INDIA", "NAVAL_FIGHTER", "INDIANRAFALE", "Rafale M", {}),

@@ -128,6 +128,15 @@
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F110_TEXT">
 			<Text>The Bonifaz class frigates (F-110) are the new generation of escorts of the Spanish Navy, built by Navantia in Ferrol. With the SPY-7 radar, an integrated mast and advanced sonar systems, they are designed above all for anti-submarine and anti-surface warfare, replacing the Santa María class.</Text>
 		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_F75">
+			<Text>F-75 Extremadura Frigate</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_F75">
+			<Text>Spanish frigate that replaces the Destroyer. Same strength as the Destroyer, with extra bonus against submarines.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F75_TEXT">
+			<Text>The Baleares class frigates (F-71 to F-75) were built by Bazán in Ferrol from the American Knox design and served the Spanish Navy from 1973 to 2006. The Extremadura (F-75), the last of the five, carried a 127 mm gun, ASROC anti-submarine rockets, Standard SM-1 surface-to-air missiles and Harpoon anti-ship missiles.</Text>
+		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_S81">
 			<Text>S-81 Isaac Peral Submarine</Text>
 		</Row>
@@ -300,6 +309,15 @@
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F110_TEXT">
 			<Text>Las fragatas de la clase Bonifaz (F-110) son la nueva generación de escoltas de la Armada, construidas por Navantia en Ferrol. Con el radar SPY-7, un mástil integrado y sistemas de sonar avanzados, están pensadas sobre todo para la guerra antisubmarina y antisuperficie, y sustituyen a las fragatas de la clase Santa María.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_F75">
+			<Text>Fragata F-75 Extremadura</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_F75">
+			<Text>Fragata española que sustituye al destructor. Misma fuerza que el destructor, con bonificación adicional contra submarinos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F75_TEXT">
+			<Text>Las fragatas de la clase Baleares (F-71 a F-75) se construyeron en la Bazán de Ferrol a partir del diseño estadounidense Knox y sirvieron en la Armada de 1973 a 2006. La Extremadura (F-75), la última de las cinco, llevaba un cañón de 127 mm, cohetes antisubmarinos ASROC, misiles antiaéreos Standard SM-1 y misiles antibuque Harpoon.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_S81">
 			<Text>Submarino S-81 Isaac Peral</Text>

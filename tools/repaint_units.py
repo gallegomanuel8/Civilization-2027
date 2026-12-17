@@ -395,6 +395,9 @@ REPAINTS = [
     # en vez de 0.12: se escala x1.2 y se centra como el original para que las dos fragatas salgan del mismo tamaño.
     ("ES_F100", None, "ART_DEF_UNIT_AB_CLASS_DESTROYER888", "ArleighBurke_DIFF.dds", {"ship": ("f100", 1.2, 31.4)}),
     ("ES_F110", None, "ART_DEF_UNIT_TYPE45_CLASS", "type45.dds", {"ship": ("f110", 1.0, None)}),
+    # F-75 Extremadura (clase Baleares): unidad nueva de España para la clase destructor; modelo propio (tools/ships/f75.py)
+    # sobre la plantilla del Type 45, como la F-110 y a su misma escala (unos 3,1 por metro)
+    ("ES_F75", None, "ART_DEF_UNIT_TYPE45_CLASS", "type45.dds", {"ship": ("f75", 1.0, None)}),
     # L-61 Juan Carlos I y S-81 Isaac Peral: modelos propios (tools/ships/jci.py y s81.py) sobre las plantillas del
     # Hyuga y del Scorpene, que tienen Y arriba y la proa hacia +Z; tambien se sustituyen sus mallas dañadas
     ("ES_JCI", None, "ART_DEF_UNIT_DDH_HYUGA", "AAS_diffJAPAN.dds",
@@ -405,12 +408,18 @@ REPAINTS = [
      {"ship": ("r11", 1.0, None), "ship_frame": -24.0, "ship_scale": (0.9, 0.0),   # 90 %: como el L-61
       "ship_meshes": ["Carrier", "Carrier_DMG"], "ship_hide": ["Carrier2"], "ship_dmg": ["AAS_dmg_diffJAPAN.dds"]}),
     ("ES_F35B", f35b, "ART_DEF_UNIT_F35_LIGHTNING_II55", "F-35_DIFF.dds"),
-    ("ES_EUROFIGHTER", eurofighter, "ART_DEF_UNIT_FIGHTER_EUROFIGHTERUE", "EurofighterGermany.dds"),
+    # Eurofighter Typhoon (C.16): modelo propio (tools/ships/c16.py) sobre el esqueleto y las animaciones del Eurofighter de la plantilla
+    ("ES_EUROFIGHTER", None, "ART_DEF_UNIT_FIGHTER_EUROFIGHTERUE", "EurofighterGermany.dds",
+     {"ship": ("c16", 1.0, None), "ship_bone": "bone_BODY",
+      "also": {"EurofighterSREF.dds": lambda im: Image.new("RGBA", im.size, (22, 22, 22, 255))}}),
     # AV-8B+ Harrier II Plus: modelo propio (tools/ships/av8b.py) sobre el esqueleto y las animaciones del Harrier de la plantilla
     ("ES_HARRIER", None, "ART_DEF_UNIT_AV8B_SEA_HARRIER_II", "Harrier_DIFF.dds",
      {"ship": ("av8b", 1.0, None), "ship_bone": "bone_BODY",
       "also": {"Harrier_SREF.dds": lambda im: Image.new("RGBA", im.size, (22, 22, 22, 255))}}),
-    ("ES_EF18", ef18, "ART_DEF_UNIT_FA-18", "FA-18_DIFF.dds"),
+    # EF-18M Hornet (C.15): modelo propio (tools/ships/ef18.py) sobre el esqueleto y las animaciones del F/A-18 de la plantilla
+    ("ES_EF18", None, "ART_DEF_UNIT_FA-18", "FA-18_DIFF.dds",
+     {"ship": ("ef18", 1.0, None), "ship_bone": "bone_BODY",
+      "also": {"FA-18_SREF.dds": lambda im: Image.new("RGBA", im.size, (22, 22, 22, 255))}}),
     # Leopardo 2E: modelo propio (tools/ships/leo2e.py) sobre el Leopard 2 que Earth 2022 trae pero no usa; conserva
     # su esqueleto (torre y cañon animados) y su escala; el brillo (gloss) de la plantilla se cambia por uno mate
     ("ES_LEOPARDO", None, "ART_DEF_UNIT_LEOPARD2A5_BATTLETANK", "Leopard2.dds",

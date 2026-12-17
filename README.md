@@ -11,6 +11,7 @@ Parte de *Earth 2021 Civilizations* e incorpora las unidades de *Earth 2022 (v2)
   - **Armada:**
     - Fragata F-110 *Bonifaz* (F-111).
     - Fragata F-100 *Álvaro de Bazán* (F-101).
+    - Fragata F-75 *Extremadura* (clase Baleares).
     - LHD *Juan Carlos I* (L-61).
     - Portaaviones *Príncipe de Asturias*.
     - Submarino S-81 *Isaac Peral*.
@@ -21,7 +22,7 @@ Parte de *Earth 2021 Civilizations* e incorpora las unidades de *Earth 2022 (v2)
 
 ## Modelos 3D propios
 
-Estos cinco barcos, el carro Leopardo 2E y el avión AV-8B+ tienen modelos 3D generados por código para este mod (`tools/shipgen.py` y `tools/ships/`). Son vistas previas del modelo tal como está en el mod: desde proa, desde popa y de costado. Todos están hechos a partir de fotos, planos y datos publicados de las unidades reales.
+Estos seis barcos, el carro Leopardo 2E y los aviones AV-8B+, EF-18M y Eurofighter C.16 tienen modelos 3D generados por código para este mod (`tools/shipgen.py` y `tools/ships/`). Son vistas previas del modelo tal como está en el mod: desde proa, desde popa y de costado. Todos están hechos a partir de fotos, planos y datos publicados de las unidades reales.
 
 ### Fragata F-110 *Bonifaz* (F-111)
 
@@ -30,6 +31,10 @@ Estos cinco barcos, el carro Leopardo 2E y el avión AV-8B+ tienen modelos 3D ge
 ### Fragata F-100 *Álvaro de Bazán* (F-101)
 
 ![F-101](docs/previews/F-101.png)
+
+### Fragata F-75 *Extremadura*
+
+![F-75](docs/previews/F-75.png)
 
 ### LHD *Juan Carlos I* (L-61)
 
@@ -50,6 +55,14 @@ Estos cinco barcos, el carro Leopardo 2E y el avión AV-8B+ tienen modelos 3D ge
 ### Avión AV-8B+ *Harrier II Plus*
 
 ![AV-8B](docs/previews/AV-8B.png)
+
+### Avión EF-18M *Hornet*
+
+![EF-18](docs/previews/EF-18.png)
+
+### Avión Eurofighter *Typhoon* C.16
+
+![C-16](docs/previews/C-16.png)
 
 ## Requisitos
 

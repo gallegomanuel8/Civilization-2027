@@ -75,6 +75,10 @@
 			<Set><UnitArtInfo>ART_DEF_UNIT_ES_F110</UnitArtInfo></Set>
 		</Update>
 		<Update>
+			<Where Type="UNIT_ES_F75"/>
+			<Set><UnitArtInfo>ART_DEF_UNIT_ES_F75</UnitArtInfo></Set>
+		</Update>
+		<Update>
 			<Where Type="UNIT_ES_F100"/>
 			<Set><UnitArtInfo>ART_DEF_UNIT_ES_F100</UnitArtInfo></Set>
 		</Update>

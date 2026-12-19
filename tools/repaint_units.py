@@ -407,7 +407,10 @@ REPAINTS = [
     ("ES_R11", None, "ART_DEF_UNIT_DDH_HYUGA", "AAS_diffJAPAN.dds",
      {"ship": ("r11", 1.0, None), "ship_frame": -24.0, "ship_scale": (0.9, 0.0),   # 90 %: como el L-61
       "ship_meshes": ["Carrier", "Carrier_DMG"], "ship_hide": ["Carrier2"], "ship_dmg": ["AAS_dmg_diffJAPAN.dds"]}),
-    ("ES_F35B", f35b, "ART_DEF_UNIT_F35_LIGHTNING_II55", "F-35_DIFF.dds"),
+    # F-35B Lightning II: modelo propio (tools/ships/f35b.py) sobre el esqueleto y las animaciones del F-35 de la plantilla
+    ("ES_F35B", None, "ART_DEF_UNIT_F35_LIGHTNING_II55", "F-35_DIFF.dds",
+     {"ship": ("f35b", 1.0, None), "ship_bone": "bone_BODY",
+      "also": {"F-35_SREF.dds": lambda im: Image.new("RGBA", im.size, (22, 22, 22, 255))}}),
     # Eurofighter Typhoon (C.16): modelo propio (tools/ships/c16.py) sobre el esqueleto y las animaciones del Eurofighter de la plantilla
     ("ES_EUROFIGHTER", None, "ART_DEF_UNIT_FIGHTER_EUROFIGHTERUE", "EurofighterGermany.dds",
      {"ship": ("c16", 1.0, None), "ship_bone": "bone_BODY",

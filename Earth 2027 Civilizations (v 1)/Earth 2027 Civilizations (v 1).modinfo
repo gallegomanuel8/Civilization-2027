@@ -1702,9 +1702,10 @@
     <File md5="28AA754161CFDCED13785623E4CC1708" import="1">Modelos personalizados/ESR11_tex0000.dds</File>
     <File md5="0F085AC529EB59FD41513C6D8B5B47D6" import="1">Modelos personalizados/ES_R11.gr2</File>
     <File md5="2E20928C63B1A8B6A6F03C263E05C0FA" import="1">Modelos personalizados/ES_R11.fxsxml</File>
-    <File md5="645838775B31CC0936FA6257E0B853C5" import="1">Modelos personalizados/ESF35B_te.dds</File>
-    <File md5="3F20DF1046B2952166B38BA738F6C207" import="1">Modelos personalizados/ES_F35B.gr2</File>
-    <File md5="74A186C08FE838ACA239A7371B52653D" import="1">Modelos personalizados/ES_F35B.fxsxml</File>
+    <File md5="7E0D2A71F139C6CAAF5D63083F4D70A9" import="1">Modelos personalizados/ESF35B_t1.dds</File>
+    <File md5="890A964856EBE53F2C0EA4CF9AD599E7" import="1">Modelos personalizados/ESF35B_te.dds</File>
+    <File md5="EA7C35958B2DDF00AABB79EBE272105F" import="1">Modelos personalizados/ES_F35B.gr2</File>
+    <File md5="6F3768559722222B9D83D2DA80DDED77" import="1">Modelos personalizados/ES_F35B.fxsxml</File>
     <File md5="AB22E4A9B29F727D5949F2EB3C543410" import="1">Modelos personalizados/ESEUROFIGHTER_t.dds</File>
     <File md5="13C574FB9FD6C25E57D8BF64AD39FA1C" import="1">Modelos personalizados/ESEUROFIGHTER_tex0.dds</File>
     <File md5="314DA432B8D15D7FD5D38454BA2600D7" import="1">Modelos personalizados/ES_EUROFIGHTER.gr2</File>

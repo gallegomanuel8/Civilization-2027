@@ -22,7 +22,7 @@ Parte de *Earth 2021 Civilizations* e incorpora las unidades de *Earth 2022 (v2)
 
 ## Modelos 3D propios
 
-Estos seis barcos, el carro Leopardo 2E y los aviones AV-8B+, EF-18M y Eurofighter C.16 tienen modelos 3D generados por código para este mod (`tools/shipgen.py` y `tools/ships/`). Son vistas previas del modelo tal como está en el mod: desde proa, desde popa y de costado. Todos están hechos a partir de fotos, planos y datos publicados de las unidades reales.
+Estos seis barcos, el carro Leopardo 2E y los aviones AV-8B+, EF-18M, Eurofighter C.16 y F-35B tienen modelos 3D generados por código para este mod (`tools/shipgen.py` y `tools/ships/`). Son vistas previas del modelo tal como está en el mod: desde proa, desde popa y de costado. Todos están hechos a partir de fotos, planos y datos publicados de las unidades reales.
 
 ### Fragata F-110 *Bonifaz* (F-111)
 
@@ -63,6 +63,12 @@ Estos seis barcos, el carro Leopardo 2E y los aviones AV-8B+, EF-18M y Eurofight
 ### Avión Eurofighter *Typhoon* C.16
 
 ![C-16](docs/previews/C-16.png)
+
+### Avión F-35B *Lightning II*
+
+España no tiene este avión: los colores y las marcas de la Armada son hipotéticos.
+
+![F-35B](docs/previews/F-35B.png)
 
 ## Requisitos
 

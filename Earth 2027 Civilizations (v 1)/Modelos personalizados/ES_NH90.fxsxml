@@ -19,11 +19,11 @@
 	<Animation file="HelicopterGunship_DeathB.gr2" ec="2200"/>
 	<Animation file="HelicopterGunship_DeathB_Idle.gr2" ec="2220"/>
 	<Texture file="ESNH90_te.dds"/>
-	<Texture file="Blackhawk_SREF.dds"/>
+	<Texture file="ESNH90_tex0000.dds"/>
 	<Texture file="Unit_Environment_Dull.dds"/>
 	<Texture file="Unit_Environment_Sharp.dds"/>
 	<Texture file="Unit_Irradiance.dds"/>
-	<TimedTrigger file="FX_Triggers_Blackhawk.ftsxml"/>
+	<TimedTrigger file="FX_ES_NH90.ftsxml"/>
 	<AnimGraph file="RUN_CHARGE_SHUFFLE_TO_SHUFFLE_RUN_CHARGE.dge"/>
 	<AnimGraph file="IDLE_OFFSET_CONTINUE_TRUE_GRAPH.dge"/>
 	<AnimGraph file="FORTIFY_FIDGET_GRAPH.dge"/>
@@ -51,8 +51,8 @@
 	<StateMachine file="1_OMNI_STATE_01.fsmxml"/>
 	<BoneUsage>
 		<Bone name="First propeller07"/>
-		<Bone name="Box02B"/>
-		<Bone name="fx_MachineGunB"/>
+		<Bone name="Box02N"/>
+		<Bone name="fx_MachineGunN"/>
 		<Bone name="base"/>
 		<Bone name="Airplane tail"/>
 		<Bone name="WORLD_center"/>

@@ -4,30 +4,12 @@ Sustituye la malla de la plantilla Eurofighter (EurofighterGermany33.gr2) y cons
 como en la plantilla, y todo lo demas a bone_BODY.
 
 Todo se da en metros: x (+ = izquierda del avion), s = distancia desde la punta del morro y h = altura sobre la punta del morro.
-Medidas reales: 15,96 m de largo, 10,95 m de envergadura (con las barquillas de punta de ala), 5,28 m de alto (en tierra),
-51,2 m2 de ala con 53 grados de flecha en el borde de ataque y 2,4 m2 de canards.
-Marcas del Ala 11 (Moron): C.16-41 en la deriva y 11-41 en el morro.
-Ronda 11 (fases 0 a 5 con el metodo por fases): fuselaje central mas ancho (2,17 m, foto t6) y de panza mas plana; lomo ancho que se funde con el fuselaje;
-  gondolas y toberas mas juntas y un 6,5 % mas pequeñas (pareja de 1,77 m); barquillas de punta de ala de 2,4 m (antes 3,9); radomo en ojiva mas llena;
-  labio de abajo de la toma en curva (sonrisa); radomo menos blanco.
-Ronda 10: gris algo mas oscuro, medido en las fotos; marcas revisadas con el C.16-41: matricula y numeral en letra fina y mas pequeños, emblema redondo del Ala 11 abajo
-  y delante en la deriva, emblema pequeño junto a la cruz, tira clara en la charnela del timon y escarapelas de las alas mas hacia la punta.
-Ronda 9: armamento de defensa aerea: tres depositos de 1.000 litros, cuatro Meteor semiencastrados y dos IRIS-T en los soportes exteriores; gris mas claro,
-  radomo claro, paneles de tono distinto en fuselaje y alas, puertas de servicio en los costados y huecos de los Meteor; menos divisiones en fuselaje, toma y gondolas.
-Ronda 8: carena del paracaidas fina y corta (0,20 m de diametro, acaba en 15,6 m) y el remate entre los motores, corto, acaba junto al collar de las toberas.
-Ronda 7: gondolas de los motores que salen del fuselaje trasero y se estrechan hasta las toberas; toberas largas en cono con 20 petalos en punta sobre juntas oscuras;
-  fuselaje y cola conica mas estrechos entre los motores.
-Ronda 6: cola: toberas del EJ200 con collar, 18 petalos solapados en punta, divergente, quemador y estabilizador de llama; cola que se estrecha entre las toberas;
-  deriva con timon separado por la charnela, punta de antenas mas oscura, antena trasera y descargadores; pedestal de la toma del intercambiador; carena del paracaidas con tapa redondeada.
-Ronda 5: alas: perfil con curvatura, borde de ataque caido hacia fuera y torsion de 3 grados; slats, cajon y dos flaperones por ala con ranuras oscuras,
-  carenas de los actuadores y largueros pintados; barquillas de punta con radomos, bultos de antenas, ventanas de aviso de misiles y lanzador del señuelo (derecha).
-Ronda 4: estructura central: lomo estrecho que nace del carenado de la cupula y llega a la raiz de la deriva, sobre un fuselaje mas plano arriba; costados rectos que siguen
-  a las tomas sin escalon; toma del intercambiador sobre el lomo, delante de la deriva.
-Ronda 3: morro, canards y toma: toma ancha de techo recto separada del fuselaje por la rendija del desviador, dos conductos con placa central, labio grueso
-  y rampa variable; morro con la parte baja mas estrecha, bultos de antenas, tiras del radomo y anillo del eje de los canards; canards con anhedro, punta recortada y carenas de los actuadores.
-Ronda 2: fuselaje y cabina: cupula con arco del parabrisas, marco trasero del cristal, carriles del borde y carenado metalico detras; interior pintado (borde, panel, HUD y asiento);
-  sensor PIRATE, carenado de la pertiga de repostaje, pitots, veletas, carenas de los canards, antenas de pala, cañon, labio de la toma, aerofreno dorsal, huecos de los misiles, puertas, luces y paneles.
-Ronda 1: tamano y proporcion: fuselaje, cabina, toma de aire bajo el morro, canards, ala en delta, deriva, barquillas de punta de ala y toberas.
+Rehecho en diciembre de 2026 a partir de nueve fotos con las camaras ajustadas a la vez (unos 3 cm de error): 11-14 y 14-03 de costado, 11-27 y otro avion del Ala 11 de frente,
+11-20 y 14-03 desde abajo, 11-20 desde arriba, y dos Typhoon de otros paises para la planta y el morro. El largo sale 16,09 m sin imponerlo (oficial, 15,96).
+Marcas del Ala 11 (Moron) como en el 11-14 y el 11-20: 11-41 en el costado, C.16-41, toro, emblema y Cruz de San Andres en la deriva; escarapelas de 37 cm en los
+costados, encima del ala izquierda y debajo de la derecha.
+Armamento: tres depositos de 1.000 litros, cuatro Meteor en las esquinas del fuselaje y dos IRIS-T.
+Aproximado: secciones de la panza, interior de la toma y de las toberas, posicion de los Meteor traseros, deposito central, emblemas simplificados y paneles pequeños.
 """
 import math, os, random
 import numpy as np
@@ -117,163 +99,131 @@ def chapa(S, P, g, eje, kind, bone=None, nom=None):
     cara(S, A, kind, c, nom and nom + "_a", bone); cara(S, B, kind, c, nom and nom + "_b", bone)
     for i in range(len(P)): j = (i + 1) % len(P); cara(S, [A[i], A[j], B[j], B[i]], kind, c, None, bone)
 
-def aletas(S, x, h, s0, s1, r0, r1, kind, bone, giro=.785, flecha=.12):
-    """Cuatro aletas en cruz alrededor de un misil."""
-    for k in range(4):
-        w = giro + k * math.pi / 2; c, d = math.cos(w), math.sin(w); n = (-d, 0, c); P = [(x + r0 * c, s0, h + r0 * d), (x + r1 * c, s0 + flecha, h + r1 * d), (x + r1 * c, s1, h + r1 * d), (x + r0 * c, s1, h + r0 * d)]
-        for e in (1, -1): cara(S, [tuple(p[i] + e * .007 * n[i] for i in range(3)) for p in P], kind, tuple(sum(p[i] for p in P) / 4 - e * n[i] for i in range(3)), None, bone)
-
-def piel(S, R, E, kind, nom, bone=None, kinds=None):
-    """Como cuerpo(), pero con los anillos ya hechos (para la boca inclinada de la toma)."""
-    N = len(R[0]); q = N // 4; h = N // 8; zona = lambda k: ("i", "s", "d", "b")[((k + h) % N) // q]
-    for i in range(len(R) - 1):
-        c = (E[i][1], (E[i][0] + E[i + 1][0]) / 2, (E[i][3] + E[i][4]) / 2)
-        for k in range(N):
-            j = (k + 1) % N; z = zona(k); cara(S, [R[i][k], R[i][j], R[i + 1][j], R[i + 1][k]], (kinds or {}).get(z, kind), c, "%s_%s" % (nom, z) + (":%d" % (c[1] // TRAMO) if z in "sb" else ""), bone)
-
 # ----------------------------------------------------------------------------- formas (metros)
-# fuselaje: radomo conico, morro que se ensancha bajo la cabina (hombros casi planos donde asienta la cupula) y cuerpo de los motores
-# (s, centro, semiancho, techo, fondo, altura del ancho maximo, exponente de abajo, -1, exponente de arriba)
-FUS_E = [(0.00, 0, .015, .015, -.015, 0, 2, -1, 2), (0.15, 0, .07, .07, -.07, 0, 2, -1, 2), (0.50, 0, .17, .17, -.17, 0, 2, -1, 2), (1.00, 0, .29, .29, -.285, 0, 2, -1, 2),
-         (1.60, 0, .39, .385, -.375, .005, 2, -1, 2), (2.30, 0, .47, .46, -.45, .01, 2.05, -1, 2.05),   # radomo en ojiva, mas lleno (foto t5) (2.90, 0, .55, .52, -.49, .02, 2.3, -1, 2.4), (3.40, 0, .62, .59, -.50, .04, 2.0, -1, 3.0),
-         (4.00, 0, .68, .65, -.50, .05, 2.0, -1, 3.4), (5.00, 0, .74, .70, -.52, .05, 2.2, -1, 3.6), (6.00, 0, .95, .76, -.80, .0, 3.8, -1, 3.5), (7.00, 0, 1.02, .77, -1.04, -.10, 4.4, -1, 3.0),
-         (8.50, 0, 1.08, .76, -1.13, -.14, 4.6, -1, 2.6), (10.0, 0, 1.09, .76, -1.13, -.14, 4.6, -1, 2.6), (11.5, 0, 1.07, .72, -1.08, -.15, 4.3, -1, 2.6), (13.0, 0, .99, .66, -.96, -.16, 3.6, -1, 2.8),
-         (13.8, 0, .84, .60, -.72, -.10, 2.9, -1, 2.6), (14.4, 0, .56, .55, -.42, .06, 2.4, -1, 2.4)]   # detras se estrecha: asoman las dos gondolas de los motores
-FUS_S = suave(FUS_E, .26)
-RADOMO = 2.55                                   # junta del radomo
-# cupula: parabrisas en 3,0 m, techo a 1,22 m sobre la punta del morro y final que se funde con el lomo en 7,3 m
-CAB_P = [(3.02, .55, .50), (3.30, .70, .55), (3.70, .90, .59), (4.20, 1.10, .62), (4.80, 1.21, .645), (5.40, 1.22, .67), (5.90, 1.13, .70), (6.40, .99, .74), (6.90, .875, .72), (7.30, .855, .70)]
-ANCHO_CAB = .47                                 # semiancho maximo de la cupula; a los lados queda el hombro plano del fuselaje
-CAB_E = [(s, 0, max(.05, min(ANCHO_CAB - .09 * max(0, s - 5.2), max(ancho(FUS_S, s, z) - .008, .30 if s > 6.2 else 0)) * min(1, .5 + .5 * (s - 3.02) / 1.0)), t, z - .22, z, 2.2, -1, 2.0) for s, t, z in CAB_P]     # parabrisas en punta delante y estrechamiento detras de 5,2 m
-# lomo: la protuberancia estrecha que nace del carenado de la cupula y llega hasta la raiz de la deriva, sobre el fuselaje mas plano
-DORSO_E = [(s, 0, a, t, t - .45, t - .30, 1.8, -1, 1.6) for s, a, t in ((7.10, .34, .86), (7.60, .38, .875), (8.50, .42, .89), (9.60, .42, .885), (10.6, .40, .865), (11.8, .35, .825),
-           (13.0, .29, .77), (14.2, .22, .70), (14.9, .17, .64))]   # lomo ancho que se funde con el fuselaje (fotos t1 y t8)
-DORSO_S = suave(DORSO_E, .3)
-PARABRISAS = 3.60                               # arco del parabrisas
-VIDRIO = 6.35                                   # final del cristal; detras, la cubierta sigue en metal hasta fundirse con el lomo
-def corte(E, s):
-    """Seccion interpolada en s (lineal entre las dadas)."""
-    i = max(0, min(len(E) - 2, sum(e[0] <= s for e in E) - 1)); u = max(0, min(1, (s - E[i][0]) / (E[i + 1][0] - E[i][0]))); return tuple(p + (q - p) * u for p, q in zip(E[i], E[i + 1]))
-CAB_S = sorted(set([e for e in suave(CAB_E, .22) if abs(e[0] - VIDRIO) > .08] + [corte(suave(CAB_E, .22), VIDRIO)]))
-def arco(E, s, g, a0=0.0):
-    """Puntos de la mitad de arriba de la seccion en s, separados g de la chapa (para marcos y juntas)."""
-    e = corte(E, s); e = (e[0], e[1], e[2] + g, e[3] + g, e[4], e[5]) + e[6:]; P = anillo(e, 32); return [p for p in P[:17] if p[2] >= e[5] + a0]
-# toma de aire bajo el morro, en "sonrisa": labio de abajo mas adelantado que el techo; luego el canal ancho de los motores
-# toma de aire bajo el morro: boca ancha de techo recto, separada del fuselaje por una rendija (desviador de la capa limite),
-# partida en dos conductos por la placa central y con el labio de abajo (rampa variable) mas adelantado que el techo
-TOMA_E = [(4.45, 0, .80, -.58, -1.08, -.84, 2.3, -1, 6.0), (5.20, 0, .86, -.58, -1.12, -.84, 2.6, -1, 6.0),   # labio de abajo en curva: la sonrisa de la foto t5
-          (6.20, 0, .91, -.56, -1.13, -.82, 3.4, -1, 5.0), (7.40, 0, .93, -.48, -1.12, -.78, 3.4, -1, 4.0),
-          (8.20, 0, .92, -.40, -1.08, -.72, 3.2, -1, 3.4)]
-INCLINA = .40                                   # el techo de la boca va 0,40 m por detras del labio de abajo
-# ala en delta: 53 grados en el borde de ataque, borde de salida casi recto, 51 m2 con la parte del fuselaje
-def borde(x): return 6.80 + (x - .9) * 1.327, 14.15 - (x - .9) * .06
-ALA = lambda x: -.38 - .025 * (x - .9)          # plano medio del ala: algo de anhedro
-PUNTA = 5.25                                    # media envergadura del ala sin barquilla
-POD = 5.36                                      # eje de la barquilla de punta de ala (10,95 m por fuera)
-# canards: eje de giro hacia 3,8 m, 4,2 m de envergadura; borde de salida casi recto, como en la foto desde abajo
-CANARD = ((.50, 2.90, 4.55, .02), (1.00, 3.48, 4.68, -.01), (1.60, 4.18, 4.83, -.05), (2.10, 4.72, 4.98, -.085))   # (x, ataque, salida, h): anhedro y punta recortada      # (x, ataque, salida, h)
-# deriva: 52 grados de flecha en el borde de ataque, borde de salida tambien en flecha y punta recortada a 3,3 m sobre la punta del morro
-FIN = ((.62, 10.60, 14.45, .22), (3.32, 14.05, 15.35, .07))    # (h, ataque, salida, grueso) en la raiz y en la punta
-def fin_at(h):
-    f = (h - FIN[0][0]) / (FIN[1][0] - FIN[0][0]); return tuple(a + (b - a) * f for a, b in zip(FIN[0], FIN[1]))
-CHARNELA = .76                                  # charnela del timon, en fraccion de cuerda de la deriva
-PUNTA_FIN = 2.88                                # por encima, la punta de antenas de la deriva
-TOBERA = (.445, -.33)                            # eje de cada tobera (x, h)
-GONDOLA = lambda sx: [(12.4, sx * TOBERA[0], .52, .30, -.95, TOBERA[1], 2.4, -1, 2.4), (13.4, sx * TOBERA[0], .49, .18, -.87, TOBERA[1], 2.3, -1, 2.3),
-                      (14.0, sx * TOBERA[0], .465, .16, -.83, TOBERA[1], 2.1, -1, 2.1), (14.58, sx * TOBERA[0], .445, .145, -.805, TOBERA[1], 2.0, -1, 2.0)]
-def tobera(S, sx):
-    """Ronda 11: toberas un 6,5 % mas pequeñas y mas juntas (pareja de 1,77 m, fotos t6 y t7).
-    Gondola del motor que sale del fuselaje y tobera del EJ200: collar de titanio, 20 petalos que se cierran en cono y acaban en punta
-    sobre un fondo oscuro (las juntas), divergente por dentro y, al fondo, el quemador y el estabilizador de llama."""
-    x, h = sx * TOBERA[0], TOBERA[1]; N = 20
-    cuerpo(S, suave(GONDOLA(sx), .3), 20, "gris", "gond_%d" % sx, BODY, kinds={"b": "panza"})
-    tubo(S, (x, 14.56, h), (x, 14.82, h), .443, "tobera0", 20, BODY, .434, tapas=False)
-    tubo(S, (x, 14.82, h), (x, 15.56, h), .425, "tobera3", 20, BODY, .337, tapas=False)                     # fondo de las juntas
-    P = lambda s, r, w: (x + r * math.cos(w), s, h + r * math.sin(w))
-    for k in range(N):
-        w0, w1 = 2 * math.pi * (k + .10) / N, 2 * math.pi * (k + .90) / N; wm = (w0 + w1) / 2; e = .006 * (k % 2)
-        cara(S, [P(14.82, .436 + e, w0), P(14.82, .436 + e, w1), P(15.50, .348 + e, w1), P(15.62, .342 + e, wm), P(15.50, .348 + e, w0)], "tobera1" if k % 2 else "tobera1b", (x, 15.1, h), None, BODY)
-    tubo(S, (x, 15.58, h), (x, 15.18, h), .335, "tobera2", 20, BODY, .313, tapas=False)                   # divergente, por dentro
-    tubo(S, (x, 15.18, h), (x, 14.96, h), .313, "quemador", 20, BODY, .304, tapas=False)                  # camisa del quemador
-    tubo(S, (x, 14.96, h), (x, 14.94, h), .304, "tobera3", 20, BODY, .04, tapas=False)                    # estabilizador de llama
-    for k in range(3): w = 2 * math.pi * k / 3 + .5; tubo(S, (x, 14.98, h), (x + .252 * math.cos(w), 15.0, h + .252 * math.sin(w)), .016, "tobera3", 6, BODY)
-# ala: perfil con curvatura (2 % de la cuerda), borde de ataque caido hacia fuera y torsion de 3 grados (la punta, con el morro mas bajo);
-# se construye por piezas, con ranuras: slats en el borde de ataque, cajon y dos flaperones en el borde de salida
+# Medidas de nueve fotos (11-14, 14-03, 11-20, 11-08, 11-27... y dos Typhoon de otros paises) con las camaras ajustadas a la vez: unos 3 cm de error.
+# Contraste: el largo sale 16,09 m sin imponerlo (oficial 15,96) y la plantilla del juego tiene las toberas y las barquillas en los mismos sitios.
+def aplana(x, a, b): return max(0.0, min(1.0, (x - a) / (b - a)))
+def interp(T, s, k):
+    for a, b in zip(T, T[1:]):
+        if s <= b[0]: return a[k] + (b[k] - a[k]) * aplana(s, a[0], b[0])
+    return T[-1][k]
+def lomo_en(a, zc, n, w, z):
+    """Techo de una seccion de semiancho a para que a la altura z mida w de semiancho."""
+    return zc + (z - zc) / (1 - min(.995, w / a) ** n) ** (1 / n)
+# borde de la cabina (s, semiancho, altura) y techo del cristal (s, altura): parabrisas en punta delante; el cristal acaba a 6,04 m
+CAB_BORDE = [(2.26, .02, .755), (2.42, .19, .775), (2.62, .31, .79), (2.90, .40, .808), (3.30, .455, .82), (3.62, .478, .825), (4.10, .485, .835), (4.60, .47, .865), (5.10, .405, .94), (5.50, .30, 1.01), (5.85, .155, 1.085), (6.04, .02, 1.15)]
+CAB_TECHO = [(2.26, .765), (2.42, .85), (2.62, .95), (2.90, 1.085), (3.30, 1.27), (3.54, 1.375), (3.87, 1.45), (4.20, 1.478), (4.60, 1.455), (5.10, 1.375), (5.50, 1.295), (5.85, 1.21), (6.04, 1.16)]
+PARABRISAS, VIDRIO = 3.54, 6.04                  # arco del parabrisas y final del cristal
+RADOMO = 2.11                                    # junta del radomo
+# morro: la punta queda baja; a 2,11 m el fuselaje va de -0,31 a +0,69 y es casi redondo
+NARIZ = [(0, 0, .014, .014, -.014, 0, 2, -1, 2), (.05, 0, .036, .040, -.030, .004, 2, -1, 2), (.18, 0, .085, .098, -.068, .014, 2, -1, 2), (.35, 0, .137, .166, -.107, .03, 2, -1, 2), (.60, 0, .206, .250, -.160, .046, 2, -1, 2), (.85, 0, .268, .336, -.197, .07, 2, -1, 2),
+         (1.2, 0, .342, .44, -.242, .10, 2, -1, 2), (1.6, 0, .422, .56, -.282, .14, 2, -1, 2), (2.11, 0, .490, .690, -.298, .195, 2, -1, 2)]
+CUELLO = [(2.26, .507, .20), (2.42, .52, .205), (2.62, .538, .21), (2.90, .567, .22), (3.30, .602, .225), (3.62, .628, .225), (4.10, .668, .215), (4.60, .715, .19), (5.10, .775, .11), (5.50, .845, 0), (5.85, .915, -.13), (6.04, .95, -.18)]   # (s, semiancho, altura del ancho maximo)
+PANZA = [(2.26, -.302), (2.9, -.297), (3.3, -.29), (3.62, -.28), (4.1, -.268), (4.6, -.262), (5.1, -.268), (5.5, -.285), (5.85, -.30), (6.04, -.32)]
+FUS_E = NARIZ + [(s, 0, a, max(.72, lomo_en(a, zc, 2.1, interp(CAB_BORDE, s, 1), interp(CAB_BORDE, s, 2))), interp(PANZA, s, 1), zc, 2.1 + 1.0 * aplana(s, 4.6, 6.04), -1, 2.1 - .1 * aplana(s, 5, 6)) for s, a, zc in CUELLO] + [
+         (6.5, 0, 1.025, 1.112, -.82, -.24, 3.6, -1, 2.0), (7.0, 0, 1.085, 1.058, -.94, -.25, 4.4, -1, 2.05), (7.6, 0, 1.13, 1.01, -.965, -.24, 4.8, -1, 2.15), (8.4, 0, 1.165, .955, -.965, -.20, 4.8, -1, 2.3), (9.4, 0, 1.19, .892, -.955, -.14, 4.6, -1, 2.5), (10.4, 0, 1.19, .835, -.93, -.10, 4.2, -1, 2.6),
+         (11.2, 0, 1.175, .80, -.75, -.06, 3.4, -1, 2.6), (11.9, 0, 1.13, .768, -.50, 0, 2.8, -1, 2.6), (12.4, 0, .99, .748, -.30, .06, 2.5, -1, 2.5), (12.9, 0, .73, .732, -.15, .12, 2.3, -1, 2.3), (13.4, 0, .48, .715, -.03, .19, 2.2, -1, 2.1), (13.9, 0, .33, .70, .07, .28, 2.1, -1, 2.1), (14.4, 0, .25, .68, .15, .37, 2, -1, 2.3), (14.74, 0, .20, .64, .24, .43, 2, -1, 2.4)]
+FUS_S = suave(FUS_E, .30)
+CABINA = [(s, ancho(FUS_S, s, z) + .004 if 2.3 < s < 6.0 else w, interp(CAB_TECHO, s, 1), z) for s, w, z in CAB_BORDE]
+# gondolas de los motores: dos tubos muy juntos que asoman por abajo y por detras
+GONDOLA = lambda sx: [(10.2, sx * .56, .50, .25, -.945, -.35, 4.0, -1, 2.6), (11.2, sx * .54, .60, .55, -.91, -.22, 3.2, -1, 2.5), (11.9, sx * .53, .605, .59, -.83, -.14, 2.8, -1, 2.4), (12.5, sx * .532, .57, .535, -.75, -.12, 2.5, -1, 2.3), (13.0, sx * .535, .525, .455, -.675, -.11, 2.25, -1, 2.15), (13.47, sx * .535, .487, .395, -.607, -.105, 2.05, -1, 2.05)]
+TOBERA = (.53, -.095)                            # eje de cada tobera (x, h)
+# toma de aire: caja bajo el morro; la placa de arriba sale en punta hacia delante y el labio de abajo queda atras, curvado en "sonrisa"
+# (s, semiancho arriba, semiancho abajo, altura de la esquina de arriba, idem abajo, cuanto baja el centro del fondo)
+CAJA = [(4.83, .808, .842, -.215, -.780, .205), (5.3, .85, .872, -.22, -.79, .195), (5.8, .905, .90, -.25, -.80, .18), (6.4, .97, .93, -.29, -.805, .165), (7.2, 1.0, .95, -.29, -.80, .16)]
+ARCO_T = .10                                     # la placa de arriba tambien va curvada: el centro queda 10 cm mas bajo
+PLACA = ((4.105, .71, -.205, -.232), (4.83, .808, -.215, -.300))     # placa separadora en cuña: (s, semiancho, esquina por arriba, esquina por abajo)
+def caja_anillo(s, g=0.0, ds=0.0, n=8, techo=None):
+    """Contorno de la caja de la toma en s, desde la esquina de arriba a la izquierda, bajando por el costado y por el fondo hasta la derecha, y vuelta por el techo; g = cuanto se mete hacia dentro."""
+    at, ab, ht, hb, c = [interp(CAJA, s, k) for k in range(1, 6)]; at -= g; ab -= g; ht = ht - g if techo is None else techo; hb += g; r = .05
+    L = [(at, ht), (at + (ab - at) * .5, (ht + hb) / 2), (ab, hb + r)]
+    L += [(ab * x, hb - c * (1 - x * x)) for x in [.965 - 1.93 * k / n for k in range(n + 1)]]
+    L += [(-ab, hb + r), (-(at + (ab - at) * .5), (ht + hb) / 2), (-at, ht)] + [(at * x, ht - ARCO_T * (1 - x * x)) for x in (-.66, -.33, 0, .33, .66)]
+    return [(x, s + ds + (-.075 * (1 - (x / ab) ** 2) if h < hb + r * .5 and s < 4.9 else 0), h) for x, h in L]
+# ala en delta con 53 grados de flecha; junto al fuselaje el borde de ataque va 12 cm mas adelante que el slat
+SLAT0 = 1.88
+def borde(x): return (5.905 + 1.33 * (x - 1.04) if x < SLAT0 else 7.145 + 1.322 * (x - SLAT0)), 13.105 - .063 * (x - 1.2)
+def charnela(x): return 12.33 - .045 * (x - 1.2)          # charnela de los flaperones, casi recta
+ALA = lambda x: -.455 + .020 * (x - 1.04)        # plano medio del ala
+PUNTA = 5.18                                     # media envergadura del ala sin barquilla
+POD = ((5.305, 10.935, -.362), (5.345, 13.363, -.222), .145)      # barquilla: punta, cola y radio
+CANARD = ((.44, 2.33, 3.77, .15), (.98, 2.86, 3.90, .05), (1.44, 3.29, 4.005, -.06), (1.895, 3.72, 4.11, -.165))     # (x, ataque, salida, h)
+# deriva: borde de ataque a 54 grados, borde de salida tambien en flecha y remate curvo
+FIN_A = lambda h: 11.77 + (h - 1.09) * 1.405        # borde de ataque
+FIN_S = lambda h: 14.62 + (h - .685) * .4845        # borde de salida del timon
+FIN_C = lambda h: 13.86 + (h - .75) * .6228         # charnela del timon
+FIN_T = 3.04                                     # final del timon
+REMATE = [(3.04, 14.51, 15.84, .085), (3.17, 14.675, 15.88, .08), (3.28, 14.80, 15.92, .075), (3.38, 14.93, 15.955, .07), (3.44, 15.04, 15.965, .06), (3.50, 15.20, 15.73, .045), (3.532, 15.40, 15.60, .02)]     # (h, ataque, salida, grueso)
+GRUESO_FIN = lambda h: .22 - .135 * aplana(h, .7, 3.04)
+CARENAS = ((2.15, 9.40, 12.55, .11, .30), (3.71, 10.73, 12.62, .085, .22))       # carenas de los flaperones bajo el ala: (x, s0, s1, semiancho, cuanto cuelgan)
+TANQUE = (2.50, 6.66, 5.05, .285, -1.045)         # deposito bajo el ala: (x, punta, largo, radio, altura)
+
 def gw(f, perfil=PERFIL):
     """Grueso relativo del perfil en la fraccion de cuerda f."""
     for (f0, g0), (f1, g1) in zip(perfil, perfil[1:]):
         if f <= f1: return g0 + (g1 - g0) * (f - f0) / max(1e-9, f1 - f0)
     return perfil[-1][1]
-CURVA, TORSION, CAIDA = .020, math.radians(3.0), .035
-def media(x, f):
-    """Altura de la linea media del perfil en la cuerda f a x metros del eje."""
-    a, b = borde(x); c = b - a; u = (x - .9) / (PUNTA - .9)
-    return ALA(x) + CURVA * c * 4 * f * (1 - f) - math.tan(TORSION) * u * c * (.3 - f) - CAIDA * u * c * max(0, 1 - f / .15) ** 2
-def punto(sx, x, f, lado):
-    a, b = borde(x); c = b - a; t = (.050 - .014 * (x - .9) / (PUNTA - .9)) * c
-    return (sx * x, a + c * f, media(x, f) + lado * gw(f) * t)
-FALA = (0, .015, .05, .10, .16, .26, .36, .46, .56, .66, .74, .78, .86, .93, 1.0)
-def pieza(S, sx, x0, x1, f0, f1, nom, nx=3, tapa=(True, True), cierre=(True, True), kinds=("ala", "ala_inf")):
-    """Trozo de ala entre x0 y x1 y entre las cuerdas f0 y f1, con la piel de arriba y la de abajo; las ranuras se cierran en oscuro."""
-    fr = [f0] + [f for f in FALA if f0 < f < f1] + [f1]; xs = [x0 + (x1 - x0) * k / nx for k in range(nx + 1)]
-    for lado, kind in ((1, kinds[0]), (-1, kinds[1])):
-        L = [[punto(sx, x, f, lado) for f in fr] for x in xs]
-        for i in range(nx):
-            xm = (xs[i] + xs[i + 1]) / 2
-            for k in range(len(fr) - 1): cara(S, [L[i][k], L[i][k + 1], L[i + 1][k + 1], L[i + 1][k]], kind, (sx * xm, sum(borde(xm)) / 2, ALA(xm) - lado), "%s_%d_%d" % (nom, sx, lado), BODY)
-    for f, hay in ((f0, cierre[0]), (f1, cierre[1])):
-        if hay and gw(f) > .01:
-            for i in range(nx): xm = (xs[i] + xs[i + 1]) / 2; cara(S, [punto(sx, xs[i], f, 1), punto(sx, xs[i + 1], f, 1), punto(sx, xs[i + 1], f, -1), punto(sx, xs[i], f, -1)], "hueco", (sx * xm, borde(xm)[0] + .5, ALA(xm)), None, BODY)
-    for x, hay, e in ((x0, tapa[0], 1), (x1, tapa[1], -1)):
-        if hay: P = [punto(sx, x, f, 1) for f in fr] + [punto(sx, x, f, -1) for f in fr][::-1]; cara(S, P, "hueco" if e > 0 and x > .8 else "ala_inf", (sx * (x + e), sum(borde(x)) / 2, ALA(x)), None, BODY)
-SLAT = ((1.80, 3.40), (3.46, 5.10))            # slats interior y exterior
-FLAP = ((1.05, 3.00), (3.06, 4.95))            # flaperones interior y exterior
+def corte(E, s):
+    """Seccion interpolada en s (lineal entre las dadas)."""
+    i = max(0, min(len(E) - 2, sum(e[0] <= s for e in E) - 1)); u = max(0, min(1, (s - E[i][0]) / (E[i + 1][0] - E[i][0]))); return tuple(p + (q - p) * u for p, q in zip(E[i], E[i + 1]))
+# ----------------------------------------------------------------------------- ala: perfil con curvatura, borde de ataque algo caido y torsion de 2 grados hacia la punta
+CURVA, TORSION, CAIDA = .016, math.radians(2.2), .022
+def media(x, s):
+    a, b = borde(x); c = b - a; f = max(0, min(1, (s - a) / c)); u = max(0, (x - 1.04) / (PUNTA - 1.04))
+    return ALA(x) + CURVA * c * 4 * f * (1 - f) * (1 - .4 * u) - math.tan(TORSION) * u * c * (.5 - f) - CAIDA * u * c * max(0, 1 - f / .15) ** 2
+def grueso(x): a, b = borde(x); return (.050 - .012 * (x - 1.04) / (PUNTA - 1.04)) * (b - a)
+def piel_ala(x, s, lado):
+    """Altura de la piel del ala (lado 1 arriba, -1 abajo) a x metros del eje."""
+    a, b = borde(x); return media(x, s) + lado * gw(max(0, min(1, (s - a) / (b - a)))) * grueso(x)
+FALA = (0, .012, .04, .09, .16, .26, .38, .50, .62, .74, .84, .93, 1.0)
 def ala(S, sx):
-    R = .0045                                   # media ranura, en fraccion de cuerda
-    pieza(S, sx, .75, PUNTA, .12 + R, .76 - R, "ala", 8, tapa=(False, True))                                  # cajon
-    pieza(S, sx, .75, SLAT[0][0], 0, .12 + R, "bora", 2, tapa=(False, False), cierre=(False, False))           # borde de ataque fijo junto al fuselaje
-    for x0, x1 in SLAT: pieza(S, sx, x0, x1, 0, .12 - R, "slat", 4)
-    pieza(S, sx, SLAT[1][1], PUNTA, 0, .12 + R, "bora", 1, tapa=(True, True), cierre=(False, False))
-    pieza(S, sx, .75, FLAP[0][0], .76 - R, 1.0, "bors", 1, tapa=(False, True), cierre=(False, False))           # borde de salida fijo junto al fuselaje
-    for x0, x1 in FLAP: pieza(S, sx, x0, x1, .76 + R, 1.0, "flap", 4)
-    pieza(S, sx, FLAP[1][1], PUNTA, .76 - R, 1.0, "bors", 1, cierre=(False, False))
-    for x0, x1 in ((SLAT[0][1], SLAT[1][0]), (.75, SLAT[0][0])):                                                 # relleno entre slats
-        if x0 < x1 and x0 > 1: pieza(S, sx, x0, x1, 0, .12 + R, "bora", 1, tapa=(False, False), cierre=(False, False))
-    pieza(S, sx, FLAP[0][1], FLAP[1][0], .76 - R, 1.0, "bors", 1, tapa=(False, False), cierre=(False, False))
-    pieza(S, sx, SLAT[0][0], SLAT[1][1], .12 - R, .12 + R, "ranura", 4, tapa=(False, False), cierre=(False, False), kinds=("hueco", "hueco"))   # fondo oscuro de las ranuras
-    pieza(S, sx, FLAP[0][0], FLAP[1][1], .76 - R, .76 + R, "ranura", 4, tapa=(False, False), cierre=(False, False), kinds=("hueco", "hueco"))
-    # carenas de los actuadores de los flaperones, bajo el borde de salida
-    for x in (2.05, 3.95):
-        a, b = borde(x); z = media(x, .8) - gw(.8) * (.05 - .014 * (x - .9) / (PUNTA - .9)) * (b - a) - .02
-        tubo(S, (sx * x, b - 1.10, z + .03), (sx * x, b - .80, z - .05), .01, "ala_inf", 8, BODY, .07); tubo(S, (sx * x, b - .80, z - .05), (sx * x, b + .12, z - .03), .07, "ala_inf", 8, BODY, .03)
+    """Una sola piel, sin rendijas: slats y flaperones van con su junta pintada. El escalon del borde de ataque esta en SLAT0."""
+    for nom, xs in (("raiz", (.80, 1.04, 1.45, SLAT0 - 1e-6)), ("ala", (SLAT0, 2.5, 3.2, 3.9, 4.6, PUNTA))):
+        for lado, kind in ((1, "ala"), (-1, "ala_inf")):
+            L = []
+            for x in xs: a, b = borde(x); L.append([(sx * x, a + (b - a) * f, piel_ala(x, a + (b - a) * f, lado)) for f in FALA])
+            for i in range(len(xs) - 1):
+                xm = (xs[i] + xs[i + 1]) / 2
+                for k in range(len(FALA) - 1): cara(S, [L[i][k], L[i][k + 1], L[i + 1][k + 1], L[i + 1][k]], kind, (sx * xm, sum(borde(xm)) / 2, ALA(xm) - lado), "%s_%d_%d" % (nom, sx, lado), BODY)
+        for x, e in ((xs[-1], -1),) if nom == "raiz" else ((xs[0], 1), (xs[-1], -1)):
+            a, b = borde(x); P = [(sx * x, a + (b - a) * f, piel_ala(x, a + (b - a) * f, 1)) for f in FALA] + [(sx * x, a + (b - a) * f, piel_ala(x, a + (b - a) * f, -1)) for f in FALA][::-1]
+            cara(S, P, "ala_inf", (sx * (x + e), (a + b) / 2, ALA(x)), None, BODY)
+        x0, x1 = xs[0], xs[-1]
+        for a, b in zip(xs, xs[1:]): P = [(sx * a, borde(a)[1], piel_ala(a, 99, 1)), (sx * b, borde(b)[1], piel_ala(b, 99, 1)), (sx * b, borde(b)[1], piel_ala(b, 99, -1)), (sx * a, borde(a)[1], piel_ala(a, 99, -1))]; cara(S, P, "ala_inf", (sx * a, 9, ALA(a)), None, BODY)
+    # carenado de la raiz: morro redondeado delante del borde de ataque y cola que acaba junto a la tobera
+    cuerpo(S, suave([(5.60, sx * .885, .012, -.345, -.375, -.36, 2, -1, 2), (5.72, sx * .915, .062, -.295, -.43, -.36, 2, -1, 2), (5.95, sx * .955, .115, -.235, -.50, -.367, 2, -1, 2), (6.4, sx * .99, .165, -.205, -.565, -.385, 2, -1, 2), (7.1, sx * 1.04, .175, -.205, -.585, -.395, 2, -1, 2), (8.2, sx * 1.07, .14, -.26, -.57, -.41, 2, -1, 2), (9.2, sx * 1.08, .06, -.33, -.50, -.41, 2, -1, 2)], .35), 14, "gris", "delantal_%d" % sx, BODY, media=True)
+    cuerpo(S, suave([(11.6, sx * 1.05, .06, -.36, -.46, -.41, 2, -1, 2), (12.3, sx * 1.07, .155, -.25, -.52, -.39, 2.2, -1, 2.2), (13.0, sx * 1.06, .165, -.21, -.52, -.36, 2.2, -1, 2.2), (13.45, sx * 1.045, .12, -.215, -.45, -.33, 2, -1, 2), (13.70, sx * 1.035, .06, -.25, -.375, -.31, 2, -1, 2), (13.77, sx * 1.03, .012, -.29, -.31, -.30, 2, -1, 2)], .3), 12, "gris", "coda_%d" % sx, BODY, media=True)
+    # carenas de los flaperones: husos con la frente plana
+    for x, s0, s1, a, d in CARENAS:
+        z = lambda s: piel_ala(x, s, -1); T = [(s0, .25, .35), (s0 + .10, .8, .75), (s0 + .45, 1, 1), (s0 + (s1 - s0) * .62, .95, .95), (s1 - .45, .62, .62), (s1, .10, .22)]
+        cuerpo(S, [(s, sx * x, a * k, z(s) + .008, min(z(s) - .03, z(s) - d * q + .10 * (1 - q)), z(s) - .02, 2.6, -1, 2.6) for s, k, q in T], 10, "ala_inf", "carena_%d_%d" % (sx, int(x)), BODY, "oscuro", None, media=True)
 
 def barquilla(S, sx):
-    """Barquilla de guerra electronica de la punta del ala: radomo delantero, cuerpo, bultos de antenas, ventanas de los sensores
-    de aviso de misiles y, detras, radomo (izquierda) o lanzador del señuelo remolcado (derecha)."""
-    y = media(PUNTA, .6); x = sx * POD; r = .15
-    d = .76                                                                                                   # 2,4 m de largo (fotos t1 y t7), centrada donde estaba
-    P = [(10.92 + d, .015), (10.98 + d, .07), (11.10 + d, .112), (11.28 + d, .138), (11.50 + d, r), (14.25 - d, r), (14.45 - d, .142), (14.62 - d, .118)] + ([(14.76 - d, .08), (14.84 - d, .03)] if sx > 0 else [(14.74 - d, .125)])
-    for (s0, r0), (s1, r1) in zip(P, P[1:]): tubo(S, (x, s0, y), (x, s1, y), r0, "radomo" if s1 <= 11.5 + d or (sx > 0 and s0 >= 14.45 - d) else "gris", 16, BODY, r1, tapas=False)
-    if sx < 0: tubo(S, (x, 14.74 - d, y), (x, 14.75 - d, y), .125, "motor", 16, BODY, .03)                                     # boca del señuelo remolcado
-    for s in (12.45, 13.25):                                                                                                  # bultos de las antenas
-        for e in (1, -1): tubo(S, (x + sx * e * .06, s, y + r - .03), (x + sx * e * .06, s + .22, y + r - .03), .05, "gris", 10, BODY, .05)
-    tubo(S, (x + sx * (r - .035), 12.75, y - .01), (x + sx * (r - .035), 12.98, y - .01), .062, "optica", 12, BODY, .045)   # ventana del aviso de misiles, por fuera
-    tubo(S, (x, 12.06, y - r + .03), (x, 12.21, y - r + .03), .045, "optica", 10, BODY, .045); tubo(S, (x, 13.44, y - r + .03), (x, 13.59, y - r + .03), .045, "optica", 10, BODY, .045)
-    chapa(S, [(sx * (PUNTA - .02), 12.6, y), (sx * (POD - .05), 12.6, y), (sx * (POD - .05), 13.85, y), (sx * (PUNTA - .02), 13.85, y)], .07, (0, 0, 1), "gris", BODY)   # union con el ala
+    """Barquilla de guerra electronica de la punta: radomo delantero, cuerpo, bultos de antenas, ventana del aviso de misiles y cola
+    redondeada (izquierda) o lanzador del señuelo remolcado (derecha)."""
+    A, B, r = POD; L = B[1] - A[1]; P = lambda s, dx=0, dh=0: (sx * (A[0] + (B[0] - A[0]) * s / L + dx), A[1] + s, A[2] + (B[2] - A[2]) * s / L + dh)
+    T = [(0, .012), (.05, .05), (.13, .088), (.26, .122), (.42, r), (L - .30, r), (L - .16, .135)] + ([(L - .05, .10), (L, .04)] if sx > 0 else [(L, .125)])
+    for (s0, r0), (s1, r1) in zip(T, T[1:]): tubo(S, P(s0), P(s1), r0, "radomo" if s1 <= .43 or (sx > 0 and s0 > L - .2) else "gris", 14, BODY, r1, tapas=False, chart="pod_%d_%d" % (sx, s0 > 1) if s0 == .42 else None)
+    if sx > 0: cara(S, [P(L, .04 * math.cos(w), .04 * math.sin(w)) for w in np.linspace(0, 2 * math.pi, 14, endpoint=False)], "radomo", P(1), None, BODY)
+    else: cara(S, [P(L, .125 * math.cos(w), .125 * math.sin(w)) for w in np.linspace(0, 2 * math.pi, 14, endpoint=False)], "motor", P(1), None, BODY)
+    for s in (.62, 1.98): tubo(S, P(s, .06, .115), P(s + .22, .06, .115), .045, "claro", 8, BODY, .045)
+    tubo(S, P(1.18, .115, .01), P(1.42, .115, .01), .055, "optica", 10, BODY, .04)
+    s0, s1 = borde(PUNTA)[0] + .06, borde(PUNTA)[1]
+    chapa(S, [(sx * (PUNTA - .03), s0, media(PUNTA, s0)), (sx * (A[0] - .05), s0 + .1, media(PUNTA, s0) + .01), (sx * (A[0] - .05), s1, media(PUNTA, s1)), (sx * (PUNTA - .03), s1, media(PUNTA, s1))], .06, (0, 0, 1), "gris", BODY)
 
-# ----------------------------------------------------------------------------- armamento y depositos
-# configuracion de defensa aerea del Ejercito del Aire: tres depositos de 1.000 litros (dos bajo las alas y uno en el centro),
-# cuatro Meteor semiencastrados bajo el fuselaje y dos IRIS-T en los soportes exteriores de las alas
-def bajo_ala(x, s):
-    a, b = borde(abs(x)); return punto(1, abs(x), max(0, min(1, (s - a) / (b - a))), -1)[2]
-def soporte(S, x, s0, s1, h_top, h_bot, g=.07):
-    """Soporte de ala o de fuselaje: chapa vertical con el borde de ataque en flecha."""
-    chapa(S, [(x, s0 + .30, h_top + .03), (x, s1, h_top + .03), (x, s1 - .12, h_bot), (x, s0, h_bot), (x, s0 - .02, h_bot + .06)], g, (1, 0, 0), "gris", BODY)
-PERFIL_DEP = ((0, .03), (.05, .42), (.13, .74), (.26, .95), (.38, 1), (.70, 1), (.83, .87), (.94, .52), (1, .14))
-def deposito(S, x, s0, L, R, h):
-    """Deposito de 1.000 litros: morro ojival, cuerpo cilindrico y cola en cono, sin aletas."""
-    for (f0, r0), (f1, r1) in zip(PERFIL_DEP, PERFIL_DEP[1:]): tubo(S, (x, s0 + f0 * L, h), (x, s0 + f1 * L, h), R * r0, "deposito", 16, BODY, R * r1, tapas=False)
-    tubo(S, (x, s0 + L, h), (x, s0 + L + .002, h), R * .14, "oscuro", 8, BODY, .002, tapas=False)
+# ----------------------------------------------------------------------------- armamento y depositos: tres depositos, cuatro Meteor y dos IRIS-T
+def soporte(S, x, P, g, kind="gris"):
+    """Soporte de perfil afilado: P = contorno (s, h) con el borde de ataque primero y el de salida al final, de arriba abajo."""
+    (a0, h0), (a1, h1), (b1, k1), (b0, k0) = P; F = ((0, 0), (.10, .8), (.35, 1), (.75, .8), (1, .1))
+    for e in (1, -1):
+        L = [[(x + e * g / 2 * q, a + (b - a) * f, h + (k - h) * f) for f, q in F] for a, h, b, k in ((a0, h0, b0, k0), (a1, h1, b1, k1))]
+        for i in range(len(F) - 1): cara(S, [L[0][i], L[0][i + 1], L[1][i + 1], L[1][i]], kind, (x - e, (a0 + b0) / 2, h0), None, BODY)
+PERFIL_DEP = ((0, .02), (.03, .27), (.08, .52), (.16, .78), (.27, .96), (.38, 1), (.66, 1), (.80, .90), (.92, .66), (1, .40))
+def deposito(S, x, s0, L, R, h, nom):
+    """Deposito de 1.000 litros: morro ojival, cuerpo cilindrico, cola en cono y dos aletas horizontales."""
+    cuerpo(S, [(s0 + f * L, x, R * r, h + R * r, h - R * r, h, 2) for f, r in PERFIL_DEP], 20, "deposito", nom, BODY, media=True)
+    cara(S, [(x + R * .40 * math.cos(w), s0 + L, h + R * .40 * math.sin(w)) for w in np.linspace(0, 2 * math.pi, 20, endpoint=False)], "oscuro", (x, s0, h), None, BODY)
+    for e in (1, -1): chapa(S, [(x + e * R * .5, s0 + L - .95, h), (x + e * (R + .23), s0 + L - .28, h - .03), (x + e * (R + .23), s0 + L + .10, h - .03), (x + e * R * .3, s0 + L - .02, h)], .025, (0, 0, 1), "deposito", BODY)
 def aletas4(S, x, s0, cuerda, envergadura, r, h, kind, giro=math.pi / 4, flecha=.6):
     for k in range(4):
         w = giro + k * math.pi / 2; c, d = math.cos(w), math.sin(w); n = (-d, 0, c)
@@ -296,93 +246,139 @@ def meteor(S, x, s0, h):
         tubo(S, p0, (p0[0], p0[1] + .01, p0[2]), .035, "motor", 8, BODY, .045); tubo(S, (p0[0], p0[1] + .01, p0[2]), p1, .045, "misil", 8, BODY, .045); tubo(S, p1, (x + r * .5 * c, s0 + 2.95, h + r * .5 * d), .045, "misil", 8, BODY, .02)
     aletas4(S, x, s0 + 3.28, .30, .085, r, h, "misil", flecha=.6)
 def armas(S):
+    X, s0, L, R, h = TANQUE
     for sx in (1, -1):
-        x = sx * 2.05; hb = bajo_ala(x, 10.6); hc = hb - .26 - .31                 # deposito bajo el ala
-        soporte(S, x, 9.30, 11.70, hb + .05, hc + .25); deposito(S, x, 8.05, 4.70, .31, hc)
-        x = sx * 4.08; hb = bajo_ala(x, 12.0)                                       # IRIS-T en el soporte exterior, con su rail
-        soporte(S, x, 11.35, 12.95, hb + .04, hb - .17, .06); chapa(S, [(x, 10.95, hb - .17), (x, 13.05, hb - .17), (x, 13.05, hb - .23), (x, 11.05, hb - .23)], .05, (1, 0, 0), "oscuro", BODY)
-        iris_t(S, x, 10.40, hb - .23 - .065)
-        meteor(S, sx * .52, 7.40, -1.20); meteor(S, sx * .52, 11.20, -1.00)          # Meteor semiencastrados bajo el fuselaje
-    hb = corte(FUS_S, 10.4)[4]; soporte(S, 0, 9.30, 11.50, hb + .05, hb - .18, .08); deposito(S, 0, 8.05, 4.70, .31, hb - .18 - .31)   # deposito central
+        z = lambda s, x: piel_ala(x, s, -1) + .03
+        soporte(S, sx * X, [(8.45, z(8.6, X)), (8.05, h + R * .93), (11.0, h + R * .9), (11.55, z(11.5, X))], .13); deposito(S, sx * X, s0, L, R, h, "dep_%d" % sx)
+        x = 4.47; hm = -.72                                                         # IRIS-T en el soporte exterior, con su rail
+        soporte(S, sx * x, [(10.95, z(11.0, x)), (10.55, hm + .15), (12.30, hm + .15), (12.55, z(12.5, x))], .10)
+        cuerpo(S, [(9.98, sx * x, .02, hm + .15, hm + .09, hm + .12, 3), (10.12, sx * x, .04, hm + .175, hm + .068, hm + .12, 3), (12.45, sx * x, .04, hm + .175, hm + .068, hm + .12, 3), (12.62, sx * x, .02, hm + .15, hm + .09, hm + .12, 3)], 8, "gris", "rail_%d" % sx, BODY, "gris", "gris", media=True)
+        iris_t(S, sx * x, 9.45, hm)
+        meteor(S, sx * .93, 4.56, -.865); meteor(S, sx * .93, 9.92, -.86)            # Meteor semiencastrados en las esquinas del fuselaje
+    hb = corte(FUS_S, 9)[4]; hc = hb - .10 - R
+    soporte(S, 0, [(8.35, hb + .04), (8.15, hc + R * .93), (10.9, hc + R * .93), (11.1, hb + .04)], .14); deposito(S, 0, 6.95, L, R, hc, "dep_0")   # deposito central
+
+# ----------------------------------------------------------------------------- toberas del EJ200
+def tobera(S, sx):
+    """Anillo de losetas claras, carcasa de titanio, aro y doce petalos anchos que se estrechan hacia la salida, con los huecos oscuros entre ellos."""
+    x, h = sx * TOBERA[0], TOBERA[1]; N = 12; T = lambda s0, r0, s1, r1, k, ch=None, n=24: tubo(S, (x, s0, h), (x, s1, h), r0, k, n, BODY, r1, tapas=False, chart=ch)
+    cuerpo(S, suave(GONDOLA(sx), .45), 20, "gris", "gond_%d" % sx, BODY, kinds={"b": "panza", "s": "lomo"})
+    T(13.46, .497, 13.68, .488, "loseta", "loseta_%d" % sx); T(13.68, .480, 14.19, .463, "tobera0", "casco_%d" % sx); T(14.19, .470, 14.275, .462, "aro"); T(14.275, .462, 14.28, .43, "tobera3")
+    T(14.27, .436, 14.81, .362, "tobera3")                                            # fondo de los huecos
+    P = lambda s, r, w: (x + r * math.cos(w), s, h + r * math.sin(w))
+    for k in range(N):
+        w = 2 * math.pi * (k + .5) / N; a, b = .47 * 2 * math.pi / N, .30 * 2 * math.pi / N
+        for d0, d1 in ((-1, 0), (0, 1)):                                              # cada petalo, doblado por el centro para que siga el circulo
+            cara(S, [P(14.285, .456, w + a * d0), P(14.285, .456, w + a * d1), P(14.79, .388, w + b * d1), P(14.79, .388, w + b * d0)], "tobera1", (x, 14.5, h), "pet%d_%d" % (sx, k), BODY)
+        cara(S, [P(14.79, .388, w - b), P(14.79, .388, w + b), P(14.81, .372, w + b), P(14.81, .372, w - b)], "tobera3", (x, 14.5, h), None, BODY)
+        for e in (1, -1): cara(S, [P(14.285, .456, w + e * a), P(14.79, .388, w + e * b), P(14.79, .364, w + e * b), P(14.285, .434, w + e * a)], "tobera3", P(14.5, .40, w), None, BODY)
+    R = [(14.84, .385), (14.81, .362), (14.50, .315), (14.20, .345), (13.95, .345)]
+    T(14.79, .372, 14.84, .385, "tobera3")
+    for (s0, r0), (s1, r1), k in zip(R, R[1:], ("tobera3", "tobera2", "tobera2", "quemador")):         # interior: se ve desde dentro
+        for q in range(24):
+            w0, w1 = 2 * math.pi * q / 24, 2 * math.pi * (q + 1) / 24; m = (w0 + w1) / 2
+            cara(S, [P(s0, r0, w0), P(s0, r0, w1), P(s1, r1, w1), P(s1, r1, w0)], k, P((s0 + s1) / 2, 1.2, m), "tob%d_%s" % (sx, k), BODY)
+    cara(S, [P(13.95, .345, 2 * math.pi * q / 24) for q in range(24)], "tobera3", (x, 13, h), None, BODY)
+    T(13.95, .10, 14.08, .10, "quemador", None, 10); T(14.08, .10, 14.16, .02, "quemador", None, 10)
+    for k in range(3): w = 2 * math.pi * k / 3 + .5; tubo(S, (x, 14.0, h), P(14.02, .33, w), .02, "quemador", 5, BODY)
+
+def toma(S):
+    """Toma de aire: caja con la placa separadora en punta, labio fino, tabique central y dos conductos que se oscurecen hacia dentro."""
+    N = 8; SS = (4.83, 5.1, 5.45, 5.9, 6.4, 7.0); R = [caja_anillo(s, n=N) for s in SS]; m = len(R[0]); nl = 3 + N + 1 + 3      # nl = puntos de costado, fondo y costado; el resto es el techo
+    for A, B, s0, s1 in zip(R, R[1:], SS, SS[1:]):
+        for k in range(m):
+            j = (k + 1) % m
+            z = "i" if k < 2 else "b" if k < 2 + N + 2 else "d" if k < nl - 1 else "t"
+            if z == "t" and s0 > 5.6: continue                                            # el techo queda dentro del fuselaje
+            cara(S, [A[k], A[j], B[j], B[k]], {"b": "panza", "t": "oscuro"}.get(z, "gris"), (0, (s0 + s1) / 2, -.6), "toma_" + z, BODY)
+    # labio: canto claro y vuelta hacia dentro; la boca por dentro
+    g = .03; A = R[0]; B = caja_anillo(4.83, g, n=N, techo=-.302); C = [caja_anillo(s, g + d, n=N, techo=-.31 - d) for s, d in ((5.25, .01), (5.65, .07), (6.1, .12))]
+    B = [(x, s - .012, h) for x, s, h in B]; C[0] = [(x, s, h) for x, s, h in C[0]]
+    for k in range(m):
+        j = (k + 1) % m
+        if k < nl - 1: cara(S, [A[k], A[j], B[j], B[k]], "labio", (0, 6, -.6), None, BODY)
+        for P, Q_, kk, q in ((B, C[0], "conducto", 0), (C[0], C[1], "conducto2", 1), (C[1], C[2], "negro", 2)):
+            M_ = [sum(v) / 4 for v in zip(P[k], P[j], Q_[j], Q_[k])]; cara(S, [P[k], P[j], Q_[j], Q_[k]], kk, (M_[0] * 3, M_[1], -.6 + (M_[2] + .6) * 4), "boca%d_%d" % (q, 0 if k < 2 else 1 if k < 2 + N + 2 else 2 if k < nl - 1 else 3), BODY)
+    cara(S, C[2], "negro", (0, 9, -.6), None, BODY)
+    # placa separadora: sigue el arco del techo; por debajo es el techo de la boca y por encima queda el hueco del desviador
+    X = (-1, -.66, -.33, 0, .33, .66, 1); (s0, a0, h0, g0), (s1, a1, h1, g1) = PLACA
+    F = lambda x, s, a, h, d=0: (x * a, s, h - ARCO_T * (1 - x * x) + d)
+    for x0, x1 in zip(X, X[1:]):
+        for sa, sb in ((0, .5), (.5, 1)):
+            for ha, hb, kind, zz in ((h0, h1, "gris", "a"), (g0, g1, "labio", "b")):
+                p = [(s0 + (s1 - s0) * v, a0 + (a1 - a0) * v, ha + (hb - ha) * v) for v in (sa, sb)]
+                cara(S, [F(x0, *p[0]), F(x1, *p[0]), F(x1, *p[1]), F(x0, *p[1])], kind, ((x0 + x1) / 2 * a0, 4.4, -.31 + (-9 if zz == "a" else 9)), "placa_" + zz, BODY)
+        cara(S, [F(x0, s0, a0, h0), F(x1, s0, a0, h0), F(x1, s0, a0, g0), F(x0, s0, a0, g0)], "claro", ((x0 + x1) / 2 * a0, 5, -.3), None, BODY)
+    for sx in (1, -1): cara(S, [(sx * a0, s0, h0), (sx * a1, s1, h1), (sx * a1, s1, g1), (sx * a0, s0, g0)], "gris", (0, 4.4, -.3), "placa_c%d" % sx, BODY)
+    # desviador: cuña oscura entre la placa y el fuselaje, y codos que suben desde la esquina de la caja hasta el costado
+    for sx in (1, -1): cara(S, [(0, 4.55, -.24), (sx * .50, 5.0, -.16), (sx * .50, 5.0, -.36), (0, 4.55, -.36)], "oscuro", (0, 6, -.3), None, BODY)
+    for sx in (1, -1):
+        P = lambda s: (sx * interp(CAJA, s, 1), s, interp(CAJA, s, 3)); f = lambda s, h: (sx * (ancho(FUS_S, s, h) - .02), s, h)
+        T = [(P(4.80), P(4.80)), (P(4.97), tuple((a + b) / 2 for a, b in zip(P(4.80), f(5.14, -.13)))), (P(5.14), f(5.14, -.13)), (P(5.35), f(5.35, -.02)), (P(5.6), f(5.6, .05)), (P(5.85), f(5.85, .03)), (P(6.1), f(6.1, -.08))]
+        for (a, b), (c, d) in zip(T, T[1:]):
+            curva = lambda p, q: tuple((v + w) / 2 - (sx * .03, 0, .03)[k] * min(1, math.dist(p, q) / .15) for k, (v, w) in enumerate(zip(p, q))); m, n = curva(a, b), curva(c, d)      # algo concavo
+            for A_, B_, C_, D_ in ((a, c, n, m), (m, n, d, b)): cara(S, [A_, B_, C_, D_], "gris", (0, 5.4, -1.2), "codo_%d" % sx, BODY)
+        b0, b1 = T[0][1], T[2][1]; cara(S, [b0, b1, (b1[0], b1[1], -.34), (b0[0], b0[1], -.24)], "oscuro", (sx * 3, 6, -.2), None, BODY); cara(S, [b1, (sx * .50, 5.0, -.12), (sx * .50, 5.0, -.36), (b1[0], b1[1], -.34)], "oscuro", (0, 7, -.3), None, BODY)
+    # tabique central: cuña vertical, con el canto de ataque muy inclinado
+    for e in (1, -1):
+        L = [(0, 4.42, -.335), (0, 4.74, -.955)]; M_ = [(e * .055, 4.75, -.37), (e * .055, 4.95, -.965)]; K = [(e * .06, 6.05, -.37), (e * .06, 6.05, -.95)]
+        cara(S, [L[0], M_[0], M_[1], L[1]], "separador", (-e, 5, -.6), None, BODY); cara(S, [M_[0], K[0], K[1], M_[1]], "conducto2", (-e, 5.5, -.6), None, BODY)
+
+def cupula(S):
+    C = suave(CABINA, .17); K = 18
+    def anillo_c(e, g=0.0): s, a, t, z = e; return [((a + g) * math.copysign(abs(math.cos(w)) ** .86, math.cos(w)), s, z + (t - z + g) * math.sin(w) ** .90) for w in (math.pi * k / K for k in range(K + 1))]
+    R = [anillo_c(e) for e in C]
+    for A, B, e in zip(R, R[1:], C):
+        for k in range(K): cara(S, [A[k], A[k + 1], B[k + 1], B[k]], "cristal", (0, e[0], .75), "cab_" + ("i" if k < 6 else "s:0" if k < 12 else "d"), BODY)
+    def inclinado(d, g):
+        """Arco del parabrisas: arriba esta en 3,54 m y por los lados baja hacia atras, hasta 3,72."""
+        return [anillo_c(corte(C, PARABRISAS + d + .18 * (1 - math.sin(math.pi * k / K))), g)[k] for k in range(K + 1)]
+    A, B, A0, B0 = [inclinado(d, g) for d, g in ((-.04, .016), (.04, .016), (-.04, 0), (.04, 0))]
+    for k in range(K):
+        for P, o in (([A[k], A[k + 1], B[k + 1], B[k]], (0, PARABRISAS, .8)), ([A0[k], A0[k + 1], A[k + 1], A[k]], (0, 5, .8)), ([B0[k], B0[k + 1], B[k + 1], B[k]], (0, 2.5, .8))): cara(S, P, "marco", o, "arco%d" % (k // 6), BODY)
+    for sx in (1, -1):                                                                 # junta del cristal con la chapa
+        L = [(sx * (a + .004), s, z + .004) for s, a, t, z in C]
+        for p, q in zip(L, L[1:]): tubo(S, p, q, .014, "marco", 4, BODY, None, False)
 
 def build():
     S = sg.Ship()
     cuerpo(S, FUS_S, 32, "gris", "fus", BODY, None, "gris", kinds={"s": "lomo", "b": "panza"})
-    # cupula: cristal hasta VIDRIO y carenado metalico detras; arco del parabrisas, marco trasero del cristal y carriles del borde
-    cuerpo(S, [e for e in CAB_S if e[0] <= VIDRIO + 1e-6], 24, "cristal", "cab", BODY)
-    cuerpo(S, [e for e in CAB_S if e[0] >= VIDRIO - 1e-6], 24, "lomo", "carena", BODY)
-    cuerpo(S, DORSO_S, 20, "lomo", "dorso", BODY)
-    for s, r in ((PARABRISAS, .028), (VIDRIO, .022)):
-        P = arco(CAB_S, s, .006)
-        for a_, b_ in zip(P, P[1:]): tubo(S, a_, b_, r, "marco", 6, BODY, tapas=False)
+    cupula(S); toma(S)
+    # sensor infrarrojo PIRATE a la izquierda del parabrisas y carenado de la pertiga de repostaje a la derecha
+    x, h = .20, .695; tubo(S, (x, 2.04, h), (x, 2.055, h + .003), .03, "optica", 12, BODY, .05); tubo(S, (x, 2.055, h + .003), (x, 2.12, h + .012), .05, "optica", 12, BODY, .066, tapas=False)
+    tubo(S, (x, 2.12, h + .012), (x, 2.14, h + .012), .078, "marco", 12, BODY, .078); tubo(S, (x, 2.14, h + .012), (x + .02, 2.60, h + .08), .076, "gris", 12, BODY, .03)
+    L = [(s, -(ancho(FUS_S, s, .56) - .035), .56) for s in (2.36, 2.6, 2.95, 3.25, 3.45)]
+    for (s0, x0, z0), (s1, x1, z1), (r0, r1) in zip(L, L[1:], ((.01, .06), (.06, .078), (.078, .07), (.07, .01))): tubo(S, (x0, s0, z0), (x1, s1, z1), r0, "gris", 12, BODY, r1, tapas=False)
     for sx in (1, -1):
-        L = [(sx * (corte(CAB_E, s)[2] + .004), s, z + .012) for s, t_, z in CAB_P if s <= VIDRIO + .1]
-        for a_, b_ in zip(L, L[1:]): tubo(S, a_, b_, .022, "marco", 6, BODY, tapas=False)
-    # dentro: asiento eyectable (respaldo y reposacabezas) y visor del HUD, que se ven a traves del cristal pintado
-    # --- fuselaje: sensor infrarrojo PIRATE a la izquierda del parabrisas, carenado de la pertiga de repostaje a la derecha,
-    # tubos pitot y veletas en el morro, carenas de los canards, antenas de pala y cañon en la raiz del ala derecha
-    hz = corte(FUS_S, 2.95)[3]
-    tubo(S, (.30, 2.62, hz - .10), (.30, 2.82, hz - .03), .03, "gris", 12, BODY, .115); tubo(S, (.30, 2.82, hz - .03), (.30, 3.15, hz - .06), .115, "gris", 12, BODY, .06)
-    tubo(S, (.30, 2.80, hz + .02), (.30, 2.81, hz + .02), .085, "optica", 12, BODY, .085)
-    L = [(s, -(ancho(FUS_S, s, .58) - .03), .58) for s in (3.0, 3.35, 4.0, 4.8, 5.5, 5.9)]
-    for (s0, x0, z0), (s1, x1, z1), (r0, r1) in zip(L, L[1:], ((.02, .075), (.075, .095), (.095, .095), (.095, .08), (.08, .02))): tubo(S, (x0, s0, z0), (x1, s1, z1), r0, "gris", 12, BODY, r1)
-    for sx in (1, -1):
-        x = sx * (ancho(FUS_S, 1.85, .02) - .01)
-        tubo(S, (x, 1.85, .02), (x + sx * .035, 1.85, .02), .018, "oscuro", 6, BODY); tubo(S, (x + sx * .035, 1.86, .02), (x + sx * .035, 1.45, .02), .011, "claro", 6, BODY, .006)
-        x = sx * (ancho(FUS_S, 2.45, -.18) - .005); chapa(S, [(x, 2.40, -.18), (x + sx * .07, 2.36, -.18), (x + sx * .07, 2.30, -.18), (x, 2.48, -.18)], .012, (0, 0, 1), "oscuro", BODY)
-        r0 = CANARD[0]; tubo(S, (sx * .55, 2.85, .03), (sx * .58, 3.20, .03), .02, "gris", 10, BODY, .07); tubo(S, (sx * .58, 3.20, .03), (sx * .58, 4.65, .03), .07, "gris", 10, BODY, .05)
-    for s, h, alto in ((8.65, corte(DORSO_E, 8.75)[3], .20), (11.6, corte(DORSO_E, 11.7)[3], .14)):
-        chapa(S, [(0, s, h - .03), (0, s + .06, h + alto), (0, s + .16, h + alto), (0, s + .26, h - .03)], .02, (1, 0, 0), "oscuro", BODY)
-    for s, alto in ((6.4, .16), (9.6, .18)):
-        h = corte(FUS_S, s)[4]; chapa(S, [(0, s, h + .03), (0, s + .06, h - alto), (0, s + .15, h - alto), (0, s + .24, h + .03)], .02, (1, 0, 0), "oscuro", BODY)
-    x = -(ancho(FUS_S, 7.4, -.38) + .02); tubo(S, (x, 7.05, -.38), (x, 7.35, -.38), .02, "gris", 10, BODY, .085); tubo(S, (x, 7.35, -.38), (x, 8.3, -.38), .085, "gris", 10, BODY, .07)
-    tubo(S, (x, 7.18, -.38), (x, 7.19, -.38), .05, "motor", 10, BODY, .05)
-    # toma de aire: piel exterior con la boca inclinada, labio grueso, dos conductos que se oscurecen hacia el motor y placa central
-    E = suave(TOMA_E, .3); R = [anillo(e, 24) for e in E]; e0 = E[0]
-    inclina = lambda P, g=0: [(x, s + INCLINA * (z - e0[4]) / (e0[3] - e0[4]) + g, z) for x, s, z in P]
-    R[0] = inclina(R[0])
-    piel(S, R, E, "panza", "toma", BODY, kinds={"s": "gris", "i": "gris", "d": "gris"})
-    dentro = lambda k, g: [(x * k, s, e0[5] + (z - e0[5]) * k) for x, s, z in inclina(anillo(e0, 24), g)]
-    A, B, C = dentro(.93, .045), dentro(.90, .40), dentro(.84, .80)
-    for k in range(24):
-        j = (k + 1) % 24
-        cara(S, [R[0][k], R[0][j], A[j], A[k]], "labio", (0, 6.0, e0[5]), None, BODY)
-        cara(S, [A[k], A[j], B[j], B[k]], "conducto", (0, 6.0, e0[5]), "conducto_%d" % (k // 6), BODY)
-        cara(S, [B[k], B[j], C[j], C[k]], "conducto2", (0, 6.0, e0[5]), "conducto2_%d" % (k // 6), BODY)
-    cara(S, C, "motor", (0, 7.5, e0[5]), "boca", BODY)
-    zb, zt = e0[4] + .03, e0[3] - .03
-    chapa(S, [(0, 4.47 + .02, zb), (0, 4.47 + INCLINA + .02, zt), (0, 5.60, zt), (0, 5.60, zb)], .035, (1, 0, 0), "separador", BODY)
-    for k in range(12, 24): j = (k + 1) % 24; tubo(S, (R[0][k][0] * 1.01, R[0][k][1] - .012, R[0][k][2] - .008), (R[0][j][0] * 1.01, R[0][j][1] - .012, R[0][j][2] - .008), .032, "labio", 6, BODY, tapas=False)   # rampa variable
-    # rendija entre el fuselaje y el techo de la toma: placa oscura del desviador y sus dos tabiques
-    chapa(S, [(-.66, 4.80, -.545), (.66, 4.80, -.545), (.70, 6.30, -.545), (-.70, 6.30, -.545)], .03, (0, 0, 1), "oscuro", BODY)
-    for x in (-.40, .40): chapa(S, [(x, 4.85, -.52), (x, 6.2, -.52), (x, 6.2, -.58), (x, 4.95, -.58)], .03, (1, 0, 0), "oscuro", BODY)
-    # carenas de los actuadores de los canards, junto al techo de la toma, y bultos de antenas bajo el morro
-    for sx in (1, -1): chapa(S, [(sx * .66, 4.55, -.30), (sx * .66, 5.40, -.30), (sx * .66, 5.40, -.53), (sx * .66, 4.85, -.53)], .07, (1, 0, 0), "gris", BODY)
-    for s0, s1 in ((2.55, 2.85), (3.30, 3.55)): hb = corte(FUS_S, (s0 + s1) / 2)[4]; tubo(S, (0, s0, hb + .02), (0, s1, hb + .02), .045, "oscuro", 8, BODY, .045)
-    for sx in (1, -1):
-        ala(S, sx); barquilla(S, sx)
-        # canard
-        plano(S, [((sx * x, a, h), (sx * x, b, h), .045 * (b - a)) for x, a, b, h in CANARD], "ala", "canard_%d" % sx, (0, 0, 1), BODY, kinds={1: "ala", -1: "ala_inf"})
-        tobera(S, sx)
-    # deriva (al hueso de la cola): parte fija, timon separado por la charnela, punta de antenas mas oscura, y luces y descargadores arriba
-    hs = (FIN[0][0], .9, 1.4, 2.0, 2.5, PUNTA_FIN)
-    fij = [(f / CHARNELA, g) for f, g in PERFIL if f < CHARNELA] + [(1, gw(CHARNELA))]
-    tim = [(0, gw(CHARNELA) * .9)] + [((f - CHARNELA + .03) / (1 - CHARNELA + .03), g) for f, g in PERFIL if f > CHARNELA]
-    corda = lambda h, f: fin_at(h)[1] + f * (fin_at(h)[2] - fin_at(h)[1])
-    plano(S, [((0, fin_at(h)[1], h), (0, corda(h, CHARNELA), h), fin_at(h)[3]) for h in hs], "deriva", "deriva", (1, 0, 0), TAIL, perfil=fij)
-    plano(S, [((0, corda(h, CHARNELA) - .03, h), (0, fin_at(h)[2], h), fin_at(h)[3]) for h in (.9, 1.4, 2.0, 2.5, PUNTA_FIN)], "deriva", "timon", (1, 0, 0), TAIL, tapa=2, perfil=tim)
-    plano(S, [((0, corda(h, CHARNELA) - .03, h), (0, fin_at(h)[2], h), fin_at(h)[3]) for h in (FIN[0][0], .91)], "deriva", "raiz_timon", (1, 0, 0), TAIL, tapa=2, perfil=tim)
-    plano(S, [((0, fin_at(h)[1] - (.0 if h < 3.2 else .04), h), (0, fin_at(h)[2] + .03, h), fin_at(h)[3] * 1.05) for h in (PUNTA_FIN, 3.05, 3.2, FIN[1][0])], "punta_der", "punta_der", (1, 0, 0), TAIL, tapa=2)
-    hl = 3.12; tubo(S, (0, fin_at(hl)[2], hl), (0, fin_at(hl)[2] + .28, hl), .016, "oscuro", 6, TAIL)                       # antena de la punta, hacia atras
-    for h in (2.35, 2.75): tubo(S, (0, fin_at(h)[2] - .02, h), (0, fin_at(h)[2] + .10, h - .02), .006, "oscuro", 4, TAIL)  # descargadores
-    # toma de aire del intercambiador sobre su pedestal, delante de la deriva
-    tubo(S, (0, 9.55, .93), (0, 9.60, .93), .10, "oscuro", 12, BODY, .125); tubo(S, (0, 9.60, .93), (0, 11.0, .88), .125, "gris", 12, BODY, .10)
-    chapa(S, [(0, 9.75, .80), (0, 9.75, .88), (0, 11.0, .84), (0, 11.0, .76)], .10, (1, 0, 0), "gris", BODY)
-    # carena del paracaidas de frenado: tubo fino al pie del borde de salida de la deriva, con la tapa trasera redondeada, y carena entre las toberas
-    tubo(S, (0, 14.00, .60), (0, 14.40, .61), .02, "gris", 14, TAIL, .10); tubo(S, (0, 14.40, .61), (0, 15.42, .61), .10, "gris", 14, TAIL, .095)
-    for (s0, r0), (s1, r1) in (((15.42, .095), (15.52, .085)), ((15.52, .085), (15.58, .06)), ((15.58, .06), (15.61, .02))): tubo(S, (0, s0, .61), (0, s1, .61), r0, "tapa_par", 14, TAIL, r1, tapas=False)
-    tubo(S, (0, 13.80, -.40), (0, 14.95, -.30), .10, "gris", 12, BODY, .03)
-    cuerpo(S, suave([(14.30, 0, .40, .48, .05, .26, 2.2, -1, 2.3), (14.62, 0, .24, .38, .12, .24, 2.1, -1, 2.1), (14.85, 0, .08, .29, .18, .23, 2.0, -1, 2.0)], .12), 20, "gris", "cono", BODY, None, "gris")   # remate corto entre las toberas, bajo el paracaidas
+        # sondas de datos de aire alrededor de la junta del radomo
+        for w, s in ((-38, 2.20), (-66, 2.30)):
+            w = math.radians(w); e = corte(FUS_S, s); x, z = e[2] * math.cos(w), e[5] + (e[5] - e[4]) * math.sin(w); n = (sx * math.cos(w), 0, math.sin(w))
+            chapa(S, [(sx * x + n[0] * d, a, z + n[2] * d) for a, d in ((s, -.02), (s - .10, .10), (s - .02, .10), (s + .10, -.02))], .018, (-n[2], 0, n[0]), "oscuro", BODY)
+        # aletas de los costados, bajo la cabina
+        h = .325; r = lambda s: ancho(FUS_S, s, h) - .03
+        chapa(S, [(sx * r(4.41), 4.41, h - .01), (sx * (r(4.60) + .28), 4.60, h + .06), (sx * (r(5.22) + .26), 5.22, h + .06), (sx * r(5.50), 5.50, h - .01)], .026, (0, 0, 1), "gris", BODY, "aleta_%d" % sx)
+        # canard: anhedro, punta recortada y carenado del eje
+        plano(S, [((sx * x, a, z), (sx * x, b, z), .052 * (b - a)) for x, a, b, z in CANARD], "ala", "canard_%d" % sx, (0, 0, 1), BODY, kinds={1: "ala", -1: "ala_inf"})
+        x = sx * ancho(FUS_S, 3.05, .16); tubo(S, (x - sx * .06, 3.05, .165), (x + sx * .022, 3.05, .165), .15, "gris", 14, BODY, .05)
+        ala(S, sx); barquilla(S, sx); tobera(S, sx)
+    # luz anticolision del lomo y antena de la panza
+    h = corte(FUS_S, 9.28)[3]; tubo(S, (0, 9.28, h - .02), (0, 9.28, h + .03), .075, "gris", 10, BODY, .06); tubo(S, (0, 9.28, h + .03), (0, 9.28, h + .075), .055, "rojo", 10, BODY, .02)
+    chapa(S, [(0, 5.17, -.93), (0, 5.19, -1.31), (0, 5.35, -1.31), (0, 5.39, -.93)], .03, (1, 0, 0), "marco", BODY)
+    # toma del intercambiador: tubo sobre el lomo que se mete en la base de la deriva
+    E = [(11.20, 0, .122, 1.088, .846, .967, 2, -1, 2), (11.45, 0, .128, 1.09, .80, .955, 2.2, -1, 2), (11.9, 0, .132, 1.082, .74, .94, 2.4, -1, 2), (12.5, 0, .128, 1.062, .70, .92, 2.4, -1, 2), (12.98, 0, .10, 1.035, .69, .90, 2.4, -1, 2)]
+    cuerpo(S, E, 16, "gris", "inter", BODY, None, "gris", media=True); A, B = anillo(E[0], 16), anillo((11.24, 0, .10, 1.064, .868, .967, 2, -1, 2), 16)
+    for k in range(16): j = (k + 1) % 16; cara(S, [A[k], A[j], B[j], B[k]], "claro", (0, 12, .967), None, BODY)
+    cara(S, B, "negro", (0, 12, .967), None, BODY)
+    # deriva (al hueso de la cola): parte fija, timon con su junta y remate curvo
+    hs = (.60, 1.09, 1.6, 2.1, 2.6, FIN_T); Fr = .74
+    fij = [(f / Fr, g) for f, g in PERFIL if f < Fr] + [(1, gw(Fr))]; tim = [(0, gw(Fr) * .92)] + [((f - Fr) / (1 - Fr), g) for f, g in PERFIL if f > Fr + .01]
+    plano(S, [((0, FIN_A(h), h), (0, FIN_C(h), h), GRUESO_FIN(h)) for h in hs], "deriva", "deriva", (1, 0, 0), TAIL, tapa=2, perfil=fij)
+    plano(S, [((0, FIN_C(h) - .02, h), (0, FIN_S(h), h), GRUESO_FIN(h)) for h in (.70, 1.09, 1.6, 2.1, 2.6, FIN_T)], "deriva", "timon", (1, 0, 0), TAIL, tapa=2, perfil=tim)
+    plano(S, [((0, a, h), (0, b, h), g) for h, a, b, g in REMATE], "remate", "remate", (1, 0, 0), TAIL, tapa=2)
+    tubo(S, (0, 15.80, 3.12), (0, 15.95, 3.13), .02, "oscuro", 6, TAIL, .02)                       # luz de cola
+    # carena del paracaidas: es el final del fuselaje; detras sobresale la antena de guerra electronica y, entre las toberas, la aleta de cierre
+    tubo(S, (0, 14.70, .575), (0, 15.03, .582), .048, "claro", 10, BODY, .048); tubo(S, (0, 15.03, .582), (0, 15.10, .583), .048, "claro", 10, BODY, .015)
+    chapa(S, [(0, 14.70, .42), (0, 14.78, .40), (0, 14.80, .02), (0, 14.70, -.12), (0, 14.30, -.12), (0, 14.30, .3)], .05, (1, 0, 0), "claro", BODY)
     armas(S)
     return S
 
@@ -402,6 +398,7 @@ tono = lambda k, c=G1: tuple(int(min(255, v * k)) for v in c)
 COLOURS = {"gris": G1, "lomo": G2, "panza": G3, "ala": G2, "ala_inf": G3, "deriva": G1, "cristal": (96, 112, 124), "motor": (26, 27, 29), "labio": tono(1.05, G3), "conducto": (78, 82, 86), "conducto2": (40, 42, 45), "separador": tono(.85),
            "oscuro": (52, 54, 56), "hueco": (40, 42, 45), "radomo": tono(.93, G3), "marco": (98, 103, 108), "optica": (34, 40, 48), "claro": (176, 179, 178), "pod": tono(.88), "tobera0": (142, 138, 128), "tobera1": (80, 78, 76), "tobera2": (60, 54, 48), "quemador": (96, 70, 50), "deposito": tono(1.02, G3), "misil": (184, 188, 188), "banda0": (200, 160, 40), "banda1": (120, 76, 44), "cupula": (70, 84, 94), "tobera1b": (68, 66, 65), "tobera3": (44, 40, 36), "punta_der": tono(.86), "tapa_par": tono(.80)}
 COLOURS.update({k + "_top": v for k, v in list(COLOURS.items())})
+COLOURS.update({"rojo": (150, 40, 36), "loseta": (190, 190, 184), "aro": (150, 146, 136), "negro": (18, 19, 20), "remate": (172, 175, 166)})
 PLAIN, GRIME = set(COLOURS), 0.3
 
 def extra(img, d, charts, density, to_px):
@@ -413,7 +410,7 @@ def extra(img, d, charts, density, to_px):
     img.paste(lona.resize(img.size, Image.BOX))
 
 def pinta(lona, charts, density, to_px):
-    D = ImageDraw.Draw(lona); u = density * M; ch = {c["key"]: c for c in charts if isinstance(c["key"], str)}; lw = max(2, round(.010 * u)); JU = tono(.80); NE = (24, 25, 27)
+    D = ImageDraw.Draw(lona); u = density * M; ch = {c["key"]: c for c in charts if isinstance(c["key"], str)}; lw = max(2, round(.010 * u)); JU = tono(.80); NE = (24, 25, 27); CR = (212, 208, 178)
     estado = {}
     def cierra():
         """Lo pintado en una pieza no sale de ella: fuera de su contorno se recupera lo que habia."""
@@ -423,136 +420,141 @@ def pinta(lona, charts, density, to_px):
         for P in X: P = [(a - x0, b - y0) for a, b in P]; e.polygon(P, fill=255); e.line(P + P[:1], fill=255, width=5)
         antes.paste(lona.crop((x0, y0, x1, y1)), (x0, y0), m); lona.paste(antes)
     def en(key, sobre):
-        """Pinta en la pieza key; sobre(s, h) o sobre(x, s) da el punto en metros."""
+        """Pinta en la pieza key; sobre(a, b) da el punto en metros."""
         cierra(); c = ch[key]; estado.update(c=c, antes=lona.copy()); return lambda *a: to_px(c, Q(*sobre(*a)))
-    def costado(lado): return lambda s, h: (lado * ancho(FUS_S, s, h), s, h)
-    def rotulo(q, a, b, txt, alto, col, lado, fina=False):
-        """Texto que se lee bien en los dos costados: en el izquierdo avanza hacia la cola y en el derecho hacia el morro."""
-        f = ImageFont.truetype(FINA if fina and os.path.exists(FINA) else sg.FONT, 96); x0, y0, x1, y1 = f.getbbox(txt); im = Image.new("L", (x1 - x0 + 8, y1 - y0 + 8), 0); ImageDraw.Draw(im).text((4 - x0, 4 - y0), txt, fill=255, font=f)
-        k = alto / (y1 - y0); P0 = np.array(q(a, b)); U = (np.array(q(a + lado, b)) - P0); V = (np.array(q(a, b + 1)) - P0)
-        A = np.stack([U * k, -V * k], 1); c0 = np.array(im.size) / 2; Ai = np.linalg.inv(A)
-        C = [P0 + A @ (np.array(p) - c0) for p in ((0, 0), (im.width, 0), (0, im.height), (im.width, im.height))]; X0, Y0 = np.floor(np.min(C, 0)).astype(int); X1, Y1 = np.ceil(np.max(C, 0)).astype(int)
-        o = Ai @ (np.array([X0, Y0]) - P0) + c0; m = im.transform((X1 - X0, Y1 - Y0), Image.AFFINE, (Ai[0, 0], Ai[0, 1], o[0], Ai[1, 0], Ai[1, 1], o[1]), Image.BICUBIC)
-        lona.paste(Image.new("RGB", m.size, col), (int(X0), int(Y0)), m)
-    def disco(q, a, b, r, col):
-        D.polygon([q(a + r * math.cos(t), b + r * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 48)], fill=col)
+    def varias(pre, sobre):
+        for k in [k for k in ch if k == pre or k.startswith(pre + ":")]: yield en(k, sobre)
+    def poli(q, P, col): D.polygon([q(*p) for p in P], fill=col)
+    def linea(q, P, col=JU, w=1): D.line([q(*p) for p in P], fill=col, width=max(1, int(lw * w)), joint="curve")
+    def marco(q, s0, s1, h0, h1, col=JU, w=1): linea(q, [(s0, h0), (s1, h0), (s1, h1), (s0, h1), (s0, h0)], col, w)
+    def disco(q, a, b, r, col): poli(q, [(a + r * math.cos(t), b + r * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 48)], col)
     def escarapela(q, a, b, r):
         for k, col in ((1, (168, 32, 38)), (.70, (230, 176, 40)), (.34, (168, 32, 38))): disco(q, a, b, r * k, col)
-    def linea(P, col=JU, w=1): D.line(P, fill=col, width=max(1, int(lw * w)))
-    # --- costados del fuselaje: radomo, junta del radomo, numeral del Ala 11 y escarapela de la cola
-    for lado, z in ((1, "i"), (-1, "d")):
-        q = en("fus_" + z, costado(lado))
-        D.polygon([q(-.1, .6), q(RADOMO, .6), q(RADOMO, -.6), q(-.1, -.6)], fill=(166, 170, 172)); linea([q(RADOMO, .5), q(RADOMO, -.5)], NE, 1.2)
-        for s in (3.0, 4.4, 6.1, 8.0, 10.2, 12.4): linea([q(s, .75), q(s, -.55)])
-        rotulo(q, 5.05, .30, "11-41", .22, NE, lado, fina=True)
-        escarapela(q, 12.9, .10, .24)
-    for z in ("s", "b"):
-        for k in [k for k in ch if k.startswith("fus_" + z + ":")]:
-            q = en(k, lambda x, s: (x, s, ancho(FUS_S, s, 0) * 0 + (FUS_S[min(len(FUS_S) - 1, sum(e[0] <= s for e in FUS_S))][3 if z == "s" else 4])))
-            D.polygon([q(-.7, -.1), q(.7, -.1), q(.7, RADOMO), q(-.7, RADOMO)], fill=(166, 170, 172)); linea([q(-.6, RADOMO), q(.6, RADOMO)], NE, 1.2)
-    # --- cupula: cristal con reflejos; dentro, el borde de la cabina, el panel, el HUD y el asiento eyectable
-    alto = lambda E, s, k=3: corte(E, s)[k]
-    for lado, z in ((1, "i"), (-1, "d")):
-        q = en("cab_" + z, lambda s, h: (lado * ancho(CAB_S, s, h), s, h))
-        for s0 in np.arange(3.0, VIDRIO, .05):
-            zb = alto(CAB_S, s0, 5); D.polygon([q(s0, zb - .2), q(s0 + .06, zb - .2), q(s0 + .06, zb + .13), q(s0, zb + .13)], fill=(30, 34, 40))      # borde interior de la cabina
-        D.polygon([q(3.62, .70), q(4.30, .74), q(4.30, .80), q(3.95, .82), q(3.66, .76)], fill=(34, 37, 42))                                 # visera del panel
-        D.polygon([q(3.88, .80), q(3.98, .80), q(3.95, .92), q(3.86, .91)], fill=(84, 108, 96))                                             # cristal del HUD
-        D.polygon([q(5.55, .76), q(5.92, .76), q(6.00, .98), q(5.90, 1.04), q(5.72, 1.03), q(5.66, .88)], fill=(58, 62, 68))              # asiento: respaldo y reposacabezas
-        for k in range(3): D.line([q(4.5 + .4 * k, 1.12), q(4.2 + .4 * k, .86)], fill=(118, 132, 142), width=max(1, int(.02 * u)))         # reflejo
-    for k in [k for k in ch if k.startswith("cab_s:")]:
-        q = en(k, lambda x, s: (x, s, alto(CAB_S, s)))
-        D.polygon([q(-.38, 3.62), q(.38, 3.62), q(.38, 4.25), q(-.38, 4.25)], fill=(34, 37, 42)); D.polygon([q(-.10, 3.88), q(.10, 3.88), q(.10, 3.98), q(-.10, 3.98)], fill=(84, 108, 96))
-        D.polygon([q(-.24, 5.55), q(.24, 5.55), q(.22, 6.02), q(-.22, 6.02)], fill=(58, 62, 68))
-        for k2 in range(3): D.line([q(-.35, 4.5 + .4 * k2), q(.35, 4.8 + .4 * k2)], fill=(118, 132, 142), width=max(1, int(.02 * u)))
-    # --- fuselaje: paneles, luces de formacion, triangulo de rescate, puertas y huecos de los misiles semiencastrados
-    VE = (196, 214, 150)
-    for lado, z in ((1, "i"), (-1, "d")):
-        q = en("fus_" + z, costado(lado))
-        for s, h0, h1 in ((3.25, .55, -.45), (4.95, .60, -.52), (7.30, .78, -.70), (9.6, .78, -.30), (11.7, .74, -.30)): linea([q(s, h0), q(s, h1)])
-        linea([q(2.4, .02), q(4.8, .05), q(7.2, .10)], tono(.82)); linea([q(5.0, .58), q(9.0, .62), q(13.5, .50)])                            # chaflan del morro y linea del lomo
-        for s0, s1, h0, h1, k in ((7.2, 8.4, .05, .45, .97), (9.8, 11.2, -.25, .20, 1.03), (11.6, 12.6, .20, .55, .96), (3.6, 4.6, -.35, -.05, 1.03)):     # paneles de tono distinto
-            D.polygon([q(s0, h0), q(s1, h0), q(s1, h1), q(s0, h1)], fill=tono(k))
-        for s0 in (8.3, 9.05, 9.8, 10.55):                                                                                    # puertas de servicio del costado
-            P = [q(s0, -.58), q(s0 + .48, -.58), q(s0 + .48, -.30), q(s0, -.30)]; linea(P + P[:1], tono(.72), 1.1); remaches_ = None
-        for s0, s1, h0, h1 in ((3.40, 4.80, .14, .48), (5.10, 6.15, -.20, .36), (7.5, 9.2, .18, .55), (10.0, 11.5, .10, .52), (12.0, 13.4, -.25, .02)):
-            P = [q(s0, h0), q(s1, h0), q(s1, h1), q(s0, h1)]; linea(P + P[:1], tono(.82))
-        D.polygon([q(4.55, -.30), q(5.15, -.30), q(5.15, -.24), q(4.55, -.24)], fill=VE); D.polygon([q(10.4, .58), q(11.0, .58), q(11.0, .64), q(10.4, .64)], fill=VE)   # luces de formacion
-        a_, b_ = 6.55, .42; D.polygon([q(a_ - .12, b_ + .10), q(a_ + .12, b_ + .10), q(a_, b_ - .10)], fill=(186, 36, 34)); D.polygon([q(a_ - .06, b_ + .06), q(a_ + .06, b_ + .06), q(a_, b_ - .04)], fill=(230, 230, 226))
-    for k in [k for k in ch if k.startswith("fus_s:")]:
-        q = en(k, lambda x, s: (x, s, alto(FUS_S, s)))
-        for s in (9.6, 11.7, 13.2): linea([q(-.9, s), q(-.32, s)]); linea([q(.32, s), q(.9, s)])
-    for k in [k for k in ch if k.startswith("dorso_s:")]:
-        q = en(k, lambda x, s: (x, s, alto(DORSO_S, s)))
-        P = [q(-.21, 7.65), q(.21, 7.65), q(.23, 8.55), q(-.23, 8.55)]; D.polygon(P, fill=tono(.97, G2)); linea(P + P[:1], tono(.70), 1.2)      # aerofreno dorsal
-        for s in (9.3, 10.4, 12.0, 13.4): linea([q(-.25, s), q(.25, s)])
-    for k in [k for k in ch if k.startswith("fus_b:") or k.startswith("toma_b:")]:
-        E = FUS_S if k.startswith("fus") else suave(TOMA_E, .3); q = en(k, lambda x, s, E=E: (x, s, corte(E, s)[4]))
-        for sx in (1, -1):
-            for s0 in (7.35, 11.15):                                                                                                     # huecos de los misiles del fuselaje
-                P = [q(sx * .40, s0), q(sx * .64, s0), q(sx * .64, s0 + 3.75), q(sx * .40, s0 + 3.75)]; D.polygon(P, fill=tono(.86, G3)); linea(P + P[:1], tono(.70), 1.2)
-        P = [q(-.22, 5.55), q(.22, 5.55), q(.22, 7.45), q(-.22, 7.45)]; linea(P + P[:1], tono(.70), 1.2); linea([q(0, 5.55), q(0, 7.45)], tono(.70))     # puertas del tren de morro
-        D.polygon([q(.08 * math.cos(w), 9.7 + .08 * math.sin(w)) for w in np.linspace(0, 6.28, 16)], fill=(150, 40, 36))                                                                       # luz anticolision
-    # --- morro: tiras pararrayos del radomo y anillo del eje de los canards
-    for lado, z in ((1, "i"), (-1, "d")):
-        q = en("fus_" + z, costado(lado))
-        for h in (.18, -.18): linea([q(.35, h * .3), q(RADOMO - .05, h)], tono(.86), .8)
-        disco(q, 3.80, .03, .16, tono(.86)); disco(q, 3.80, .03, .13, tono(1.0, G1)); disco(q, 3.80, .03, .03, tono(.75))
-    # --- canards: borde de ataque y eje de giro
+    def cifras(q, s0, h0, alto, txt, lado, an=.80, hueco=.24, grueso=.15, col=NE):
+        """Numeral y matricula de trazo recto con las esquinas cortadas. s0 = extremo delantero; lado 1 lee de proa a popa y -1 al reves."""
+        T = {"4": [[(.76, 0), (.76, 1), (0, .30), (0, .26), (1, .26)]], "1": [[(0, .80), (.72, 1), (.72, 0)]], "6": [[(1, .84), (1, .9), (.88, 1), (.12, 1), (0, .9), (0, .1), (.12, 0), (.88, 0), (1, .1), (1, .45), (.88, .55), (0, .55)]],
+             "C": [[(1, .8), (1, .9), (.88, 1), (.12, 1), (0, .9), (0, .1), (.12, 0), (.88, 0), (1, .1), (1, .2)]], "-": [[(0, .5), (1, .5)]], ".": [[(.5, 0), (.5, .12)]]}
+        W = {"1": .36 * an / .8, ".": grueso, "-": .38 * an / .8}; tot = sum(W.get(c, an) for c in txt) + hueco * (len(txt) - 1); x0 = 0; w = max(2, int(grueso * alto * u))
+        for c in txt:
+            a = W.get(c, an); m = grueso / 2 if c not in ".-" else 0
+            for L in T[c]:
+                P = [];
+                for x, y in L: e = (x0 + m + x * (a - 2 * m)) * alto; P.append((s0 + (e if lado > 0 else tot * alto - e), h0 + (grueso / 2 + y * (1 - grueso)) * alto))
+                D.line([q(*p) for p in P], fill=col, width=w, joint="curve")
+            x0 += a + hueco
+    LADOS = ((1, "i"), (-1, "d")); piel_f = lambda lado: lambda s, h: (lado * ancho(FUS_S, s, h), s, h)
+    def piel_g(sx):
+        E = suave(GONDOLA(sx), .45); return lambda s, h: (E[0][1] * 0 + corte(E, s)[1] + sx * ancho(E, s, h), s, h)
+    # --- costados del fuselaje
+    for lado, z in LADOS:
+        q = en("fus_" + z, piel_f(lado))
+        poli(q, [(-.1, .7), (RADOMO, .7), (RADOMO, -.5), (-.1, -.5)], (168, 172, 172)); linea(q, [(RADOMO, .62), (RADOMO + .05, .2), (RADOMO, -.28)], NE, 1.1)      # radomo, algo mas claro, y su junta
+        poli(q, [(-.1, .1), (.06, .1), (.06, -.1), (-.1, -.1)], (190, 176, 120)); linea(q, [(1.10, .06), (1.95, .11)], tono(.95), .8)                         # punta metalica y tira pararrayos
+        disco(q, 2.17, .36, .035, (120, 124, 126))                                                                                                                # sonda de temperatura
+        for s, a, b in ((2.95, .74, -.22), (4.05, .78, -.2), (5.62, .95, -.2), (7.3, .92, -.45), (9.0, .85, -.4), (10.4, .8, -.4)): linea(q, [(s, a), (s, b)])
+        for h0, h1, s0, s1 in ((.20, .24, 2.2, 4.3), (.70, .66, 5.7, 11.6), (.16, .12, 6.6, 11.8)): linea(q, [(s0, h0), (s1, h1)], tono(.84))
+        for s0, s1, h0, h1, k in ((6.7, 7.9, .20, .60, .97), (8.1, 8.9, -.05, .55, 1.03), (9.2, 10.3, .20, .62, .97), (10.5, 11.5, -.20, .10, 1.03), (2.4, 2.9, -.12, .15, 1.03)): poli(q, [(s0, h0), (s1, h0), (s1, h1), (s0, h1)], tono(k)); marco(q, s0, s1, h0, h1, tono(.86))
+        poli(q, [(4.44, .485), (5.46, .485), (5.46, .575), (4.44, .575)], tono(.84))
+        for k in range(3): poli(q, [(4.465 + .33 * k, .505), (4.775 + .33 * k, .505), (4.775 + .33 * k, .555), (4.465 + .33 * k, .555)], CR)                  # luces de formacion
+        for r_, col in ((.075, (176, 40, 38)), (.035, (226, 224, 218))): poli(q, [(4.18 - r_, .64 + r_ * .8), (4.18 + r_, .64 + r_ * .8), (4.18, .64 - r_)], col)      # triangulo del asiento
+        for k in range(10):                                                                                                                                          # rejilla de ventilacion
+            for j in range(3): a, b = 5.83 + .052 * k, -.19 + .062 * j; poli(q, [(a, b), (a + .024, b), (a + .030, b + .042), (a + .006, b + .042)], (52, 55, 58))
+        cifras(q, 5.51, .305, .285, "11-41", lado)
+    for pre in ("fus_i", "gond_1_i", "gond_1_s", "fus_d", "gond_-1_d", "gond_-1_s"):                                                                                 # junta oscura detras del ala y escarapela de la cola
+        sx = 1 if pre in ("fus_i",) or "_1_" in pre else -1
+        for q in varias(pre, piel_f(sx) if pre.startswith("fus") else piel_g(sx)):
+            linea(q, [(11.80, .60), (11.86, .45), (11.93, .24), (11.98, .02), (12.0, -.14)], NE, 1.6)
+            if pre.startswith("gond"): escarapela(q, 12.86, .19, .185)
+    # --- lomo: radomo, aerofreno y juntas
+    for q in varias("fus_s", lambda x, s: (x, s, corte(FUS_S, s)[3])):
+        poli(q, [(-.7, -.1), (.7, -.1), (.7, RADOMO), (-.7, RADOMO)], (168, 172, 172)); linea(q, [(-.6, RADOMO), (.6, RADOMO)], NE, 1.1); poli(q, [(-.1, -.1), (.1, -.1), (.1, .06), (-.1, .06)], (190, 176, 120))
+        linea(q, [(-.30, 6.75), (-.36, 8.35), (.36, 8.35), (.30, 6.75), (-.30, 6.75)], tono(.72), 1.2)                                                       # aerofreno
+        linea(q, [(-.16, 6.12), (-.30, 6.45), (.30, 6.45), (.16, 6.12)], tono(.80))
+        for s in (9.05, 10.5): linea(q, [(-.9, s), (.9, s)], tono(.82))
+    # --- panza y toma
+    for q in varias("fus_b", lambda x, s: (x, s, corte(FUS_S, s)[4])):
+        poli(q, [(-.7, -.1), (.7, -.1), (.7, RADOMO), (-.7, RADOMO)], (168, 172, 172)); linea(q, [(-.6, RADOMO), (.6, RADOMO)], NE, 1.1)
+        for sx in (1, -1): marco(q, *(sorted((sx * .12, sx * .62))), 8.6, 10.6, tono(.76))
+        for s in (7.6, 11.0): linea(q, [(-.9, s), (.9, s)], tono(.80))
+    for q in varias("toma_b", lambda x, s: (x, s, -.95)):
+        marco(q, -.20, .20, 5.65, 6.95, tono(.72), 1.2); linea(q, [(0, 5.65), (0, 6.95)], tono(.72)); linea(q, [(-.85, 5.0), (.85, 5.0)], tono(.74), 1.2)            # puertas del tren y charnela del labio movil
+        for sx in (1, -1): poli(q, [(sx * .35, 5.9), (sx * .42, 5.9), (sx * .42, 6.1), (sx * .35, 6.1)], (60, 63, 66))
+    for lado, z in LADOS:
+        q = en("toma_" + z, lambda s, h, lado=lado: (lado * .87, s, h))
+        poli(q, [(4.93, -.43), (5.46, -.37), (5.46, -.33), (4.93, -.39)], (196, 170, 84)); poli(q, [(4.95, -.425), (5.18, -.40), (5.18, -.365), (4.95, -.385)], (170, 70, 56))            # aviso de la toma
+        linea(q, [(5.62, -.24), (5.62, -.78)], tono(.80)); marco(q, 5.75, 6.35, -.70, -.45, tono(.84))
+        linea(q, [(4.875, -.24), (4.875, -.78)], (176, 178, 176), 2.0)                                                                                             # canto claro del labio
+    # --- cabina: borde interior, panel, visor y asiento eyectable, que se ven a traves del cristal pintado
+    for lado, z in LADOS:
+        q = en("cab_" + z, lambda s, h, lado=lado: (lado * .46, s, h)); sill = lambda s: interp(CAB_BORDE, s, 2)
+        poli(q, [(2.3, .70)] + [(s, sill(s) + (.05 if s < 3.0 else .10)) for s in np.arange(2.3, 6.05, .1)] + [(6.04, .7)], (34, 38, 43))
+        poli(q, [(2.72, .80), (3.40, .80), (3.40, 1.00), (3.20, 1.05), (2.85, .93)], (30, 33, 38)); poli(q, [(3.22, 1.04), (3.34, 1.04), (3.22, 1.22), (3.12, 1.20)], (84, 108, 96))
+        poli(q, [(4.10, .84), (4.46, .84), (4.74, 1.36), (4.66, 1.42), (4.42, 1.40), (4.36, 1.18)], (52, 56, 62)); poli(q, [(4.46, 1.24), (4.62, 1.22), (4.70, 1.36), (4.52, 1.38)], (36, 39, 44))
+        poli(q, [(5.0, .9), (5.0, 1.02), (5.3, 1.05), (5.6, 1.10), (5.6, .95)], (44, 48, 54))
+        for k in range(2): linea(q, [(3.85 - .5 * k, 1.36 - .16 * k), (4.35 - .5 * k, 1.02 - .1 * k)], (122, 136, 146), 2)
+    for q in varias("cab_s", lambda x, s: (x, s, interp(CAB_TECHO, s, 1))):
+        poli(q, [(-.34, 2.75), (.34, 2.75), (.38, 3.38), (-.38, 3.38)], (34, 38, 43)); poli(q, [(-.11, 3.14), (.11, 3.14), (.11, 3.24), (-.11, 3.24)], (84, 108, 96)); poli(q, [(-.23, 4.36), (.23, 4.36), (.21, 4.74), (-.21, 4.74)], (52, 56, 62)); poli(q, [(-.13, 4.5), (.13, 4.5), (.13, 4.72), (-.13, 4.72)], (34, 38, 43))
+        for k in range(2): linea(q, [(-.30, 3.8 + .8 * k), (.05, 4.0 + .8 * k)], (122, 136, 146), 2)
+    # --- gondolas y carcasa de los motores
+    for sx in (1, -1):
+        z = "i" if sx > 0 else "d"
+        for q in varias("gond_%d_%s" % (sx, z), piel_g(sx)):
+            linea(q, [(12.35, .5), (12.35, -.6)], tono(.80)); disco(q, 13.13, -.15, .045, (170, 60, 52)); disco(q, 13.13, -.15, .028, tono(1.0))
+        q = en("loseta_%d" % sx, lambda a, s: (sx * TOBERA[0] + .49 * math.cos(a), s, TOBERA[1] + .49 * math.sin(a)))
+        for k in range(24): linea(q, [(2 * math.pi * k / 24, 13.44), (2 * math.pi * k / 24, 13.7)], (150, 152, 148), .8)
+        q = en("casco_%d" % sx, lambda a, s: (sx * TOBERA[0] + .47 * math.cos(a), s, TOBERA[1] + .47 * math.sin(a)))
+        for a in np.linspace(0, 2 * math.pi, 9)[:-1]: linea(q, [(a, 13.7), (a, 14.19)], (112, 106, 96), .8)
+        for k in range(12):
+            if "pet%d_%d" % (sx, k) in ch:
+                w = 2 * math.pi * (k + .5) / 12; q = en("pet%d_%d" % (sx, k), lambda a, s, w=w: (sx * TOBERA[0] + .42 * math.cos(w + a), s, TOBERA[1] + .42 * math.sin(w + a)))
+                poli(q, [(-.3, 14.25), (.3, 14.25), (.3, 14.42), (-.3, 14.42)], (92, 88, 82)); poli(q, [(-.3, 14.68), (.3, 14.68), (.3, 14.82), (-.3, 14.82)], (62, 59, 56))
+    # --- alas: slats, flaperones, largueros y escarapelas (arriba solo en la izquierda y abajo solo en la derecha, como en las fotos)
+    OSC = (58, 61, 64)
     for sx in (1, -1):
         for lado in (1, -1):
-            q = en("canard_%d_%d" % (sx, lado), lambda x, s: (x, s, 0))
-            r, p_ = CANARD[0], CANARD[-1]
-            linea([q(sx * r[0], r[1] + .10), q(sx * p_[0], p_[1] + .06)], tono(.84), 1.0)
-            linea([q(sx * (r[0] + .02), 3.80), q(sx * (p_[0] - .05), 4.85)], tono(.86), .8)
-    # --- toma: junta de la rampa variable y paneles del canal
-    for lado, z in ((1, "i"), (-1, "d")):
-        q = en("toma_" + z, lambda s, h, lado=lado: (lado * ancho(suave(TOMA_E, .3), s, h), s, h))
-        linea([q(5.05, -.62), q(4.70, -1.05)], tono(.78), 1.0); linea([q(6.6, -.6), q(6.6, -1.1)]); linea([q(5.2, -.95), q(8.0, -.95)], tono(.84))
-    # --- gondolas de los motores: paneles y chapa de titanio recalentada hacia las toberas
-    for sx in (1, -1):
-        E = suave(GONDOLA(sx), .3)
-        for z in ("i", "d", "b:5"):
-            if "gond_%d_%s" % (sx, z) not in ch: continue
-            lado = 1 if z == "i" else -1
-            q = en("gond_%d_%s" % (sx, z), (lambda s, hh, E=E, lado=lado: (E[0][1] + lado * ancho(E, s, hh), s, hh)) if z != "b:5" else (lambda xx, s, E=E: (xx, s, corte(E, s)[4])))
-            if z == "b:5":
-                for s0, col in ((13.6, tono(.92, G3)), (14.1, (128, 124, 116))): D.polygon([q(sx * .0, s0), q(sx * 1.0, s0), q(sx * 1.0, 14.6), q(sx * .0, 14.6)], fill=col)
-                continue
-            for s0, col in ((13.6, tono(.92)), (14.1, (128, 124, 116))): D.polygon([q(s0, .3), q(14.6, .3), q(14.6, -.9), q(s0, -.9)], fill=col)
-            for s in (13.6, 14.1): linea([q(s, .3), q(s, -.9)], tono(.68))
-            linea([q(14.1, -.33), q(14.58, -.33)], tono(.75))
-    # --- alas: largueros y costillas del cajon
-    def sup(x, s, lado):
-        xa = abs(x); a_, b_ = borde(xa); f = (s - a_) / (b_ - a_); return (x, s, media(xa, f) + lado * gw(min(1, max(0, f))) * (.050 - .014 * (xa - .9) / (PUNTA - .9)) * (b_ - a_))
-    for sx in (1, -1):
-        for lado in (1, -1):
-            q = en("ala_%d_%d" % (sx, lado), lambda x, s, lado=lado: sup(x, s, lado))
-            pf = lambda x, f: q(sx * x, borde(x)[0] + f * (borde(x)[1] - borde(x)[0]))
-            for f in (.30, .55): linea([pf(1.0, f), pf(5.1, f)], tono(.84))
-            for x in (2.4, 3.46, 4.4): linea([pf(x, .14), pf(x, .74)], tono(.84))
-            if lado > 0: linea([pf(1.2, .65), pf(2.8, .65)], tono(.9, G2), 2.5)
-            for x0, x1, f0, f1, k in ((1.2, 2.2, .20, .45, .97), (2.6, 3.4, .45, .70, 1.03), (4.5, 5.0, .20, .55, .97)):
-                D.polygon([pf(x0, f0), pf(x1, f0), pf(x1, f1), pf(x0, f1)], fill=tono(k, G2 if lado > 0 else G3))                                                   # banda de paso junto al fuselaje
-    # --- alas: escarapelas arriba y abajo
-    for sx in (1, -1):
-        for lado in (1, -1):
-            x = 4.00; q = en("ala_%d_%d" % (sx, lado), lambda x, s: (x, s, ALA(abs(x))))
-            escarapela(q, sx * x, 11.85, .30)
-    # --- deriva: Cruz de San Andres en la punta, emblema y matricula C.16-41
+            C_ = G2 if lado > 0 else G3; sobre = lambda x, s, sx=sx, lado=lado: (sx * x, s, piel_ala(x, s, lado))
+            for pre in ("raiz_%d_%d" % (sx, lado), "ala_%d_%d" % (sx, lado)):
+                if pre not in ch: continue
+                q = en(pre, sobre); a = lambda x: borde(x)[0]; t = lambda x: borde(x)[1]
+                for x0, x1, f0, f1, k in ((2.1, 2.9, .22, .48, .97), (3.1, 3.8, .45, .75, 1.03), (4.1, 4.9, .25, .55, .97), (1.3, 1.85, .40, .60, 1.03)):
+                    g = lambda x, f: (x, a(x) + .3 + f * (charnela(x) - a(x) - .3)); poli(q, [g(x0, f0), g(x1, f0), g(x1, f1), g(x0, f1)], tono(k, C_))
+                for f in (.30, .62): linea(q, [(x, a(x) + .3 + f * (charnela(x) - a(x) - .3)) for x in (1.2, SLAT0 - .01, SLAT0 + .01, 5.1)], tono(.86, C_))
+                for x in (2.45, 3.3, 4.2): linea(q, [(x, a(x) + .34), (x, charnela(x) - .04)], tono(.86, C_))
+                linea(q, [(x, a(x) + .31) for x in (SLAT0, 3.4, 5.02)], OSC, 1.3); linea(q, [(3.40, a(3.40)), (3.40, a(3.40) + .31)], OSC); linea(q, [(5.02, a(5.02)), (5.02, a(5.02) + .31)], OSC)       # slats
+                linea(q, [(x, charnela(x)) for x in (1.38, 5.02)], OSC, 1.5)                                                                                       # flaperones
+                for x in (1.38, 3.22, 5.02): linea(q, [(x, charnela(x)), (x, t(x))], OSC, 1.2)
+                if (sx, lado) in ((1, 1), (-1, -1)): escarapela(q, 4.12, 11.50, .185)
+        for lado in (1, -1):                                                                                                                                      # canards
+            q = en("canard_%d_%d" % (sx, lado), lambda x, s, sx=sx: (sx * x, s, 0)); A_, B_ = CANARD[0], CANARD[-1]
+            linea(q, [(A_[0], A_[1] + .14), (B_[0], B_[1] + .05)], tono(.86)); linea(q, [(A_[0], A_[2] - .16), (B_[0], B_[2] - .06)], tono(.86)); linea(q, [(1.80, 3.55), (1.80, 4.2)], tono(.86))
+        for k in ("pod_%d_0" % sx,):
+            if k in ch:
+                q = en(k, lambda s, h, sx=sx: (sx * 5.45, s, h))
+                for s in (12.05, 12.32): poli(q, [(s, -.24), (s + .18, -.23), (s + .18, -.18), (s, -.19)], CR)
+                disco(q, 11.75, -.30, .035, (170, 50, 46))
+    # --- toma del intercambiador: junta con su filo claro
+    for lado, z in LADOS:
+        q = en("inter_" + z, lambda s, h, lado=lado: (lado * .12, s, h)); linea(q, [(12.44, 1.06), (12.42, .74)], CR, 1.6); linea(q, [(12.475, 1.06), (12.455, .70)], NE, 2.2)
+    # --- deriva: junta del timon, tiras de luz del borde de ataque, toro, matricula, emblema del Ala 11 y Cruz de San Andres
     for lado in (1, -1):
-        q = en("timon_%d" % lado, lambda s, h: (lado * .02, s, h))
-        g = .17; a, b = 14.86, 2.60
-        D.polygon([q(a - g, b - g), q(a + g, b - g), q(a + g, b + g), q(a - g, b + g)], fill=(228, 228, 224))
-        for e in (1, -1): D.polygon([q(a - g * .85, b - e * g * .85 - .03), q(a - g * .85, b - e * g * .85 + .03), q(a + g * .85, b + e * g * .85 + .03), q(a + g * .85, b + e * g * .85 - .03)], fill=NE)
-        q = en("deriva_%d" % lado, lambda s, h: (lado * .02, s, h))
-        hb = lambda h: (fin_at(h)[1] + CHARNELA * (fin_at(h)[2] - fin_at(h)[1]), h)
-        linea([q(*hb(.9)), q(*hb(PUNTA_FIN))], (40, 42, 45), 1.6); linea([q(hb(.9)[0] - .04, .9), q(hb(PUNTA_FIN)[0] - .04, PUNTA_FIN)], (206, 208, 204), 1.8)   # charnela del timon con su tira clara
-        # emblema del Ala 11 (simplificado): circulo de linea fina con tres aves en negro, abajo y delante
-        a, b, r = 12.55, 1.30, .30
-        disco(q, a, b, r, NE); disco(q, a, b, r - .025, tono(1.0))
-        for da, db, e in ((-.10, .08, .9), (.04, -.02, 1.0), (-.04, -.12, .8)):
-            k = .11 * e; D.polygon([q(a + da - k, b + db + k * .35), q(a + da, b + db - k * .15), q(a + da + k, b + db + k * .45), q(a + da + k * .15, b + db - k * .45), q(a + da - k * .2, b + db - k * .4)], fill=NE)
-        D.polygon([q(14.02, 2.47), q(14.10, 2.62), q(14.13, 2.55), q(14.20, 2.66), q(14.22, 2.47)], fill=NE)              # emblema pequeño junto a la cruz
-        rotulo(q, 13.55, 2.12, "C.16-41", .17, NE, lado, fina=True)
+        q = en("timon_%d" % lado, lambda s, h, lado=lado: (lado * .02, s, h)); K = lambda h, d=0: (FIN_C(h) + d, h)
+        linea(q, [K(.70, -.02), K(FIN_T, -.02)], (58, 60, 62), 2.4)
+        P = [(FIN_C(3.03) + .015, 3.03), (FIN_S(3.03) + .02, 3.03), (FIN_S(2.77) + .02, 2.77), (FIN_C(2.77) + .015, 2.77)]; poli(q, P, (226, 228, 224)); w = max(2, int(.045 * u))
+        D.line([q(*P[0]), q(*P[2])], fill=NE, width=w); D.line([q(*P[1]), q(*P[3])], fill=NE, width=w)
+        q = en("deriva_%d" % lado, lambda s, h, lado=lado: (lado * .02, s, h))
+        linea(q, [K(.70, -.045), K(FIN_T, -.045)], (204, 200, 184), 2.6); linea(q, [K(.75, -.12), K(3.0, -.12)], tono(.88), .8); linea(q, [(14.46, 3.00), (15.1, 3.03)], tono(.80))
+        for k in range(4):
+            a, b = 1.45 + .195 * k + .01, 1.45 + .195 * (k + 1) - .01; poli(q, [(FIN_A(a) - .03, a), (FIN_A(b) - .03, b), (FIN_A(b) + .055, b), (FIN_A(a) + .055, a)], CR)
+        linea(q, [(11.6, 1.09), (13.05, 1.07), (12.85, .72)], tono(.76), 1.1)
+        cifras(q, 13.88, 2.075, .13, "C.16-41", lado, an=.60, hueco=.17, grueso=.17)
+        F = lambda s0, h0, k: (lambda a, b: (s0 + lado * a * k, h0 + b * k))                                                                                         # el dibujo se ve igual por los dos lados
+        T = F(14.47, 2.505, .16)                                                                                                                                      # toro, mirando a la izquierda del que lo ve
+        poli(q, [T(*p) for p in ((-.95, .62), (-.78, .74), (-.52, .70), (-.36, .50), (-.10, .34), (.30, .20), (.62, .12), (.84, -.02), (.88, -.30), (.98, -.62), (.86, -.80), (.74, -.62), (.66, -.40), (.44, -.36), (.52, -.66), (.42, -.90), (.28, -.88), (.30, -.62), (.14, -.38), (-.22, -.42), (-.34, -.66), (-.62, -.92), (-.72, -.82), (-.52, -.58), (-.52, -.20), (-.66, .12), (-.86, .28), (-1.0, .40))], NE)
+        for a, b, c in (((-.86, .70), (-1.02, .92), (-.94, 1.04)), ((-.56, .70), (-.40, .92), (-.46, 1.04))): linea(q, [T(*a), T(*b), T(*c)], NE, 1.6)
+        linea(q, [T(.80, .0), T(1.02, .10), T(1.10, -.10)], NE, 1.2)
+        s0, h0, r = 13.58, 1.55, .262; disco(q, s0, h0, r, NE); disco(q, s0, h0, r - .022, tono(1.0)); E_ = F(s0, h0, r)                                           # emblema (simplificado): aro fino y tres aves en picado
+        for a, b, k in ((.12, .34, .52), (-.16, -.14, .50), (.34, -.42, .36)): poli(q, [E_(a + x * k, b + y * k) for x, y in ((-1.0, -.55), (-.35, -.10), (-.30, .30), (.35, .75), (.95, .80), (.50, .35), (1.05, .20), (.35, -.02), (.15, -.45), (-.15, -.28))], NE)
+        for w0, w1, n in ((60, 120, 6), (212, 328, 12)):
+            for w in np.linspace(math.radians(w0), math.radians(w1), n): linea(q, [E_(.70 * math.cos(w), .70 * math.sin(w)), E_(.82 * math.cos(w), .82 * math.sin(w))], (70, 73, 76), .9)
+        q = en("remate_%d" % lado, lambda s, h, lado=lado: (lado * .02, s, h)); poli(q, [(14.3, 2.9), (16.1, 2.9), (16.1, 3.165), (14.3, 3.20)], G1); linea(q, [(14.4, 3.20), (16.1, 3.165)], tono(.78), 1.2)
     cierra()

@@ -200,19 +200,22 @@ def _basis(n, kind):
         R = norm(cross((0, 0, 1), n)); U = norm(cross(n, R))
     return R, U
 
+MUESTRA = 24                    # lado, en pixeles, de la muestra de color que comparten las caras lisas
 def unwrap(ship, density, size=1024, pad=3):
     """Agrupa las caras por 'chart' (o una por cara), proyecta cada grupo en su plano y empaqueta en el atlas."""
     groups = {}
     for k, f in enumerate(ship.faces):
-        groups.setdefault(f["chart"] or ("f", k), []).append(f)
+        groups.setdefault(("liso", f["kind"]) if f.get("liso") else f["chart"] or ("f", k), []).append(f)      # liso: cara de un solo color, sin sitio propio en el atlas
     charts = []
     for key, fs in groups.items():
         n = norm(tuple(map(sum, zip(*[f["n"] for f in fs]))))
         if key in ("hull_s", "hull_p"): n = (1, 0, 0) if key == "hull_s" else (-1, 0, 0)
-        R, U = _basis(n, fs[0]["kind"])
+        R, U = fs[0].get("axes") or _basis(n, fs[0]["kind"])   # axes: ejes propios (palas de rotor en diagonal, para no malgastar atlas)
         pts = [(dot(p, R), dot(p, U)) for f in fs for p in f["pts"]]
         x0, x1 = min(p[0] for p in pts), max(p[0] for p in pts); y0, y1 = min(p[1] for p in pts), max(p[1] for p in pts)
-        charts.append(dict(key=key, faces=fs, R=R, U=U, x0=x0, y1=y1, w=(x1 - x0) * density, h=(y1 - y0) * density))
+        if fs[0].get("liso"): charts.append(dict(key=key, faces=fs, R=R, U=U, x0=x0, y1=y1, k=1.0, w=MUESTRA, h=MUESTRA, liso=True)); continue
+        k = fs[0].get("esc", 1.0)                              # esc: escala propia en el atlas (piezas lisas, que no necesitan resolucion)
+        charts.append(dict(key=key, faces=fs, R=R, U=U, x0=x0, y1=y1, k=k, w=(x1 - x0) * density * k, h=(y1 - y0) * density * k))
     # empaquetado por estantes, de mas alto a mas bajo
     charts.sort(key=lambda c: -c["h"])
     x = y = 0; shelf = 0
@@ -236,12 +239,23 @@ def build_uv(ship, size=1024):
             f["chart_obj"] = c
             base = len(verts)
             for p in f["pts"]:
-                px = c["px"] + (dot(p, c["R"]) - c["x0"]) * lo
-                py = c["py"] + (c["y1"] - dot(p, c["U"])) * lo
+                px = c["px"] + (dot(p, c["R"]) - c["x0"]) * lo * c["k"]
+                py = c["py"] + (c["y1"] - dot(p, c["U"])) * lo * c["k"]
+                if c.get("liso"): px, py = c["px"] + MUESTRA / 2, c["py"] + MUESTRA / 2
                 verts.append(dict(pos=p, normal=f["n"], uv=(px / size, py / size), bone=f["bone"], bone_name=f.get("bone_name")))
             for k in range(1, len(f["pts"]) - 1):
                 tris.append((base, base + k, base + k + 1))
     return verts, tris, charts, lo
+
+def suelda(verts, tris):
+    """Une los vertices repetidos (mismo punto, normal, textura y hueso). El juego no admite mas de 65.535 por malla."""
+    G, out, idx = {}, [], []
+    for v in verts:
+        k = (tuple(round(c, 2) for c in v["pos"]), tuple(round(c, 2) for c in v["normal"]), tuple(round(c, 5) for c in v["uv"]), v.get("bone"), v.get("bone_name"))
+        if k not in G: G[k] = len(out); out.append(v)
+        idx.append(G[k])
+    T = [tuple(idx[i] for i in t) for t in tris]
+    return out, [t for t in T if len(set(t)) == 3]
 
 # ----------------------------------------------------------------------------- pintura
 NAVY = (138, 141, 138)          # gris de la Armada (casco y superestructura)
@@ -260,6 +274,7 @@ def paint(ship, charts, density, size, extra=None, seed=7, colours=None, plain=N
     yy, xx = np.mgrid[0:size, 0:size].astype(np.float32) + 0.5
     MALL = np.zeros((size, size), bool)                       # pixeles cubiertos por alguna cara (para el sangrado)
     for c in charts:
+        if c.get("liso"): A[c["py"]:c["py"] + MUESTRA, c["px"]:c["px"] + MUESTRA] = base_cols.get(c["faces"][0]["kind"], NAVY); MALL[c["py"]:c["py"] + MUESTRA, c["px"]:c["px"] + MUESTRA] = True; continue
         # sombreado de los costados calculado sobre toda la pieza (p. ej. el casco entero), no cara a cara: si no,
         # cada tira de caras se oscurece por abajo y se ilumina por arriba y el casco parece hecho de lamas
         cu0 = min(dot(p, c["U"]) for f in c["faces"] for p in f["pts"]); cu1 = max(dot(p, c["U"]) for f in c["faces"] for p in f["pts"])
@@ -269,7 +284,7 @@ def paint(ship, charts, density, size, extra=None, seed=7, colours=None, plain=N
             k = f["kind"]
             col = base_cols.get(k)
             if col is None: col = (112, 115, 114) if k.endswith("_top") else NAVY
-            poly = [(c["px"] + (dot(p, c["R"]) - c["x0"]) * density, c["py"] + (c["y1"] - dot(p, c["U"])) * density) for p in f["pts"]]
+            poly = [(c["px"] + (dot(p, c["R"]) - c["x0"]) * density * c["k"], c["py"] + (c["y1"] - dot(p, c["U"])) * density * c["k"]) for p in f["pts"]]
             xs = [p[0] for p in poly]; ys = [p[1] for p in poly]
             x0, x1 = max(0, int(min(xs)) - 1), min(size, int(max(xs)) + 2); y0, y1 = max(0, int(min(ys)) - 1), min(size, int(max(ys)) + 2)
             if x1 <= x0 or y1 <= y0: continue
@@ -280,7 +295,7 @@ def paint(ship, charts, density, size, extra=None, seed=7, colours=None, plain=N
             MALL[y0:y1, x0:x1] |= M
             gx, gy = xx[y0:y1, x0:x1], yy[y0:y1, x0:x1]
             # coordenadas del mundo en el plano de la cara (unidades del modelo)
-            r = (gx - c["px"]) / density + c["x0"]; u = c["y1"] - (gy - c["py"]) / density
+            r = (gx - c["px"]) / (density * c["k"]) + c["x0"]; u = c["y1"] - (gy - c["py"]) / (density * c["k"])
             vert = abs(f["n"][2]) < 0.6
             if plain and k in plain:                          # acabado sencillo (sin chapas ni suciedad marcadas)
                 val = np.ones(gx.shape, np.float32) * (1.0 + f["n"][0] * 0.025 + f["n"][1] * 0.02)
@@ -329,7 +344,7 @@ def paint(ship, charts, density, size, extra=None, seed=7, colours=None, plain=N
     img = Image.fromarray(A.astype(np.uint8)).convert("RGBA")
     d = ImageDraw.Draw(img, "RGBA")
     def to_px(c, p):
-        return (c["px"] + (dot(p, c["R"]) - c["x0"]) * density, c["py"] + (c["y1"] - dot(p, c["U"])) * density)
+        return (c["px"] + (dot(p, c["R"]) - c["x0"]) * density * c["k"], c["py"] + (c["y1"] - dot(p, c["U"])) * density * c["k"])
     if extra: extra(img, d, charts, density, to_px)
     if bleed:                                                 # sangrado: el color de cada pieza se extiende mas alla
         arr = np.asarray(img.convert("RGB")).astype(np.float32)   # de su borde para que no se cuele el fondo del atlas

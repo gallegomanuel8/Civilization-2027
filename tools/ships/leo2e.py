@@ -5,18 +5,24 @@ torre a tank_bone_turret (gira) y el cañon a tank_bone_gun (eleva).
 
 Todo se da en metros: x (+ = izquierda del carro), d = distancia al eje de giro de la torre (negativo hacia el frente) y
 h = altura sobre el suelo. Q(x, d, h) lo pasa a unidades: 36,5 por metro, como los demas carros del mod, con el eje de la torre
-justo sobre el hueso que la hace girar. Medidas del plano del Leopard 2 (casco de 7,67 m, 3,70 m de ancho, siete ruedas en
-4,945 m, eje del cañon a 2,01 m) y, para la torre en cuña, el cañon L/55 y los faldones, fotos del Leopardo 2E.
+justo sobre el hueso que la hace girar. El rodaje sale del plano del Leopard 2 (siete ruedas en 4,945 m); el casco, los
+faldones, la torre y el cañon L/55, de diez fotos del Leopardo 2E ajustadas a la vez (error medio de 1 a 3 pixeles, unos 2 cm).
+La bandera de la antena la pidio el dueño del mod: no sale de las fotos.
 """
 import math, random
 from PIL import Image, ImageDraw, ImageFont
 import shipgen as sg
+from pizarro import bandera_pinta
 
 M, EJE, SUELO = 36.5, -10.88, 2.5           # unidades por metro, hueso de la torre y suelo
 BODY, TURRET, GUN = "tank_bone_body", "tank_bone_turret", "tank_bone_gun"
 def Q(x, d, h): return (x * M, EJE + d * M, SUELO + h * M)
 RUEDAS = (-1.86, -1.02, -.23, .55, 1.38, 2.23, 3.08)
 CANON = 2.0                                  # altura del eje del cañon
+TC, CO = 1.675, 1.725                        # techo de la barcaza y semiancho del costado
+GL = lambda d: 1.40 + .275 * (d + 3.0) / 2.05          # altura del glacis
+hc = lambda d: TC + .137 * (d - 1.40) / 2.98           # altura de la cubierta del motor, en rampa desde la torre
+DT = .08                                     # la popa va 8 cm mas atras que en el plano de base
 
 def tag(s, n0, bone):
     for f in s.faces[n0:]: f["bone_name"] = bone
@@ -47,30 +53,35 @@ def argolla(s, p, r=.075, kind="verde2"):
 # ----------------------------------------------------------------------------- casco
 def casco(s):
     n0 = len(s.faces)
-    extr(s, [(-3.20, 1.08), (-2.58, .52), (3.92, .52), (4.26, .86), (4.28, 1.34), (-3.02, 1.34)], -1.06, 1.06, "bajo", kinds={0: "proa_baja", 3: "popa_baja"})
-    extr(s, [(-3.20, 1.08), (-3.02, 1.40), (-2.9, 1.40), (-2.9, 1.08)], -1.06, 1.06, "verde", kinds={0: "proa"})                       # plancha de los faros
-    extr(s, [(-3.02, 1.40), (-1.05, 1.64), (1.28, 1.64), (1.28, 1.30), (-3.02, 1.30)], -1.71, 1.71, "verde", lado="costado", kinds={0: "glacis", 1: "techo_casco"})
-    extr(s, [(1.28, 1.30), (1.28, 1.64), (4.20, 1.83), (4.24, 1.83), (4.20, 1.34)], -1.71, 1.71, "verde", lado="costado", kinds={1: "cubierta", 3: "hondo"})
+    extr(s, [(-3.32, 1.10), (-2.58, .52), (3.97, .52), (4.34, .86), (4.36, 1.35), (-3.0, 1.35)], -1.06, 1.06, "bajo", kinds={0: "proa_baja", 3: "popa_baja"})
+    extr(s, [(-3.32, 1.10), (-3.0, 1.40), (-2.9, 1.40), (-2.9, 1.10)], -1.06, 1.06, "verde", kinds={0: "proa"})                          # plancha de los faros
+    extr(s, [(-3.0, 1.40), (-.95, TC), (1.40, TC), (1.40, 1.30), (-3.0, 1.30)], -CO, CO, "verde", lado="costado", kinds={0: "glacis", 1: "techo_casco"})
+    extr(s, [(1.40, 1.30), (1.40, TC), (4.34, hc(4.34)), (4.325, hc(4.325) - .02), (4.28, 1.35)], -CO, CO, "verde", lado="costado", kinds={1: "cubierta", 2: "hondo", 3: "hondo"})
     for sx in (1, -1):
-        extr(s, [(-3.02, 1.40), (-3.28, 1.14), (-2.9, 1.265), (-2.9, 1.40)], sx * 1.06, sx * 1.72, "verde", kinds={0: "aleta_%d" % sx})          # aletas delanteras
-        extr(s, [(-3.32, 1.16), (-3.06, 1.37), (-.72, 1.34), (-.72, .90), (-2.96, .93)], sx * 1.71, sx * 1.85, "faldon")                     # faldon blindado con su punta
-        extr(s, [(-3.06, 1.37), (-1.02, 1.62), (-.72, 1.62), (-.72, 1.34)], sx * 1.70, sx * 1.80, "faldon_alto")
-        extr(s, [(-.72, 1.32), (3.28, 1.32), (2.98, .89), (-.72, .89)], sx * 1.71, sx * 1.75, "faldon")
-        tubo(s, (sx * 1.755, -.70, 1.338), (sx * 1.755, 4.12, 1.338), .026, "verde2", 7)                                                         # tubo a lo largo del costado, con sus bridas
-        for j in range(8): d = -.52 + j * .63; caja(s, sx * 1.71, sx * 1.792, d - .03, d + .03, 1.300, 1.376, "verde")
-        caja(s, sx * 1.75, sx * 1.80, -.74, -.60, .93, 1.36, "verde"); asa(s, (sx * 1.755, -.45, 1.15), (sx * 1.755, -.30, 1.15), (sx * .03, 0, 0))                # remate del faldon blindado
-        for d in (-.05, 1.55):                                                                                                                # estribos plegables
-            P = [(d - .30, .90), (d - .10, .74), (d + .22, .74), (d + .42, .90)]
-            for a, b in zip(P, P[1:]): cinta(s, (sx * 1.77, *a), (sx * 1.77, *b), .016, "claro")
+        # aletas delanteras: plano en rampa con la esquina de fuera cortada
+        p = lambda x, d, h: (sx * x, d, h); N, P, K, J, I, G = p(1.06, -3.32, 1.10), p(1.74, -3.28, 1.16), p(1.74, -3.17, 1.325), p(1.44, -3.0, 1.40), p(1.06, -3.0, 1.40), p(1.72, -2.92, 1.41); c = p(1.4, -2.9, 1.2)
+        cara(s, [N, P, J, I], "aleta_%d" % sx, c); cara(s, [P, K, J], "aleta_%d" % sx, c, "corte_%d" % sx); cara(s, [K, G, J], "verde", c); cara(s, [N, P, p(1.74, -2.9, 1.25), p(1.06, -2.9, 1.15)], "bajo", p(1.4, -3.0, 1.9))
+        # faldon blindado: pieza de punta y tres planchas; encima, la fila en rampa que sigue al glacis
+        L = [(-3.28, 1.16), (-3.17, 1.325), (-2.735, 1.345), (-2.735, .918), (-3.05, .965), (-3.17, 1.0)]; f = [p(1.865 - .22 * (-2.735 - d), d, h) for d, h in L]; m = p(1.70, -2.9, 1.15)
+        cara(s, f, "faldon_punta", m, "punta_%d" % sx); [cara(s, [a, b, (sx * 1.71, *b[1:]), (sx * 1.71, *a[1:])], "bajo" if i > 1 else "faldon_punta", m) for i, (a, b) in enumerate(zip(f, f[1:] + f[:1]))]
+        cara(s, [(sx * 1.71, *v[1:]) for v in f], "bajo", p(1.80, -2.9, 1.15))
+        extr(s, [(-2.725, 1.345), (-.85, 1.345), (-.85, .935), (-2.725, .92)], sx * 1.72, sx * 1.875, "faldon")
+        extr(s, [(-2.73, 1.41), (-.95, 1.655), (-.95, 1.35), (-2.73, 1.35)], sx * 1.71, sx * 1.80, "faldon_alto")
+        extr(s, [(-.845, 1.335), (3.42, 1.335), (3.42, 1.135), (3.215, .94), (1.0, .89), (-.845, .91)], sx * 1.73, sx * 1.79, "faldon")
+        extr(s, [(3.428, 1.335), (4.27, 1.335), (4.27, 1.135), (3.428, 1.135)], sx * 1.735, sx * 1.79, "faldon")                              # plancha sobre la rueda motriz
+        tubo(s, (sx * 1.80, -.84, 1.362), (sx * 1.80, 4.24, 1.362), .027, "verde2", 7)                                                           # tubo a lo largo del costado, con sus bridas
+        for d in (-.80, -.02, .81, 1.62, 2.52, 3.41, 4.24): caja(s, sx * 1.72, sx * 1.838, d - .035, d + .035, 1.325, 1.40, "verde")
+        for x, P in ((1.80, [(-.44, .92), (-.25, .76), (.02, .745), (.24, .91)]), (1.80, [(1.30, .91), (1.50, .755), (1.82, .735), (1.98, .92)]), (1.862, [(-1.93, .94), (-1.85, .825), (-1.67, .815), (-1.61, .94)])):      # estribos plegables
+            for a, b in zip(P, P[1:]): cinta(s, (sx * x, *a), (sx * x, *b), .015, "claro")
         rodaje(s, sx)
         # faros: soporte, optica grande por fuera, luz de guerra por dentro y jaula de tubo
-        x = sx * .76; caja(s, x - .19, x + .19, -3.14, -3.05, 1.17, 1.34, "hondo"); caja(s, x - .19, x + .19, -3.19, -3.05, 1.15, 1.175, "verde2")
-        y0, y1 = sorted((x + sx * .005, x + sx * .155)); caja(s, y0, y1, -3.205, -3.08, 1.19, 1.315, "verde2"); caja(s, y0 + .012, y1 - .012, -3.215, -3.205, 1.203, 1.302, "faro")
-        tubo(s, (x - sx * .09, -3.08, 1.265), (x - sx * .09, -3.18, 1.265), .042, "verde2", 8); tubo(s, (x - sx * .09, -3.18, 1.265), (x - sx * .09, -3.19, 1.265), .032, "cristal", 8); caja(s, x - sx * .09 - .05, x - sx * .09 + .05, -3.17, -3.10, 1.175, 1.21, "verde2")
-        J = [(-3.10, 1.16), (-3.265, 1.17), (-3.235, 1.375), (-3.05, 1.385)]
+        x = sx * .76; extr(s, [(-3.232, 1.175), (-3.232, 1.345), (-3.02, 1.400), (-3.02, 1.30)], x - .19, x + .19, "verde2", kinds={0: "hondo"}); caja(s, x - .19, x + .19, -3.280, -3.140, 1.15, 1.175, "verde2")
+        y0, y1 = sorted((x + sx * .005, x + sx * .155)); caja(s, y0, y1, -3.295, -3.170, 1.19, 1.315, "verde2"); caja(s, y0 + .012, y1 - .012, -3.305, -3.295, 1.203, 1.302, "faro")
+        tubo(s, (x - sx * .09, -3.170, 1.265), (x - sx * .09, -3.270, 1.265), .042, "verde2", 8); tubo(s, (x - sx * .09, -3.270, 1.265), (x - sx * .09, -3.280, 1.265), .032, "cristal", 8); caja(s, x - sx * .09 - .05, x - sx * .09 + .05, -3.260, -3.190, 1.175, 1.21, "verde2")
+        J = [(-3.190, 1.16), (-3.355, 1.17), (-3.325, 1.375), (-3.140, 1.385)]
         for e in (-.21, .21): [cinta(s, (x + e, *a), (x + e, *b), .011, "verde2") for a, b in zip(J, J[1:])]
         for p in J[1:3]: cinta(s, (x - .21, *p), (x + .21, *p), .011, "verde2")
-        H = lambda d: 1.40 + .24 * (d + 3.02) / 1.97
+        H = GL
         tubo(s, (sx * 1.46, -2.86, 1.40), (sx * 1.46, -2.86, 1.45), .062, "verde2", 8); tubo(s, (sx * 1.46, -2.86, 1.45), (sx * 1.46, -2.86, 1.525), .045, "naranja", 8)           # baliza con su proteccion
         asa(s, (sx * 1.385, -2.86, 1.42), (sx * 1.535, -2.86, 1.42), (0, 0, .13), .010)
         tubo(s, (sx * 1.30, -2.55, H(-2.55) - .02), (sx * 1.30, -2.553, H(-2.55) + .025), .155, "verde2", 14); tubo(s, (sx * 1.30, -2.553, H(-2.55) + .025), (sx * 1.30, -2.555, H(-2.55) + .04), .115, "verde", 14)
@@ -82,11 +93,11 @@ def casco(s):
         tubo(s, (x - .09, -3.02, .84), (x + .09, -3.02, .84), .020, "enganche", 6)
     trasera(s)
     # puesto del conductor (delante a la derecha): tapa, visores y limpiaparabrisas; y conducto frente a la torre
-    H = lambda d: 1.40 + .24 * (d + 3.02) / 1.97
+    H = GL
     extr(s, [(-2.02, H(-2.02) - .01), (-2.02, H(-2.02) + .025), (-1.42, H(-1.42) + .025), (-1.42, H(-1.42) - .01)], -.88, -.14, "verde", kinds={1: "tapa_conductor"})
     for x in (-.76, -.26): tubo(s, (x - .05, -1.40, H(-1.4) + .02), (x + .05, -1.40, H(-1.4) + .02), .022, "verde2", 6)
     asa(s, (-.60, -1.90, H(-1.9) + .02), (-.42, -1.90, H(-1.9) + .02), (0, 0, .035))
-    for x, a in ((-.78, .15), (-.46, .15), (-.12, .13)): caja(s, x - a, x + a, -1.29, -1.11, 1.60, 1.712, "verde2"); caja(s, x - a + .02, x + a - .02, -1.305, -1.29, 1.625, 1.70, "cristal")
+    for x, a in ((-.78, .15), (-.46, .15), (-.12, .13)): caja(s, x - a, x + a, -1.29, -1.11, 1.60, 1.708, "verde2"); caja(s, x - a + .02, x + a - .02, -1.305, -1.29, 1.625, 1.70, "cristal")
     caja(s, .22, .46, -1.26, -1.12, 1.60, 1.68, "verde2"); caja(s, .52, .60, -1.24, -1.16, 1.60, 1.66, "verde2")
     techo(s)
     tag(s, n0, BODY)
@@ -115,11 +126,9 @@ def corona(s, x, h, d0, r0, d1, r1, kind, seg, chart=None, pared=False):
     for k in range(seg):
         m = 2 * math.pi * (k + .5) / seg; c = (x, (d0 + d1) / 2, h) if pared else (x + .5 * (r0 + r1) * math.sin(m), min(d0, d1) - 1, h + .5 * (r0 + r1) * math.cos(m)); cara(s, [p(d0, r0, k), p(d0, r0, k + 1), p(d1, r1, k + 1), p(d1, r1, k)], kind, c, chart)
 
-hc = lambda d: 1.64 + .19 * (d - 1.28) / 2.92          # altura de la cubierta del motor, en rampa desde la torre
-
 def techo(s):
     """Cubierta del motor: rejillas de los ventiladores, tomas de aire, registros, tuberias, cables sujetos y el cofre de la derecha."""
-    disco = lambda x, d, r0, a, b, kind, seg: tubo(s, (x, d - .065 * a, hc(d) + a), (x, d - .065 * b, hc(d) + b), r0, kind, seg)
+    disco = lambda x, d, r0, a, b, kind, seg: tubo(s, (x, d - .046 * a, hc(d) + a), (x, d - .046 * b, hc(d) + b), r0, kind, seg)
     for sx in (1, -1):
         disco(sx * .565, 3.51, .515, -.02, .028, "verde2", 26); disco(sx * .565, 3.51, .475, .028, .032, "reja", 26)                                # ventiladores, con su aro
         for a in (.6, 2.2, 3.9, 5.5): x, d = sx * .565 + .50 * math.cos(a), 3.51 + .50 * math.sin(a); caja(s, x - .025, x + .025, d - .025, d + .025, hc(d), hc(d) + .045, "verde2")
@@ -132,26 +141,30 @@ def techo(s):
     for x, d in ((1.14, 3.0), (1.14, 3.7), (.6, 4.09), (-.35, 4.09), (-1.11, 3.2), (-1.11, 3.8)): caja(s, x - .032, x + .032, d - .032, d + .032, hc(d) - .01, hc(d) + .05, "verde2")
     for x, d in ((1.50, 1.75), (1.58, 2.45), (1.62, 3.10), (1.62, 3.70), (-1.175, 2.75), (-1.175, 3.45)): caja(s, x - .035, x + .035, d - .02, d + .02, hc(d) - .01, hc(d) + .052, "verde2")            # grapas de los cables
     # cofre de la banda derecha, mas alto que la cubierta, con asa larga y cierres
-    extr(s, [(2.50, 1.66), (2.50, 1.815), (4.00, 1.86), (4.20, 1.835), (4.20, 1.78)], -1.712, -1.245, "verde", lado="cofre", kinds={1: "techo_cofre", 2: "techo_cofre"})
-    z = lambda d: 1.815 + .045 * (d - 2.5) / 1.5
+    extr(s, [(2.50, 1.70), (2.50, 1.835), (4.00, 1.87), (4.28, 1.845), (4.28, 1.79)], -1.722, -1.245, "verde", lado="cofre", kinds={1: "techo_cofre", 2: "techo_cofre"})
+    z = lambda d: 1.835 + .035 * (d - 2.5) / 1.5
     cinta(s, (-1.60, 2.95, z(2.95) + .03), (-1.60, 3.75, z(3.75) + .03), .016, "verde2"); [caja(s, -1.62, -1.58, d - .02, d + .02, z(d) - .01, z(d) + .03, "verde2") for d in (2.96, 3.35, 3.74)]
     for d in (2.80, 3.90): caja(s, -1.32, -1.25, d - .04, d + .04, z(d) - .02, z(d) + .006, "verde2")
-    for x, d in ((1.36, 1.02), (-1.36, 1.02), (1.36, -.62), (-1.36, -.62)): tubo(s, (x, d, 1.63), (x, d, 1.655), .10, "verde2", 12)                                # tapones
+    for x, d in ((1.36, 1.02), (-1.36, 1.02), (1.36, -.62), (-1.36, -.62)): tubo(s, (x, d, TC - .01), (x, d, TC + .015), .10, "verde2", 12)                                # tapones
     for sx in (1, -1):
-        for d in (.35, 1.45): asa(s, (sx * 1.60, d, 1.645), (sx * 1.60, d + .17, 1.65), (0, 0, .035))
+        for d in (.35, 1.45): asa(s, (sx * 1.60, d, TC + .005), (sx * 1.60, d + .17, TC + .005), (0, 0, .035))
 
 
 def trasera(s):
     """Persiana de lamas, pilotos, ventiladores, argollas, enganche y cables de remolque."""
     g = lambda h: 4.28 + .08 * (h - 1.34) / .46                                   # plano inclinado de la persiana
-    N = 11; h0, h1 = 1.365, 1.765; P = (h1 - h0) / N
+    n1 = len(s.faces); N = 11; h0, h1 = 1.365, 1.765; P = (h1 - h0) / N
     for j in range(N):                                                            # cada lama: cara de arriba inclinada y canto
-        a, b = h0 + j * P, h0 + j * P + P * .42; c = (0, 4.2, a); cara(s, [(-1.65, g(b) - .075, b + P * .50), (1.65, g(b) - .075, b + P * .50), (1.65, g(b), b), (-1.65, g(b), b)], "lama", (0, 4.2, a - .1), "lama%d" % j)
-        cara(s, [(-1.65, g(a), a), (1.65, g(a), a), (1.65, g(b), b), (-1.65, g(b), b)], "lama", c, "lama%d" % j)
-    for x, w in ((-1.68, .035), (-1.10, .013), (-.36, .013), (.36, .013), (1.10, .013), (1.68, .035)): extr(s, [(4.18, 1.345), (4.18, 1.83), (g(1.80) + .012, 1.80), (g(1.345) + .012, 1.345)], x - w, x + w, "verde")
-    extr(s, [(4.18, 1.765), (4.18, 1.84), (4.30, 1.84), (g(1.80) + .016, 1.80), (g(1.765) + .016, 1.765)], -1.71, 1.71, "verde"); extr(s, [(4.18, 1.335), (4.18, 1.365), (g(1.365) + .012, 1.365), (g(1.335) + .012, 1.335)], -1.71, 1.71, "verde")
+        a, b = h0 + j * P, h0 + j * P + P * .42; c = (0, 4.2, a); cara(s, [(-1.63, g(b) - .075, b + P * .50), (1.63, g(b) - .075, b + P * .50), (1.63, g(b), b), (-1.63, g(b), b)], "lama", (0, 4.2, a - .1), "lama%d" % j)
+        cara(s, [(-1.63, g(a), a), (1.63, g(a), a), (1.63, g(b), b), (-1.63, g(b), b)], "lama", c, "lama%d" % j)
+    for x, w in ((-1.10, .013), (-.36, .013), (.36, .013), (1.10, .013)): extr(s, [(4.18, 1.345), (4.18, 1.83), (g(1.80) + .012, 1.80), (g(1.345) + .012, 1.345)], x - w, x + w, "verde")
+    extr(s, [(4.18, 1.765), (4.18, 1.84), (4.30, 1.84), (g(1.80) + .016, 1.80), (g(1.765) + .016, 1.765)], -1.625, 1.625, "verde"); extr(s, [(4.18, 1.335), (4.18, 1.365), (g(1.365) + .012, 1.365), (g(1.335) + .012, 1.335)], -1.625, 1.625, "verde")
     tubo(s, (-1.20, 4.24, 1.848), (1.66, 4.24, 1.848), .014, "verde2", 5); caja(s, .02, .22, 4.16, 4.36, 1.82, 1.885, "verde2"); caja(s, .05, .13, 4.36, 4.365, 1.835, 1.87, "oscuro")         # tubo del canto y telefono exterior
     for sx in (1, -1):
+        # canto de la esquina, cortado en bisel
+        A, B = [[(sx * x, d + e, h) for x, d in ((1.595, 4.20), (CO, 4.20), (CO, 4.27), (1.635, 4.355), (1.595, 4.355))] for h, e in ((1.34, -.06), (1.815, .012))]
+        for a in range(5): b = (a + 1) % 5; cara(s, [A[a], A[b], B[b], B[a]], "verde", (sx * 1.65, 4.26, 1.55))
+        cara(s, B, "verde", (sx * 1.65, 4.26, 1.55)); cara(s, A, "verde", (sx * 1.65, 4.26, 1.55))
         # guardabarros con los pilotos metidos en su hueco
         extr(s, [(3.22, 1.335), (4.30, 1.335), (4.30, 1.31), (3.22, 1.31)], sx * 1.06, sx * 1.72, "verde"); caja(s, sx * 1.08, sx * 1.72, 4.24, 4.27, 1.13, 1.34, "hondo")
         extr(s, [(4.24, 1.145), (4.40, 1.125), (4.40, 1.095), (4.24, 1.115)], sx * 1.06, sx * 1.74, "verde"); caja(s, sx * 1.70, sx * 1.74, 4.20, 4.36, 1.12, 1.34, "verde"); cara(s, [(sx * 1.08, 4.27, 1.12), (sx * 1.06, 4.38, 1.12), (sx * 1.06, 4.34, 1.34), (sx * 1.08, 4.27, 1.34)], "verde", (sx * 1.4, 4.3, 1.2)); cara(s, [(sx * 1.08, 4.27, 1.12), (sx * 1.06, 4.38, 1.12), (sx * 1.06, 4.34, 1.34), (sx * 1.08, 4.27, 1.34)], "verde", (0, 4.3, 1.2))
@@ -172,6 +185,7 @@ def trasera(s):
         caja(s, sx * .10, sx * .70, 4.26, 4.30, 1.01, 1.30, "tapa_%d" % sx)                                                                          # tapas sobre la plancha trasera
         for q in (.22, .56): caja(s, sx * (q - .022), sx * (q + .022), 4.27, 4.325, .955, 1.025, "claro")                                              # cierres
     corona(s, 0, .84, 4.25, .125, 4.295, .115, "verde2", 8, None, True); tubo(s, (0, 4.26, .84), (0, 4.296, .84), .115, "enganche", 8); caja(s, -.035, .035, 4.29, 4.40, .76, .92, "claro", inset=.15); tubo(s, (0, 4.37, .74), (0, 4.37, .80), .045, "claro", 6)
+    for f in s.faces[n1:]: f["pts"] = [(x, y + DT * M, z) for x, y, z in f["pts"]]
 
 def rodaje(s, sx):
     """Cadena de eslabones con zapatas, conectores y dientes guia; siete ruedas dobles, rueda tensora, rueda motriz y brazos."""
@@ -203,8 +217,7 @@ def rodaje(s, sx):
             for i in range(5):
                 cara(s, [pt(x1, .25, A[i]), pt(x1, .25, A[i + 1]), pt(x1, R[i + 1], A[i + 1]), pt(x1, R[i], A[i])], "motriz", (sx * (x1 - 1), D, H), ch) if fuera else None
                 m = (A[i] + A[i + 1]) / 2; cara(s, [pt(x0, R[i], A[i]), pt(x1, R[i], A[i]), pt(x1, R[i + 1], A[i + 1]), pt(x0, R[i + 1], A[i + 1])], "motriz", pt((x0 + x1) / 2, .2, m))
-    anillo(D, H, 1.12, .27, 1.66, .27, "oscuro", 16); anillo(D, H, 1.705, .25, 1.665, .235, "motriz", 24, ch, .3); anillo(D, H, 1.665, .235, 1.655, .10, "plato", 24, ch, 0)
-    anillo(D, H, 1.655, .10, 1.70, .085, "buje", 12); disco(D, H, 1.70, .085, "buje", 12, ch)
+    anillo(D, H, 1.12, .27, 1.66, .27, "oscuro", 16); anillo(D, H, 1.7045, .262, 1.665, .235, "motriz", 24, ch, .3); anillo(D, H, 1.665, .235, 1.668, .025, "plato", 24, ch, 0); anillo(D, H, 1.668, .025, 1.685, .022, "buje", 8); disco(D, H, 1.685, .022, "buje", 8, ch)
     # cadena: banda continua y, encima, las piezas de cada eslabon (el tramo de arriba va oculto por el faldon)
     def marco(i):
         a, b = N[i % n], N[(i + 1) % n]; L = math.dist(a, b); T = ((b[0] - a[0]) / L, (b[1] - a[1]) / L); return a, T, (T[1], -T[0]), L
@@ -234,119 +247,184 @@ def rodaje(s, sx):
             for u, w in ((.22, .34), (.78, .66)): cara(s, [g(1.362, u, 0), g(1.418, u, 0), g(1.418, w, -.085), g(1.362, w, -.085)], "guia", c)
 
 # ----------------------------------------------------------------------------- torre
+XI = {1: .33, -1: .172}                      # borde interior de cada cuña: la izquierda deja sitio a la ametralladora coaxial
+filo = lambda x: -1.90 - .70 * (1.275 - x)              # d del filo de la cuña (h 2,045)
+cresta = lambda x: -1.345 - .68 * (1.25 - x)            # d del borde de arriba (h 2,335)
+def rampa(x, t): return (x, filo(x) + t * (cresta(x) - filo(x)), 2.045 + .29 * t)         # punto de la cara de arriba: t = 0 en el filo, 1 en la cresta
+BL = 1.222                                   # semiancho de la torre
+TB = lambda d: 2.43 - .075 * max(0, (d - 2.77) / .70)   # tapa del cofre trasero
+
+def tela(u, v):
+    """Punto de la bandera: u del asta a la punta, v de abajo arriba. Mide 1,30 x 0,85 m, como la del Pizarro; va en la antena izquierda y ondea hacia atras."""
+    h = 2.975 + .85 * v; t = (h - 2.69) / 1.15; w = 2 * math.pi * (1.15 * u - .12 * v); return (1.0 + .060 * math.sqrt(u) * math.sin(w), 2.54 + .09 * t + 1.255 * u, h - .20 * u ** 1.5 + .018 * u * math.cos(w))
+def bandera_antena(s):
+    n, m = 14, 2
+    for lado in (1, -1):
+        for i in range(n):
+            for j in range(m): L = [tela((i + a) / n, (j + b) / m) for a, b in ((0, 0), (1, 0), (1, 1), (0, 1))]; c = tuple(sum(q[k] for q in L) / 4 for k in range(3)); [cara(s, T, "bandera", (c[0] - lado, c[1], c[2]), "band_%d" % lado) for T in ((L[0], L[1], L[2]), (L[0], L[2], L[3]))]
 def torre(s):
-    n0 = len(s.faces); tubo(s, (0, 0, 1.60), (0, 0, 1.76), 1.0, "bajo", 28)                                  # corona de giro: la torre libra la cubierta del motor al girar
+    n0 = len(s.faces); tubo(s, (0, 0, 1.62), (0, 0, 1.73), 1.0, "bajo", 28)                                  # corona de giro
     # cuerpo: (d, semiancho, fondo, hombro, semiancho del techo, techo)
-    E = [(-1.12, 1.16, 1.755, 2.22, .95, 2.30), (-.15, 1.24, 1.755, 2.34, 1.02, 2.49), (.62, 1.25, 1.755, 2.36, 1.02, 2.51), (1.45, 1.25, 1.90, 2.36, 1.02, 2.49), (2.50, 1.21, 1.93, 2.34, 1.04, 2.45)]
+    E = [(-.50, 1.14, 1.72, 2.40, 1.05, 2.446), (.385, BL, 1.72, 2.450, 1.06, 2.485), (.65, BL, 1.725, 2.456, 1.06, 2.50), (1.39, BL, 1.88, 2.450, 1.06, 2.50), (2.46, BL, 1.885, 2.423, 1.09, 2.462)]
     sec = lambda e: [(-e[1], e[0], e[2]), (-e[1], e[0], e[3]), (-e[4], e[0], e[5]), (e[4], e[0], e[5]), (e[1], e[0], e[3]), (e[1], e[0], e[2])]
     KI = ("torre_d", "hombro", "techo", "hombro", "torre_i", "bajo")
     for a, b in zip(E, E[1:]):
         A, B = sec(a), sec(b); c = (0, (a[0] + b[0]) / 2, 2.1)
         for i in range(6): j = (i + 1) % 6; cara(s, [A[i], A[j], B[j], B[i]], KI[i], c, chart="t_" + KI[i] if i in (0, 2, 4) else None)
-    cara(s, sec(E[0]), "oscuro", (0, 0, 2)); cara(s, sec(E[-1]), "verde", (0, 0, 2))
+    cara(s, sec(E[-1]), "verde", (0, 0, 2))
     # blindaje en cuña, a los dos lados del cañon
+    Z = {1: (.50, -.45, 2.446), -1: (-.50, -.45, 2.446)}
     for sx in (1, -1):
-        p = lambda x, d, h: (sx * x, d, h); c = p(.75, -.7, 2.0); k = "i" if sx > 0 else "d"
-        F1, F2, T1, T2, B1, B2, M2 = p(.33, -2.30, 1.96), p(1.00, -1.95, 1.96), p(.33, -1.12, 2.34), p(1.20, -1.02, 2.32), p(.33, -1.45, 1.755), p(1.22, -1.15, 1.755), p(1.35, -.95, 1.98)
-        RT, RM, RB, TT = p(1.26, -.05, 2.41), p(1.38, .13, 2.00), p(1.28, 0.0, 1.755), p(.33, -.10, 2.50)
-        cara(s, [F1, F2, T2, T1], "cuna_sup", c, "cuna_" + k); cara(s, [T1, T2, RT, TT], "cuna_sup", c, "cuna2_" + k); cara(s, [F1, F2, B2, B1], "cuna_inf", c)
-        for P in ([F2, T2, M2], [F2, M2, B2]): cara(s, P, "cuna_lado", c, "cl_" + k)
-        for P in ([T2, M2, RM, RT], [M2, B2, RB, RM]): cara(s, P, "cuna_lado", c, "cl2_" + k)
-        cara(s, [F1, T1, B1], "oscuro", p(1, -1.5, 2)); cara(s, [B1, B2, RB, p(.33, 0, 1.755)], "bajo", c)
-        S = [p(1.24, .34, 2.37), p(1.25, .46, 2.0), p(1.25, .34, 1.755)]; cara(s, [RT, RM, S[1], S[0]], "cuna_lado", p(1.0, 0, 2), "cl3_" + k); cara(s, [RM, RB, S[2], S[1]], "cuna_lado", p(1.0, 0, 2), "cl3_" + k)
-        asa(s, p(1.07, -1.75, 1.965), p(1.28, -1.15, 1.975), (sx * .045, -.016, .01), .012); asa(s, p(1.355, -.75, 1.985), p(1.372, -.14, 1.995), (sx * .040, 0, .01), .012)         # pasamanos
-        # lanzafumigenos: seis arriba y dos abajo, inclinados hacia delante, con la boca reforzada
-        caja(s, sx * 1.24, sx * 1.40, .92, 2.04, 2.055, 2.085, "verde2"); caja(s, sx * 1.22, sx * 1.30, 1.36, 1.92, 1.93, 2.055, "verde2")
-        for a, b in [(p(1.28, .99 + .19 * j + .08, 2.10), p(1.41, .99 + .19 * j - .09, 2.30)) for j in range(6)] + [(p(1.32, d + .07, 1.88), p(1.42, d - .06, 2.03)) for d in (1.52, 1.75)]:
-            m = tuple(v + .80 * (w - v) for v, w in zip(a, b)); tubo(s, a, m, .048, "lanza", 7); tubo(s, m, b, .058, "lanza_boca", 7)
-        for h0, h1, g in ((2.43, 2.49, .062), (2.49, 2.58, .040), (2.58, 2.67, .024)): tubo(s, p(1.04, 2.30, h0), p(1.04, 2.30, h1), g, "verde2" if g > .03 else "oscuro", 7)      # antena, con su base escalonada
-        s.cylinder(Q(*p(1.04, 2.30, 2.66)), Q(*p(1.04, 2.40, 3.80)), .009 * M, "antena", seg=3)
-        for a in ((.80, -.80, 2.36), (.98, .55, 2.48)): argolla(s, p(*a))                                                             # argollas de izado
-    extr(s, [(-1.05, 1.76), (-1.70, 1.79), (-1.80, 1.96), (-1.62, 2.19), (-1.05, 2.37)], -.325, .325, "placa")                           # mantelete, entre las cuñas
-    # cofres traseros: cajon con dos tapas arriba y, detras, trece columnas de casillas con aspas en dos modulos (cinco y ocho)
-    F0, F1 = 2.50, 3.22; extr(s, [(F0, 1.93), (F0, 2.45), (F1, 2.385), (F1, 1.94)], -1.20, 1.20, "verde", kinds={1: "techo_cesta", 2: "hondo"})
-    M0, M1 = 1.965, 2.355; MM = (M0 + M1) / 2; G = F1 + .012; ejes = []
+        xi = XI[sx]; p = lambda x, d, h: (sx * x, d, h); R = lambda x, t: p(*rampa(x, t)); c = p(.8, -1.0, 2.05); k = "i" if sx > 0 else "d"
+        A, F, T, I = R(1.275, 0), R(xi, 0), R(1.25, 1), R(xi, 1)
+        ST, SM, SB = p(1.305, -.96, 2.362), p(1.416, -.88, 2.05), p(1.318, -.955, 1.72)                       # junta entre las dos planchas del costado
+        N1, N, R1, Rm, R3 = p(1.268, -.16, 2.462), p(1.275, .28, 2.465), p(1.285, .36, 2.44), p(1.416, .107, 2.048), p(1.314, .30, 1.72)
+        q = lambda x: -1.48 - .76 * (1.258 - x); u = lambda x: -1.29 - .59 * (1.25 - x); BI, BO, LI, Bf = p(xi, q(xi), 1.815), p(1.258, -1.48, 1.815), p(xi, u(xi), 1.715), p(1.25, -1.29, 1.718)
+        roof = lambda x, d: 2.335 + .065 * (d - cresta(x)); zt = Z[sx]
+        if sx > 0:
+            cara(s, [F, A, T, I], "cuna_sup", c, "cuna_i"); cara(s, [I, T, ST], "techo_cuna", c, "techo_i"); cara(s, [I, ST, zt], "techo_cuna", c, "techo_i"); cara(s, [ST, N1, zt], "techo_cuna", c, "techo_i")
+            cara(s, [BI, BO, Bf, LI], "cuna_inf2", c)
+        else:
+            # rebaje delante del visor del tirador
+            tt = lambda x, d: (d - filo(x)) / (cresta(x) - filo(x)); C1, C2, C3, C4 = R(.935, 1), R(.937, tt(.937, -1.742)), R(.465, tt(.465, -2.169)), R(.43, 1); K1, K2 = p(.95, -1.15, 2.345), p(.45, -1.23, 2.345)
+            K1r, K2r = p(.95, -1.15, roof(.95, -1.15)), p(.45, -1.23, roof(.45, -1.23))
+            for P in ([A, T, C1, C2], [F, A, C2, C3], [F, C3, C4, I]): cara(s, P, "cuna_sup", c, "cuna_d")
+            for P in ([C1, T, ST, K1r], [K1r, ST, N1, zt], [K1r, zt, K2r], [K2r, zt, I, C4]): cara(s, P, "techo_cuna", c, "techo_d")
+            cara(s, [C2, C3, K2], "rebaje", p(.7, -1.5, 1.9)); cara(s, [C2, K2, K1], "rebaje", p(.7, -1.5, 1.9)); cara(s, [C1, C2, K1, K1r], "rebaje_l", p(1.2, -1.4, 2.3)); cara(s, [C4, C3, K2, K2r], "rebaje_l", p(.2, -1.6, 2.3))
+            # hueco de abajo, para que el conductor vea y abra su escotilla
+            g = lambda x: p(x, q(x), 1.815); w = lambda x: p(x, u(x), 1.716); G0, G1, H0, H1 = g(1.06), g(.62), w(1.03), w(.60); m = p(.8, -1.2, 1.6)
+            cara(s, [BI, G1, H1, LI], "cuna_inf2", c); cara(s, [G0, BO, Bf, H0], "cuna_inf2", c); a, b = p(1.03, -.95, 1.82), p(.60, -.95, 1.82)
+            for P in ([G0, G1, b, a], [a, b, p(.60, -.95, 1.700), p(1.03, -.95, 1.700)], [G0, a, p(1.03, -.95, 1.716), H0], [G1, b, p(.60, -.95, 1.716), H1]): o = [sum(v[i] for v in P) / 4 for i in range(3)]; cara(s, P, "hondo", tuple(2 * a_ - b_ for a_, b_ in zip(o, m)))
+        cara(s, [F, A, BO, BI], "cuna_inf", c)
+        cara(s, [A, T, ST, SM], "cuna_lado", c, "cl_" + k); cara(s, [SM, SB, Bf, BO, A], "cuna_lado", c, "clb_" + k)
+        cara(s, [Rm, SM, ST, N1, N, R1], "cuna_lado", c, "cl2_" + k); cara(s, [SM, Rm, R3, SB], "cuna_lado", c, "cl2b_" + k)
+        KT, KM, KB = p(BL, .385, 2.452), p(BL, .385, 2.05), p(BL, .385, 1.74); c3 = p(1.0, -.1, 2.0); cara(s, [R1, Rm, KM, KT], "cuna_lado", c3, "cl3_" + k); cara(s, [Rm, R3, KB, KM], "cuna_lado", c3, "cl3b_" + k); cara(s, [N, R1, KT], "verde", c3); cara(s, [N1, N, KT, p(1.05, -.2425, 2.4575)], "verde", c3)
+        P = [LI, Bf, SB, R3, KB, p(xi, .385, 1.74)] if sx > 0 else [H0, Bf, SB, R3, KB, p(xi, .385, 1.74), p(xi, -.95, 1.716), p(1.03, -.95, 1.716)]
+        cara(s, P if sx > 0 else P[:6] + [P[7]], "bajo", c); sx < 0 and cara(s, [LI, H1, p(.60, -.95, 1.716), p(xi, -.95, 1.716)], "bajo", c)
+        cara(s, [F, I, p(xi, -1.2, 2.34), p(xi, -1.2, 1.715), LI, BI], "cuna_int", p(1, -1.6, 2.0))                                         # cara que mira al cañon
+        for h0, h1 in ((2.355, 2.42), (2.15, 2.235)): caja(s, sx * 1.215, sx * 1.262, .355, .425, h0, h1, "verde2")                           # bisagras
+        # pasamanos a la altura del canto
+        L = lambda t: tuple(a + t * (b - a) for a, b in zip(A, SM)); asa(s, L(.13), L(.78), (sx * .052, -.012, 0), .015); L = lambda t: tuple(a + t * (b - a) for a, b in zip(SM, Rm)); asa(s, L(.30), L(1.02), (sx * .052, 0, 0), .015)
+        # lanzafumigenos: seis arriba y dos abajo, con la boca reforzada, sobre su bancada
+        caja(s, sx * 1.215, sx * 1.40, .92, 2.42, 2.098, 2.130, "verde2"); caja(s, sx * 1.215, sx * 1.30, 1.665, 1.84, 1.895, 2.098, "verde"); cinta(s, (sx * 1.225, 1.08, 1.97), (sx * 1.38, 1.08, 2.10), .018, "verde2"); cinta(s, (sx * 1.225, 2.30, 1.97), (sx * 1.38, 2.30, 2.10), .018, "verde2")
+        for m_, a_, h_ in [(1.133 + .2128 * j, 1.290 + .2128 * j, 2.378) for j in range(6)] + [(1.955, 2.105, 2.10), (2.187, 2.337, 2.10)]:
+            a, b = p(1.300, a_, h_ - .180), p(1.400, m_, h_); mix = lambda t: tuple(v + t * (w - v) for v, w in zip(a, b)); tubo(s, a, mix(.22), .054, "lanza_boca", 7); tubo(s, mix(.22), mix(.84), .046, "lanza", 7); tubo(s, mix(.84), b, .053, "lanza_tapa", 7)
+            caja(s, sx * 1.225, sx * 1.345, a_ - .055, a_ + .025, h_ - .25, h_ - .125, "verde2")
+        for h0, h1, g in ((2.43, 2.52, .075), (2.52, 2.575, .050), (2.575, 2.70, .024)): tubo(s, p(1.0, 2.54, h0), p(1.0, 2.54, h1), g, "verde2" if g > .03 else "oscuro", 8)      # antena, con su base escalonada
+        s.cylinder(Q(*p(1.0, 2.54, 2.69)), Q(*p(1.0, 2.63, 3.84)), .009 * M, "antena", seg=3)
+    bandera_antena(s)
+    # entre las dos cuñas: chapa en rampa con el arco del cañon, hueco oscuro y afuste de la coaxial
+    xs = [-.172, -.13, -.08, 0, .08, .13, .172, .33]; bj = [CANON + math.sqrt(.190 ** 2 - x * x) if x < .19 else 2.095 for x in xs]; c = (0, -1.5, 1.9); dc = lambda x: cresta(XI[-1]) + (x + XI[-1]) / (XI[1] + XI[-1]) * (cresta(XI[1]) - cresta(XI[-1])); S = [(x, dc(x) - (2.335 - h) * 2.03, h) for x, h in zip(xs, bj)]; U = [(x, dc(x), 2.335) for x in xs]
+    for i in range(7): cara(s, [S[i], S[i + 1], U[i + 1], U[i]], "cuna_sup", c, "cuna_c")
+    cara(s, [U[0], U[-1], Z[1], Z[-1]], "techo_cuna", c, "techo_c"); cara(s, [(-.172, -1.2, 1.715), (.33, -1.2, 1.715), (.33, -1.2, 2.34), (-.172, -1.2, 2.34)], "oscuro", (0, 0, 2)); extr(s, [(-1.15, 1.80), (-1.70, 1.82), (-1.78, 1.97), (-1.62, 2.15), (-1.15, 2.26)], -.168, .326, "bajo")
+    caja(s, .19, .322, -2.50, -2.16, 2.045, 2.115, "verde2"); tubo(s, (.272, -2.45, 2.185), (.272, -2.02, 2.255), .027, "arma", 8); tubo(s, (.205, -2.27, 2.13), (.205, -2.27, 2.27), .022, "verde2", 6); tubo(s, (.205, -2.27, 2.235), (.205, -2.27, 2.262), .034, "verde2", 6)
+    # cofres traseros: cajon con tapas y casillas con aspas en los costados y detras (trece columnas, en dos modulos)
+    F0, F1 = 2.46, 3.44; extr(s, [(F0, 1.89), (F0, 2.43), (2.77, 2.43), (F1, 2.355), (F1, 1.89)], -1.205, 1.205, "verde", kinds={1: "techo_cesta", 2: "techo_cesta", 3: "hondo"}, charts={1: "cesta", 2: "cesta"})
+    M0, M1 = 1.92, 2.325; MM = (M0 + M1) / 2; G = F1 + .012
     for x0, x1, m in ((1.18, .300, 5), (.250, -1.18, 8)):
         g = (x1 - x0) / m
-        for j in range(m + 1): x = x0 + g * j; caja(s, x - .011, x + .011, F1 - .01, F1 + .055, M0 - .02, M1 + .02, "verde")
-        for h in (M0 - .01, MM, M1 + .01): caja(s, x0, x1, F1 - .01, F1 + .045, h - .010, h + .010, "verde")
+        for j in range(m + 1): x = x0 + g * j; caja(s, x - .011, x + .011, F1 - .01, F1 + .040, M0 - .02, M1 + .02, "verde")
+        for h in (M0 - .01, MM, M1 + .01): caja(s, x0, x1, F1 - .01, F1 + .034, h - .010, h + .010, "verde")
         for j in range(m):
             a, b = x0 + g * j, x0 + g * (j + 1)
             for z0, z1 in ((M0, MM), (MM, M1)):
                 for u0, u1 in ((a, b), (b, a)): cara(s, [(u0 - .011, G, z0), (u0 + .011, G, z0), (u1 + .011, G, z1), (u1 - .011, G, z1)], "aspa", (0, 2.5, 2.2)); G += .0012
-    H = lambda d: 2.45 - .065 * (d - F0) / (F1 - F0)
     for a, b in ((1.12, .30), (.22, -.93), (-.98, -1.17)):                                                                              # tapas: bisagras delante, cierres detras y asa
         for x in ((a - .14, b + .14) if a - b > .3 else ((a + b) / 2,)):
-            for d in (2.55, 3.12): caja(s, x - .045, x + .045, d - .022, d + .022, H(d) - .01, H(d) + .028, "verde2")
-        x = (a + b) / 2; asa(s, (x - min(.10, (a - b) / 3), 3.02, H(3.02)), (x + min(.10, (a - b) / 3), 3.02, H(3.02)), (0, 0, .045))
+            for d in (2.62, 3.36): caja(s, x - .045, x + .045, d - .022, d + .022, TB(d) - .01, TB(d) + .028, "verde2")
+        x = (a + b) / 2; asa(s, (x - min(.10, (a - b) / 3), 3.24, TB(3.24)), (x + min(.10, (a - b) / 3), 3.24, TB(3.24)), (0, 0, .045))
     for sx in (1, -1):
-        for d0, d1 in ((2.09, 2.29), (2.68, 2.88), (2.95, 3.15)):                                                                            # costados: bastidores con malla
-            x = sx * (1.232 if d0 < 2.4 else 1.20); a0, a1 = 1.985, 2.33 if d0 < 2.4 else 2.36 if d0 < 2.8 else 2.34; cara(s, [(x + sx * .006, d0, a0), (x + sx * .006, d1, a0), (x + sx * .006, d1, a1), (x + sx * .006, d0, a1)], "malla", (0, d0, 2.2), "malla_%d_%d" % (sx, int(d0 * 100)))
-            for p in ((d0 - .022, d0 + .008, a0 - .02, a1 + .02), (d1 - .008, d1 + .022, a0 - .02, a1 + .02), (d0, d1, a0 - .022, a0 + .006), (d0, d1, a1 - .006, a1 + .022)): caja(s, x - sx * .01, x + sx * .042, *p, "verde2")
-        for h in (2.03, 2.33): tubo(s, (sx * 1.205, 2.40, h), (sx * 1.205, 2.46, h), .022, "verde2", 6)                                                  # bisagras
-        cinta(s, (sx * 1.215, 2.62, 2.0), (sx * 1.215, 2.62, 2.37), .014, "verde2")
-    caja(s, .476, .828, F1 + .055, F1 + .070, 1.965, 2.155, "placa_bandera"); caja(s, .24, .31, F1 + .04, F1 + .11, 2.29, 2.36, "oscuro")                       # placa con la bandera y luz de convoy
-    # blindaje añadido del techo, con los cantos en rampa
-    B = [(-.66, -.46, 2.41), (.62, -.62, 2.38), (1.0, -.05, 2.46), (1.0, 1.15, 2.47), (.72, 1.44, 2.47), (-.82, 1.44, 2.47), (-1.02, 1.1, 2.47), (-1.02, .0, 2.46)]
-    T = [(x, d, 2.585) for x, d in ((-.52, -.06), (.50, -.12), (.85, .10), (.86, 1.08), (.64, 1.34), (-.74, 1.34), (-.88, 1.02), (-.88, .12))]
-    for i in range(8): j = (i + 1) % 8; cara(s, [B[i], B[j], T[j]], "placa", (0, .5, 2.2), "pl_%d" % i); cara(s, [B[i], T[j], T[i]], "placa", (0, .5, 2.2), "pl_%d" % i)
-    cara(s, T, "techo_placa", (0, .5, 2.2))
-    # visor del tirador (EMES 15): caja con tapa volada, ventana hundida y portezuelas abiertas
-    caja(s, -.84, -.30, -.96, -.50, 2.30, 2.68, "verde"); caja(s, -.86, -.28, -1.02, -.48, 2.68, 2.71, "verde2"); caja(s, -.78, -.36, -.975, -.955, 2.40, 2.65, "oscuro"); caja(s, -.75, -.55, -.985, -.97, 2.43, 2.62, "cristal"); caja(s, -.52, -.39, -.985, -.97, 2.47, 2.60, "cristal")
-    for x in (-.87, -.28): caja(s, x - .014, x + .014, -1.20, -.96, 2.38, 2.66, "verde2"); caja(s, x - .022, x + .022, -1.00, -.96, 2.42, 2.46, "oscuro")
-    # visor auxiliar, bajo su capota curva
-    A = [(-.08 + .125 * math.cos(math.pi * k / 6), 2.36 + .15 * math.sin(math.pi * k / 6)) for k in range(7)]
-    for (x0, h0), (x1, h1) in zip(A, A[1:]): cara(s, [(x0, -.90, h0), (x1, -.90, h1), (x1, -.52, h1), (x0, -.52, h0)], "verde2", (-.08, -.7, 2.36), "capota")
-    cara(s, [(x, -.52, h) for x, h in A], "verde2", (-.08, -.7, 2.36)); cara(s, [(x, -.88, h) for x, h in A], "oscuro", (-.08, -.7, 2.36)); caja(s, -.14, -.02, -.94, -.86, 2.33, 2.42, "verde2")
-    # cupula del jefe: anillo, bloque de visores con su visera y tapa con bisagra
-    cx, cd = -.46, .40; tubo(s, (cx, cd, 2.57), (cx, cd, 2.62), .43, "verde", 18); tubo(s, (cx, cd, 2.62), (cx, cd, 2.71), .36, "cupula", 18); tubo(s, (cx, cd, 2.71), (cx, cd, 2.735), .395, "verde2", 18); tubo(s, (cx, cd + .02, 2.735), (cx, cd + .02, 2.76), .29, "escotilla", 16)
-    caja(s, cx - .31, cx + .31, cd - .50, cd - .30, 2.57, 2.71, "verde"); caja(s, cx - .34, cx + .34, cd - .55, cd - .26, 2.71, 2.735, "verde2"); caja(s, cx - .26, cx + .26, cd - .515, cd - .50, 2.60, 2.69, "cristal")
-    caja(s, cx - .09, cx + .09, cd + .28, cd + .44, 2.70, 2.775, "verde2"); asa(s, (cx - .08, cd - .12, 2.76), (cx + .08, cd - .12, 2.76), (0, 0, .045))
-    # escotilla del cargador: aro para la ametralladora, tapa, visor
-    lx, ld = .46, .44; tubo(s, (lx, ld, 2.57), (lx, ld, 2.625), .43, "verde", 18); tubo(s, (lx, ld, 2.625), (lx, ld, 2.65), .395, "verde2", 18); tubo(s, (lx, ld, 2.65), (lx, ld, 2.675), .31, "escotilla", 16)
-    caja(s, lx - .10, lx + .10, ld + .29, ld + .45, 2.62, 2.695, "verde2"); asa(s, (lx - .08, ld - .12, 2.675), (lx + .08, ld - .12, 2.675), (0, 0, .045))
-    caja(s, .40, .78, -.40, -.16, 2.42, 2.63, "verde"); caja(s, .37, .81, -.43, -.14, 2.63, 2.65, "verde2"); caja(s, .45, .73, -.415, -.40, 2.52, 2.61, "cristal")
+        for d0, d1, a1 in ((2.590, 2.750, 2.372), (3.045, 3.190, 2.355), (3.215, 3.360, 2.340)):                                              # costados: bastidores con malla
+            x, a0 = sx * 1.205, 1.925; cara(s, [(x + sx * .006, d0, a0), (x + sx * .006, d1, a0), (x + sx * .006, d1, a1), (x + sx * .006, d0, a1)], "malla", (0, d0, 2.2), "malla_%d_%d" % (sx, int(d0 * 100)))
+            for P in ((d0 - .022, d0 + .006, a0 - .02, a1 + .02), (d1 - .006, d1 + .022, a0 - .02, a1 + .02), (d0, d1, a0 - .022, a0 + .006), (d0, d1, a1 - .006, a1 + .022)): caja(s, x - sx * .01, x + sx * .038, *P, "verde2")
+        for h in (2.11, 2.27): caja(s, sx * 1.20, sx * 1.209, 2.478, 2.548, h, h + .115, "hondo")                                                 # peldaños embutidos
+        asa(s, (sx * 1.208, 2.80, 2.395), (sx * 1.208, 2.97, 2.39), (sx * .03, 0, 0)); cinta(s, (sx * 1.216, 2.885, 1.95), (sx * 1.216, 2.885, 2.33), .010, "verde2")
+    caja(s, .476, .828, F1 + .040, F1 + .055, 1.965, 2.155, "placa_bandera"); caja(s, .24, .31, F1 + .03, F1 + .10, 2.26, 2.33, "oscuro")                       # placa con la bandera y luz de convoy
+    # blindaje añadido del techo: escalon delante, esquinas en faceta y la mitad derecha mas larga
+    B = [(-1.235, -.14, 2.458), (-1.0, -.08, 2.452), (-.50, -.42, 2.446), (.50, -.42, 2.446), (.92, 0.0, 2.452), (1.235, -.14, 2.458), (1.222, 1.0, 2.452), (-1.222, 1.545, 2.445)]
+    T = [(-1.10, .03, 2.597), (-.86, .0, 2.60), (-.48, -.405, 2.54), (.48, -.405, 2.54), (.88, -.0, 2.59), (1.13, .06, 2.585), (1.165, 1.12, 2.600), (-1.175, 1.55, 2.560)]
+    Y = [(-.95, .32, 2.645), (-.80, .20, 2.645), (-.46, -.02, 2.645), (.42, -.02, 2.645), (.78, .14, 2.645), (1.0, .32, 2.645), (1.0, 1.02, 2.645), (-1.0, 1.42, 2.645)]; c = (0, .5, 2.2)
+    for i in range(8):
+        j = (i + 1) % 8
+        for P in ([B[i], B[j], T[j]], [B[i], T[j], T[i]]): cara(s, P, "placa", c, "pl_%d" % i)
+        for P in ([T[i], T[j], Y[j]], [T[i], Y[j], Y[i]]): cara(s, P, "placa", c, "pr_%d" % i)
+    cara(s, Y, "techo_placa", c)
+    for sx, L in ((1, (.30, .82)), (-1, (.35, .80, 1.25))):
+        for d in L: X = 1.105 + .05 * d; caja(s, sx * (X - .05), sx * (X + .03), d - .035, d + .035, 2.545, 2.603, "verde2")                                                      # cierres de las planchas del techo
+    for a in ((.80, .30, 2.64), (-.98, .55, 2.63)): argolla(s, a)
+    # visor del tirador (EMES 15), hundido en su rebaje: dos cuerpos con la ventana metida y tapa volada
+    for P, h1 in ((((-.955, -.63), (-.915, -1.150), (-.660, -1.150), (-.660, -.63)), 2.535), (((-.660, -.63), (-.660, -1.225), (-.452, -1.225), (-.452, -.63)), 2.552)): s.poly_prism([Q(x, d, 0)[:2] for x, d in P], SUELO + 2.32 * M, SUELO + h1 * M, "verde")
+    caja(s, -.895, -.665, -1.160, -1.15, 2.355, 2.515, "oscuro"); caja(s, -.865, -.695, -1.166, -1.16, 2.375, 2.497, "cristal"); caja(s, -.645, -.467, -1.235, -1.225, 2.350, 2.533, "oscuro"); caja(s, -.625, -.487, -1.241, -1.235, 2.370, 2.515, "cristal")
+    for x0, x1, d, h in ((-.93, -.655, -1.195, 2.535), (-.675, -.438, -1.268, 2.552)): caja(s, x0, x1, d, -.63, h, h + .014, "verde2")
+    for x, d in ((-.912, -1.20), (-.664, -1.265), (-.445, -1.265)): caja(s, x - .010, x + .010, d, -1.14, 2.345, 2.535, "verde2")
+    # visor auxiliar, bajo su capota curva, y argolla de izado delante del techo
+    A = [(.102 * math.cos(math.pi * k / 6), 2.385 + .120 * math.sin(math.pi * k / 6)) for k in range(7)]
+    for (x0, h0), (x1, h1) in zip(A, A[1:]): cara(s, [(x0, -1.45, h0), (x1, -1.45, h1), (x1, -1.06, h1), (x0, -1.06, h0)], "verde2", (0, -1.25, 2.385), "capota")
+    cara(s, [(x, -1.06, h) for x, h in A], "verde2", (0, -1.25, 2.385)); cara(s, [(x, -1.42, h) for x, h in A], "oscuro", (0, -1.25, 2.385))
+    extr(s, [(-.86, 2.425), (-.77, 2.53), (-.72, 2.53), (-.64, 2.435)], .402, .424, "verde2"); caja(s, .37, .455, -.87, -.63, 2.42, 2.445, "verde2")
+    # cupula del jefe, con visores alrededor, tapa y el visor trasero
+    cx, cd = -.555, .58; tubo(s, (cx, cd, 2.63), (cx, cd, 2.672), .465, "verde", 16); tubo(s, (cx, cd, 2.672), (cx, cd, 2.768), .425, "cupula", 8); tubo(s, (cx, cd, 2.768), (cx, cd, 2.800), .455, "verde2", 16); tubo(s, (cx, cd, 2.800), (cx, cd, 2.822), .30, "escotilla", 16)
+    extr(s, [(1.02, 2.62), (1.02, 2.80), (1.30, 2.80), (1.56, 2.74), (1.56, 2.62)], -.965, -.72, "verde"); asa(s, (cx - .08, cd - .14, 2.82), (cx + .08, cd - .14, 2.82), (0, 0, .045)); caja(s, cx - .09, cx + .09, cd + .30, cd + .44, 2.79, 2.84, "verde2")
+    # escotilla del cargador: aro para la ametralladora, tapa y visor en la esquina del blindaje
+    lx, ld = .59, .46; tubo(s, (lx, ld, 2.63), (lx, ld, 2.685), .415, "verde", 18); tubo(s, (lx, ld, 2.685), (lx, ld, 2.725), .405, "verde2", 18); tubo(s, (lx, ld, 2.725), (lx, ld, 2.745), .31, "escotilla", 16)
+    caja(s, lx - .10, lx + .10, ld + .29, ld + .44, 2.70, 2.77, "verde2"); asa(s, (lx - .08, ld - .12, 2.745), (lx + .08, ld - .12, 2.745), (0, 0, .045))
+    e = .7071; w = lambda a, b, h: (.70 + e * a + e * b, -.21 + e * a - e * b, h)                 # a: a lo largo del canto; b: hacia fuera
+    for h0, h1, a0, a1, b0, b1, kd in ((2.44, 2.612, -.02, .30, -.18, .018, "verde"), (2.612, 2.630, -.035, .315, -.19, .045, "verde2"), (2.492, 2.598, .02, .26, .018, .026, "cristal")):
+        P = [w(a, b, 0) for a, b in ((a0, b0), (a1, b0), (a1, b1), (a0, b1))]; s.poly_prism([Q(*v)[:2] for v in P], SUELO + h0 * M, SUELO + h1 * M, kd)
     # ametralladora MG3: afuste, cajon de mecanismos, culata, camisa del cañon, boca, alza y caja de municion
-    mx_, mh = .84, 2.90; tubo(s, (mx_, .50, 2.62), (mx_, .50, 2.84), .026, "oscuro", 6); caja(s, mx_ - .035, mx_ + .035, .40, .62, 2.82, 2.855, "oscuro")
+    mx_, mh = .95, 2.97; tubo(s, (mx_, .50, 2.70), (mx_, .50, 2.91), .026, "oscuro", 6); caja(s, mx_ - .035, mx_ + .035, .40, .62, 2.89, 2.925, "oscuro")
     caja(s, mx_ - .032, mx_ + .032, .28, .72, mh - .045, mh + .045, "arma"); caja(s, mx_ - .022, mx_ + .022, .72, .80, mh - .03, mh + .02, "arma"); caja(s, mx_ - .02, mx_ + .02, .80, .98, mh - .075, mh + .025, "arma"); caja(s, mx_ - .014, mx_ + .014, .62, .67, mh - .14, mh - .04, "arma")
-    tubo(s, (mx_, .28, mh), (mx_, -.14, mh), .026, "arma", 6); tubo(s, (mx_, -.14, mh), (mx_, -.26, mh), .017, "arma", 6); caja(s, mx_ - .008, mx_ + .008, -.12, -.10, mh + .02, mh + .065, "arma"); caja(s, mx_ - .008, mx_ + .008, .34, .38, mh + .04, mh + .08, "arma"); caja(s, mx_ + .04, mx_ + .18, .38, .58, 2.76, 2.90, "verde2")
+    tubo(s, (mx_, .28, mh), (mx_, -.14, mh), .026, "arma", 6); tubo(s, (mx_, -.14, mh), (mx_, -.26, mh), .017, "arma", 6); caja(s, mx_ - .008, mx_ + .008, -.12, -.10, mh + .02, mh + .065, "arma"); caja(s, mx_ - .008, mx_ + .008, .34, .38, mh + .04, mh + .08, "arma"); caja(s, mx_ + .04, mx_ + .18, .38, .58, 2.83, 2.97, "verde2")
     # periscopio panoramico del jefe: tambor, cabeza con ventana y, por detras, el arco con su tejadillo
-    px, pd = -.10, 1.06; tubo(s, (px, pd, 2.57), (px, pd, 2.66), .22, "verde", 14); tubo(s, (px, pd, 2.66), (px, pd, 2.71), .185, "verde2", 14)
-    s.poly_prism([Q(px + x, pd + d, 0)[:2] for x, d in ((-.11, -.16), (.11, -.16), (.16, -.08), (.16, .10), (.10, .15), (-.10, .15), (-.16, .10), (-.16, -.08))], SUELO + 2.71 * M, SUELO + 2.97 * M, "verde", shrink=.10)
-    caja(s, px - .095, px + .095, pd - .172, pd - .14, 2.74, 2.93, "oscuro"); caja(s, px - .07, px + .07, pd - .18, pd - .17, 2.76, 2.91, "cristal"); caja(s, px - .08, px + .08, pd + .14, pd + .165, 2.72, 2.93, "verde2")
-    for e in (-1, 1): caja(s, px + e * .20 - .022, px + e * .20 + .022, pd + .10, pd + .19, 2.57, 3.03, "verde2"); caja(s, px + e * .20 - .022, px + e * .20 + .022, pd - .06, pd + .10, 2.985, 3.03, "verde2")
-    s.poly_prism([Q(px + x, pd + d, 0)[:2] for x, d in ((-.19, -.18), (.19, -.18), (.25, -.11), (.25, .15), (.19, .21), (-.19, .21), (-.25, .15), (-.25, -.11))], SUELO + 3.03 * M, SUELO + 3.065 * M, "tejadillo")
-    # detras de las escotillas: equipo de refrigeracion a la izquierda, arcon bajo a la derecha, y barandilla de lado a lado
-    caja(s, .30, 1.0, 1.50, 2.02, 2.43, 2.66, "equipo"); caja(s, .16, .30, 1.60, 1.96, 2.43, 2.60, "verde"); caja(s, .50, .74, 2.02, 2.10, 2.45, 2.54, "verde2"); caja(s, .62, 1.0, 1.50, 1.74, 2.66, 2.70, "verde2")
-    caja(s, -.98, -.24, 1.52, 2.02, 2.43, 2.56, "equipo"); caja(s, -.62, -.36, 1.46, 1.60, 2.47, 2.65, "verde2"); caja(s, -.92, -.68, 2.02, 2.10, 2.45, 2.53, "verde2")
-    cinta(s, (-1.0, 2.16, 2.535), (1.0, 2.16, 2.535), .012, "verde2"); [caja(s, x - .01, x + .01, 2.15, 2.17, 2.44, 2.54, "verde2") for x in (-.99, -.33, .33, .99)]
-    tubo(s, (.02, 1.84, 2.45), (.02, 1.84, 2.60), .03, "verde2", 6); tubo(s, (.02, 1.84, 2.60), (.02, 1.84, 2.66), .016, "oscuro", 5)
+    px, pd = -.24, 1.18; tubo(s, (px, pd, 2.60), (px, pd, 2.71), .215, "verde", 14); tubo(s, (px, pd, 2.71), (px, pd, 2.76), .180, "verde2", 14)
+    s.poly_prism([Q(px + x, pd + d, 0)[:2] for x, d in ((-.10, -.17), (.10, -.17), (.15, -.09), (.15, .10), (.10, .15), (-.10, .15), (-.15, .10), (-.15, -.09))], SUELO + 2.75 * M, SUELO + 2.99 * M, "verde", shrink=.06)
+    caja(s, px - .092, px + .092, pd - .180, pd - .15, 2.775, 2.955, "oscuro"); caja(s, px - .068, px + .068, pd - .188, pd - .178, 2.795, 2.935, "cristal"); caja(s, px - .08, px + .08, pd + .14, pd + .165, 2.76, 2.95, "verde2")
+    for e in (-1, 1): caja(s, px + e * .165 - .020, px + e * .165 + .020, pd + .12, pd + .20, 2.64, 3.058, "verde2")
+    s.poly_prism([Q(px + x, pd + d, 0)[:2] for x, d in ((-.13, -.26), (.13, -.26), (.18, -.19), (.18, .15), (.14, .21), (-.14, .21), (-.18, .15), (-.18, -.19))], SUELO + 3.058 * M, SUELO + 3.092 * M, "tejadillo")
+    caja(s, px - .115, px + .115, pd - .215, pd + .13, 2.99, 3.06, "oscuro")
+    # detras de las escotillas: caja alta a la izquierda, equipo bajo, caja a la derecha con su orificio
+    extr(s, [(1.045, 2.44), (1.045, 2.70), (1.58, 2.71), (1.66, 2.67), (1.70, 2.44)], .36, .952, "equipo", kinds={1: "equipo_top"}); extr(s, [(1.80, 2.44), (1.82, 2.60), (2.32, 2.585), (2.42, 2.50), (2.42, 2.43)], .16, .92, "equipo")
+    extr(s, [(1.50, 2.44), (1.50, 2.70), (1.84, 2.705), (1.86, 2.44)], -1.13, -.42, "equipo"); tubo(s, (-1.12, 1.68, 2.60), (-1.134, 1.68, 2.60), .062, "oscuro", 12); cinta(s, (-1.05, 1.88, 2.60), (-1.05, 2.05, 2.48), .035, "verde2")
+    caja(s, -.72, -.30, 1.98, 2.10, 2.45, 2.53, "verde2"); tubo(s, (.02, 1.84, 2.45), (.02, 1.84, 2.60), .03, "verde2", 6); tubo(s, (.02, 1.84, 2.60), (.02, 1.84, 2.66), .016, "oscuro", 5)
     tag(s, n0, TURRET)
 
 def canon(s):
-    """Cañon L/55: collarin, manguito termico con abrazaderas, evacuador de humos abultado por arriba y boca con su colimador."""
+    """Cañon L/55: collarin, evacuador de humos abultado por arriba, manguito termico con abrazaderas y boca con su colimador."""
     n0 = len(s.faces)
-    P = ((-1.68, .190, 2.0), (-1.96, .186, 2.0), (-1.99, .172, 2.0), (-2.22, .166, 2.0), (-2.24, .155, 2.0), (-2.50, .148, 2.0), (-2.53, .165, 2.005), (-2.58, .165, 2.005), (-2.68, .212, 2.035), (-3.00, .212, 2.035), (-3.12, .160, 2.01), (-3.15, .142, 2.0), (-3.25, .142, 2.0), (-3.27, .112, 2.0),
-         (-4.30, .106, 2.0), (-4.315, .117, 2.0), (-4.39, .117, 2.0), (-4.405, .106, 2.0), (-5.28, .100, 2.0), (-5.295, .111, 2.0), (-5.37, .111, 2.0), (-5.385, .099, 2.0), (-6.16, .094, 2.0), (-6.175, .110, 2.0), (-6.33, .110, 2.0), (-6.345, .088, 2.0), (-6.52, .088, 2.0), (-6.55, .080, 2.0))      # (d, radio, altura del eje)
+    P = ((-1.68, .185, 2.0), (-2.10, .176, 2.0), (-2.13, .160, 2.0), (-2.55, .150, 2.0), (-2.57, .142, 2.0), (-2.76, .136, 2.0), (-2.785, .142, 2.012), (-2.84, .158, 2.032), (-2.93, .166, 2.045), (-3.29, .166, 2.045), (-3.37, .155, 2.030), (-3.42, .124, 2.006), (-3.425, .114, 2.0), (-3.50, .114, 2.0), (-3.51, .103, 2.0),
+         (-4.78, .099, 2.0), (-4.79, .105, 2.0), (-4.98, .105, 2.0), (-4.99, .098, 2.0), (-5.96, .094, 2.0), (-5.97, .100, 2.0), (-6.11, .100, 2.0), (-6.115, .080, 2.0), (-6.47, .078, 2.0), (-6.50, .074, 2.0))      # (d, radio, altura del eje)
     for (d0, r0, h0), (d1, r1, h1) in zip(P, P[1:]): cono(s, d0, d1, r0, r1, "canon", 18, h0, h1)
-    C = lambda r: [(r * math.sin(a), -6.55, CANON + r * math.cos(a)) for a in (2 * math.pi * k / 18 for k in range(18))]; A, B = C(.080), C(.060)
+    C = lambda r: [(r * math.sin(a), -6.50, CANON + r * math.cos(a)) for a in (2 * math.pi * k / 18 for k in range(18))]; A, B = C(.074), C(.060)
     for k in range(18): cara(s, [A[k], A[(k + 1) % 18], B[(k + 1) % 18], B[k]], "canon", (0, -6, CANON))
     cara(s, B, "boca", (0, -6, CANON))                                                                                                # anima de 120 mm
-    caja(s, -.135, -.045, -6.36, -6.20, 2.035, 2.125, "verde2"); caja(s, -.12, -.06, -6.20, -6.195, 2.05, 2.11, "cristal")                        # colimador de la boca
-    for d, g in ((-3.20, .142), (-2.555, .165), (-4.35, .117), (-5.33, .111)): caja(s, -.025, .025, d - .03, d + .03, CANON + g - .015, CANON + g + .022, "verde2")      # cierres de las abrazaderas
+    caja(s, -.118, -.070, -6.36, -6.16, 1.955, 2.045, "verde2"); caja(s, -.165, -.105, -6.31, -6.30, 1.945, 2.055, "verde2"); caja(s, -.112, -.080, -6.366, -6.36, 1.970, 2.030, "cristal")      # colimador de la boca, a la derecha
     tag(s, n0, GUN)
+
+def normales(verts):
+    """El cañon es redondo: en cada punto se promedian las normales de las caras vecinas para que no se vean las facetas."""
+    G = {}
+    for v in verts:
+        if v.get("bone_name") == GUN: G.setdefault(tuple(round(c, 2) for c in v["pos"]), []).append(v)
+    for g in G.values():
+        N = list({tuple(round(c, 4) for c in v["normal"]) for v in g})
+        for v in g: n = v["normal"]; v["_n"] = sg.norm(tuple(map(sum, zip(*[m for m in N if sg.dot(m, n) > .82]))))
+    for g in G.values():
+        for v in g: v["normal"] = v.pop("_n")
 
 
 def build():
-    s = sg.Ship(); casco(s); torre(s); canon(s); return s
+    s = sg.Ship(); casco(s); torre(s); canon(s)
+    for f in s.faces:
+        if f["kind"] == "bandera": f["esc"] = 1.5                # el escudo de la bandera pide mas detalle que el resto
+    return s
 
 # ----------------------------------------------------------------------------- pintura
 VERDE = (84, 93, 70)                          # verde del Ejercito de Tierra
 tono = lambda k: tuple(int(v * k) for v in VERDE)
-COLOURS = {k: VERDE for k in ("verde", "proa", "glacis", "techo_casco", "cubierta", "costado", "faldon", "faldon_alto", "aleta_1", "aleta_-1", "persiana", "torre_d", "torre_i", "hombro", "techo", "cuna_sup", "cuna_lado", "cuna_inf", "techo_cesta", "placa", "techo_placa", "cupula", "canon")}
+COLOURS = {k: VERDE for k in ("verde", "proa", "glacis", "techo_casco", "cubierta", "costado", "faldon", "faldon_alto", "aleta_1", "aleta_-1", "persiana", "torre_d", "torre_i", "hombro", "techo", "cuna_sup", "cuna_lado", "cuna_inf", "techo_cesta", "placa", "techo_placa", "cupula", "canon", "techo_cuna", "rebaje", "faldon_punta")}
 COLOURS.update({"verde2": tono(.90), "proa_baja": tono(.92), "popa_baja": tono(.88), "bajo": tono(.66), "llanta": (128, 132, 112), "motriz": tono(.98), "buje": tono(1.0), "goma": (34, 34, 33), "cadena": (62, 48, 39), "cadena_int": (42, 37, 34), "zapata": (43, 43, 43), "conector": (104, 74, 54), "guia": (82, 74, 68), "brazo": tono(.5), "cuenco": tono(.84), "disco": tono(.90), "plato": tono(.74), 
-                "oscuro": (40, 42, 39), "arma": (34, 35, 35), "cristal": (46, 66, 66), "faro": (214, 212, 196), "naranja": (206, 112, 32), "tubo": tono(.78), "claro": (136, 138, 122), "lanza": tono(.72), "antena": (40, 41, 38), "boca": (18, 18, 18),
-                "ventilador": (36, 38, 35), "pilotos_1": tono(.8), "pilotos_-1": tono(.8), "hondo": (30, 32, 29), "lama": tono(1.04), "piloto": (112, 44, 34), "rojo": (188, 38, 32), "cable": (150, 151, 138), "tapa_1": tono(.94), "tapa_-1": tono(.94), "enganche": tono(.78), "malla": (27, 28, 27), "placa_bandera": VERDE, "aspa": tono(1.12), "lanza_boca": (128, 131, 120), "equipo": tono(.97), "equipo_top": tono(.97), "escotilla": tono(.95), "tejadillo": tono(1.0), "reja": (38, 40, 36), "malla_fina": (40, 42, 38), "tapa_toma": tono(.98), "registro": tono(.95), "registro_top": tono(1.0), "cofre": VERDE, "techo_cofre": VERDE, "tapa_conductor": tono(1.0)})
+                "oscuro": (40, 42, 39), "arma": (34, 35, 35), "cristal": (46, 66, 66), "faro": (214, 212, 196), "naranja": (206, 112, 32), "tubo": tono(.78), "claro": (136, 138, 122), "cuna_inf2": tono(.90), "cuna_int": tono(.62), "rebaje_l": tono(.92), "lanza_tapa": (62, 65, 58), "lanza": tono(.90), "antena": (40, 41, 38), "boca": (18, 18, 18),
+                "ventilador": (36, 38, 35), "pilotos_1": tono(.8), "pilotos_-1": tono(.8), "hondo": (30, 32, 29), "lama": tono(1.04), "piloto": (112, 44, 34), "rojo": (188, 38, 32), "cable": (150, 151, 138), "tapa_1": tono(.94), "tapa_-1": tono(.94), "enganche": tono(.78), "malla": (27, 28, 27), "placa_bandera": VERDE, "aspa": tono(1.12), "lanza_boca": tono(.76), "equipo": tono(.97), "equipo_top": tono(.97), "escotilla": tono(.95), "tejadillo": tono(1.0), "reja": (38, 40, 36), "malla_fina": (40, 42, 38), "tapa_toma": tono(.98), "registro": tono(.95), "registro_top": tono(1.0), "cofre": VERDE, "techo_cofre": VERDE, "tapa_conductor": tono(1.0), "bandera": (172, 26, 32)})
 COLOURS.update({k + "_top": v for k, v in list(COLOURS.items())})
 PLAIN, GRIME = set(COLOURS), 0.3               # sin chapas de buque ni chorretones
 
@@ -371,29 +449,28 @@ def pinta(D, charts, density, to_px):
             def punto(p, r=.013, col=TO): a = q(*p); g = r * u; D.ellipse((a[0] - g, a[1] - g, a[0] + g, a[1] + g), fill=col)
             def poli(L, col, borde=None): L = [q(*p) for p in L]; D.polygon(L, fill=col); borde and D.line(L + L[:1], fill=borde, width=lw)
             def circ(p, r, col=None, borde=None, w=1): a = q(*p); g = r * u; D.ellipse((a[0] - g, a[1] - g, a[0] + g, a[1] + g), fill=col, outline=borde, width=int(lw * w))
-            if k in ("glacis", "techo_casco", "cubierta", "proa", "aleta_1", "aleta_-1", "cuna_sup", "cuna_lado", "cuna_inf", "faldon", "faldon_alto", "placa") and not str(c["key"]).startswith("pl_"): D.line(P + P[:1], fill=tono(.72), width=lw)          # cantos
-            if k in ("cuna_inf", "placa") and not str(c["key"]).startswith("pl_"):                                # tornilleria a lo largo de los cantos
-                G_ = [sum(w[i] for w in W) / len(W) for i in range(3)]
-                for a, b in zip(W, W[1:] + W[:1]):
-                    L_ = math.dist(a, b); m = int(L_ / .24)
-                    if L_ > .45: [punto([(a[i] + (b[i] - a[i]) * (e + .5) / m) * .86 + G_[i] * .14 for i in range(3)], .015) for e in range(m)]
+            if k in ("glacis", "techo_casco", "cubierta", "proa", "aleta_1", "aleta_-1", "faldon", "faldon_alto", "faldon_punta") and not str(c["key"]).startswith("corte_"): D.line(P + P[:1], fill=tono(.72), width=lw)          # cantos
+            if k == "cuna_inf":                                      # tornillos avellanados bajo el filo
+                sx = 1 if md[0] > 0 else -1; D.line(P + P[:1], fill=tono(.74), width=lw)
+                for x in (.30, .46, .64, .82, 1.0, 1.15) if sx < 0 else (.46, .64, .82, 1.0, 1.15): e = .28; circ((sx * x, filo(x) + e * .40, 2.045 - e * .23), .030, None, tono(1.12), .8); punto((sx * x, filo(x) + e * .40, 2.045 - e * .23), .012, tono(.55))
+            if k in ("cuna_inf2", "rebaje"): D.line(P + P[:1], fill=tono(.72), width=lw)
             if k == "glacis":
-                H = lambda d: 1.40 + .24 * (d + 3.02) / 1.97
-                for x in (-1.06, 1.06): linea((x, -3.0, H(-3.0)), (x, -1.75, H(-1.75)), JU, 1.4); linea((x, -1.75, H(-1.75)), (x * 1.35, -1.08, H(-1.08)), JU, 1.4)
+                H = GL
+                for x in (-1.06, 1.06): linea((x, -2.99, H(-2.99)), (x, -1.75, H(-1.75)), JU, 1.4); linea((x, -1.75, H(-1.75)), (x * 1.35, -1.08, H(-1.08)), JU, 1.4)
                 linea((-1.71, -1.40, H(-1.4)), (1.71, -1.40, H(-1.4))); linea((0.2, -2.95, H(-2.95)), (.2, -1.4, H(-1.4)))
                 for sx in (1, -1):                                        # registros atornillados sobre los guardabarros
                     L = [(sx * 1.16, -2.18), (sx * 1.44, -2.18), (sx * 1.44, -1.48), (sx * 1.24, -1.48)]; poli([(x, d, H(d)) for x, d in L], tono(1.04), JU); [punto((x, d, H(d)), .012) for a, b in zip(L, L[1:] + L[:1]) for e in (.15, .5, .85) for x, d in [((a[0] + (b[0] - a[0]) * e) * .94 + sx * 1.32 * .06, (a[1] + (b[1] - a[1]) * e) * .94 - 1.83 * .06)]]
                 L = [(.42, -1.95), (.92, -1.95), (.92, -1.50), (.42, -1.50)]; poli([(x, d, H(d)) for x, d in L], tono(1.03), JU); [punto((x, d, H(d)), .012) for x in (.46, .67, .88) for d in (-1.91, -1.72, -1.54)]
                 for d in (-2.8, -2.45, -2.1, -1.75):
                     [(punto((x, d, H(d)), .019), punto((x - .004, d - .005, H(d)), .010, LU)) for x in (-.95, -.6, -.15, .33, .67, 1.0) if not (-2.05 < d < -1.4 and (-.9 < x < -.1 or .4 < x < .95))]
-                for x in (-.9, -.45, 0, .45, .9): punto((x, -2.98, H(-2.98)), .013)
+                for x in (-.9, -.45, 0, .45, .9): punto((x, -2.96, H(-2.96)), .013)
             elif k == "techo_casco":
-                circ((0, 0, 1.64), 1.06, tono(.82), JU); circ((0, 0, 1.64), 1.0, tono(.7), JU)
+                circ((0, 0, TC), 1.06, tono(.82), JU); circ((0, 0, TC), 1.0, tono(.7), JU)
                 for sx in (1, -1):                                        # registros del techo de la barcaza, con su tornilleria
-                    for d in (-.75, .12, .75): linea((sx * 1.10, d, 1.64), (sx * 1.7, d, 1.64), TO)
-                    for d0, d1, x0 in ((-1.0, -.82, .95), (-.42, .05, 1.16), (.20, .68, 1.16)):
-                        L = [(sx * x0, d0), (sx * 1.56, d0), (sx * 1.56, d1), (sx * x0, d1)]; poli([(x, d, 1.64) for x, d in L], tono(1.04), JU); [punto((sx * x, d, 1.64), .012) for x in (x0 + .04, (x0 + 1.56) / 2, 1.52) for d in (d0 + .04, d1 - .04)]
-                linea((-1.7, 1.2, 1.64), (1.7, 1.2, 1.64), TO)
+                    for d in (-.75, .12, .75): linea((sx * 1.10, d, TC), (sx * 1.7, d, TC), TO)
+                    for d0, d1, x0 in ((-.93, -.80, 1.02), (-.42, .05, 1.16), (.20, .68, 1.16)):
+                        L = [(sx * x0, d0), (sx * 1.56, d0), (sx * 1.56, d1), (sx * x0, d1)]; poli([(x, d, TC) for x, d in L], tono(1.04), JU); [punto((sx * x, d, TC), .012) for x in (x0 + .04, (x0 + 1.56) / 2, 1.52) for d in (d0 + .04, d1 - .04)]
+                linea((-1.7, 1.26, TC), (1.7, 1.26, TC), TO)
             elif k == "cubierta":                                        # juntas y tornillos de la cubierta del motor
                 z = lambda x, d: (x, d, hc(d))
                 for x in (1.20, -1.21): linea(z(x, 1.45), z(x, 4.15), JU, 1.3)
@@ -413,9 +490,9 @@ def pinta(D, charts, density, to_px):
             elif k == "registro_top": D.line(P + P[:1], fill=JU, width=lw); [punto((x, d, md[2]), .012) for x in (mn[0] + .03, mx[0] - .03) for d in (mn[1] + .03, mx[1] - .03)]
             elif k == "techo_cofre": D.line(P + P[:1], fill=TO, width=lw); mx[1] < 4.05 and [linea((-1.245, d, mn[2]), (-1.71, d, mn[2]), JU, 1.2) for d in (3.30,)]
             elif k == "cofre" and n[0] < -.9:                            # costado del cofre: asa embutida, registro y tornillos
-                x = md[0]; linea((x, 3.02, 1.60), (x, 3.02, 1.86), JU, 1.2); poli([(x, a, h) for a, h in ((2.62, 1.715), (2.90, 1.715), (2.90, 1.775), (2.62, 1.775))], tono(.74), JU); [punto((x, a, h), .016, NE) for a, h in ((2.55, 1.79), (2.98, 1.80), (3.95, 1.83))]
-            elif k == "tapa_conductor": D.line(P + P[:1], fill=JU, width=int(lw * 1.3)); [punto((x, d, 1.40 + .24 * (d + 3.02) / 1.97 + .025), .014) for x in (-.83, -.19) for d in (-1.96, -1.72, -1.48)]
-            elif k == "proa_baja": [punto((x, -3.14 + .0, 1.026), .016) for x in (-.9, -.6, -.3, 0, .3, .6, .9)]; linea((-1.0, -2.95, .854), (-.92, -2.62, .556), TO); linea((1.0, -2.95, .854), (.92, -2.62, .556), TO)
+                x = md[0]; linea((x, 3.02, 1.60), (x, 3.02, 1.88), JU, 1.2); poli([(x, a, h) for a, h in ((2.62, 1.745), (2.90, 1.745), (2.90, 1.800), (2.62, 1.800))], tono(.74), JU); [punto((x, a, h), .016, NE) for a, h in ((2.55, 1.815), (2.98, 1.825), (3.95, 1.85))]
+            elif k == "tapa_conductor": D.line(P + P[:1], fill=JU, width=int(lw * 1.3)); [punto((x, d, GL(d) + .025), .014) for x in (-.83, -.19) for d in (-1.96, -1.72, -1.48)]
+            elif k == "proa_baja": PB = lambda x, h: (x, -3.32 + .74 * (1.10 - h) / .58, h); [punto(PB(x, 1.045), .016) for x in (-.9, -.6, -.3, 0, .3, .6, .9)]; [linea(PB(x, .88), PB(x * .92, .60), TO) for x in (-1.0, 1.0)]
             elif k in ("tapa_1", "tapa_-1") and abs(n[1]) > .9:
                 sx = 1 if k[-2] != "-" else -1; y_ = mx[1]; D.line(P + P[:1], fill=JU, width=int(lw * 1.4)); [punto((sx * a, y_, b), .014, tono(.5)) for a in (.135, .665) for b in (1.04, 1.27)]
                 if sx > 0: a, b = q(.17, y_, 1.235), q(.63, y_, 1.085); x0, x1 = sorted((a[0], b[0])); D.rectangle((x0, a[1], x1, b[1]), fill=(214, 213, 204), outline=(60, 60, 56), width=lw); D.text(((x0 + x1) / 2, (a[1] + b[1]) / 2), "ET 111", fill=(150, 30, 30), font=font(.105), anchor="mm")
@@ -433,54 +510,56 @@ def pinta(D, charts, density, to_px):
                 for e in (.028, .056, .084, .112): circ((md[0], md[1], md[2]), e, None, (92, 97, 84), 1.3)
                 for j in range(8): w = math.pi * j / 4; linea(md, (md[0] + .138 * math.cos(w), md[1], md[2] + .138 * math.sin(w)), (92, 97, 84), 1.2)
             elif k == "proa":
-                poli([(x, -3.1, h) for x, h in ((-.16, 1.34), (.16, 1.34), (.02, 1.15), (-.16, 1.15))], tono(1.05), JU)
-                for x in (-.45, -.28, .28, .45): punto((x, -3.1, 1.32), .016); punto((x, -3.1, 1.15), .016)
-                for x in (-.52, .52): linea((x, -3.2, 1.1), (x, -3.03, 1.39), TO)
-            elif k == "aleta_-1":                                        # clase de puente, en amarillo
-                a = q(-1.48, -3.15, 1.27); D.ellipse((a[0] - .13 * u, a[1] - .085 * u, a[0] + .13 * u, a[1] + .085 * u), fill=(214, 168, 36)); D.text(a, "70", fill=(30, 30, 26), font=font(.12), anchor="mm")
+                PR = lambda x, h: (x, -3.32 + .32 * (h - 1.10) / .30, h); poli([PR(x, h) for x, h in ((-.16, 1.345), (.16, 1.345), (.02, 1.155), (-.16, 1.155))], tono(1.05), JU)
+                for x in (-.45, -.28, .28, .45): punto(PR(x, 1.325), .016); punto(PR(x, 1.155), .016)
+                for x in (-.52, .52): linea(PR(x, 1.105), PR(x, 1.39), TO)
+            elif k == "aleta_-1" and len(W) == 4:                        # clase de puente, en amarillo
+                a = q(-1.33, -3.155, 1.265); D.ellipse((a[0] - .13 * u, a[1] - .085 * u, a[0] + .13 * u, a[1] + .085 * u), fill=(214, 168, 36)); D.text(a, "70", fill=(30, 30, 26), font=font(.12), anchor="mm")
+            elif k == "faldon_punta" and abs(n[0]) > .9: [punto((mx[0] if n[0] > 0 else mn[0], d, h), .015) for d, h in ((-3.14, 1.20), (-3.08, 1.05), (-2.95, 1.29), (-2.80, 1.30), (-2.80, .97))]
             elif k in ("faldon", "faldon_alto", "costado") and abs(n[0]) > .9:
-                x = md[0]; blind = mx[1] < -.6
-                if k == "faldon_alto" or (k == "faldon" and blind):
-                    for d in (-2.62, -1.98, -1.35):
-                        if k == "faldon" or d > -2.5: linea((x, d, mn[2]), (x, d, 1.36 if k == "faldon" else min(1.62, 1.37 + .25 * (d + 3.06) / 2.04)), JU, 1.6)
-                        for e in (-.06, .06): punto((x, d + e, 1.29 if k == "faldon" else 1.385), .02, NE)
+                x = md[0]
+                if k == "faldon_alto":
+                    for d in (-2.15, -1.545): linea((x, d, 1.35), (x, d, min(1.655, 1.41 + .245 * (d + 2.73) / 1.78)), JU, 1.6)
+                    for d in (-2.62, -2.21, -2.10, -1.60, -1.50, -.99): circ((x, d, 1.392), .022, None, NE, 1.2)
+                elif k == "faldon" and mx[1] < -.8:                      # planchas blindadas, tres piezas
+                    for d in (-2.11, -1.49): linea((x, d, mn[2]), (x, d, 1.345), JU, 1.6)
+                    for d in (-2.66, -2.17, -2.05, -1.55, -1.43, -.91): punto((x, d, 1.285), .020, NE)
+                elif k == "faldon" and mn[1] > 3: [punto((x, d, 1.287), .013) for d in (3.51, 3.73, 3.945, 4.16)]
                 elif k == "faldon":
-                    for d in (.10, .95, 1.80, 2.60): linea((x, d, .89), (x, d, 1.32), JU, 1.5)
-                    for j in range(26): punto((x, -.62 + j * .15, 1.275), .012)
-                    for j in range(9): punto((x, -.5 + j * .4, .925), .012)
-                elif mx[1] < 1.4:                                        # costado de la barcaza, tramo delantero
-                    for d in (-.7, .62): linea((x, d, 1.36), (x, d, 1.64), JU, 1.2)
-                    for d in (-.6, -.1, .52, .72, 1.2): punto((x, d, 1.61), .012)
-                else:                                                     # tramo del motor: rejilla, portezuela con asa y, en la izquierda, dos registros
-                    z = lambda d: hc(d) - .035
-                    linea((x, 1.40, 1.36), (x, 1.40, hc(1.4)), JU, 1.2); linea((x, 2.48, 1.36), (x, 2.48, hc(2.48)), JU, 1.5)
-                    poli([(x, a, h) for a, h in ((1.52, 1.385), (1.84, 1.385), (1.84, 1.625), (1.52, 1.625))], OS, JU)
-                    for j in range(1, 8): linea((x, 1.52 + .04 * j, 1.395), (x, 1.52 + .04 * j, 1.615), tono(.98), 1.3)
-                    poli([(x, a, h) for a, h in ((2.00, 1.395), (2.38, 1.395), (2.38, 1.65), (2.00, 1.65))], tono(1.03), JU); linea((x, 2.12, 1.565), (x, 2.26, 1.565), NE, 1.8); linea((x, 2.12, 1.565), (x, 2.12, 1.53), NE, 1.4); linea((x, 2.26, 1.565), (x, 2.26, 1.53), NE, 1.4); [punto((x, a, h), .013) for a in (2.03, 2.35) for h in (1.42, 1.625)]
-                    if n[0] > 0:
-                        for a, b in ((2.60, 3.18), (3.32, 3.92)): poli([(x, u_, h) for u_, h in ((a, 1.415), (b, 1.415), (b, 1.655), (a, 1.655))], tono(1.03), JU); linea((x, (a + b) / 2 - .07, 1.56), (x, (a + b) / 2 + .07, 1.56), NE, 1.8); [punto((x, e, 1.62), .013) for e in (a + .05, b - .05)]
-                    else: poli([(x, a, h) for a, h in ((3.10, 1.40), (4.0, 1.40), (4.0, 1.56), (3.10, 1.56))], tono(1.05), TO)
-                    for a in (1.46, 1.92, 2.54, 3.25, 4.02): punto((x, a, 1.395), .014); punto((x, a, z(a)), .014)
+                    for d in (-.04, .78, 1.645, 2.54): linea((x, d, .89), (x, d, 1.335), JU, 1.5)
+                    for j in range(19): punto((x, -.77 + j * .222, 1.290), .013)
+                    for d in (-.72, -.35, -.01, .30, .65, .87, 1.10, 1.32, 1.54, 1.77, 1.99, 2.42, 2.65, 2.95): punto((x, d, .945), .012)
+                elif mx[1] < 1.45:                                       # costado de la barcaza, tramo delantero
+                    linea((x, .32, 1.36), (x, .32, TC), JU, 1.3)
+                    for d, h in ((.27, 1.50), (1.30, 1.54)): circ((x, d, h), .026, None, JU); punto((x, d, h), .010)
+                else:                                                     # tramo del motor: rejilla y una sola tapa grande de cantos redondos; el resto, liso
+                    linea((x, 1.405, 1.36), (x, 1.405, hc(1.4)), JU, 1.3); poli([(x, a, h) for a, h in ((1.435, 1.385), (1.690, 1.385), (1.690, 1.612), (1.435, 1.612))], OS, JU)
+                    for j in range(8): linea((x, 1.451 + .0318 * j, 1.390), (x, 1.451 + .0318 * j, 1.607), tono(1.02), .9)
+                    r = .055; a0, a1, h0, h1 = 2.055, 2.865, 1.420, 1.645; L = [(a + r * math.cos(w), h + r * math.sin(w)) for a, h, g in ((a1 - r, h1 - r, 0), (a0 + r, h1 - r, 1), (a0 + r, h0 + r, 2), (a1 - r, h0 + r, 3)) for w in (math.pi / 2 * (g + e / 4) for e in range(5))]
+                    poli([(x, a, h) for a, h in L], tono(1.02), JU); linea((x, 2.375, 1.580), (x, 2.525, 1.580), NE, 1.8); punto((x, 2.375, 1.580), .014, NE); punto((x, 2.525, 1.580), .014, NE)
+                    poli([(x, a, h) for a, h in ((2.435, 1.640), (2.475, 1.640), (2.475, 1.690), (2.435, 1.690))], tono(1.12), JU); [punto((x, a, h), .013) for a, h in ((2.25, 1.605), (2.68, 1.605))]; [linea((x, a, 1.405), (x, a, 1.450), tono(1.2), 2.2) for a in (2.15, 2.75)]
             elif k == "cadena" and len(W) == 4: linea([(a + b) / 2 for a, b in zip(W[0], W[3])], [(a + b) / 2 for a, b in zip(W[1], W[2])], (44, 35, 29), 1.5)
             elif k == "zapata" and abs(mx[0] - mn[0]) > .15 and len(W) == 4:      # goma gastada
                 for j in range(3): a = [sum(w) / 4 for w in zip(*W)]; punto((a[0] + rnd.uniform(-.08, .08), a[1] + rnd.uniform(-.03, .03), a[2] + rnd.uniform(-.03, .03)), rnd.uniform(.008, .016), (62, 61, 59))
             elif k == "conector" and abs(n[0]) > .9: circ(md, .020, (52, 40, 33)); circ(md, .011, (124, 92, 68))
             elif k == "techo_cesta":                                     # tapas de los cofres
-                for a, b in ((1.12, .30), (.22, -.93), (-.98, -1.17)): poli([(x, d, 2.45 - .065 * (d - 2.5) / .72) for x, d in ((a, 2.55), (b, 2.55), (b, 3.16), (a, 3.16))], tono(1.03), JU); [punto((x, d, 2.42), .012) for x in (a - .04, b + .04) for d in (2.62, 2.85, 3.08)]
+                for a, b in ((1.12, .30), (.22, -.93), (-.98, -1.17)): poli([(x, d, TB(d)) for x, d in ((a, 2.56), (b, 2.56), (b, 3.41), (a, 3.41))], tono(1.03), JU); [punto((x, d, TB(d)), .012) for x in (a - .04, b + .04) for d in (2.62, 2.98, 3.34)]
             elif k == "escotilla" and n[2] > .9:
                 circ(md, .25, None, JU); circ(md, .07, None, TO); [punto((md[0] + .21 * math.cos(math.pi * j / 4), md[1] + .21 * math.sin(math.pi * j / 4), md[2]), .012) for j in range(8)]
             elif k == "equipo_top":
                 D.line(P + P[:1], fill=JU, width=lw)
-                if md[0] > 0: poli([(x, d, md[2]) for x, d in ((.36, 1.56), (.58, 1.56), (.58, 1.96), (.36, 1.96))], OS, JU); [linea((.37, 1.60 + .045 * j, md[2]), (.57, 1.60 + .045 * j, md[2]), tono(.95), 1.2) for j in range(8)]
+                if md[0] > 0: poli([(x, d, md[2]) for x, d in ((.46, 1.12), (.86, 1.12), (.86, 1.50), (.46, 1.50))], OS, JU); [linea((.47, 1.155 + .045 * j, md[2]), (.85, 1.155 + .045 * j, md[2]), tono(.95), 1.2) for j in range(8)]
                 else: [linea((x, 1.54, md[2]), (x, 2.0, md[2]), TO) for x in (-.73, -.49)]; [punto((x, d, md[2])) for x in (-.93, -.29) for d in (1.57, 1.97)]
             elif k == "tejadillo_top": D.line(P + P[:1], fill=TO, width=lw); [punto((md[0] + a, md[1] + b, md[2])) for a in (-.17, .17) for b in (-.1, .1)]
-            elif k == "techo": linea((-1.0, 1.47, 2.49), (1.0, 1.47, 2.49)); linea((-1.0, 2.13, 2.46), (1.0, 2.13, 2.46)); linea((.1, 2.13, 2.46), (.1, 2.5, 2.45), TO); [punto((x, d, 2.46), .013) for x in (-.9, -.45, 0, .45, .9) for d in (2.2, 2.42)]
+            elif k == "techo" and mx[1] > 2: [linea((-1.05, d, 2.48), (1.05, d, 2.48)) for d in (1.96, 2.40)]; [punto((x, d, 2.48), .013) for x in (-1.0, -.6, -.2, .2, .6, 1.0) for d in (2.03, 2.33)]
             elif k == "techo_placa":
-                for x, d_ in ((-.46, .40), (.46, .44)): circ((x, d_, 2.58), .46, None, TO)
-                for x, d_ in ((0, -.05), (0, .2), (0, .6), (.78, 1.0), (-.80, 1.0), (.4, 1.25), (-.5, 1.25), (.3, 1.0), (-.5, 1.0)): punto((x, d_, 2.58), .02)
-            elif k == "cupula" and abs(n[2]) < .5: D.rectangle((min(p[0] for p in P) + .02 * u, min(p[1] for p in P) + .035 * u, max(p[0] for p in P) - .02 * u, min(p[1] for p in P) + .10 * u), fill=(46, 66, 66))
+                for x, d_, r_ in ((-.555, .58, .50), (.59, .46, .45)): circ((x, d_, 2.645), r_, None, TO)
+                for x, d_ in ((0, .05), (.02, .35), (.03, .75), (.92, .95), (-.92, 1.05), (.4, .97), (.15, 1.05), (-.55, 1.22), (-.92, .25)): punto((x, d_, 2.645), .02)
+            elif k == "placa" and str(c["key"]) == "pr_2": [punto((x, -.30, 2.57), .018) for x in (-.40, -.30, .10, .20, .40)]
+            elif k == "cupula" and abs(n[2]) < .5: D.rectangle((min(p[0] for p in P) + .022 * u, min(p[1] for p in P) + .016 * u, max(p[0] for p in P) - .022 * u, min(p[1] for p in P) + .080 * u), fill=(46, 66, 66))
     # --- cuñas: placas atornilladas, junta, trampillas y marcas, por cada banda
     ch = {c["key"]: c for c in charts if isinstance(c["key"], str)}
+    bandera_pinta(D, ch, to_px, lambda u, v: Q(*tela(u, v)))
     for lado, sx in (("i", 1), ("d", -1)):
         for j in range(8):                                                   # ruedas: tornillos del plato y del buje, y sombra del cuenco
             d0, h0, R_ = (RUEDAS[j], .455, .35) if j < 7 else (-2.75, .87, .30); c = ch["rueda_%d_%d" % (sx, j)]; q = lambda a, rr: to_px(c, Q(sx * 1.66, d0 + rr * math.sin(a), h0 + rr * math.cos(a)))
@@ -491,27 +570,37 @@ def pinta(D, charts, density, to_px):
             for a in (2 * math.pi * (k + .5) / 8 for k in range(8)):
                 p = q(a, R_ * .47); g = .0175 * u; D.ellipse((p[0] - g, p[1] - g, p[0] + g, p[1] + g), fill=tono(.42)); g = .012 * u; D.ellipse((p[0] - g - lw * .3, p[1] - g - lw * .5, p[0] + g - lw * .3, p[1] + g - lw * .5), fill=tono(1.18))
         c = ch["motriz_%d" % sx]; q = lambda a, rr: to_px(c, Q(sx * 1.69, 3.68 + rr * math.sin(a), .87 + rr * math.cos(a)))       # rueda motriz: ventanas, nervios y tornillos
-        for j in range(5):
-            a = 2 * math.pi * j / 5; D.polygon([q(a - .34, .155), q(a - .36, .215), q(a, .226), q(a + .36, .215), q(a + .34, .155), q(a, .148)], fill=NE)
-        for j in range(10): a = math.pi * (j + .5) / 5; D.line([q(a, .09), q(a, .15)], fill=tono(1.05), width=int(lw * 2)); p = q(a + .31, .118); g = .014 * u; D.ellipse((p[0] - g, p[1] - g, p[0] + g, p[1] + g), fill=tono(.45))
+        arco = lambda a0, a1, r, m=6: [q(a0 + (a1 - a0) * e / m, r) for e in range(m + 1)]
+        for j in range(12):                                                  # doce casillas: seis abiertas y seis ciegas, alternas, y doce tornillos en el plato
+            a = math.pi * j / 6; D.polygon(arco(a - .228, a + .228, .233) + [q(a + .215, .178), q(a, .166), q(a - .215, .178)], fill=(17, 18, 17) if j % 2 == 0 else tono(.86), outline=tono(.58)); D.line([q(a + .2618, .160), q(a + .2618, .232)], fill=tono(1.14), width=int(lw * 1.6))
+            D.line([q(a - .2618, .158), q(a, .163), q(a + .2618, .158)], fill=tono(1.14), width=int(lw * 1.6)); p = q(a + .2618, .125); g = .0175 * u; D.ellipse((p[0] - g, p[1] - g, p[0] + g, p[1] + g), fill=tono(.46)); g = .0135 * u; D.ellipse((p[0] - g, p[1] - g, p[0] + g, p[1] + g), fill=tono(1.04))
+        for j in range(6): a = math.pi * j / 3; D.line([q(a, .02), q(a, .150)], fill=tono(.62), width=int(lw * 2.4)); D.line([q(a, .02), q(a, .150)], fill=tono(1.14), width=int(lw * 1.2))
         for j in range(12): p = q(2 * math.pi * (j + .5) / 12, .288); g = .019 * u; D.ellipse((p[0] - g, p[1] - g, p[0] + g, p[1] + g), fill=tono(.48)); g = .012 * u; D.ellipse((p[0] - g, p[1] - g, p[0] + g, p[1] + g), fill=tono(1.16))
-        o = q(0, 0); g = .02 * u; D.ellipse((o[0] - g, o[1] - g, o[0] + g, o[1] + g), fill=(170, 150, 70))
-        c = ch["cuna_" + lado]; z = lambda d, x: 1.96 + .38 * (d + 2.30 - .52 * (x - .33)) / 1.18; q = lambda x, d: to_px(c, Q(sx * x, d, z(d, x)))
-        for x, d in ((.42, -2.18), (.6, -2.1), (.78, -2.0), (.95, -1.9), (.45, -1.25), (.75, -1.2), (1.05, -1.12), (.5, -1.7), (.95, -1.5)): a = q(x, d); g = .017 * u; D.ellipse((a[0] - g, a[1] - g, a[0] + g, a[1] + g), fill=TO)
-        if sx < 0: L = [q(.30, -1.12), q(.84, -1.12), q(.78, -1.42), q(.50, -1.86), q(.36, -1.72)]; D.polygon(L, fill=tono(.84)); D.line(L + L[:1], fill=tono(.55), width=lw)       # canal de vision del EMES
-        for j in range(6): a = q(.42 + .105 * j, -2.20 + .0546 * j); g = .018 * u; D.ellipse((a[0] - g, a[1] - g, a[0] + g, a[1] + g), fill=TO); D.ellipse((a[0] - g * .7, a[1] - g * .9, a[0] + g * .5, a[1] + g * .3), fill=LU)
-        for x0, x1 in ((.48, .70), (.78, .96)):
-            off = .52 * ((x0 + x1) / 2 - .33); L = [q(x0, -2.08 + off), q(x1, -2.08 + off), q(x1 - .02, -1.84 + off), q(x0 + .02, -1.84 + off)]; D.polygon(L, fill=tono(1.12)); D.line(L + L[:1], fill=JU, width=lw)
-            if sx > 0 and x0 < .6: bandera(D, (sum(p[0] for p in L) / 4, sum(p[1] for p in L) / 4), .15 * u, .10 * u)
-        c = ch["cl_" + lado]; q = lambda d, h: to_px(c, Q(sx * 1.25, d, h))
-        for h in (2.14, 1.84): L = [q(-1.40, h), q(-1.12, h), q(-1.12, h + .06), q(-1.40, h + .06)]; D.line(L + L[:1], fill=NE, width=int(lw * 1.6)); [D.ellipse((p[0] - .012 * u, p[1] - .012 * u, p[0] + .012 * u, p[1] + .012 * u), fill=NE) for p in (q(-1.32, h + .03), q(-1.20, h + .03))]
-        c = ch["cl2_" + lado]; q = lambda d, h: to_px(c, Q(sx * 1.36, d, h)); D.line([to_px(c, Q(sx * 1.20, -1.02, 2.32)), to_px(c, Q(sx * 1.35, -.95, 1.98)), to_px(c, Q(sx * 1.22, -1.15, 1.755))], fill=NE, width=int(lw * 2.6))
-        for d, h in ((-.85, 2.26), (-.45, 2.30), (-.12, 2.34), (-.9, 1.82), (-.5, 1.82), (-.1, 1.82)): p = q(d, h); g = .016 * u; D.ellipse((p[0] - g, p[1] - g, p[0] + g, p[1] + g), fill=TO)
-        a = q(-.42, 2.22); g = .060 * u; D.polygon([(a[0] - g, a[1] - g * 1.2), (a[0] + g, a[1] - g * 1.2), (a[0] + g, a[1] + g * .6), (a[0], a[1] + g * 1.5), (a[0] - g, a[1] + g * .6)], outline=(38, 43, 42), width=int(lw * 1.4)); D.ellipse((a[0] - g * .45, a[1] - g * .6, a[0] + g * .45, a[1] + g * .5), fill=(38, 43, 42))       # escudo
-        a = q(-.42, 2.08); D.rectangle((a[0] - .155 * u, a[1] - .042 * u, a[0] + .155 * u, a[1] + .042 * u), outline=(38, 43, 42), width=int(lw * 1.3)); D.text(a, "RAC 16", fill=(38, 43, 42), font=font(.066), anchor="mm")
-        c = ch["t_torre_" + lado]; D.text(to_px(c, Q(sx * 1.25, .65, 2.22)), "111", fill=(34, 39, 40), font=font(.16), anchor="mm")
-        q = lambda d, h: to_px(c, Q(sx * 1.24, d, h))
-        for d in (2.06, 2.31): D.line([q(d, 1.95 if d > 1 else 1.7), q(d, 2.34)], fill=JU, width=int(lw * 1.4))
+        # cuña, cara de arriba: junquillo del filo, tornillos y chapas atornilladas
+        xi = XI[sx]; c = ch["cuna_" + lado]; q = lambda x, t: to_px(c, Q(sx * x, *rampa(x, t)[1:])); pt = lambda p, r, col: D.ellipse((p[0] - r * u, p[1] - r * u, p[0] + r * u, p[1] + r * u), fill=col); tz = lambda h: (h - 2.045) / .29
+        D.line([q(xi, .015), q(1.27, .015)], fill=tono(1.20), width=int(lw * 2.2)); D.line([q(xi, .060), q(1.265, .060)], fill=tono(.60), width=int(lw * 1.3)); D.line([q(1.262, .02), q(1.238, .98)], fill=tono(1.20), width=int(lw * 2)); D.line([q(1.235, .05), q(1.212, .97)], fill=tono(.62), width=int(lw)); D.line([q(xi, .02), q(xi, .98)], fill=JU, width=int(lw * 1.6)); D.line([q(xi, .985), q(1.24, .985)], fill=tono(.66), width=lw)
+        for x, t in ([(.402, .14), (.877, .14), (.57, .84), (1.14, .84)] if sx > 0 else [(.26, .11), (.443, .11), (.625, .11), (.81, .11), (1.145, .76), (.38, .80)]): p = q(x, t); pt(p, .030, tono(1.24)); pt(p, .017, tono(.56))
+        for x, t in ((.40, .52), (.40, .90), (.92, .50), (1.02, .93), (.80, .93)) if sx > 0 else ((.23, .45), (.23, .85), (.75, .32), (.55, .32), (.95, .55), (1.10, .45)): pt(q(x, t), .012, TO)
+        for L in (([(.41, 2.214), (.673, 2.210), (.79, 2.080), (.54, 2.078)], [(.972, 2.190), (1.152, 2.190), (1.240, 2.092), (.995, 2.081), (.945, 2.115)]) if sx > 0 else ([(.922, 2.117), (1.178, 2.117), (1.205, 2.078), (.962, 2.077)],)):
+            P = [q(x, tz(h)) for x, h in L]; D.polygon(P, fill=tono(1.24)); D.line(P + P[:1], fill=tono(.60), width=lw); m = (sum(p[0] for p in P) / len(P), sum(p[1] for p in P) / len(P)); [pt((p[0] * .84 + m[0] * .16, p[1] * .84 + m[1] * .16), .011, tono(.5)) for p in P]
+            if len(L) == 5: [D.polygon([q(x, tz(h)) for x, h in ((1.045 + .046 * e0, 2.161 - .036 * e0), (1.150 + .046 * e0, 2.161 - .036 * e0), (1.150 + .046 * e1, 2.161 - .036 * e1), (1.045 + .046 * e1, 2.161 - .036 * e1))], fill=col) for e0, e1, col in ((0, 1, (176, 24, 34)), (.25, .75, (232, 178, 20)))]
+        if sx < 0:                                                           # cantos del rebaje del visor
+            L = [q(.935, 1), q(.937, .682), q(.465, .507), q(.43, 1)]; D.line(L, fill=tono(.60), width=int(lw * 1.5))
+        # costados de la cuña: junta de las dos planchas, trampillas, tornillos, escudo y unidad
+        Z = lambda key, d, h, x=1.36: to_px(ch[key + lado], Q(sx * x, d, h))
+        for key, a, b in (("cl_", (1.305, -.96, 2.362), (1.416, -.88, 2.05)), ("cl2_", (1.305, -.96, 2.362), (1.416, -.88, 2.05)), ("clb_", (1.416, -.88, 2.05), (1.318, -.955, 1.72)), ("cl2b_", (1.416, -.88, 2.05), (1.318, -.955, 1.72))): D.line([to_px(ch[key + lado], Q(sx * p[0], *p[1:])) for p in (a, b)], fill=NE, width=int(lw * 2.2))
+        for key, h0, h1 in (("cl_", 2.145, 2.200), ("clb_", 1.868, 1.923)):
+            L = [Z(key, -1.24, h0), Z(key, -.925, h0), Z(key, -.935, h1), Z(key, -1.21, h1)]; D.line(L + L[:1], fill=NE, width=int(lw * 1.5)); [pt(Z(key, d, (h0 + h1) / 2), .012, NE) for d in (-1.10, -.99)]
+        for key, L in (("cl_", ((-1.27, 2.29), (-1.20, 2.29), (-1.04, 2.26), (-1.02, 2.32), (-.99, 2.09), (-1.37, 2.09), (-1.70, 2.08))), ("clb_", ((-1.42, 1.97), (-1.05, 1.97), (-1.10, 1.80), (-1.26, 1.78), (-1.70, 2.02))), ("cl2_", ((-.86, 2.31), (-.80, 2.34), (-.36, 2.38), (-.05, 2.34), (.25, 2.41), (-.39, 2.11), (.06, 2.11), (-.85, 2.11))), ("cl2b_", ((-.85, 1.97), (-.38, 1.98), (.05, 1.98), (-.89, 1.79), (-.79, 1.76), (-.37, 1.79), (0.0, 1.76), (.18, 1.79)))):
+            for d, h in L: p = Z(key, d, h); pt(p, .015, tono(.56)); pt((p[0] - .004 * u, p[1] - .005 * u), .008, tono(1.14))
+        MA = (38, 43, 42); a = Z("cl2_", -.235, 2.325, 1.325); w, g = .068 * u, .085 * u; L = [(a[0] - w, a[1] - g), (a[0] + w, a[1] - g), (a[0] + w, a[1] + g * .35)] + [(a[0] + w * math.cos(e), a[1] + g * .35 + g * .65 * math.sin(e)) for e in (math.pi * j / 6 for j in range(1, 6))] + [(a[0] - w, a[1] + g * .35)]
+        D.line(L + L[:1], fill=MA, width=int(lw * 1.4)); D.line([(a[0], a[1] - g), (a[0], a[1] + g)], fill=MA, width=lw); D.line([(a[0] - w, a[1] - g * .1), (a[0] + w, a[1] - g * .1)], fill=MA, width=lw); D.ellipse((a[0] - w * .42, a[1] - g * .42, a[0] + w * .42, a[1] + g * .22), fill=MA)       # escudo
+        a = Z("cl2_", -.20, 2.188, 1.365); D.rectangle((a[0] - .150 * u, a[1] - .038 * u, a[0] + .150 * u, a[1] + .038 * u), outline=MA, width=int(lw * 1.3)); D.text(a, "RAC 16", fill=MA, font=font(.068), anchor="mm")
+        # costado de la torre: numeral a su tamaño y su sitio, soldadura y tornillos
+        c = ch["t_torre_" + lado]; q = lambda d, h: to_px(c, Q(sx * BL, d, h))
+        for e in (-.135, 0, .135): a, b = q(.735 + e, 2.165), q(.735 + e, 2.392); r = .021 * u; D.rectangle((a[0] - r, b[1], a[0] + r, a[1]), fill=(34, 39, 40)); D.polygon([(b[0] - r, b[1]), (b[0] + r, b[1]), (b[0] - r, b[1] + .062 * u), (b[0] - .058 * u, b[1] + .078 * u), (b[0] - .058 * u, b[1] + .040 * u)], fill=(34, 39, 40))
+        D.line([q(.985, 1.80), q(.985, 2.44)], fill=tono(.80), width=lw); D.line([q(.395, 1.73), q(.395, 2.44)], fill=JU, width=int(lw * 1.6)); D.line([q(2.448, 1.90), q(2.448, 2.42)], fill=tono(.7), width=lw)
+        for d, h in ((1.13, 1.99), (1.13, 1.94), (.50, 1.78), (.50, 2.41), (2.38, 1.93), (2.38, 2.38)): pt(q(d, h), .013, TO)
 
 def bandera(D, c, w, h):
     D.rectangle((c[0] - w / 2, c[1] - h / 2, c[0] + w / 2, c[1] + h / 2), fill=(176, 24, 34)); D.rectangle((c[0] - w / 2, c[1] - h / 4, c[0] + w / 2, c[1] + h / 4), fill=(232, 178, 20))

@@ -51,8 +51,21 @@ Ronda 6 (tobera, a peticion): con las fotos de detras y de lado, 15 aletas angul
   oscuras entre ellas (antes, 20 petalos claros con rendijas iguales, como una pantalla de lampara); el forro acaba en 50 dientes de 13 cm
   (antes 96 pequenos) sobre la banda oscura; aro claro en el borde de salida. 17.461 triangulos.
 Ronda 7 (a peticion): escarapelas de las alas mas pequenas: 0,68 m arriba y 0,62 m abajo (antes 0,84 y 0,76).
+Ronda 8 (revision contra fotos): camaras de diez fotos de F-35B reales resueltas a la vez; donde los planos de Lockheed y las fotos no
+  coinciden, mandan las fotos. Esta ronda sustituye lo que dicen las anteriores de las piezas que nombra:
+  panza: quilla redonda entre dos bodegas mas altas, con su valle (tres puntos mas por estacion en FUSELAJE); antes, honda y plana.
+  cola: las carenas son la continuacion del costado (CARENA, RAIZ), no dos tubos; zocalo de la deriva (ZOCALO); derivas 14 cm mas bajas
+  y 13 cm mas estrechas en la punta; ala con sus quiebros y la punta cortada; tobera gris parda con dientes pequenos y huecos en triangulo.
+  cabina: la cubierta y su marco son la propia piel (BOVEDA, JUNTA_M), a ras y con esquinas vivas; el cristal lleva pintado lo que se ve
+  dentro (arco, asiento y piloto), calculado con un rayo por pixel (cabina_pintada). Civilization V no dibuja cristal transparente.
+  lomo: en vez de los carenados largos, tres reflectores de radar (los dos de arriba en s 10,86; el de la panza en
+  s 10,30, a 27 cm del eje); la toma del hombro derecho es un bulto suave con sus dos rejillas detras. EOTS mas estrecho, con marcos.
+  hombro: entre el lomo y el ala, hasta 11 cm mas alto que antes (HOMBRO): una repisa que rueda hacia la arista sobre la toma y baja casi recta
+  hasta dentro del ala. Medido con parejas de fotos; de frente la silueta queda a menos de 6 cm. El lomo, algo mas redondo.
+  pintura: bandas en zigzag del lomo, bordes claros de alas y colas, doble junta del timon y letreros rehechos; soportes sin dientes de sierra.
+  Aproximado: ancho de la cubierta (las fotos difieren 3 a 5 cm), alto de la toma del hombro, colores del interior y ancho de los reflectores.
 """
-import math, random
+import math
 from PIL import Image, ImageDraw, ImageFont
 import shipgen as sg
 
@@ -129,7 +142,8 @@ TRAMO = 2.6                                   # largo de cada tramo de textura d
 def zona_fus(nom):
     """Dibujo de textura segun hacia donde mira la cara: lomo y panza por tramos, cada costado entero."""
     def z(n, m):
-        if n[2] > .62: return "%s_s:%d" % (nom, m[1] // TRAMO)
+        if nom[:6] == "carena": return nom + ("_s:0" if n[2] > .62 else "_b:0" if n[2] < -.90 else "_i" if n[0] > 0 else "_d")     # el costado de la carena, entero
+        if n[2] > .62: return "%s_s:%d" % (nom, 2 if 4.5 < m[1] < 5.2 else m[1] // TRAMO)
         if n[2] < -.62: return "%s_b:%d" % (nom, m[1] // TRAMO)
         return nom + ("_i" if n[0] > 0 else "_d")
     return z
@@ -147,48 +161,52 @@ def anillo(P, s, partes=None):
 def morro(s, T, Bc, Kx, Kh):
     """Radomo y morro: arriba una ojiva redonda hasta la arista; abajo, costados que se cierran hacia una panza estrecha."""
     return (s, T, .55 * Kx, Kh + .90 * (T - Kh), .86 * Kx, Kh + .58 * (T - Kh), Kx, Kh, .84 * Kx, Kh - .52 * (Kh - Bc), .52 * Kx, Bc + .08 * (Kh - Bc), Bc, 0, 1)
-def cabina2(s, T, Bc, Kx, Kh, Ux, Uh, Sx, Sh):
-    """Bajo la cubierta, con el marco: U al pie del cristal (dentro), de U a S el chaflan del marco y S su canto bajo (vivo), luego el costado."""
-    return (s, T, Ux, Uh, Sx, Sh, Kx, Kh, .86 * Kx, Kh - .52 * (Kh - Bc), .54 * Kx, Bc + .08 * (Kh - Bc), Bc, .8, 1)
-def cabina(s, T, Bc, Kx, Kh, Sx, Sh):
-    """Bajo la cabina: piso a la altura del alfeizar, costado casi vertical hasta la arista."""
-    return (s, T, .45 * Sx, T, Sx, Sh, Kx, Kh, .86 * Kx, Kh - .52 * (Kh - Bc), .54 * Kx, Bc + .08 * (Kh - Bc), Bc, .6, 1)
-
-FUSELAJE = [morro(0.0, 0, 0, 0, 0), morro(.12, .066, -.058, .064, .005), morro(.25, .122, -.112, .126, .011), morro(.5, .224, -.234, .259, .022), morro(.75, .315, -.325, .367, .034),
-            morro(1.0, .396, -.396, .452, .045), morro(1.25, .457, -.44, .488, .056), morro(1.5, .508, -.47, .524, .068), morro(1.75, .575, -.50, .554, .079),
-            cabina2(2.0, .62, -.53, .584, .09, .16, .625, .345, .54), cabina2(2.5, .59, -.559, .644, .11, .40, .60, .595, .49), cabina2(3.0, .58, -.579, .705, .13, .49, .58, .65, .47),
-            cabina2(3.5, .60, -.61, .765, .15, .54, .68, .655, .56),
-            cabina2(4.0, .76, -.63, .831, .17, .58, .80, .665, .715), cabina2(4.12, 1.0, -.637, .845, .18, .62, .85, .72, .69),
-            # detras de la cabina: lomo alto; bajo el hombro, la pared interior de las tomas (dentro del conducto)
-            (4.24, 1.22, 0.52, 1.1, 0.84, 0.6, 0.86, 0.19, 0.82, -0.24, 0.66, -0.585, -0.645, 0.2, 1),
-            (4.75, 1.28, 0.64, 1.15, 1, 0.43, 0.99, 0.3, 0.97, -0.12, 0.93, -0.56, -0.66, 0.8, 0.4),
-            (5.25, 1.25, 0.64, 1.14, 1, 0.53, 0.99, 0.4, 0.97, -0.05, 0.93, -0.625, -0.69, 0.8, 0.4),
-            (6, 1.22, 0.63, 1.11, 0.97, 0.65, 0.97, 0.52, 0.95, 0, 0.92, -0.75, -0.79, 0.8, 0.4),
+DELANTE = [morro(0.0, 0, 0, 0, 0), morro(.12, .066, -.058, .064, .005), morro(.25, .122, -.112, .126, .011), morro(.5, .224, -.234, .259, .022), morro(.75, .315, -.325, .367, .034),
+           morro(1.0, .396, -.396, .452, .045), morro(1.25, .457, -.44, .488, .056), morro(1.5, .508, -.47, .524, .068), morro(1.75, .575, -.50, .554, .079),
+           morro(2.0, .60, -.53, .584, .09), morro(2.5, .60, -.559, .644, .11), morro(3.0, .62, -.579, .705, .13),
+           morro(3.5, .70, -.61, .765, .15), morro(4.0, .90, -.63, .831, .17)]
+# Detras de la cabina. Las cuatro ultimas parejas son la panza, de fuera al eje: fondo de la bodega (P1), valle (P2) y canto de la quilla (P3).
+# Medidas en ocho fotos con la camara resuelta (de costado, de frente, desde detras y desde abajo): dos bodegas de fondo casi plano (-0,76 en
+# s 7; -0,70 en s 9) que se cierran hacia s 11, y en medio la quilla redonda, que baja hasta -0,82 (s 8) y sube a -0,41 en la tobera. En las
+# vistas de Lockheed la panza sale de 5 a 10 cm mas honda por la perspectiva; mandan las fotos.
+# (s, T, Ux, Uh, Sx, Sh, Kx, Kh, Lx, Lh, Bx, Bh, Bc, vivo de S, vivo de K, P1x, P1h, P2x, P2h, P3x, P3h)
+DETRAS = [
+            (4.24, 1.338, 0.50, 1.09, 0.79, 0.59, 0.86, 0.19, 0.82, -0.24, 0.66, -0.585, -0.645, 0.2, 1, .50, -.622, .34, -.638, .17, -.645),
+            (4.75, 1.31, 0.53, 1.155, 1, 0.43, 0.99, 0.3, 0.97, -0.12, 0.93, -0.55, -0.655, 0.8, 0.4, .73, -.60, .51, -.635, .25, -.652),
+            (5.25, 1.282, 0.60, 1.14, 1, 0.53, 0.99, 0.4, 0.97, -0.05, 0.93, -0.60, -0.68, 0.8, 0.4, .76, -.625, .52, -.645, .26, -.672),
+            (6, 1.235, 0.62, 1.115, 0.97, 0.69, 0.97, 0.52, 0.95, 0, 0.92, -0.735, -0.755, 0.8, 0.4, .84, -.71, .76, -.685, .60, -.735),
             # la toma se funde con el fuselaje: desde aqui la arista es la de fuera
-            (6.6, 1.18, 0.62, 1.08, 0.96, 0.69, 1.75, 0.2, 1.55, -0.37, 1.31, -0.77, -0.835, 0.3, 1),
-            (7, 1.148, 0.61, 1.04, 0.94, 0.71, 1.78, 0.2, 1.59, -0.37, 1.31, -0.77, -0.833, 0.3, 1),
-            (8, 1.108, 0.62, 1.03, 0.93, 0.74, 1.8, 0.2, 1.59, -0.37, 1.31, -0.77, -0.83, 0.3, 1),
-            (9, 1.077, 0.6, 1, 0.93, 0.75, 1.82, 0.2, 1.59, -0.37, 1.31, -0.775, -0.864, 0.3, 1),
-            (10, 1.057, 0.58, 0.98, 0.92, 0.74, 1.83, 0.2, 1.59, -0.37, 1.31, -0.775, -0.854, 0.3, 1),
-            (11, 1.026, 0.56, 0.95, 0.89, 0.72, 1.84, 0.2, 1.57, -0.36, 1.26, -0.78, -0.854, 0.3, 1),
-            (11.8, 1.005, 0.54, 0.93, 0.86, 0.68, 1.86, 0.21, 1.53, -0.33, 1.14, -0.74, -0.815, 0.3, 1),
-            # cola: el fuselaje se cierra alrededor de la tobera
-            (12.4, 0.96, 0.5, 0.9, 0.8, 0.62, 1.86, 0.22, 1.3, -0.17, 0.84, -0.64, -0.725, 0.2, 0.8),
-            (12.9, 0.84, 0.42, 0.8, 0.7, 0.54, 1.52, 0.2, 1.0, -0.25, 0.55, -0.56, -0.635, 0.15, 0.7),
-            (13.12, 0.81, 0.39, 0.74, 0.63, 0.51, 1.15, 0.17, 0.75, -0.24, 0.42, -0.52, -0.61, 0.08, 0.35),
-            (13.3, 0.78, 0.36, 0.68, 0.56, 0.48, 0.68, 0.14, 0.57, -0.25, 0.33, -0.48, -0.58, 0, 0)]
-PASOS = (4, 4, 3, 3, 3, 3)                    # tramos entre puntos clave: 21 puntos por media seccion
+            (6.52, 1.19, 0.61, 1.065, 0.97, 0.735, 1.685, 0.18, 1.47, -0.37, 1.24, -0.715, -0.79, 0.3, 1, 1.03, -.76, .78, -.675, .60, -.755),
+            (6.6, 1.19, 0.61, 1.065, 0.97, 0.735, 1.685, 0.18, 1.47, -0.37, 1.24, -0.715, -0.79, 0.3, 1, 1.03, -.76, .78, -.675, .60, -.755),
+            (7, 1.17, 0.60, 1.015, 0.96, 0.745, 1.71, 0.18, 1.49, -0.37, 1.27, -0.715, -0.81, 0.3, 1, 1.05, -.765, .79, -.665, .60, -.765),
+            (8, 1.14, 0.60, 0.975, 0.95, 0.74, 1.74, 0.18, 1.54, -0.37, 1.35, -0.69, -0.82, 0.3, 1, 1.08, -.745, .81, -.665, .60, -.765),
+            (9, 1.115, 0.60, 0.945, 0.93, 0.72, 1.76, 0.18, 1.65, -0.38, 1.46, -0.655, -0.808, 0.3, 1, 1.12, -.70, .83, -.665, .60, -.765),
+            (10, 1.092, 0.59, 0.93, 0.92, 0.70, 1.78, 0.21, 1.63, -0.34, 1.42, -0.59, -0.785, 0.3, 1, 1.10, -.645, .82, -.63, .59, -.745),
+            (11, 1.072, 0.58, 0.91, 0.90, 0.69, 1.80, 0.25, 1.56, -0.23, 1.28, -0.45, -0.777, 0.3, 1, 1.02, -.50, .80, -.53, .56, -.70),
+            (11.8, 1.055, 0.55, 0.88, 0.86, 0.63, 1.77, 0.21, 1.46, -0.12, 1.14, -0.32, -0.745, 0.3, 1, .95, -.37, .77, -.42, .52, -.63),
+            # cola: el fuselaje se cierra alrededor de la tobera; por fuera siguen las carenas del estabilizador (carenas)
+            (12.4, 1.032, 0.52, 0.89, 0.80, 0.565, 1.72, 0.20, 1.35, -0.05, 1.04, -0.23, -0.675, 0.2, 0.8, .87, -.27, .72, -.33, .48, -.545),
+            (12.9, 0.985, 0.47, 0.84, 0.72, 0.525, 1.30, 0.30, 1.10, 0.02, 0.90, -0.13, -0.57, 0.15, 0.7, .77, -.15, .63, -.21, .41, -.45),
+            (13.15, 0.945, 0.42, 0.81, 0.67, 0.50, 0.95, 0.35, 0.90, 0.04, 0.80, -0.07, -0.49, 0.08, 0.35, .70, -.09, .57, -.17, .36, -.385),
+            (13.35, 0.885, 0.37, 0.76, 0.605, 0.47, 0.68, 0.33, 0.73, 0.06, 0.70, -0.02, -0.40, 0, 0, .62, -.05, .50, -.145, .30, -.31)]
+PASOS = (8, 4, 3, 3, 3, 3, 2, 2, 2, 2)        # tramos entre puntos clave: 33 puntos por media seccion
+IU, IS, IK, IL, IB = 8, 12, 15, 18, 21        # indice de los puntos clave U, S, K, L y B en la media seccion
+def redonda(e):
+    """Completa una estacion de delante con los tres puntos de la panza, sobre la curva redonda que va de B al eje."""
+    Lx, Lh, Bx, Bh, Bc = e[8:13]; m0 = tuple(a * .7 + b * .3 for a, b in zip((-Lx / 2, (Bc - Lh) / 2), (-Bx, Bc - Bh)))
+    return e + tuple(v for u in (.25, .5, .75) for v in hermite((Bx, Bh), (0, Bc), m0, (-Bx, 0.0), u))
+FUSELAJE = [redonda(e) for e in DELANTE] + DETRAS
 
 def liso(u): u = max(0.0, min(1.0, u)); return u * u * (3 - 2 * u)
 def seccion(e):
-    s, T, Ux, Uh, Sx, Sh, Kx, Kh, Lx, Lh, Bx, Bh, Bc, vs, vk = e
-    w = liso((s - 6.3) / .3); vl, vb = .2 + VIVO_L * w, .3 + VIVO_B * w        # bajo el ala, el costado bajo es casi plano (cantos en L y B)
-    return joroba_dsi(s, media([(0, T), (Ux, Uh), (Sx, Sh), (Kx, Kh), (Lx, Lh), (Bx, Bh), (0, Bc)], (0, 0, vs, vk, vl, vb, 0), PASOS))
-VIVO_L, VIVO_B = .75, .75
+    s, T, Ux, Uh, Sx, Sh, Kx, Kh, Lx, Lh, Bx, Bh, Bc, vs, vk, P1x, P1h, P2x, P2h, P3x, P3h = e
+    w = liso((s - 6.3) / .3); vl, vb = .2 + VIVO_L * w, max(.3 + VIVO_B * w, liso((s - 4.0) / .25) * (1 - liso((s - 6.0) / .8)))        # bajo el ala, el costado bajo es casi plano (cantos en L y B)
+    return hombro_ala(s, cupula(s, joroba_dsi(s, media([(0, T), (Ux, Uh), (Sx, Sh), (Kx, Kh), (Lx, Lh), (Bx, Bh), (P1x, P1h), (P2x, P2h), (P3x, P3h), (0, Bc)], (0, 0, vs, vk, vl, vb, 0, 0, 0, 0), PASOS))))
+VIVO_L, VIVO_B = .5, .1
 
 # Joroba DSI (toma sin desviador): la pared del fuselaje dentro de cada toma. Vista de frente de Lockheed (borde oscuro de la boca, medido a
 # los dos lados): la joroba sale hasta x 1,10 entre h 0,1 y 0,25 y por abajo se mete hasta x 0,68 en h -0,43, donde empieza el suelo de la
-# toma. En planta, por delante del labio, la piel se ensancha de 0,88 (s 4,25) a 0,97 (s 4,5) y 1,03 (s 4,65). Puntos 9 a 16 de la media
+# toma. En planta, por delante del labio, la piel se ensancha de 0,88 (s 4,25) a 0,97 (s 4,5) y 1,03 (s 4,65). Puntos 13 a 20 de la media
 # seccion (entre la arista S y el canto B); la parte de arriba sigue PESO_DSI y la de abajo se mete antes (de s 3,9 a 4,4), para no tapar
 # la boca de frente. Dentro de la toma vuelve a la pared normal entre s 5,6 y 5,9 (alli ya no se ve: el conducto acaba en 5,75).
 DSI = [(1.07, .33), (1.10, .22), (1.105, .10), (1.075, -.02), (1.01, -.135), (.915, -.25), (.79, -.345), (.68, -.43)]
@@ -207,28 +225,48 @@ def joroba_dsi(s, P):
     wu, wl = tramo(PESO_DSI, s), liso((s - 3.9) / .5); r = 1 - liso((s - 5.6) / .3)
     P = list(P)
     for k, (x, h) in enumerate(DSI):
-        ox, oh = P[9 + k]; w = wu if (k < 4 or x > ox) else wl * r              # hacia fuera, con la cresta; hacia dentro, antes
-        P[9 + k] = (ox + (x - ox) * w, oh + (h - oh) * w)
-    wb = wl * (1 - liso((s - 4.9) / .35)); P[17] = (P[17][0] + (DSI_B - P[17][0]) * wb, P[17][1])
+        ox, oh = P[IS + 1 + k]; w = wu if (k < 4 or x > ox) else wl * r              # hacia fuera, con la cresta; hacia dentro, antes
+        P[IS + 1 + k] = (ox + (x - ox) * w, oh + (h - oh) * w)
+    wb = wl * (1 - liso((s - 4.9) / .35)); x0 = P[IB][0]; x1 = x0 + (DSI_B - x0) * wb; P[IB:] = [(x * x1 / x0, h) for x, h in P[IB:]]
     return P
 
+# Hombro entre el lomo y el ala (s, xa, ha, xb, hb): dos puntos entre S y K, medidos con parejas de fotos (bandas del revestimiento, reflectores de
+# radar y contorno de frente). Sobre la toma es una repisa que rueda hacia la arista; sobre el ala baja casi recto hasta x 2,05, dentro del ala.
+HOMBRO = [(5.0, 1.20, .41, 1.41, .295), (5.6, 1.20, .56, 1.43, .41), (6.1, 1.20, .665, 1.45, .49), (7.4, 1.20, .665, 1.47, .495), (8.0, 1.20, .635, 1.50, .48), (8.75, 1.20, .60, 1.55, .47),
+          (9.8, 1.20, .585, 1.57, .462), (10.9, 1.18, .565, 1.56, .445), (11.4, 1.16, .555, 1.56, .43), (12.0, 1.13, .52, 1.52, .40), (12.7, 1.10, .45, 1.45, .33)]
+def hombro_ala(s, P):
+    """Pone los dos puntos del hombro y, desde s 7,5, lleva la arista dentro del ala, justo bajo su cara de arriba."""
+    if not 5.0 < s < 12.7: return P
+    w = liso((s - 5.0) / .6) * (1 - liso((s - 11.9) / .8)); P = list(P); _, xa, ha, xb, hb = tabla(HOMBRO, s)
+    u = liso((s - 7.5) / .9) * (1 - liso((s - 11.9) / .8)); xk = P[IK][0] + (2.05 - P[IK][0]) * u
+    if s > 7.2: v = liso((s - 7.2) / .3) * (1 - liso((s - 11.9) / .8)); P[IK] = (xk, P[IK][1] + (max(P[IK][1], ala_alto(xk, s) - .003) - P[IK][1]) * v)
+    for k, (x, h) in ((IS + 1, (xa, ha)), (IS + 2, (xb, hb))): P[k] = (P[k][0] + (x - P[k][0]) * w, P[k][1] + (h - P[k][1]) * w)
+    return P
 def estaciones():
-    """Estaciones del fuselaje: muy juntas en la punta, cada 12,5 cm de s 1,5 al labio de la toma en 4,75 (la seccion cambia mucho
-    bajo el marco y en la joroba DSI) y cada 25 cm detras."""
-    F = FUSELAJE; i = next(k for k, e in enumerate(F) if e[0] >= 4.24)
-    j = next(k for k, e in enumerate(F) if e[0] >= 1.5); l = next(k for k, e in enumerate(F) if e[0] >= 4.75)     # l: labio de la toma (joroba DSI)
-    return suave(F[:2], .06)[:-1] + suave(F[1:j + 1], .25)[:-1] + suave(F[j:i + 1], .125)[:-1] + suave(F[i:l + 1], .125)[:-1] + suave(F[l:], .25)
+    """Estaciones del fuselaje: muy juntas en la punta, cada 10 cm bajo la cubierta y hasta el labio de la toma en 4,75 y cada 25 cm detras;
+    ademas, anillos justo en los quiebros del marco y del cristal."""
+    F = FUSELAJE; j, i, l = (next(k for k, e in enumerate(F) if e[0] >= v) for v in (1.5, 4.24, 4.75))
+    E = suave(F[:2], .06)[:-1] + suave(F[1:j + 1], .25)[:-1] + suave(F[j:i + 1], .10)[:-1] + suave(F[i:l + 1], .10)[:-1] + suave(F[l:], .25)
+    G = suave(F[j:i + 1], .01)
+    for v in (1.80, 1.84, 1.92, 3.03, 3.08, 3.86, 3.91):
+        e = min(G, key=lambda q: abs(q[0] - v)); k = min(range(len(E)), key=lambda q: abs(E[q][0] - v))
+        if abs(E[k][0] - v) < .03 and 1.55 < E[k][0] < 4.2: E[k] = e
+        else: E = sorted(E + [e])
+    return E
 def fuselaje(S):
     E = estaciones()
     R = [anillo(seccion(e), e[0]) for e in E]
     n = len(R[0]); h = len(seccion(E[0]))                                          # puntos de la media seccion
     def kinds(i, k):                                                               # pared de la toma, dentro del conducto
         j = k if k < h else n - k - 1                                              # cara entre los puntos j y j+1 de la media seccion
-        if not (8 <= j <= 16 and 4.74 < E[i][0] < FIN_TOMA - .01): return None
+        if not (IS <= j < IB and 4.74 < E[i][0] < FIN_TOMA - .01): return None
         if E[i][0] > 5.7: return "tapada"                                          # detras del fondo del conducto
-        if j == 16: return None                                                    # bajo el suelo del conducto (y fuera, bajo el labio)
+        if j == IB - 1: return None                                                    # bajo el suelo del conducto (y fuera, bajo el labio)
         return "toma_dentro" if E[i][0] < 4.9 else "pared"                         # pared de la joroba, dentro de la boca
     n0 = len(S.faces); piel(S, R, "gris", "fus", zona_fus("fus"), kinds=kinds)
+    for f in S.faces[n0:]:                                                         # cubierta y marco: su propio dibujo de textura, a mas resolucion
+        c = [sum(p[q] for p in f["pts"]) / len(f["pts"]) for q in range(3)]; sc, hc = (c[1] - MORRO) / M, (c[2] - Z0) / M
+        if ZONA_CAB[0] < sc < ZONA_CAB[1] and hc > (.11 + (sc - 1.75) * .0405 if sc < 4.2 else .30): f["chart"] = "fus_cab_" + ("s" if f["n"][2] > .80 else "i" if c[0] > 0 else "d"); f["esc"] = 1.5
     for f in S.faces[n0:]:                                                         # la pared de dentro, en su propio dibujo de textura
         if f["kind"] in ("pared", "toma_dentro"): f["chart"] = "pared_" + ("i" if f["pts"][0][0] > 0 else "d")
     S.faces[:] = [f for f in S.faces if f["kind"] != "tapada"]
@@ -237,10 +275,10 @@ def fuselaje(S):
 # ----------------------------------------------------------------------------- tomas de aire
 # Media seccion de la toma (lado izquierdo, x > 0): I1 hombro (pegado al fuselaje), Kt arista, Lt costado, Bt canto bajo e I2 panza (pegado al
 # fuselaje). El primer anillo es el labio, en punta: cada punto lleva su s. En s 6,6 la toma acaba con los mismos puntos que el fuselaje.
-LABIO = [(1.0, .43, 4.75), (1.47, .19, 4.24), (1.34, -.14, 4.52), (1.20, -.46, 4.80), (.68, -.43, 4.75)]       # I1 e I2: puntos 8 (S) y 16 (pie de la joroba) del fuselaje en s 4,75
+LABIO = [(1.0, .43, 4.75), (1.455, .20, 4.32), (1.335, -.14, 4.54), (1.20, -.46, 4.80), (.68, -.43, 4.75)]       # I1 e I2: puntos 8 (S) y 16 (pie de la joroba) del fuselaje en s 4,75
 VIVO_T, PASOS_T = (.5, 1, .2, .4, .6), (3, 3, 3, 2)
-TOMA = [(4.9, 1.62, .20, 1.40, -.20, 1.21, -.50), (5.25, 1.68, .20, 1.46, -.26, 1.24, -.58), (5.75, 1.71, .20, 1.56, -.29, 1.28, -.66),
-        (6.2, 1.745, .20, 1.60, -.35, 1.30, -.73), (6.6, 1.765, .20, 1.62, -.37, 1.31, -.77)]
+TOMA = [(4.9, 1.60, .18, 1.37, -.20, 1.19, -.48), (5.25, 1.615, .18, 1.40, -.25, 1.19, -.545), (5.75, 1.64, .18, 1.43, -.31, 1.195, -.645),
+        (6.2, 1.662, .18, 1.45, -.35, 1.21, -.70), (6.6, 1.685, .18, 1.47, -.37, 1.24, -.715)]
 FIN_TOMA = 6.6
 # Garganta del conducto (s, techo por fuera, costado, suelo por fuera): borde oscuro de la boca en la vista de frente de Lockheed (techo de
 # (1,09, 0,31) a (1,476, 0,13), costado por (1,38, 0); suelo en -0,43). Mas adentro el conducto (en S, hacia el motor) se estrecha; no se ve.
@@ -269,157 +307,78 @@ def en_punta(P, s, D, sx):
     return out
 
 def tomas(S, E):
+    m = seccion(next(e for e in E if e[0] > FIN_TOMA - 1e-6)); fin = m[IS:IB + 1] + [m[IB], m[IB]]
     for sx in (1, -1):
         Rg = [[(sx * x, s, h) for x, h, s in labio()]]
         for e in [e for e in E if 4.85 < e[0] <= FIN_TOMA + 1e-6]:
             s = e[0]; m = seccion(e)
-            if s > FIN_TOMA - 1e-6: P = m[8:18] + [m[17], m[17]]                    # fin: los puntos del fuselaje, de S a B
+            if s > FIN_TOMA - 1e-6: P = m[IS:IB + 1] + [m[IB], m[IB]]                    # fin: los puntos del fuselaje, de S a B
             else:
-                _, Kx, Kh, Lx, Lh, Bx, Bh = interp(TOMA, s); P = media([m[8], (Kx, Kh), (Lx, Lh), (Bx, Bh), m[17]], VIVO_T, PASOS_T)
+                _, Kx, Kh, Lx, Lh, Bx, Bh = interp(TOMA, s); P = media([m[IS], (Kx, Kh), (Lx, Lh), (Bx, Bh), m[IB]], VIVO_T, PASOS_T)
+                u = liso((s - 5.0) / .6); _, *ab = tabla(HOMBRO, s)
+                for k in (1, 2): P[k] = tuple(p + (q - p) * u for p, q in zip(P[k], ab[2 * k - 2:2 * k]))      # el mismo hombro que el fuselaje
+            if 5.7 < s < FIN_TOMA - 1e-6:                                               # se acerca poco a poco a la seccion del fuselaje en la que acaba
+                w = liso((s - 5.7) / .82); P = [(a[0] + (b[0] - a[0]) * w, a[1] + (b[1] - a[1]) * w) for a, b in zip(P, fin)]; P[0], P[-1] = m[IS], m[IB]
             if len(Rg) == 1:                                                            # segundo anillo, en punta como el labio
-                P = media([m[8], (1.66, .20), (1.42, -.20), (1.22, -.52), m[17]], VIVO_T, PASOS_T); D = (0, -.42, -.20, -.05, 0)
+                P = media([m[IS], (1.585, .182), (1.38, -.20), (1.20, -.50), m[IB]], VIVO_T, PASOS_T); D = (0, -.25, -.16, -.05, 0)
                 Rg.append(en_punta(P, s, D, sx)); continue
             Rg.append([(sx * x, s, h) for x, h in P])
+        pie = [(sx * seccion(e)[IB][0], e[0], seccion(e)[IB][1]) for e in E if 4.74 < e[0] < 5.0]; lab = Rg[0][-1]    # cierra el hueco entre el pie del labio y la panza
+        for a, b in zip(pie, pie[1:2]): cara(S, [lab, a, b], "gris", (sx * .4, 4.95, -.45), None)
         if sx > 0: Rg = [r[::-1] for r in Rg]
-        piel(S, Rg, "gris", "toma", zona_fus("fus"), cerrado=False)
+        piel(S, Rg, "gris", "toma", zona_fus("toma"), cerrado=False)          # dibujo propio: de costado tapa la joroba de la toma
         # conducto: del labio hacia dentro con la forma de la garganta; arriba y abajo se apoya en la joroba (puntos 9 y 16 del fuselaje)
         D = [[(sx * x, s, h) for x, h, s in labio()]]
         for e in [e for e in E if 4.9 < e[0] <= GARGANTA[-1][0] + 1e-6]:
             m = seccion(e); _, Cx, Ch, Ox, Oh, Fx, Fh = interp(GARGANTA, e[0])
-            D.append([(sx * x, e[0], h) for x, h in media([m[9], (Cx, Ch), (Ox, Oh), (Fx, Fh), m[16]], VIVO_T, PASOS_T)])
+            D.append([(sx * x, e[0], h) for x, h in media([m[IS + 1], (Cx, Ch), (Ox, Oh), (Fx, Fh), m[IB - 1]], VIVO_T, PASOS_T)])
         if sx < 0: D = [r[::-1] for r in D]
         piel(S, D, "conducto", "conducto_%d" % sx, cerrado=False, kinds=lambda i, k: ("toma_dentro", "conducto")[i] if i < 2 else "conducto_fondo")
         f = D[-1]; c = tuple(sum(p[q] for p in f) / len(f) for q in range(3))
         for a, b in zip(f, f[1:] + f[:1]): cara(S, [a, b, c], "motor", (c[0], c[1] + .5, c[2]), "fondo_%d" % sx)
 
 # ----------------------------------------------------------------------------- cabina
-# (s, semiancho en el alfeizar, techo, alfeizar)
-# ----------------------------------------------------------------------------- cubierta: cristal, marco y carenado de popa
-# Vistas de Lockheed y fotos del 169164 (cubierta de frente y de detras, a los dos lados). En planta el cristal es un hexagono alargado
-# con punta delante (s 1,84) y detras (s 4,26); el marco lo rodea con otra V delante (s 1,72) y detras (s 4,36). De costado el borde
-# bajo del cristal va de 0,64 (s 2,0) a 0,60 (s 2,5 a 3,1) y sube a 0,75 en s 3,85; el borde de popa del cristal sube inclinado hasta
-# el techo en s 4,2. El marco baja por el costado hasta una linea con pico en s 3,07 (0,47). El arco de dentro (s 2,93) va pintado.
-BOVEDA = [(1.84, 0, .68, .68), (1.90, .07, .70, .672), (1.95, .12, .73, .655), (2.0, .175, .76, .64), (2.1, .27, .81, .63), (2.25, .32, .89, .625),
-          (2.5, .42, 1.05, .62), (2.75, .48, 1.20, .61), (3.0, .51, 1.31, .60), (3.25, .54, 1.345, .635), (3.5, .56, 1.36, .70), (3.75, .565, 1.355, .755),
-          (3.85, .56, 1.35, .80), (4.0, .56, 1.34, .82), (4.12, .59, 1.32, .86), (4.24, .62, 1.31, .95), (4.40, .60, 1.30, 1.06), (4.52, .50, 1.295, 1.10),
-          (4.64, .36, 1.28, 1.13)]                    # s, semiancho abajo, techo, borde bajo (planta y costado de Lockheed medidos por el color del cristal)
-BOVEDA_K = 16
-def boveda(e, K=BOVEDA_K, g=0.0):
-    """Seccion de la cubierta: arco del borde bajo al techo; los extremos bajan un poco mas (faldon dentro del fuselaje, sin rendija)."""
-    s, a, t, z = e
-    P = [((a + g) * math.copysign(abs(math.cos(w)) ** .92, math.cos(w)), s, z + (t - z + g) * math.sin(w) ** .88) for w in (math.pi * k / K for k in range(K + 1))]
-    return [(P[0][0], s, z - .10)] + P + [(P[-1][0], s, z - .10)]
-def arco(fs, K=BOVEDA_K):
-    """Anillo de la cubierta en el que cada punto k lleva su propia s = fs(w): sirve para el borde de popa del cristal y del marco."""
-    out = []
-    for k in range(K + 1):
-        w = math.pi * k / K; s = fs(w); _, a, tt, z = interp(BOVEDA, s)
-        out.append((a * math.copysign(abs(math.cos(w)) ** .92, math.cos(w)), s, z + (tt - z) * math.sin(w) ** .88))
-    _, a0, _, z0 = interp(BOVEDA, fs(0)); _, a1, _, z1 = interp(BOVEDA, fs(math.pi))
-    return [(out[0][0], fs(0), z0 - .10)] + out + [(out[-1][0], fs(math.pi), z1 - .10)]
-def por_seno(T):
-    """Curva s(w) sobre la cubierta dada por una tabla (seno de w, s)."""
-    def f(w):
-        v = math.sin(w)
-        for (a0, s0), (a1, s1) in zip(T, T[1:]):
-            if a0 <= v <= a1: return s0 + (s1 - s0) * (v - a0) / (a1 - a0)
-        return T[-1][1]
-    return f
-POPA_VIDRIO = por_seno([(0, 3.85), (.287, 3.94), (.507, 4.0), (.69, 4.05), (.82, 4.10), (.95, 4.17), (1.0, 4.21)])    # borde de popa del cristal (costado de Lockheed)
-POPA_MARCO = por_seno([(0, 3.90), (.287, 4.02), (.507, 4.09), (.69, 4.15), (.82, 4.21), (.95, 4.29), (1.0, 4.34)])     # fin del marco de popa (en planta, V con punta en s 4,34)
-def cubierta(S):
-    zon = lambda nom: (lambda n, m: nom + ("_s" if n[2] > .7 else "_i" if n[0] > 0 else "_d"))
-    R = [boveda(e) for e in suave([e for e in BOVEDA if e[0] <= 3.85], .1) if e[0] < 3.80] + [arco(POPA_VIDRIO)]
-    piel(S, R, "cristal", "cabina", zon("cabina"), cerrado=False)
-    piel(S, [arco(POPA_VIDRIO), arco(POPA_MARCO)], "marco", "marco_popa", zon("marco_popa"), cerrado=False)
-    capo(S, Piel(S), zon("cabina_popa"))
-    marco(S)
-
-def capo(S, P, zon, N=8):
-    """Carenado de popa de la cubierta: desde el fin del marco de popa cada punto baja con una curva suave hasta la piel del lomo, sin pliegue.
-    Por arriba llega hasta s 4,77 (de costado, 1,30 en s 4,5 y 1,29 en 4,62, como Lockheed); por los lados, mas corto."""
-    A = arco(POPA_MARCO); K = len(A) - 3; filas = []
-    for k, (x, s, h) in enumerate(A):
-        w = math.pi * min(K, max(0, k - 1)) / K; L = .18 + .25 * math.sin(w) ** 1.5; fila = []
-        for j in range(N + 1):
-            u = j / N; sj = s + L * u; hp = P.h(x, sj); he = P.h(x, s + L)
-            if not 0 < k < len(A) - 1: hj = hp - .01                                # faldon: por dentro de la piel
-            elif j == N: hj = hp - .004
-            else: hj = max(h + (he - h) * liso(u), hp + .002)                       # baja (o sube) con suavidad hasta la piel, nunca por debajo
-            fila.append((x, sj, hj))
-        filas.append(fila)
-    piel(S, [[f[j] for f in filas] for j in range(N + 1)], "gris", "cabina_popa", zon, cerrado=False)
-
-def mitad(s):
-    """Media seccion de arriba del fuselaje en s (del eje a la arista), con la joroba de delante del parabrisas sumada."""
-    techo(0, 0)
-    for a, b in zip(_EST, _EST[1:]):
-        if a[0] <= s <= b[0]: u = (s - a[0]) / (b[0] - a[0]); break
-    P = [(p[0] + (q[0] - p[0]) * u, p[1] + (q[1] - p[1]) * u) for p, q in zip(seccion(a)[:12], seccion(b)[:12])]
-    if JOROBA[0][0] <= s <= JOROBA[-1][0]:
-        _, w, A = interp(JOROBA, s)
-        P = [(x, h + (A * (1 - min(1, x / w) ** 4) - .004 * min(1, x / w) ** 4 if x < w else 0)) for x, h in P]
+# La cubierta y su marco van a ras: son la misma piel del fuselaje, sin escalon, como en el avion. El cristal, la junta y lo que se ve dentro
+# se pintan punto a punto (cabina_pintada). Medido en las fotos de costado en vuelo, de frente y de frente a la izquierda, y en las vistas de Lockheed.
+# BOVEDA: s, semiancho al pie del cristal, techo y altura del pie. El pie baja recto hasta el pico del arco (s 3,03) y sube recto hasta la
+# esquina de popa (s 3,86). De frente la cubierta es una elipse algo estrecha arriba.
+BOVEDA = [(1.84, .001, .672, .672), (1.90, .075, .705, .668), (2.0, .17, .765, .655), (2.12, .245, .825, .650), (2.25, .31, .895, .645), (2.5, .405, 1.055, .636),
+          (2.75, .47, 1.195, .626), (3.03, .525, 1.298, .615), (3.25, .541, 1.33, .664), (3.5, .555, 1.345, .720), (3.75, .567, 1.349, .776), (3.86, .573, 1.349, .80),
+          (4.0, .58, 1.348, .86), (4.24, .55, 1.338, 1.01), (4.45, .52, 1.33, 1.08)]
+# Junta del marco con el fuselaje: recta desde la punta de delante hasta el pico (x 0,571, s 3,08, h 0,494), recta hasta la esquina (0,752, 3,91, 0,665).
+JUNTA_M = [(1.80, .225, .548), (2.12, .300, .540), (2.43, .385, .527), (2.73, .476, .510), (3.08, .571, .494), (3.91, .752, .665), (4.24, .785, .60), (4.45, .83, .56)]
+def tabla(T, s):
+    """Valores de una tabla de estaciones en s (recta entre estaciones)."""
+    if s <= T[0][0]: return T[0]
+    for a, b in zip(T, T[1:]):
+        if s <= b[0]: u = (s - a[0]) / (b[0] - a[0]); return tuple(p + (q - p) * u for p, q in zip(a, b))
+    return T[-1]
+def arco(a, t, z, n=8):
+    """Media seccion de la cubierta, del techo al pie del cristal."""
+    return [(a * math.sin(math.pi / 2 * k / n) ** 1.12, z + (t - z) * math.cos(math.pi / 2 * k / n)) for k in range(n + 1)]
+def cupula(s, P):
+    """Pone la cubierta sobre la media seccion P del fuselaje entre s 1,80 y 4,45, con el marco como faldon hasta la junta."""
+    if not 1.80 < s < 4.45: return P
+    P = list(P); _, a, t, z = tabla(BOVEDA, max(s, 1.84)); _, jx, jh = tabla(JUNTA_M, s)
+    def perfil(x):                                                                  # altura de la cubierta y su marco en x
+        if a > .002 and x < a: return z + (t - z) * math.sqrt(max(0.0, 1 - (x / a) ** (2 / 1.12)))
+        return z - (z - jh) / max(.05, jx - a) * (x - a) if x < jx else jh - 3 * (x - jx)
+    A = [(x, max(h, perfil(x) if s > 1.84 else h)) for x, h in P[:IK + 1]]        # delante: la cubierta asoma de la piel redonda del morro
+    kx, kh = P[IK]; n = math.hypot(kx - jx, kh - jh); bulto = .10 - .08 * liso((s - 1.9) / 1.15)
+    B = arco(a, t, z) + [(a + (jx - a) * u, z + (jh - z) * u) for u in (.25, .5, .75, 1)]
+    B += [(jx + (kx - jx) * u + (jh - kh) / n * bulto * 4 * u * (1 - u), jh + (kh - jh) * u + (kx - jx) / n * bulto * 4 * u * (1 - u)) for u in (1 / 3, 2 / 3, 1)]
+    w = liso((s - 1.85) / .17)
+    if 0 < w < 1:                                                                   # para mezclar sin hundir la piel: los puntos de A, a la misma fraccion del contorno que los de B
+        lon = lambda L: [0.0] + [sum(math.dist(L[i], L[i + 1]) for i in range(k)) for k in range(1, len(L))]
+        a0, b0 = lon(A), lon(B); fr = [(1 - w) * p / a0[-1] + w * q / b0[-1] for p, q in zip(a0, b0)]; Z = []
+        for v in fr:
+            i = next((k for k in range(len(A) - 1) if a0[k + 1] >= v * a0[-1] - 1e-9), len(A) - 2); u = (v * a0[-1] - a0[i]) / max(1e-9, a0[i + 1] - a0[i])
+            Z.append((A[i][0] + (A[i + 1][0] - A[i][0]) * u, A[i][1] + (A[i + 1][1] - A[i][1]) * u))
+        A = Z
+    C = [(p[0] + (q[0] - p[0]) * w, p[1] + (q[1] - p[1]) * w) for p, q in zip(A, B)]
+    w = liso((s - 4.24) / .21); P[:IK + 1] = [(p[0] + (q[0] - p[0]) * w, p[1] + (q[1] - p[1]) * w) for p, q in zip(C, P[:IK + 1])]
     return P
-def sobre(P, q):
-    """Punto de la polilinea P mas cercano a q: (longitud de arco, punto, normal hacia fuera)."""
-    best, acc = None, 0.0
-    for (x0, h0), (x1, h1) in zip(P, P[1:]):
-        dx, dh = x1 - x0, h1 - h0; L = math.hypot(dx, dh)
-        if L < 1e-9: continue
-        u = max(0, min(1, ((q[0] - x0) * dx + (q[1] - h0) * dh) / (L * L))); pt = (x0 + dx * u, h0 + dh * u)
-        d = math.dist(pt, q)
-        if best is None or d < best[0]: best = (d, acc + L * u, pt, (-dh / L, dx / L))
-        acc += L
-    return best[1:]
-def en_arco(P, l):
-    """Punto y normal de la polilinea P a la longitud de arco l."""
-    acc = 0.0
-    for (x0, h0), (x1, h1) in zip(P, P[1:]):
-        dx, dh = x1 - x0, h1 - h0; L = math.hypot(dx, dh)
-        if L < 1e-9: continue
-        if acc + L >= l or (x1, h1) == P[-1]: u = max(0, min(1, (l - acc) / L)); return (x0 + dx * u, h0 + dh * u), (-dh / L, dx / L)
-        acc += L
-
-# Marco de la cubierta: banda de chapa algo levantada (1,5 cm) entre el borde bajo del cristal y su borde de fuera. Delante es una V sobre
-# la joroba (punta en s 1,72); por los costados baja hasta la linea con pico de las fotos; detras se une al marco de popa.
-BORDE = [(1.72, 0, None), (1.78, .08, None), (1.84, .17, None), (1.90, .25, None), (1.96, .32, None), (2.02, None, .535), (2.5, None, .49),
-         (3.07, None, .47), (3.5, None, .56), (3.87, None, .66), (3.90, None, .70)]       # s y, o la x sobre el lomo, o la altura en el costado
-ALTO = .015
-def marco(S):
-    def borde(s, P):
-        for (s0, x0, h0), (s1, x1, h1) in zip(BORDE, BORDE[1:]):
-            if s0 <= s <= s1: break
-        def nodo(sn, x, h):
-            Q = mitad(sn)
-            if h is None: return (x, sobre(Q, (x, 9))[1][1]) if x > 0 else (0, Q[0][1])
-            for (xa, ha), (xb, hb) in zip(Q, Q[1:]):                        # en el costado, a la altura h
-                if hb <= h <= ha and xb > .2: return (xa + (xb - xa) * (h - ha) / (hb - ha), h)
-            return Q[-1]
-        A, B = nodo(s0, x0, h0), nodo(s1, x1, h1); u = (s - s0) / (s1 - s0)
-        return sobre(P, (A[0] + (B[0] - A[0]) * u, A[1] + (B[1] - A[1]) * u))
-    est = [1.72, 1.75, 1.78, 1.80, 1.82, 1.84, 1.87, 1.90, 1.93, 1.96, 1.98, 2.02, 2.1, 2.2] + [2.3 + .1 * k for k in range(16)] + [3.85, 3.87, 3.90]
-    filas = []
-    for s in est:
-        P = mitad(s); lo, po, no = borde(s, P)
-        if s < 1.84:
-            u1, u2 = min(1, (s - 1.72) / .08), max(0, (s - 1.80) / .04)                 # de costado: delgado hasta s 1,80, luego sube al cristal
-            hc = P[0][1] + ALTO * u1 + (.68 - P[0][1] - ALTO) * u2; li = 0.0; ini = (0, hc)
-        else:
-            _, a, tt, z = interp(BOVEDA, s); li, _, _ = sobre(P, (a, z)); ini = (a, z)
-        fila = [ini]; al = ALTO * min(1, (s - 1.72) / .06, (3.90 - s) / .05)        # en las dos puntas el marco baja a la piel
-        for k in (1, 2, 3):
-            (x, h), n = en_arco(P, li + (lo - li) * k / 3); fila.append((x + n[0] * al, h + n[1] * al))
-        fila.append((po[0] - no[0] * .012, po[1] - no[1] * .012))                   # canto: baja hasta dentro de la piel
-        filas.append((s, fila))
-    for sx in (1, -1):
-        for (s0, A), (s1, B) in zip(filas, filas[1:]):
-            for k in range(4):
-                q = [(sx * A[k][0], s0, A[k][1]), (sx * A[k + 1][0], s0, A[k + 1][1]), (sx * B[k + 1][0], s1, B[k + 1][1]), (sx * B[k][0], s1, B[k][1])]
-                m = [sum(c) / 4 for c in zip(*q)]
-                if k < 3: c = (m[0] * .9, m[1], m[2] - .08)                        # banda: por dentro, hacia el eje y abajo
-                else:                                                               # canto: por dentro, hacia la banda (punto de mas arriba)
-                    c = (sx * (A[2][0] + B[2][0]) / 2 * .97, (s0 + s1) / 2 + (.02 if s0 < 2.0 else 0), (A[2][1] + B[2][1]) / 2 - .01)
-                cara(S, q, "marco" if k < 3 else "marco_canto", c, "marco%d" % sx)
+ZONA_CAB = (1.62, 4.62)                                                            # tramo del lomo que lleva el dibujo de la cabina
 
 # ----------------------------------------------------------------------------- morro: arista, joroba delante del parabrisas y EOTS
 # Arista del morro: en todas las fotos es un canto vivo desde la punta (arriba claro, abajo en sombra). Sus puntos se guardan para
@@ -430,8 +389,10 @@ def aristas(E):
     DUROS.clear()
     for e in E:
         if not .05 < e[0] < 4.3: continue
-        x, h = seccion(e)[11]                                                      # punto K de la media seccion (PASOS 4, 4, 3)
-        for sx in (1, -1): DUROS.add(clave((sx * x, e[0], h)))
+        P = seccion(e)
+        for i in [IK] + ([IU, IS] if 2.0 < e[0] < 3.93 else []):                      # arista del morro, pie del cristal y junta del marco
+            x, h = P[i]
+            for sx in (1, -1): DUROS.add(clave((sx * x, e[0], h)))
 
 _EST = []
 def techo(s, x):
@@ -450,7 +411,7 @@ def panza(s, x):
     techo(0, 0)
     for a, b in zip(_EST, _EST[1:]):
         if a[0] <= s <= b[0]: u = (s - a[0]) / (b[0] - a[0]); break
-    P = [(p[0] + (q[0] - p[0]) * u, p[1] + (q[1] - p[1]) * u) for p, q in zip(seccion(a)[11:], seccion(b)[11:])][::-1]   # del eje a la arista
+    P = [(p[0] + (q[0] - p[0]) * u, p[1] + (q[1] - p[1]) * u) for p, q in zip(seccion(a)[IK:], seccion(b)[IK:])][::-1]   # del eje a la arista
     x = abs(x)
     for (x0, h0), (x1, h1) in zip(P, P[1:]):
         if x0 <= x <= x1: return h0 + (h1 - h0) * (x - x0) / max(1e-9, x1 - x0)
@@ -470,7 +431,7 @@ def hasta_piel(p, d, dentro=.004):
 # de la cubierta. De costado sube de 0,51 en s 1,50 a 0,59 en s 1,70 y 0,62 en s 1,80; en planta es un rectangulo de esquinas
 # redondas de 0,48 m de ancho entre s 1,52 y 1,76 (de frente, la joroba abarca unos 0,6 m). Sus dos ventanas (hexagono claro a la derecha, trapecio oscuro a la izquierda)
 # van pintadas: estan a ras.
-JOROBA = [(1.48, .16, -.006), (1.52, .23, 0), (1.555, .265, .02), (1.59, .28, .03), (1.70, .285, .032), (1.80, .285, .035), (1.86, .28, .03), (1.94, .25, -.004)]  # s, semiancho, altura sobre la piel
+JOROBA = [(1.48, .16, -.006), (1.52, .23, 0), (1.555, .265, .02), (1.59, .28, .03), (1.70, .285, .032), (1.79, .285, .033), (1.835, .27, .012), (1.86, .25, -.004)]  # s, semiancho, altura sobre la piel
 def joroba(S):
     R = []
     for s, w, A in suave(JOROBA, .02):
@@ -480,50 +441,58 @@ def joroba(S):
             fila.append((x, s, techo(s, x) + A * f - .004 * (1 - f)))
         R.append(fila)
     piel(S, R, "gris", "joroba", zona_fus("joroba"), cerrado=False)
-    ult = R[-1]; s = ult[0][1]; base = [(p[0], s, techo(s, p[0]) - .01) for p in ult[::-1]]
-    cara(S, ult + base, "gris", (0, s - .2, techo(s, 0) - .05))
+    ult = R[-1]; s = ult[0][1]; base = [(p[0], s, techo(s, p[0]) - .02) for p in ult]           # tapa de popa, a tiras
+    for k in range(len(ult) - 1): cara(S, [ult[k], ult[k + 1], base[k + 1], base[k]], "gris", (ult[k][0], s - .2, ult[k][2] - .01), "joroba_popa")
 
-# EOTS: caja de cristal facetada bajo la barbilla (fotos del 169164 "AN/AAQ-40 EOTS" de frente y de frente a la derecha; vistas de Lockheed).
-# De costado: frente inclinado de (1,17, -0,45) a (1,33, -0,57), fondo hasta (1,80, -0,62) y popa inclinada hasta la panza en s 2,0.
-# De frente: 0,40 m de ancho arriba y 0,28 abajo, con la arista del centro (los dos cristales delanteros forman una V poco marcada).
+# EOTS: caja de cristal facetada bajo la barbilla (fotos del 169164 "AN/AAQ-40 EOTS" de frente y de frente a la derecha, y la de frente con la camara
+# resuelta): 0,32 m de ancho arriba y 0,22 abajo. De costado el frente baja de (1,18; -0,39) a (1,30; -0,49) y el fondo sigue hasta (1,70; -0,56); la
+# popa sube hasta la panza en s 1,96. La arista del centro queda mas alta y mas adelantada que las dos esquinas. Cada cristal lleva su marco gris.
 def eots(S):
-    fs = lambda h: 1.17 + (-.45 - h) * (.16 / .12)                                # arista delantera del centro
-    ps = lambda h: 1.80 + (h + .62) * (.17 / .06)                                 # arista de popa del centro
-    ww = lambda h: .14 + (h + .61) * (.06 / .145)                                 # semiancho segun la altura (costados inclinados)
-    V, ht, hp = .035, -.40, -.50                                                   # fondo de la V; arriba (dentro del fuselaje), delante y en la popa
-    lerp = lambda a, b, u: tuple(p + (q - p) * u for p, q in zip(a, b))
-    resta = lambda a, b: tuple(p - q for p, q in zip(a, b))
-    def cristal(A, B, DA, DB, n, kind, c, chart):
-        """Cristal desde el borde de abajo A-B hasta la piel del fuselaje, subiendo por DA (en A) y DB (en B), en n tiras."""
-        bajo = [lerp(A, B, k / n) for k in range(n + 1)]; alto = [hasta_piel(q, lerp(DA, DB, k / n)) for k, q in enumerate(bajo)]
-        for k in range(n): cara(S, [bajo[k], bajo[k + 1], alto[k + 1], alto[k]], kind, c, chart)
+    C = (0, 1.5, -.42); FB, SB, AB, AB0 = (0, 1.30, -.487), (.112, 1.385, -.525), (.110, 1.66, -.555), (0, 1.70, -.562)     # canto de abajo: centro, esquina, popa
+    DF, DS, DA, DA0 = (0, -.12, .098), (.048, -.105, .106), (.048, .22, .075), (0, .24, .075)                              # hacia donde sube cada canto hasta la piel
+    lerp = lambda a, b, u: tuple(p + (q - p) * u for p, q in zip(a, b)); esp = lambda p, sx: (sx * p[0], p[1], p[2])
+    def cristal(A, B, da, db, n, sx):
+        """Cristal del canto de abajo A-B a la piel, subiendo por da (en A) y db (en B), con marco de chapa alrededor."""
+        us = [0, .07] + [.07 + .86 * k / n for k in range(1, n)] + [.93, 1]; cols = []
+        for u in us:
+            b = lerp(A, B, u); t = hasta_piel(b, lerp(da, db, u)); cols.append([lerp(b, t, v) for v in (0, .09, .93, 1)])
+        for a, b, u0, u1 in zip(cols, cols[1:], us, us[1:]):
+            for k in range(3): cara(S, [esp(p, sx) for p in (a[k], b[k], b[k + 1], a[k + 1])], "eots" if k == 1 and .06 < u0 and u1 < .94 else "eots_marco", C, "eots%d_%d" % (sx, n))
     for sx in (1, -1):
-        FT, FB = (0, fs(ht), ht), (0, 1.33, -.57)
-        ST, SB = (sx * ww(ht), fs(ht) + V, ht), (sx * ww(-.57), 1.33 + V, -.57)
-        AB, AT = (sx * ww(-.62), 1.80 - V, -.62), (sx * ww(hp), ps(hp) - V, hp)
-        AB0, AT0 = (0, 1.80, -.62), (0, ps(hp), hp)
-        c = (0, 1.5, -.45)
-        cristal(FB, SB, resta(FT, FB), resta(ST, SB), 4, "eots", c, "eots%d" % sx)               # cristal delantero
-        cristal(SB, AB, resta(ST, SB), resta(AT, AB), 8, "eots", c, "eots%d" % sx)               # costado
-        cristal(AB, AB0, resta(AT, AB), resta(AT0, AB0), 4, "eots", c, "eots%d" % sx)            # popa
-        cara(S, [FB, SB, AB, AB0], "gris", c, "eots_fondo")
-
+        cristal(FB, SB, DF, DS, 4, sx); cristal(SB, AB, DS, DA, 6, sx); cristal(AB, AB0, DA, DA0, 3, sx)
+        cara(S, [esp(p, sx) for p in (FB, SB, AB, AB0)], "eots_fondo", C, "eots_fondo")
+    for f in S.faces:
+        if str(f.get("chart")).startswith("eots"): f["esc"] = 2.5                       # pieza pequena con marcos finos: mas resolucion
 
 # ----------------------------------------------------------------------------- cola: carenas del estabilizador y tobera
-CARENA = [(12.3, 1.10, .18, .03, .02), (12.6, 1.15, .17, .30, .16), (12.95, 1.12, .16, .42, .22), (13.3, 1.09, .15, .46, .25), (13.9, 1.12, .15, .40, .25), (14.25, 1.15, .15, .35, .25), (14.55, 1.15, .13, .25, .14), (14.8, 1.12, .15, .15, .08), (15.0, 1.10, .17, .05, .04), (15.06, 1.10, .17, .01, .01)]
+# Carenas del estabilizador, medidas en las fotos de detras, de los dos cuartos traseros y desde abajo: no son dos tubos, sino la continuacion
+# del costado del fuselaje bajo el estabilizador. Cubierta casi plana (h 0,43 a 0,39), pared interior plana junto a la tobera (su canto alto
+# va de x 0,69 en s 13,3 a 0,76 en 14,24), fondo que sube hacia atras y costado inclinado hacia fuera. En s 14,24 esta la junta con la raiz
+# gruesa del estabilizador, que se afila hasta el borde de salida (x 1,01, s 15,6) y gira con el.
+# Cada seccion: puntos (x, h) desde el canto alto de dentro, por la cubierta, el costado, el fondo y la pared interior.
+CARENA = [(12.05, ((.78, .40), (1.10, .395), (1.42, .265), (1.64, .215), (1.73, .185), (1.57, .04), (1.35, -.14), (1.10, -.24), (.92, -.25), (.86, .0))),
+          (12.4, ((.74, .45), (1.05, .46), (1.42, .405), (1.65, .295), (1.75, .19), (1.59, .04), (1.36, -.13), (1.10, -.27), (.90, -.25), (.82, .05))),
+          (12.9, ((.69, .47), (1.02, .45), (1.42, .41), (1.64, .32), (1.715, .235), (1.56, .06), (1.34, -.09), (1.08, -.205), (.87, -.165), (.78, .06))),
+          (13.35, ((.685, .44), (1.00, .435), (1.42, .405), (1.62, .325), (1.665, .255), (1.52, .09), (1.31, -.07), (1.06, -.155), (.85, -.10), (.755, .05))),
+          (13.8, ((.72, .36), (.97, .41), (1.40, .39), (1.62, .31), (1.67, .245), (1.50, .11), (1.29, -.04), (1.05, -.10), (.88, -.085), (.80, .05))),
+          (14.24, ((.765, .29), (.95, .375), (1.38, .375), (1.63, .30), (1.70, .25), (1.50, .14), (1.28, .01), (1.06, -.045), (.92, -.04), (.86, .06)))]
+RAIZ = [(14.24, CARENA[-1][1]), (14.6, ((.83, .262), (.98, .325), (1.36, .33), (1.62, .285), (1.70, .25), (1.50, .175), (1.28, .09), (1.08, .035), (.96, .03), (.90, .10))),
+        (15.0, ((.90, .235), (1.02, .27), (1.32, .285), (1.58, .27), (1.68, .25), (1.48, .20), (1.27, .15), (1.10, .11), (1.00, .105), (.95, .14))),
+        (15.35, ((.97, .216), (1.04, .226), (1.20, .238), (1.36, .243), (1.44, .239), (1.32, .218), (1.20, .197), (1.09, .180), (1.03, .176), (.985, .188))),
+        (15.59, ((1.008, .197), (1.03, .199), (1.05, .200), (1.07, .201), (1.09, .200), (1.07, .197), (1.05, .195), (1.03, .194), (1.015, .194), (1.008, .195)))]
 def carenas(S):
     for sx in (1, -1):
-        R = []
-        for s, xc, hc, a, b in suave(CARENA, .15):
-            R.append([(sx * (xc + a * math.copysign(abs(math.cos(w)) ** .7, math.cos(w))), s, hc + b * math.copysign(abs(math.sin(w)) ** .9, math.sin(w))) for w in (2 * math.pi * k / 16 for k in range(16))])
-        if sx < 0: R = [r[::-1] for r in R]
-        piel(S, R, "gris", "carena_%d" % sx, zona_fus("carena%d" % sx))
-        for r, d in ((R[0], -.2), (R[-1], .2)): cara(S, r, "gris", (sx * 1.1, r[0][1] - d, .18))          # tapas
+        for T, bone, nom in ((CARENA, None, "carena%d" % sx), (RAIZ, ESTAB_L if sx > 0 else ESTAB_R, "raiz%d" % sx)):
+            E = suave([(s,) + tuple(v for p in P for v in p) for s, P in T], .16)
+            R = [[(sx * e[1 + 2 * k], e[0], e[2 + 2 * k]) for k in range(10)] for e in E]
+            if sx > 0: R = [r[::-1] for r in R]
+            piel(S, R, "gris", nom, zona_fus(nom), bone=bone)
+            for r, d in ((R[0], -.2), (R[-1], .2)): cara(S, r, "gris", (sx * 1.15, r[0][1] - d, .2), None, bone)          # tapas
 
 # Tobera 3BSD del F-35B en vuelo normal (fotos del 169164 de los Marines, Iwakuni 2018): unos 20 petalos facetados que se solapan, con
 # una arista en medio y la punta en pico; dentro, un aro claro de segmentos y el fondo oscuro con el estabilizador de llama.
-# Eje algo inclinado hacia arriba (de costado, el borde bajo sube de -0,52 a -0,25 entre s 13,3 y 13,85).
-TOBERA = ((13.30, .10, .66, .63), (13.85, .25, .47))   # entrada (s, h del eje, radio del fuselaje, radio) y salida (s, h, radio)
+# Eje algo inclinado hacia arriba (de costado, el borde bajo sube de -0,41 a -0,23 entre s 13,35 y 13,83).
+TOBERA = ((13.35, .24, .64, .60), (13.83, .22, .447))   # entrada (s, h del eje, radio del fuselaje, radio) y salida (s, h, radio)
 PETALOS = 15                                                                     # aletas de fuera de la tobera (fotos de detras y de lado: unas 15)
 DIENTES = 50                                                                     # dientes del borde del forro (unos 50 en las fotos)
 def tobera(S):
@@ -552,38 +521,43 @@ def tobera(S):
     for k in range(DIENTES):
         a0, a1, am = 2 * math.pi * k / DIENTES, 2 * math.pi * (k + 1) / DIENTES, 2 * math.pi * (k + .5) / DIENTES
         cara(S, [P(s0, a0, borde(a0) - .004), P(s0, a1, borde(a1) - .004), P(s0 + .13, am, max(r0 + .03, borde(am) - .09))], "gris", (0, s0 + .05, h0), "tobera_dientes")
-    # funda oscura bajo las aletas, hasta la salida: es lo que se ve por las muescas
-    piel(S, [ring(-.03, r0 - .04, 45), ring(.45, rad(.45) - .035, 45), ring(1.0, rad(1.0) - .045, 45)], "boca", "tobera_funda")
-    # aletas: de u 0,20 (detras de los dientes) a u 0,66 enteras y solapadas, y de ahi a la punta en u 1,0; arista en medio
-    da = 2 * math.pi / PETALOS
+    # funda oscura bajo las aletas y, delante, la banda parda que asoma entre los dientes del forro y las aletas
+    piel(S, [ring(-.03, r0 - .04, 45), ring(.45, rad(.45) - .045, 45), ring(1.0, rad(1.0) - .03, 45)], "boca", "tobera_funda")
+    piel(S, [ring(-.02, r0 - .02, 45), ring(.24, rad(.24) - .012, 45)], "tobera", "tobera_banda")
+    # aletas (fotos de detras y de cerca por la izquierda): 15 chapas pardas que se solapan, con la arista en medio y el final en pico hacia dentro;
+    # bajo cada una sale otra mas estrecha que llega al borde de salida, y entre las dos queda un hueco triangular oscuro
+    da = 2 * math.pi / PETALOS; c = (0, eje(.5)[0], eje(.5)[1])
+    Q = lambda u, ang, r: (r * math.cos(ang), eje(u)[0], eje(u)[1] + r * math.sin(ang))
     for k in range(PETALOS):
-        a = k * da + da / 2; g = .008 * (k % 2); w = da * .53                         # .53: se solapan un 6 % con las de al lado
-        Q = lambda u, ang, r: (r * math.cos(ang), eje(u)[0], eje(u)[1] + r * math.sin(ang))
+        a = k * da + da / 2; g = .007 * (k % 2); w = da * .53                         # .53: se solapan un 6 % con las de al lado
         rr = lambda u: rad(u) + g
-        base = [Q(.20, a - w, rr(.20)), Q(.20, a, rr(.20) + .035), Q(.20, a + w, rr(.20))]
-        hombro = [Q(.66, a - w * .97, rr(.66)), Q(.66, a, rr(.66) + .03), Q(.66, a + w * .97, rr(.66))]
-        punta = Q(1.0, a, rr(1.0) + .022)
-        c = (0, eje(.5)[0], eje(.5)[1])
-        for q in ([base[0], base[1], hombro[1], hombro[0]], [base[1], base[2], hombro[2], hombro[1]],
-                  [hombro[0], hombro[1], punta], [hombro[1], hombro[2], punta]): cara(S, q, "petalo", c, "petalo%d" % k)
-        # cara de dentro de la punta (se ve por la muesca de al lado)
-        for q in ([hombro[0], punta, Q(.66, a - w * .9, rr(.66) - .03)], [punta, hombro[2], Q(.66, a + w * .9, rr(.66) - .03)]):
-            cara(S, q, "boca", (punta[0] * 1.6, punta[1] - .2, h1 + (punta[2] - h1) * 1.6), None)
+        base = [Q(.17, a - w, rr(.17)), Q(.17, a, rr(.17) + .022), Q(.17, a + w, rr(.17))]
+        medio = [Q(.62, a - w * .98, rr(.62) + .012), Q(.55, a, rr(.55) + .046), Q(.62, a + w * .98, rr(.62) + .012)]
+        fin = [Q(.80, a - w * .60, rr(.80) + .014), Q(.80, a + w * .60, rr(.80) + .014)]
+        for q in ([base[0], base[1], medio[1], medio[0]], [base[1], base[2], medio[2], medio[1]]): cara(S, q, "petalo", c, "petalo%d" % k)
+        cara(S, [medio[0], medio[1], fin[0]], "petalo", c, "petalo%d" % k); cara(S, [medio[1], medio[2], fin[1]], "petalo", c, "petalo%d" % k)
+        # chapa de dentro, del hueco al borde de salida, con las dos esquinas adelantadas como dientes
+        d0 = [Q(.60, a - w * .94, rad(.60) - .012), Q(.60, a, rad(.60) - .002), Q(.60, a + w * .94, rad(.60) - .012)]
+        d1 = [Q(.97, a - w * .94, rad(.97)), Q(1.03, a - w * .45, rad(1.0) + .012), Q(.99, a, rad(1.0) + .012), Q(1.03, a + w * .45, rad(1.0) + .012), Q(.97, a + w * .94, rad(.97))]
+        for q in ([d0[0], d0[1], d1[1], d1[0]], [d0[1], d1[2], d1[1]], [d0[1], d1[3], d1[2]], [d0[1], d0[2], d1[4], d1[3]]): cara(S, q, "petalo2", c, "petaloi%d" % k)
+        # hueco triangular oscuro entre las dos chapas
+        cara(S, [Q(.57, a, rad(.57) + .012), Q(.74, a - w * .36, rad(.74) + .012), Q(.74, a + w * .36, rad(.74) + .012)], "sierra", c, None)
     # por dentro: aro claro del borde de salida (de segmentos en las fotos), paredes oscuras y fondo
-    piel(S, [ring(1.0, rad(1.0) - .045, PETALOS * 3), ring(1.0, r1 * .86, PETALOS * 3)], "claro", "tobera_aro")
-    piel(S, [ring(1.0, r1 * .86, PETALOS * 3), ring(.25, r1 * .80, PETALOS * 3)], "boca", "tobera_dentro")
-    f = ring(.25, r1 * .80, PETALOS * 3); c = (0,) + eje(.25)
+    piel(S, [ring(1.0, rad(1.0) + .004, PETALOS * 3), ring(.985, r1 * .90, PETALOS * 3)], "claro", "tobera_aro")
+    piel(S, [ring(.985, r1 * .90, PETALOS * 3), ring(.25, r1 * .84, PETALOS * 3)], "boca", "tobera_dentro")
+    f = ring(.25, r1 * .84, PETALOS * 3); c = (0,) + eje(.25)
     for a_, b_ in zip(f, f[1:] + f[:1]): cara(S, [a_, b_, c], "motor", (0, c[1] - .8, c[2]), "tobera_fondo")
     piel(S, [ring(.27, r1 * .55, 16), ring(.27, r1 * .47, 16)], "llama", "tobera_llama")          # estabilizador de llama, apenas visible
 
-# Carenado de la raiz de la deriva por detras (de costado, el bulto bajo el borde de salida de la raiz en s 13,85, h 0,52).
+# Carenado de la raiz de la deriva (fotos de detras, desde arriba y de los dos cuartos traseros): zocalo redondeado a lo largo de toda la raiz,
+# que se ensancha sobre todo hacia dentro (hasta x 1,17) y acaba en una cola corta detras del borde de salida, en s 14,12.
+ZOCALO = [(1.50, .34), (1.495, .46), (1.465, .54), (1.39, .582), (1.30, .585), (1.235, .54), (1.20, .46), (1.165, .34)]
+ZOCALO_S = [(11.7, .05, .30), (12.2, .35, .72), (12.7, .70, .92), (13.2, .95, 1), (13.6, 1, 1), (13.88, .92, .98), (13.98, .72, .86), (14.06, .45, .55), (14.12, .15, .20)]   # s, ancho y alto relativos
 def carenado_deriva(S, sx):
-    R = []
-    for s, w, ht in ((13.35, .02, .38), (13.6, .08, .48), (13.88, .09, .53), (14.05, .07, .48), (14.22, .03, .40), (14.3, .005, .37)):
-        R.append([(sx * (1.40 + w * math.cos(a) * (1 - .35 * max(0.0, math.sin(a)) ** 2)), s, .30 + (ht - .30) * max(0.0, math.sin(a)) ** .8 - .02 * max(0.0, -math.sin(a))) for a in (2 * math.pi * k / 12 for k in range(12))])
+    R = [[(sx * (1.455 + (x - 1.455) * w), s, .34 + (h - .34) * v) for x, h in ZOCALO] for s, w, v in ZOCALO_S]
     if sx < 0: R = [r[::-1] for r in R]
-    piel(S, R, "gris", "carenado_der_%d" % sx, zona_fus("carder%d" % sx), bone=TAIL)
-    cara(S, R[-1], "gris", (sx * 1.40, 14.2, .37), None, TAIL)
+    piel(S, R, "gris", "carenado_der_%d" % sx, zona_fus("carder%d" % sx), bone=TAIL, cerrado=False)
+    cara(S, R[-1], "gris", (sx * 1.45, 14.0, .37), None, TAIL)
 
 # ----------------------------------------------------------------------------- planos: ala, estabilizador y deriva
 PERFIL = ((0, 0), (.015, .20), (.06, .36), (.16, .48), (.34, .50), (.56, .40), (.78, .20), (1, .012))
@@ -599,27 +573,31 @@ def plano(S, E, kind, nom, nz, bone, tapa=True, kinds=None):
         U = [tuple(a[i] + (b[i] - a[i]) * f + nz[i] * g * t for i in range(3)) for f, g in PERFIL]; D = [tuple(a[i] + (b[i] - a[i]) * f - nz[i] * g * t for i in range(3)) for f, g in PERFIL][::-1]
         cara(S, U + D, kind, (q[0], (a[1] + b[1]) / 2, q[2]), None, bone)
 
-# Ala (medida en la planta y el frente de Lockheed): x, borde de ataque, borde de salida, altura de la cuerda y grueso.
-# Borde de ataque a 33,9 grados con su empalme con la arista (s 7,0 a 7,75); borde de salida a -13,8 grados; punta de 1,57 m en x 5,335.
-ALA = [(1.40, 6.95, 12.50, .20, .36), (1.55, 6.95, 12.46, .20, .36), (1.80, 7.05, 12.40, .20, .36), (1.90, 7.30, 12.38, .203, .355), (2.0, 7.52, 12.35, .206, .35), (2.18, 7.75, 12.31, .21, .34),
-       (2.5, 8.06, 12.23, .215, .31), (3.0, 8.40, 12.11, .255, .25), (4.0, 9.07, 11.86, .26, .18), (5.0, 9.74, 11.61, .255, .165), (5.335, 9.96, 11.53, .24, .155)]
+# Ala: x, borde de ataque, borde de salida, altura de la cuerda y grueso. La raiz sigue recta desde la arista de la toma y tiene dos quiebros
+# (x 1,72 y 2,02) antes del borde de ataque, a 33,8 grados; en x 2,28 empieza el flap de borde de ataque (planta de Lockheed y foto desde arriba,
+# a menos de 5 cm una de otra). Borde de salida a -13,8 grados; punta en x 5,335 con la esquina de atras
+# recortada (de s 11,15 a 11,66). El grueso, de las fotos de frente y de costado: 8 cm en la punta.
+ALA = [(1.40, 7.65, 12.50, .19, .32), (1.55, 7.45, 12.46, .185, .32), (1.66, 7.27, 12.43, .182, .32), (1.72, 7.13, 12.42, .182, .315), (1.87, 7.50, 12.38, .187, .30), (2.02, 7.88, 12.35, .192, .285),
+       (2.28, 8.02, 12.28, .20, .265), (2.6, 8.22, 12.21, .22, .24), (3.0, 8.47, 12.11, .245, .215), (4.0, 9.13, 11.90, .25, .155), (5.0, 9.80, 11.69, .245, .10), (5.16, 9.905, 11.655, .24, .09), (5.335, 10.02, 11.15, .235, .08)]
 def ala(S, sx):
     E = [((sx * x, a, h), (sx * x, z, h), t) for x, a, z, h, t in ALA]
     plano(S, E, "ala", "ala_%d" % sx, (0, 0, 1), ALA_L if sx > 0 else ALA_R, kinds={1: "ala", -1: "ala_inf"})
 
 # Estabilizador: la forma de Lockheed (bordes a 34 y -14,6 grados) cortada en los 6,65 m de envergadura que publica el F-35B;
 # raiz dentro de su carena a h 0,195 (borde de salida de costado) y 5 grados de diedro (punta a h 0,39, medida de frente y de costado).
-ESTAB = [(1.05, 12.32, 15.61, .195, .10), (1.9, 12.89, 15.39, .255, .09), (2.5, 13.31, 15.23, .30, .08), (3.325, 13.87, 15.01, .39, .055)]
+ESTAB = [(1.03, 12.32, 15.612, .195, .09), (1.9, 12.89, 15.39, .255, .09), (2.5, 13.31, 15.23, .30, .08), (3.325, 13.87, 15.01, .39, .055)]
 def estabilizador(S, sx):
     E = [((sx * x, a, h), (sx * x, z, h), t) for x, a, z, h, t in ESTAB]
     plano(S, E, "ala", "estab_%d" % sx, (sx * -.07, 0, .998), ESTAB_L if sx > 0 else ESTAB_R, kinds={1: "ala", -1: "ala_inf"})
 
-# Deriva: inclinada 20,7 grados hacia fuera (de frente: raiz en x 1,44 a h 0,46 y punta en x 2,25 a h 2,60); de costado, borde de ataque
-# de (11,51; 0,42) a (13,42; 2,60) y de salida de (13,83; 0,52) a (14,83; 2,60). La raiz entra en el fuselaje hasta h 0,30.
-CANT = math.radians(20.7)
-DERIVA = [(.30, 11.40, 13.72, .11), (1.0, 12.03, 14.07, .095), (2.0, 12.90, 14.55, .07), (2.60, 13.42, 14.83, .05)]       # h, borde de ataque, de salida, grueso
+# Deriva: inclinada 20,35 grados hacia fuera, medida en siete fotos con la camara resuelta: raiz en x 1,46 a h 0,54 y punta en x 2,17 a h 2,45;
+# borde de ataque de (11,69; 0,58) a (13,60; 2,45) y de salida de (13,90; 0,54) a (14,90; 2,45). En las vistas de Lockheed salia 15 cm mas
+# alta y con la punta 11 cm mas ancha por la perspectiva. La raiz entra en el fuselaje hasta h 0,30.
+CANT = math.radians(20.35)
+def x_deriva(h): return 1.458 + (h - .536) * math.tan(CANT)
+DERIVA = [(.30, 11.40, 13.78, .085), (1.0, 12.12, 14.145, .07), (2.0, 13.14, 14.665, .05), (2.45, 13.60, 14.90, .035)]       # h, borde de ataque, de salida, grueso
 def deriva(S, sx):
-    x = lambda h: 1.44 + (h - .46) * math.tan(CANT)
+    x = x_deriva
     E = [((sx * x(h), a, h), (sx * x(h), z, h), t) for h, a, z, t in DERIVA]
     plano(S, E, "deriva", "deriva_%d" % sx, (sx * math.cos(CANT), 0, -math.sin(CANT)), DERIVA_L if sx > 0 else DERIVA_R)
 
@@ -639,27 +617,13 @@ def carena_tren(S, sx):
     piel(S, R, "gris", "tren_%d" % sx, zona_fus("tren%d" % sx), bone=TAIL)
     for r, d in ((R[0], -.2), (R[-1], .2)): cara(S, r, "gris", (sx * 1.75, r[0][1] - d, -.05), None, TAIL)
 
-# Antena bajo la panza (foto de costado en vuelo del primer F-35B de la Marina Militare): bulto de unos 0,33 m de largo y 7 cm de alto que
-# asoma bajo la panza en s 10,0 a 10,3, con el fondo plano y los extremos en cuna. La foto es de costado: su posicion de lado a lado no se ve
-# y se pone en el eje (aproximado), con 12 cm de ancho (aproximado).
-ANTENA = [(9.98, 0.0), (10.06, 1.0), (10.24, 1.0), (10.32, 0.0)]                   # s y altura relativa
-def antena_panza(S):
-    w, alto = .06, .07; R = []
-    for s, k in suave(ANTENA, .03):
-        k = max(0.0, min(1.0, k)); fila = []
-        for j in range(9):
-            u = -1 + 2 * j / 8; x = w * u; f = (1 - abs(u) ** 3)
-            fila.append((x, s, panza(s, x) - alto * k * f + .004 * (1 - f)))
-        R.append(fila)
-    piel(S, R, "gris", "antena_panza", zona_fus("antena"), cerrado=False, bone=TAIL)
-
 # ----------------------------------------------------------------------------- lomo: carenados y tomas sobre la piel
 class Piel:
     """Altura de la piel ya construida (fuselaje y tomas, dibujos "fus...") en (x, s): rayo vertical desde arriba contra sus caras."""
     def __init__(self, S):
         self.T = {}
         for f in S.faces:
-            if not (f.get("chart") or "").startswith("fus"): continue
+            if not (f.get("chart") or "").startswith(("fus", "toma")): continue
             P = [(p[0] / M, (p[1] - MORRO) / M, (p[2] - Z0) / M) for p in f["pts"]]
             for i in range(1, len(P) - 1):
                 tri = (P[0], P[i], P[i + 1]); lo, hi = min(q[1] for q in tri), max(q[1] for q in tri)
@@ -685,55 +649,56 @@ def rejilla(S, P, ss, xs, alto, kind, nom, kinds=None):
             k = (kinds or (lambda s, x: None))(m[1], m[0]) or kind
             for tri in ([q[0], q[1], q[2]], [q[0], q[2], q[3]]): cara(S, tri, k, (m[0], m[1], m[2] - .3), nom)
 
-# Carenado del DAS de popa (fotos del 169164 "EO-DAS upper aft" y del USS Wasp desde arriba; vistas de Lockheed): joroba de 4,5 cm entre
-# s 5,97 y 6,45 (de costado, la cima a 1,24-1,245 entre s 6,05 y 6,30), 0,30 m de ancho; en su cara de popa, la ventana del sensor (8 cm
-# de ancho en planta, s 6,33 a 6,42). Delante de la ventana, una piramide pequena con una boca oscura hacia atras (solo en las fotos,
-# las vistas de Lockheed no la dibujan: 18 cm de base y 5 cm sobre la joroba, medida con la ventana).
+# Carenado del DAS de popa (fotos del 169164 "EO-DAS upper aft", del USS Wasp desde arriba y de costado): joroba de 3 cm entre s 6,19 y 6,67 y
+# 0,30 m de ancho; en su cara de popa, la ventana del sensor. Delante de la ventana, una piramide pequena con la boca oscura hacia atras: su
+# punta esta en s 6,52, h 1,26 (medida en cuatro fotos; en las vistas de Lockheed la joroba sale 22 cm mas adelante).
 def das_popa(S, P):
-    W, A = .15, .045
-    perfil = lambda s: liso((s - 5.97) / .10) * (1 - liso((s - 6.30) / .15))
+    W, A, D = .15, .03, .22
+    perfil = lambda s: liso((s - 5.97 - D) / .10) * (1 - liso((s - 6.30 - D) / .15))
     alto = lambda s, x: A * perfil(s) * max(0.0, 1 - abs(x / W) ** 4)
-    ss = [5.97, 6.0, 6.03, 6.07, 6.12, 6.18, 6.24, 6.30, 6.33, 6.375, 6.42, 6.45]
+    ss = [v + D for v in (5.97, 6.0, 6.03, 6.07, 6.12, 6.18, 6.24, 6.30, 6.33, 6.375, 6.42, 6.45)]
     xs = [-.15, -.12, -.08, -.05, -.025, 0, .025, .05, .08, .12, .15]
-    rejilla(S, P, ss, xs, alto, "gris", "das_popa", lambda s, x: "das" if 6.33 < s < 6.42 and abs(x) < .05 else None)
+    rejilla(S, P, ss, xs, alto, "gris", "das_popa", lambda s, x: "das" if 6.33 + D < s < 6.42 + D and abs(x) < .05 else None)
     cima = lambda x, s: P.h(x, s) + alto(s, x)
-    F = [(x, 6.10, cima(x, 6.10) - .003) for x in (.09, -.09)]; T = [(x, 6.29, cima(x, 6.29) - .003) for x in (.08, -.08)]
-    V = (0, 6.28, cima(0, 6.28) + .05); c = (0, 6.2, cima(0, 6.2) - .02)
+    F = [(x, 6.10 + D, cima(x, 6.10 + D) - .003) for x in (.09, -.09)]; T = [(x, 6.29 + D, cima(x, 6.29 + D) - .003) for x in (.08, -.08)]
+    V = (0, 6.28 + D, cima(0, 6.28 + D) + .04); c = (0, 6.2 + D, cima(0, 6.2 + D) - .02)
     cara(S, [F[0], F[1], V], "gris", c, "das_popa"); cara(S, [F[1], T[1], V], "gris", c, "das_popa"); cara(S, [T[0], F[0], V], "gris", c, "das_popa")
     m = [sum(q) / 3 for q in zip(T[0], T[1], V)]; I = [tuple(m[k] + (q[k] - m[k]) * .8 for k in range(3)) for q in (T[0], T[1], V)]
     for a, b, ia, ib in ((T[0], T[1], I[0], I[1]), (T[1], V, I[1], I[2]), (V, T[0], I[2], I[0])): cara(S, [a, b, ib, ia], "gris", c, "das_popa")
     cara(S, I, "boca", c, "das_popa")                                              # boca oscura, de cara a popa
 
-# Toma pequena sobre el hombro derecho de la toma de aire (vista en planta de Lockheed: paralelogramo de s 5,40 a 5,76; fotos de frente
-# a la derecha y desde arriba: chapa levantada por su borde de delante, sesgado, con la boca oscura hacia delante). Altura aproximada, 6 cm.
+# Toma del hombro derecho (fotos desde arriba, de frente y de frente a la derecha): bulto suave con la boca hacia delante en s 5,62, junto a la
+# arista, que se apaga hacia atras en s 7,1. Detras van dos rejillas oscuras pintadas. Altura aproximada, 6,5 cm.
 def toma_hombro(S, P):
-    A, B, C, D = (-1.61, 5.40), (-1.57, 5.66), (-1.45, 5.76), (-1.33, 5.70)    # A-D: borde de delante, levantado; B-C: bisagra
-    a, b, c, d = P.p(*A, -.005), P.p(*B, -.004), P.p(*C, -.004), P.p(*D, -.005)
-    a2, d2 = P.p(*A, .06), P.p(*D, .06); m = (-1.49, 5.62, P.h(-1.49, 5.62) - .1)
-    cara(S, [a2, b, c], "gris", m, "toma_hombro"); cara(S, [a2, c, d2], "gris", m, "toma_hombro")
-    cara(S, [a, d, d2, a2], "boca", m, "toma_hombro"); cara(S, [a, a2, b], "boca", m, "toma_hombro"); cara(S, [d, c, d2], "boca", m, "toma_hombro")
+    fr = lambda x: 5.62 + max(0.0, -x - 1.44) * 1.1 + max(0.0, x + 1.40) * 1.2        # borde de la boca, sesgado
+    def alto(s, x):
+        u = liso((x + 1.60) / .06) * (1 - liso((x + 1.42) / .34)); return .065 * u * (1 - liso((s - 5.72) / .55))
+    xs = [-1.60, -1.575, -1.55, -1.49, -1.42, -1.34, -1.26, -1.17, -1.08]; us = [0, .04, .10, .18, .27, .37, .48, .60, .72, .85, 1.0]
+    G = []
+    for u in us:
+        fila = []
+        for x in xs:
+            sk = fr(x) + u * .62; fila.append(P.p(x, sk, alto(sk, x) - .005))
+        G.append(fila)
+    for A, B in zip(G, G[1:]):
+        for k in range(len(xs) - 1):
+            q = [A[k], A[k + 1], B[k + 1], B[k]]; m = [sum(c) / 4 for c in zip(*q)]
+            if max(p[2] - P.h(p[0], p[1]) for p in q) < 0: continue                    # fuera del bulto no hace falta chapa
+            for t in ([q[0], q[1], q[2]], [q[0], q[2], q[3]]): cara(S, t, "gris", (m[0], m[1], m[2] - .3), "toma_hombro")
+    b = [P.p(p[0], p[1], -.02) for p in G[0]]                                        # boca, de cara a proa
+    for k in range(len(xs) - 1): cara(S, [G[0][k], G[0][k + 1], b[k + 1], b[k]], "boca" if 0 < k < 5 else "gris", (xs[k], G[0][k][1] + .3, G[0][k][2] - .02), "toma_hombro_boca")
 
-# Carenados de los hombros, a los dos lados (vistas de Lockheed): de s 8,62 a 10,5, entre x 1,08 y 1,27; delante, un frente sesgado (por
-# fuera empieza en s 8,62 y por dentro en 8,73) e inclinado; arriba casi plano, a 0,70 (s 8,67), 0,755 (s 9,2) y 0,66 (s 10,0), y se
-# funde con la piel hacia s 10,5 (en planta las sombras de sus costados se apagan hacia s 9,75).
-TECHO_CARENA = [(8.67, .705), (8.8, .725), (9.0, .745), (9.2, .755), (9.4, .745), (9.6, .72), (9.8, .69), (10.0, .66), (10.2, .63), (10.5, .60)]
-def carenas_hombro(S, P):
-    for sx in (1, -1):
-        X = [1.08, 1.11, 1.20, 1.27]
-        def anillo_c(s, frente=False, base=False):
-            f = 0.0 if s < 9.7 else min(1.0, (s - 9.7) / .8)                       # se ensancha y se funde
-            xs = [1.08 - .06 * f, 1.11 - .02 * f, 1.20 + .02 * f, 1.27 + .07 * f]
-            out = []
-            for k, x in enumerate(xs):
-                sk = s + (frente and (1.27 - X[k]) / .19 * .11 or 0)               # frente sesgado en planta
-                hs = P.h(sx * x, sk)
-                if base or k in (0, 3): h = hs - .004
-                else: h = max(hs + .004, interp(TECHO_CARENA, sk)[1] * (1 - f) + (hs + .004) * f)
-                out.append((sx * x, sk, h))
-            return out
-        R = [anillo_c(8.62, True, True), anillo_c(8.67, True)] + [anillo_c(s) for s in (8.8, 9.0, 9.2, 9.4, 9.6, 9.7, 9.8, 10.0, 10.2, 10.35, 10.5)]
-        if sx > 0: R = [r[::-1] for r in R]                                      # anillos de arriba hacia fuera, como el fuselaje
-        piel(S, R, "gris", "carena_hombro%d" % sx, cerrado=False)
+# Reflectores de radar (los llevan casi todos los F-35 en tiempo de paz): tres piezas con forma de lingote de 0,45 m, dos sobre los hombros (x 1,53,
+# s 10,86, cima a h 0,56) y una bajo la panza, a la izquierda del eje (x 0,27, s 10,3). Posicion medida en cuatro fotos; ancho aproximado.
+def lingote(S, base, nz, kind="reflector", L=.225, W=.085, A=.10, nom="lingote"):
+    """Tronco de piramide alargado: base(x, s) da el punto de la piel; nz = +1 hacia arriba, -1 hacia abajo."""
+    b = [base(x, s) for x, s in ((-W, -L), (W, -L), (W, L), (-W, L))]; t = [base(x, s) for x, s in ((-W * .55, -L * .55), (W * .55, -L * .55), (W * .55, L * .55), (-W * .55, L * .55))]
+    b = [(p[0], p[1], p[2] - nz * .01) for p in b]; h = sum(p[2] for p in t) / 4 + nz * A; t = [(p[0], p[1], h) for p in t]
+    c = tuple(sum(p[q] for p in b + t) / 8 for q in range(3)); cara(S, t, kind, c, nom)
+    for k in range(4): cara(S, [b[k], b[(k + 1) % 4], t[(k + 1) % 4], t[k]], kind, c, nom)
+def reflectores(S, P):
+    for sx in (1, -1): lingote(S, lambda x, s: P.p(sx * 1.527 + x, 10.86 + s), 1)
+    lingote(S, lambda x, s: (.27 + x, 10.30 + s, panza(10.30 + s, .27 + x)), -1, A=.085)
 
 # Respiradero sobre el hombro izquierdo (vista en planta de Lockheed): bulto suave de s 11,35 a 12,3 entre x 0,78 y 1,22 con una rejilla
 # hexagonal encima (s 11,82 a 12,15; va pintada). Su altura no se ve en ninguna vista: 2,5 cm, aproximada.
@@ -743,7 +708,7 @@ def respiradero(S, P):
     rejilla(S, P, ss, xs, alto, "gris", "respiradero")
 
 def lomo(S):
-    P = Piel(S); das_popa(S, P); toma_hombro(S, P); carenas_hombro(S, P); respiradero(S, P)
+    P = Piel(S); das_popa(S, P); toma_hombro(S, P); reflectores(S, P); respiradero(S, P)
 
 # ----------------------------------------------------------------------------- armas bajo las alas
 # Configuracion elegida: bodegas cerradas (a ras: solo pintura) y, bajo cada ala, un AIM-9X en el soporte de fuera y dos GBU-12 en los
@@ -751,8 +716,9 @@ def lomo(S):
 # F-35B con los seis soportes y la gondola (Lockheed, vista desde abajo) y primer plano de un AIM-9X en su soporte de fuera.
 # Datos publicados: AIM-9X 3,02 m de largo, 0,127 de diametro, aletas de cola de 0,447 y delanteras de 0,353 de envergadura;
 # GBU-12 3,27 m de largo, cuerpo de 0,273 de diametro y alas de cola plegadas en 0,457 (18 pulgadas).
-def ala_bajo(x, s):
-    """Altura de la cara de abajo del ala en (x, s)."""
+def ala_alto(x, s): return ala_bajo(x, s, -1)
+def ala_bajo(x, s, lado=1):
+    """Altura de la cara de abajo del ala en (x, s); con lado = -1, la de arriba."""
     x = abs(x)
     for r0, r1 in zip(ALA, ALA[1:]):
         if r0[0] <= x <= r1[0]: u = (x - r0[0]) / (r1[0] - r0[0]); break
@@ -761,7 +727,7 @@ def ala_bajo(x, s):
     f = max(0.0, min(1.0, (s - a) / (z - a)))
     for (f0, g0), (f1, g1) in zip(PERFIL, PERFIL[1:]):
         if f0 <= f <= f1: g = g0 + (g1 - g0) * (f - f0) / (f1 - f0); break
-    return h - g * th
+    return h - lado * g * th
 def borde_ataque(x):
     x = abs(x)
     for r0, r1 in zip(ALA, ALA[1:]):
@@ -815,7 +781,7 @@ def soporte(S, sx, x, tipo):
     if tipo == "fuera":
         cant = math.radians(10); top0, top1, prof, bot0, bot1, W = le + .02, le + .85, .44, le - .35, le + 1.10, .085
     else:
-        cant = 0.0; top0, top1, prof, bot0, bot1, W = le + .10, le + 2.55, .56, le - .55, le + 2.85, .10
+        cant = 0.0; top0, top1, prof, bot0, bot1, W = le + .10, le + 1.30, .56, le - .33, le + 2.67, .10
     ez = (sx * math.sin(cant), 0, -math.cos(cant)); ey = (sx * math.cos(cant), 0, math.sin(cant))      # abajo (inclinado) y hacia fuera
     H0 = ala_bajo(x, min(max((bot0 + bot1) / 2, le), le + 3)) + .03              # referencia: la cara de abajo del ala a mitad del soporte
     def P(s, d, w):
@@ -824,16 +790,17 @@ def soporte(S, sx, x, tipo):
     def anillo_s(d, s0, s1, w, c=.14):                                             # seccion horizontal: lados rectos y puntas en cuna
         return [P(s0, d, 0), P(s0 + c, d, w), P(s1 - c, d, w), P(s1, d, 0), P(s1 - c, d, -w), P(s0 + c, d, -w)]
     gira = (lambda R: [r[::-1] for r in R]) if sx < 0 else (lambda R: R)          # que las normales miren hacia fuera en los dos lados
-    R = gira([anillo_s(-.05, top0, top1, W), anillo_s(prof - .06, bot0 + .04, bot1 - .02, W), anillo_s(prof, bot0 + .08, bot1 - .06, W * .8)])
-    piel(S, R, "soporte", nom, bone=bone)
-    b = R[-1]; cara(S, b, "rack" if tipo != "fuera" else "soporte", P((bot0 + bot1) / 2, prof - .3, 0), nom, bone)
+    zona = lambda n, m: nom + ("_a" if n[0] > .4 else "_b" if n[0] < -.4 else "_c" if n[1] > 0 else "_d")      # cada costado en su dibujo: juntos, la pintura de uno pisaba la del otro
+    R = gira([anillo_s(-.05, top0, top1, W)] + ([anillo_s(prof - .17, bot0 + .03, bot1 - .05, W)] if tipo != "fuera" else []) + [anillo_s(prof - .06, bot0 + .04, bot1 - .02, W), anillo_s(prof, bot0 + .08, bot1 - .06, W * .8)])
+    piel(S, R, "soporte", nom, zona, bone=bone)
+    b = R[-1]; cara(S, b, "rack" if tipo != "fuera" else "soporte", P((bot0 + bot1) / 2, prof - .3, 0), nom + "_e", bone)
     if tipo == "fuera":
         # Lanzador LAU-151 con su adaptador: una caja oscura casi tan larga como el misil (del buscador a las aletas de cola), un poco mas
         # ancha que la pala, con la punta delantera en cuna. 13 cm de hondo (en el primer plano, 0,9 veces el diametro del misil).
         n0 = le - 1.09; r0, r1 = n0 + .12, n0 + 2.62; ex = (0, 1, 0)
         caja = gira([anillo_s(prof - .01, r0, r1, .075, .10), anillo_s(prof + .10, r0 + .03, r1 - .01, .075, .10), anillo_s(prof + .13, r0 + .10, r1 - .04, .055, .10)])
-        piel(S, caja, "rail", nom, bone=bone)
-        cara(S, caja[-1], "rail", P((r0 + r1) / 2, prof - .3, 0), nom, bone); cara(S, caja[0], "rail", P((r0 + r1) / 2, prof + .4, 0), nom, bone)
+        piel(S, caja, "rail", nom, lambda n, m: zona(n, m) + "r", bone=bone)
+        cara(S, caja[-1], "rail", P((r0 + r1) / 2, prof - .3, 0), nom + "_f", bone); cara(S, caja[0], "rail", P((r0 + r1) / 2, prof + .4, 0), nom + "_g", bone)
         c0 = P(n0, prof + .13 + .0635 - .004, 0)                              # colgado de los ganchos del rail, sin rendija
         if not CARGA: return
         revolucion(S, c0, ex, ey, ez, AIM9X, "misil", "aim9x_%d" % sx, bone, 10, bandas=((1.30, 1.37, "banda_amarilla"), (1.68, 1.74, "banda_marron")))   # cabeza de guerra y motor
@@ -855,9 +822,8 @@ def armas(S):
 
 def build():
     S = sg.Ship()
-    E = fuselaje(S); aristas(E); tomas(S, E); lomo(S); cubierta(S); joroba(S); eots(S); carenas(S); tobera(S)
+    E = fuselaje(S); aristas(E); tomas(S, E); lomo(S); joroba(S); eots(S); carenas(S); tobera(S)
     for sx in (1, -1): ala(S, sx); estabilizador(S, sx); deriva(S, sx); carena_tren(S, sx); carenado_deriva(S, sx)
-    antena_panza(S)
     armas(S)
     return S
 
@@ -884,8 +850,8 @@ ROJO, AMARILLO = (150, 56, 52), (196, 160, 74)
 JUNTA = 1.13                              # las juntas (cinta del revestimiento), un 13 % mas claras, como en las fotos
 G1 = FS36170
 COLOURS = {"gris": G1, "ala": G1, "ala_inf": (110, 109, 108), "deriva": G1, "pared": (46, 48, 51), "conducto": (40, 42, 44), "motor": (24, 25, 26),
-           "cristal": (118, 104, 74), "tobera": (96, 92, 88), "boca": (40, 38, 37), "petalo": (172, 170, 165), "claro": (204, 200, 190), "llama": (46, 44, 43),
-           "sierra": (36, 36, 37), "eots": (70, 78, 92), "marco": (92, 96, 97), "marco_canto": (70, 72, 75), "das": (40, 44, 58), "toma_dentro": (96, 100, 101),
+           "cristal": (118, 104, 74), "tobera": (92, 80, 71), "petalo2": (124, 117, 110), "boca": (40, 38, 37), "petalo": (104, 98, 93), "claro": (168, 164, 155), "llama": (46, 44, 43),
+           "sierra": (36, 36, 37), "reflector": (84, 88, 93), "eots": (128, 146, 164), "eots_marco": (96, 97, 98), "eots_fondo": (62, 72, 88), "marco": (92, 96, 97), "marco_canto": (70, 72, 75), "das": (40, 44, 58), "toma_dentro": (96, 100, 101),
            "conducto_fondo": (30, 31, 33), "soporte": (128, 132, 133), "rack": (82, 85, 87), "rail": (60, 62, 64), "misil": (196, 198, 196),
            "bomba": (104, 110, 88), "cupula": (40, 60, 75), "banda_amarilla": (206, 170, 48), "banda_marron": (122, 84, 52)}
 COLOURS.update({k + "_top": v for k, v in list(COLOURS.items())})
@@ -895,8 +861,8 @@ JUNTAS_COSTADO = [
     [(13.77, 2.59), (14.42, 2.59)], [(14.44, 2.59), (14.83, 2.59), (14.84, 2.56)], [(14.43, 2.58), (13.38, 0.51)],
     [(5.97, 1.14), (5.86, 1.09), (5.79, 0.98), (5.75, 0.96)], [(6.69, 1.13), (6.79, 1.07)], [(7.98, 1.04), (7.89, 0.98)],
     [(5.49, 1), (5.09, 1), (4.8, 0.92), (4.53, 0.92), (4.39, 0.96)], [(5.51, 0.99), (5.61, 0.99)], [(5.63, 0.98), (5.73, 0.98)],
-    [(9.82, 0.86), (9.72, 0.77), (9.8, 0.68)], [(10.08, 0.85), (10.17, 0.75), (10.17, 0.73), (10.1, 0.66)], [(1.92, 0.52), (2.32, 0.5)],
-    [(3.31, 0.52), (3.09, 0.47), (2.95, 0.47)], [(2.35, 0.49), (2.58, 0.49)], [(2.63, 0.48), (2.91, 0.48)],
+    [(9.82, 0.86), (9.72, 0.77), (9.8, 0.68)], [(10.08, 0.85), (10.17, 0.75), (10.17, 0.73), (10.1, 0.66)], 
+    
     [(2.66, 0.36), (2.64, 0.34), (2.66, 0.33), (2.67, 0.35)], [(4.3, 0.2), (4.26, 0.17), (4.26, 0.15), (4.32, 0.08)],
     [(3.23, 0.09), (3.36, 0.21), (3.54, 0.23), (3.73, 0), (3.73, -0.03), (3.63, -0.14), (3.75, -0.29), (3.75, -0.33), (3.62, -0.45), (3.55, -0.48)],
     [(0.2, 0.07), (0.04, -0.01)], [(5.12, 0.02), (4.78, 0.02), (4.78, -0.01)], [(5.14, 0.02), (5.59, 0.01), (5.58, -0.01), (5.29, -0.01)],
@@ -962,7 +928,7 @@ def puerta(x0, x1, s0, s1, dientes=3, alto=.06, partida=None):
 # Puertas de la panza en planta (x, s), vistas desde abajo; posiciones aproximadas (fotos desde abajo y en vuelo, tren arriba).
 PANZA = (puerta(-.26, .26, 2.30, 3.75, 3, .06, 0.0) +                                     # tren de morro
          puerta(-.42, .42, 4.55, 5.85, 4, .07, 0.0) +                                     # puertas de abajo del ventilador
-         puerta(.18, 1.12, 6.10, 9.50, 5, .08, .62) + puerta(-1.12, -.18, 6.10, 9.50, 5, .08, -.62) +   # bodegas (dos puertas cada una)
+         puerta(.80, 1.36, 5.75, 9.40, 4, .07, 1.09) + puerta(-1.36, -.80, 5.75, 9.40, 4, .07, -1.09) +   # bodegas (dos puertas cada una), sobre los dos bultos
          puerta(1.48, 2.18, 8.70, 10.90, 3, .07) + puerta(-2.18, -1.48, 8.70, 10.90, 3, .07) +       # tren principal
          puerta(-.42, .42, 12.00, 13.05, 3, .06, 0.0) +                                   # tobera orientable (3BSM)
          puerta(2.45, 2.75, 9.55, 10.15, 2, .04) + puerta(-2.75, -2.45, 9.55, 10.15, 2, .04))     # toberas de alabeo
@@ -974,6 +940,105 @@ def bisagras():
         T.append([(sx * x, borde_ataque(x) + .30) for x in (2.3, 3.0, 4.0, 5.0, 5.25)])
     return T
 
+# Bandas del revestimiento (cinta que tapa las juntas de los paneles grandes): algo mas oscuras que la chapa y con los bordes en zigzag. Las del
+# lomo, medidas sobre la piel ya corregida en tres fotos que coinciden a menos de 8 cm: de lado a lado en s 9,17, 9,69, 10,32, 10,87 y 11,33, y a lo
+# largo en x 0,63 y 1,41. Las del morro y las de los bordes de los planos son aproximadas.
+def revestimiento(Lz):
+    Z, ZI = (0, 0, -1), (0, 0, 1); O, C = .885, 1.085
+    def zz(a, b, n, alto):                                                          # linea en zigzag centrada en a-b
+        P = sierra(a, b, n, alto); L = math.dist(a, b); nx, ny = -(b[1] - a[1]) / L, (b[0] - a[0]) / L; return [(x - nx * alto / 2, y - ny * alto / 2) for x, y in P]
+    def banda(T, ancho, eje=Z, k=O, borde=True):
+        Lz.linea([(x, s, 0) for x, s in T], eje, None, ancho, k=k)
+        if borde: Lz.linea([(x, s - ancho / 2, 0) for x, s in T], eje, None, .012, k=1.2); Lz.linea([(x, s + ancho / 2, 0) for x, s in T], eje, None, .012, k=1.2)
+    for s0 in (9.17, 11.33): banda(zz((-1.43, s0), (1.43, s0), 7, .10), .13)
+    for s0 in (9.69, 10.87): banda([(-1.40, s0), (1.40, s0)], .055, borde=False)
+    banda(zz((-1.40, 10.32), (1.40, 10.32), 7, .05), .055, borde=False); banda(zz((-.62, 12.91), (.62, 12.91), 4, .09), .11)
+    for sx in (1, -1):
+        for T, w in (([(.63, 9.22), (.63, 11.28)], .07), ([(1.41, 9.17), (1.41, 11.30)], .08), ([(.63, 11.38), (.64, 12.86)], .05),
+                     ([(.93, 7.43), (1.66, 7.42)], .09), ([(.92, 7.92), (1.68, 7.92)], .09), ([(.925, 7.43), (.925, 7.92)], .03), ([(1.67, 7.43), (1.69, 7.92)], .03)): banda([(sx * x, s) for x, s in T], w, borde=False)
+        # morro: banda en sierra que baja del marco a la arista, y anillo del radomo
+        Lz.linea([(0, s, h) for s, h in ((2.52, .50), (2.45, .43), (2.52, .36), (2.45, .29), (2.52, .22), (2.47, .13))], (-sx, 0, 0), None, .13, solo="fus", k=O)
+        Lz.linea([(0, 1.52, h) for h in (.44, .30, .16, .06)], (-sx, 0, 0), None, .05, solo="fus", k=1.12)
+        # ala y estabilizador: bordes de ataque y de salida mas claros, por arriba y por abajo
+        for e in (Z, ZI):
+            for A, B, solo in (([(x, borde_ataque(x) + .02) for x in (2.35, 3.0, 4.0, 5.0, 5.30)], [(x, borde_ataque(x) + .24) for x in (5.30, 5.0, 4.0, 3.0, 2.35)], "ala"),
+                               ([(2.1, 12.29), (3.0, 12.10), (4.0, 11.88), (5.12, 11.64)], [(5.12, 11.45), (4.0, 11.69), (3.0, 11.91), (2.1, 12.10)], "ala"),
+                               ([(1.95, 12.94), (2.5, 13.33), (3.30, 13.87)], [(3.30, 14.03), (2.5, 13.50), (1.95, 13.12)], "estab"),
+                               ([(1.2, 15.54), (1.9, 15.37), (2.5, 15.21), (3.30, 15.0)], [(3.30, 14.86), (2.5, 15.06), (1.9, 15.21), (1.2, 15.38)], "estab")):
+                Lz.poligono([(sx * x, s, .2) for x, s in A + B], e, tuple(int(v * C) for v in G1), solo=solo)
+        # deriva, por las dos caras: borde de ataque claro y doble junta del timon
+        for cara_ in (1, -1):
+            e = Lz.en_deriva(sx, 13, 1)[1]; e = tuple(cara_ * v for v in e); P = lambda s, h: Lz.en_deriva(sx, s, h)[0]
+            Lz.poligono([P(s, h) for s, h in ((11.86, .72), (13.56, 2.40), (13.70, 2.40), (12.00, .72))], e, tuple(int(v * C) for v in G1), solo="deriva_%d_" % sx)
+            for ds, w, k in ((0, .10, O), (-.055, .014, 1.2), (.055, .014, 1.2)): Lz.linea([P(13.45 + ds, .66), P(14.40 + ds, 2.40)], e, None, w, solo="deriva_%d_" % sx, k=k)
+    # rejillas oscuras detras de la toma del hombro derecho
+    # (situadas en la foto desde arriba: x 1,265 a 1,537 y 1,353 a 1,53). Van a rayas para que pasen de un dibujo de textura a otro sin corte.
+    for x0, x1, a, b in ((-1.537, -1.265, 6.565, 6.925), (-1.53, -1.353, 6.20, 6.47)):
+        n = round((b - a) / .03)
+        for k in range(n + 1): Lz.linea([(x0, a + (b - a) * k / n, 0), (x1, a + (b - a) * k / n, 0)], Z, (62, 62, 61), .034, solo=("fus", "toma"))
+        for k in range(1, int((b - a) / .05)): Lz.linea([(x0 + .02, a + .05 * k, 0), (x1 - .02, a + .05 * k, 0)], Z, (44, 44, 44), .018, solo=("fus", "toma"))
+
+# Cabina pintada punto a punto sobre la piel: junta y marco (del mismo gris que el fuselaje, a ras), cristal ahumado violeta con su sello oscuro y, a
+# traves de el, el arco, el salpicadero, el piloto y el asiento, calculados con un rayo desde cada punto del cristal hacia dentro. El juego no
+# dibuja cristales transparentes en las unidades, asi que lo de dentro es dibujo: se ve bien desde arriba y desde los lados y no cambia al girar.
+# Posiciones de costado: arco en s 2,83, casco en (3,34; 1,13), respaldo de 3,55 a 4,0 (foto en vuelo). El color del casco y del traje es aproximado.
+def cabina_pintada(Lz):
+    import numpy as np
+    K = Lz.K; bs = np.array(BOVEDA); jm = np.array([(1.70, 0, .60)] + JUNTA_M); L = np.array([-.30, -.40, .86]); L /= np.linalg.norm(L)
+    def dentro(P, d):
+        """Color de lo que ve el rayo que entra por P con direccion d."""
+        col = np.full(P.shape, 30.0); col[:] = (30, 30, 33); best = np.full(len(P), 9.0)
+        def pinta(t, ok, n, c):
+            m = ok & (t > .005) & (t < best); best[m] = t[m]; sh = .50 + .50 * np.clip((n[m] * L).sum(1), 0, 1); col[m] = np.asarray(c(P[m] + d[m] * t[m, None]) if callable(c) else np.broadcast_to(c, (m.sum(), 3))) * sh[:, None]
+        def elip(c, r, color):
+            c, r = np.array(c), np.array(r); o = (P - c) / r; q = d / r; a = (q * q).sum(1); b = (o * q).sum(1); cc = (o * o).sum(1) - 1; D = b * b - a * cc; t = (-b - np.sqrt(np.maximum(D, 0))) / a
+            n = (o + q * t[:, None]) / r; n /= np.linalg.norm(n, axis=1)[:, None] + 1e-9; pinta(t, D > 0, n, color)
+        def caja(c, r, color):
+            c, r = np.array(c), np.array(r); q = np.where(np.abs(d) < 1e-6, 1e-6, d); t0, t1 = (c - r - P) / q, (c + r - P) / q; a, b = np.minimum(t0, t1), np.maximum(t0, t1); te, ts = a.max(1), b.min(1)
+            n = np.zeros(P.shape); k = a.argmax(1); n[np.arange(len(P)), k] = -np.sign(q[np.arange(len(P)), k]); pinta(te, te < ts, n, color)
+        for sx in (1, -1): caja((sx * .42, 3.05, .40), (.13, .85, .20), (66, 66, 68))                    # consolas
+        caja((0, 3.15, .20), (.30, .9, .05), (34, 34, 36))                                              # suelo
+        elip((0, 2.50, .62), (.42, .42, .27), (38, 38, 40)); caja((0, 2.80, .70), (.30, .03, .13), lambda q: np.where((np.abs(q[:, :1]) < .26) & (np.abs(q[:, 2:] - .72) < .09), (40, 66, 74), (30, 30, 32)))   # salpicadero y pantalla
+        caja((0, 3.78, .80), (.23, .14, .42), (58, 57, 52)); caja((0, 3.72, 1.17), (.16, .12, .10), (70, 72, 58))             # asiento y reposacabezas
+        caja((0, 4.10, .70), (.60, .12, .42), (72, 74, 76))                                             # mamparo
+        elip((0, 3.44, .80), (.22, .16, .30), (90, 104, 82))                                           # piloto: torso
+        for sx in (1, -1): elip((sx * .25, 3.40, .82), (.065, .09, .19), (86, 100, 78)); elip((sx * .27, 3.20, .67), (.05, .20, .055), (86, 100, 78)); elip((sx * .13, 3.08, .56), (.08, .32, .085), (80, 94, 74))   # brazos y piernas
+        elip((0, 3.34, 1.115), (.135, .15, .15), lambda q: np.where((q[:, 1:2] < 3.29) & (np.abs(q[:, 2:] - 1.10) < .075), (30, 27, 36), (112, 120, 108)))        # casco y visera
+        return col
+    duena = Image.new("I", Lz.lona.size, 0); Du = ImageDraw.Draw(duena)                                  # de que cara es cada pixel, para no manchar las vecinas
+    nc = {}; fondo = Lz.lona.copy()
+    for i, c in enumerate(Lz.charts):
+        for j, f in enumerate(c["faces"]): nc[i, j] = len(nc) + 1; Du.polygon([tuple(Lz.px(i, (p[0] / M, (p[1] - MORRO) / M, (p[2] - Z0) / M))) for p in f["pts"]], fill=nc[i, j])
+    duena = np.asarray(duena)
+    for i, c in enumerate(Lz.charts):
+        if not str(c["key"]).startswith("fus_cab"): continue
+        for j, f in enumerate(c["faces"]):
+            P3 = np.array([(p[0] / M, (p[1] - MORRO) / M, (p[2] - Z0) / M) for p in f["pts"]]); px = np.array([Lz.px(i, p) for p in P3])
+            A = np.c_[px, np.ones(len(px))]; aff, *_ = np.linalg.lstsq(A, P3, rcond=None)                       # del dibujo a la piel (cara plana)
+            x0, y0 = np.maximum(np.floor(px.min(0)).astype(int) - 9, 0); x1, y1 = np.minimum(np.ceil(px.max(0)).astype(int) + 10, Lz.lona.size); m = Image.new("L", (int(x1 - x0), int(y1 - y0)), 0)
+            q = [tuple(v) for v in px - (x0, y0)]; Dm = ImageDraw.Draw(m); Dm.polygon(q, fill=255); Dm.line(q + q[:2], fill=255, width=13, joint="curve"); u = duena[y0:y1, x0:x1]; yy, xx = np.nonzero((np.asarray(m) > 0) & ((u == 0) | (u == nc[i, j])))
+            if not len(xx): continue
+            P = np.c_[xx + x0, yy + y0, np.ones(len(xx))] @ aff; x, s, h = np.abs(P[:, 0]), P[:, 1], P[:, 2]
+            a, t, z = (np.interp(s, bs[:, 0], bs[:, k]) for k in (1, 2, 3)); jx, jh = np.interp(s, jm[:, 0], jm[:, 1]), np.interp(s, jm[:, 0], jm[:, 2])
+            sj = np.interp(h, (.665, 1.14, 1.33), (3.91, 4.17, 4.42)); sg_ = np.interp(h, (.80, 1.35), (3.86, 4.22))
+            dj = np.minimum((sj - s) * .85, np.where(s < 2.0, jx - x, np.where(s < 3.91, h - jh, 9)))             # distancia a la junta del marco (+ dentro)
+            dj = np.where(s < 1.70, s - 1.70, np.where(s < 1.80, np.minimum(dj, (s - 1.70) * .5 + .0), dj))
+            dg = np.minimum((sg_ - s) * .85, np.where(s < 2.02, np.minimum(h - np.interp(x, (0, .19), (.688, .658)), s - 1.82), np.where(s < 2.25, a - x, h - z)))    # distancia al borde del cristal
+            col = np.asarray(fondo.crop((int(x0), int(y0), int(x1), int(y1)))).astype(np.float32)[yy, xx]; M_ = dj > 0
+            col[M_] *= 1.03; col[np.abs(dj) < .007] = (62, 62, 62); V = dg > 0
+            if V.any():
+                xv, sv, hv = P[V, 0], s[V], h[V]; aa, tt, zz = np.maximum(a[V], .05), t[V], z[V]; dt = np.interp(sv + .05, bs[:, 0], bs[:, 2]) - np.interp(sv - .05, bs[:, 0], bs[:, 2])
+                N = np.c_[xv / aa ** 2, -dt / .1 * (hv - zz) / (tt - zz + .02) ** 2, (hv - zz + .02) / (tt - zz + .02) ** 2]; N /= np.linalg.norm(N, axis=1)[:, None]
+                e = N + (0, 0, .55); e /= np.linalg.norm(e, axis=1)[:, None]; D = dentro(P[V], -e) * (.86, .78, .90)
+                D = np.where((np.abs(sv - 2.83) < .05)[:, None], (62, 60, 66), D)                              # arco del parabrisas
+                fr = .10 + .16 * np.clip(1 - (N * (0, 0, 1)).sum(1), 0, 1); D = D * (1 - fr[:, None]) + np.array((116, 112, 132)) * fr[:, None]       # reflejo del cielo
+                br = np.exp(-((N @ np.array([.50, -.18, .85]) - 1) / .012) ** 2)[:, None]; D = D * (1 - .38 * br) + 205 * .38 * br                    # brillo a lo largo
+                D[dg[V] < .016] = (44, 43, 45); col[V] = D
+            Lz.lona.paste(Image.fromarray(pega_puntos(np.asarray(Lz.lona.crop((int(x0), int(y0), int(x1), int(y1)))), yy, xx, col)), (int(x0), int(y0)))
+def pega_puntos(a, y, x, col):
+    import numpy as np
+    a = a.copy(); a[y, x] = np.clip(col, 0, 255); return a
+
 def extra(img, d, charts, density, to_px):
     """Pintura a tres veces el tamano y reducida: color base, juntas, puertas, marcas, letreros, ventanas, luces y suciedad."""
     import numpy as np
@@ -983,10 +1048,11 @@ def extra(img, d, charts, density, to_px):
     base = Image.new("RGB", img.size, G1); B = ImageDraw.Draw(base); L = sg.norm((-.30, -.40, .86))
     for c in charts:
         for f in c["faces"]:
-            col = COLOURS.get(f["kind"], G1); v = .93 + .07 * sg.dot(f["n"], L)
+            col = COLOURS.get(f["kind"], G1); v = .965 + .035 * sg.dot(f["n"], L)
+            if sum(p[1] for p in f["pts"]) / len(f["pts"]) < MORRO + 1.5 * M and f["kind"] == "gris": v *= .88     # radomo
             B.polygon([to_px(c, p) for p in f["pts"]], fill=tuple(int(min(255, k * v)) for k in col))
     A = np.asarray(base).astype(np.float32); g = np.zeros(A.shape[:2], np.float32)
-    for n, p in ((24, .030), (90, .022), (360, .014)): g += p * (np.asarray(Image.fromarray(rng.random((n, n)).astype(np.float32)).resize(img.size, Image.BICUBIC)) * 2 - 1)
+    for n, p in ((24, .012), (90, .016), (360, .014)): g += p * (np.asarray(Image.fromarray(rng.random((n, n)).astype(np.float32)).resize(img.size, Image.BICUBIC)) * 2 - 1)
     lona = Image.fromarray(np.clip(A * (1 + g[..., None]), 0, 255).astype(np.uint8)).resize((W * K, H * K), Image.NEAREST)
     Lz = Lienzo(lona, charts, density, to_px, K)
     oscuro = lambda col, k=JUNTA: tuple(int(v * k) for v in col)
@@ -995,44 +1061,48 @@ def extra(img, d, charts, density, to_px):
         for t in JUNTAS_COSTADO:
             if max(h for s, h in t) > 2.55: continue                                # borde de la punta de la deriva
             Lz.linea([(0, s, h) for s, h in t], (-sx, 0, 0), None, .02)
+    # (las juntas del marco de la cabina las pone cabina_pintada)
     for t in JUNTAS_PLANTA: Lz.linea([(x, s, 0) for s, x in t], (0, 0, -1), None, .02)
+    revestimiento(Lz)
     for t in PANZA: Lz.linea([(x, s, 0) for x, s in t], (0, 0, 1), None, .02)
     for t in bisagras():
         for e in ((0, 0, -1), (0, 0, 1)): Lz.linea([(x, s, .2) for x, s in t], e, None, .02)
     # --- ventanas del DAS (de frente arriba y de los costados bajos) y del EOTS
     Lz.poligono([(-.05, 1.50, 0), (.05, 1.50, 0), (.06, 1.62, 0), (-.06, 1.62, 0)], (0, 0, -1), COLOURS["das"])
     for sx in (1, -1): Lz.poligono([(0, 2.14, -.14), (0, 2.38, -.14), (0, 2.42, -.03), (0, 2.18, -.03)], (-sx, 0, 0), COLOURS["das"], solo="fus")
-    Lz.poligono([(-.07, 2.35, 0), (.05, 2.35, 0), (.10, 3.70, 0), (-.02, 3.70, 0)], (0, 0, -1), (150, 136, 100), solo="cabina")   # reflejo en la cubierta
+    cabina_pintada(Lz)
     # --- marcas: ARMADA y numeral en el morro, escarapelas, bandera y numeral en las derivas, matricula
     for sx in (1, -1):
         e = (-sx, 0, 0)
-        Lz.texto("ARMADA", [(0, 2.45, -.04), (0, 3.78, -.04), (0, 3.78, -.25), (0, 2.45, -.25)], e, FS36375, solo="fus")
-        Lz.texto("01-901", [(0, 2.72, -.29), (0, 3.52, -.29), (0, 3.52, -.43), (0, 2.72, -.43)], e, FS36375, solo="fus")
-        Lz.escarapela((0, 5.95, -.10), .34, e, plano="sh", solo="fus")
+        Lz.texto("ARMADA", [(0, 2.50, .03), (0, 3.80, .03), (0, 3.80, -.17), (0, 2.50, -.17)], e, FS36375, solo="fus")
+        Lz.texto("01-901", [(0, 2.77, -.205), (0, 3.53, -.205), (0, 3.53, -.335), (0, 2.77, -.335)], e, FS36375, solo="fus")
+        Lz.escarapela((0, 5.95, -.165), .34, e, plano="sh", solo="toma")
         Lz.escarapela((sx * 3.9, 10.25, 0), .34, (0, 0, -1), plano="xs")       # 0,68 m (antes 0,84)
         Lz.escarapela((sx * 3.35, 10.55, 0), .31, (0, 0, 1), plano="xs")       # 0,62 m (antes 0,76)
-        Lz.bandera(sx, 13.95, 2.25, .40, .27)
-        Lz.texto("01-901", [(13.42 - .50, 1.98), (13.42 + .50, 1.98), (13.42 + .50, 1.72), (13.42 - .50, 1.72)], None, FS36375, deriva=sx)   # encima de la tira de formacion
-        Lz.texto("VA.2-1", [(0, 13.30, .21), (0, 13.92, .21), (0, 13.92, .11), (0, 13.30, .11)], e, FS36375, solo="carena")
+        Lz.bandera(sx, 14.08, 2.22, .40, .27)
+        Lz.texto("01-901", [(13.20, 1.96), (14.20, 1.96), (14.20, 1.70), (13.20, 1.70)], None, FS36375, deriva=sx)   # encima de la tira de formacion
+        Lz.texto("VA.2-1", [(0, 12.95, .16), (0, 13.70, .16), (0, 13.70, .02), (0, 12.95, .02)], e, FS36375, solo="carena")
         # --- letreros (en ingles): rescate, peligro en la toma, puerta del ventilador
-        if sx > 0: Lz.texto("RESCUE", [(0, 3.42, .36), (0, 3.92, .36), (0, 3.92, .30), (0, 3.42, .30)], e, FS36375, solo="fus")
-        Lz.linea([(0, 4.30, .15), (0, 5.39, -.19), (0, 4.80, -.47)], e, FS36375, .045, solo="fus")                         # cheurón de peligro de la toma (Lockheed)
-        Lz.texto("\u2190 DANGER" if sx > 0 else "DANGER \u2192", [(0, 4.62, -.17), (0, 5.14, -.17), (0, 5.14, -.255), (0, 4.62, -.255)], e, FS36375, solo="fus")
-        xi, xo, s0, s1 = sx * .50, sx * .57, 4.70, 5.22                                                     # junto a la puerta del ventilador, por arriba
-        Lz.texto("DANGER FAN INTAKE DANGER", [(xi, s0, 0), (xi, s1, 0), (xo, s1, 0), (xo, s0, 0)] if sx > 0 else [(xi, s1, 0), (xi, s0, 0), (xo, s0, 0), (xo, s1, 0)], (0, 0, -1), FS36375)
+        if sx > 0: Lz.texto("RESCUE", [(0, 3.26, .41), (0, 3.80, .41), (0, 3.80, .30), (0, 3.26, .30)], e, FS36375, solo="fus")
+        Lz.linea([(0, 4.50, .07), (0, 5.42, -.14), (0, 4.90, -.44)], e, FS36375, .06, solo="toma")                         # cheurón de peligro de la toma (Lockheed)
+        Lz.texto("DANGER", [(0, 4.66, -.10), (0, 5.14, -.10), (0, 5.14, -.21), (0, 4.66, -.21)], e, FS36375, solo="toma")
+        xi, xo, s0, s1 = sx * .40, sx * .53, 4.70, 5.95                                                     # junto a la puerta del ventilador, por arriba
+        Lz.texto("DANGER FAN INTAKE", [(xi, s0, 0), (xi, s1, 0), (xo, s1, 0), (xo, s0, 0)] if sx > 0 else [(xi, s1, 0), (xi, s0, 0), (xo, s0, 0), (xo, s1, 0)], (0, 0, -1), FS36375)
         # --- luces: formacion (tiras claras), navegacion (roja a la izquierda, verde a la derecha) y anticolision
-        Lz.linea([(0, 4.76, .02), (0, 5.57, .02)], e, (196, 204, 160), .035, solo="fus")
+        Lz.linea([(0, 4.76, .02), (0, 5.57, .02)], e, (196, 204, 160), .035, solo="toma")
         Lz.linea([(sx * 3.02, 9.41, 0), (sx * 3.67, 9.87, 0)], (0, 0, -1), (196, 204, 160), .05)
         Lz.linea_deriva(sx, [(12.60, 1.05), (13.14, 1.64)], (196, 204, 160), .05)
         luz = (176, 52, 46) if sx > 0 else (60, 156, 84)
         for ee in ((0, 0, -1), (0, 0, 1)): Lz.poligono([(sx * 5.22, 10.42, 0), (sx * 5.33, 10.42, 0), (sx * 5.33, 10.72, 0), (sx * 5.22, 10.72, 0)], ee, luz)
-        Lz.elipse((0, 10.60, .24), .12, .06, e, (168, 60, 56), plano="sh", solo="fus")
         # --- escape de la IPP (solo a la izquierda): boca oscura con su rejilla
-        if sx > 0:
-            Lz.elipse((0, 12.58, -.36), .18, .10, e, (70, 68, 66), plano="sh", solo="fus")
-            Lz.elipse((0, 12.58, -.36), .14, .07, e, (58, 44, 36), plano="sh", solo="fus")
-            Lz.texto("BEWARE OF BLAST", [(0, 12.30, -.20), (0, 12.86, -.20), (0, 12.86, -.24), (0, 12.30, -.24)], e, FS36375, solo="fus")
-    Lz.elipse((0, 10.50, 0), .07, .07, (0, 0, 1), (200, 200, 196), plano="xs")                                # luz anticolision de abajo
+        if sx > 0:                                                                    # medido desde detras y desde abajo: centro en x 1,11, s 12,03, h -0,33
+            Lz.poligono([(1.03, 11.80, 0), (1.17, 11.80, 0), (1.26, 11.98, 0), (1.17, 12.22, 0), (1.03, 12.22, 0), (.95, 11.98, 0)], (0, 0, 1), (90, 88, 85))
+            Lz.elipse((1.105, 12.0, 0), .13, .20, (0, 0, 1), (42, 33, 29), plano="xs")
+        else:                                                                         # recuadro de aviso, a la derecha de la tobera (foto de detras)
+            b = [(-.31, 12.22, 0), (-.31, 12.78, 0), (-.575, 12.78, 0), (-.575, 12.22, 0)]; Lz.linea(b + b[:1], (0, 0, 1), FS36375, .014)
+            Lz.texto("BEWARE", [(-.33, 12.27, 0), (-.33, 12.73, 0), (-.435, 12.73, 0), (-.435, 12.27, 0)], (0, 0, 1), FS36375)
+            Lz.texto("OF BLAST", [(-.45, 12.27, 0), (-.45, 12.73, 0), (-.555, 12.73, 0), (-.555, 12.27, 0)], (0, 0, 1), FS36375)
+    Lz.elipse((0, 10.78, 0), .06, .06, (0, 0, 1), (200, 200, 196), plano="xs")                                # luz anticolision de abajo
     # --- suciedad: hollin alrededor de la tobera y bajo la cola
     Lz.mancha([(x, s, 0) for x, s in ((-.75, 12.6), (.75, 12.6), (.9, 13.4), (-.9, 13.4))], (0, 0, 1), (48, 46, 44), 120, .25)
     Lz.mancha([(x, s, 0) for x, s in ((-.7, 12.9), (.7, 12.9), (.8, 13.4), (-.8, 13.4))], (0, 0, -1), (52, 50, 48), 90, .20)
@@ -1055,7 +1125,8 @@ class Lienzo:
     def piel(self, P, eje, minimo=.30, solo=None):
         np = self.np; P = np.asarray(P, float); e = np.asarray(eje, float); e /= np.linalg.norm(e)
         sel = (self.N @ -e) > minimo
-        if solo: sel &= np.array([str(self.charts[c]["key"]).startswith(solo) for c in self.C])   # solo las piezas de ese nombre
+        # solo las piezas de ese nombre; sin nombre, todas menos las armas y sus soportes, que no tapan las juntas ni las marcas
+        sel &= np.array([str(self.charts[c]["key"]).startswith(solo) if solo else not str(self.charts[c]["key"]).startswith(("soporte", "aim9x", "gbu12")) for c in self.C])
         T, C = self.T[sel], self.C[sel]
         v0, e1, e2 = T[:, 0], T[:, 1] - T[:, 0], T[:, 2] - T[:, 0]; hh = np.cross(e, e2); a = (e1 * hh).sum(1)
         ok = np.abs(a) > 1e-12; f = 1 / np.where(ok, a, 1); O = P - e * 8.0
@@ -1072,21 +1143,24 @@ class Lienzo:
         for a, b in zip(P, P[1:]):
             n = max(1, int(math.dist(a, b) / paso)); out += [tuple(a[i] + (b[i] - a[i]) * k / n for i in range(3)) for k in range(1, n + 1)]
         return out
-    def linea(self, P, eje, col, ancho, solo=None):
+    def linea(self, P, eje, col, ancho, solo=None, k=None):
         Q3, C = self.piel(self.denso(P), eje, solo=solo)
-        w = max(1, int(round(ancho * self.u))); tramo = []
-        def suelta():
-            if len(tramo) > 1:
-                i = tramo[0][0]; pts = [self.px(i, p) for _, p in tramo]
-                c = col or self.tono(pts[len(pts) // 2])
-                self.D.line(pts, fill=c, width=w)
-        for p, c in zip(Q3, C):
-            if c < 0 or (tramo and tramo[-1][0] != c): suelta(); tramo = []
-            if c >= 0: tramo.append((c, p))
-        suelta()
-    def tono(self, q):
+        w = max(1, int(round(ancho * self.u))); n = len(C); a = 0
+        while a < n:                                                                    # tramo a tramo, segun el dibujo de textura que toca
+            b = a + 1
+            while b < n and C[b] == C[a]: b += 1
+            if C[a] >= 0:
+                a0, b0 = a, b                                                           # cuatro puntos mas por cada lado, para llegar al borde del dibujo (pega recorta)
+                while a0 > 0 and a - a0 < 4 and C[a0 - 1] >= 0: a0 -= 1
+                while b0 < n and b0 - b < 4 and C[b0] >= 0: b0 += 1
+                i = int(C[a]); pts = [self.px(i, p) for p in Q3[a0:b0]]; c = col or sorted((self.tono(self.px(i, Q3[a + (b - a) * q // 9]), k) for q in range(9)), key=sum)[4]   # tono del medio de nueve puntos
+                if len(pts) > 1:
+                    x0, y0 = (int(min(p[q] for p in pts)) - w - 1 for q in (0, 1)); x1, y1 = (int(max(p[q] for p in pts)) + w + 2 for q in (0, 1))
+                    m = Image.new("L", (x1 - x0, y1 - y0), 0); ImageDraw.Draw(m).line([(p[0] - x0, p[1] - y0) for p in pts], fill=255, width=w, joint="curve"); self.pega(i, m, x0, y0, c)
+            a = b
+    def tono(self, q, k=None):
         x, y = int(q[0]), int(q[1]); x = min(max(x, 0), self.lona.width - 1); y = min(max(y, 0), self.lona.height - 1)
-        return tuple(int(v * JUNTA) for v in self.lona.getpixel((x, y)))
+        return tuple(int(v * (k or JUNTA)) for v in self.lona.getpixel((x, y)))
     def mascara(self, i):
         """Mascara de las caras de un dibujo de textura (para que lo pintado no se salga de su pieza en el atlas)."""
         if i not in self.mascaras:
@@ -1121,13 +1195,13 @@ class Lienzo:
         for k, col in ((1, ROJO), (.70, AMARILLO), (.36, ROJO)): self.elipse(c, r * k, r * k, eje, col, plano, solo)
     def en_deriva(self, sx, s, h):
         """Punto (s, h) de la cara de fuera de la deriva sx: su plano y la direccion de la vista."""
-        x = 1.44 + (h - .46) * math.tan(CANT); return (sx * x, s, h), (-sx * math.cos(CANT), 0, math.sin(CANT))
+        x = x_deriva(h); return (sx * x, s, h), (-sx * math.cos(CANT), 0, math.sin(CANT))
     def bandera(self, sx, s, h, ancho, alto):
         e = self.en_deriva(sx, s, h)[1]; P = lambda a, b: self.en_deriva(sx, a, b)[0]
         for h0, h1, col in ((h + alto / 2, h + alto / 4, ROJO), (h + alto / 4, h - alto / 4, AMARILLO), (h - alto / 4, h - alto / 2, ROJO)):
             self.poligono([P(s - ancho / 2, h0), P(s + ancho / 2, h0), P(s + ancho / 2, h1), P(s - ancho / 2, h1)], e, col)
-    def linea_deriva(self, sx, T, col, ancho):
-        e = self.en_deriva(sx, *T[0])[1]; self.linea([self.en_deriva(sx, s, h)[0] for s, h in T], e, col, ancho)
+    def linea_deriva(self, sx, T, col, ancho, k=None):
+        e = self.en_deriva(sx, *T[0])[1]; self.linea([self.en_deriva(sx, s, h)[0] for s, h in T], e, col, ancho, k=k)
     def texto(self, t, esquinas, eje, col, deriva=None, solo=None):
         """Texto en el cuadrilatero 'esquinas' (arriba izquierda, arriba derecha, abajo derecha, abajo izquierda, vistas desde fuera)."""
         np = self.np

@@ -3,7 +3,7 @@
 Cada imagen junta tres vistas del modelo tal como esta en el mod: desde proa, desde popa y de costado. Se dibujan
 sobre fondo claro y con sobremuestreo (ver gr2_mesh.render).
 
-uso: python3 tools/previews.py [F-111 F-101 F-75 L-61 R-11 S-81 Leopardo-2E AV-8B EF-18 C-16 F-35B]
+uso: python3 tools/previews.py [F-111 F-101 F-75 L-61 R-11 S-81 Leopardo-2E AV-8B EF-18 C-16 F-35B Predator-B Tigre NH90 Pizarro Centauro Dragon M109 M60 Patriot]
 """
 import os, sys
 from PIL import Image
@@ -25,14 +25,52 @@ SHIPS = {"F-111": ("ES_F110.gr2", "ESF110.dds", Z_UP, 2),
          "AV-8B": ("ES_HARRIER.gr2", "ESHARRIER_te.dds", Z_UP, 2),
          "EF-18": ("ES_EF18.gr2", "ESEF18_tex.dds", Z_UP, 2),
          "C-16": ("ES_EUROFIGHTER.gr2", "ESEUROFIGHTER_tex0.dds", Z_UP, 2),
-         "F-35B": ("ES_F35B.gr2", "ESF35B_te.dds", Z_UP, 2)}
+         "F-35B": ("ES_F35B.gr2", "ESF35B_te.dds", Z_UP, 2),
+         "Predator-B": ("ES_PREDATOR.gr2", "ESPREDATOR_tex000000.dds", Z_UP, 2),
+         "Tigre": ("ES_TIGRE.gr2", "ESTIGRE_te.dds", Y_UP, 1),
+         "NH90": ("ES_NH90.gr2", "ESNH90_te.dds", Z_UP, 2),
+         "Pizarro": ("ES_PIZARRO.gr2", "ESPIZARRO_tex0000.dds", Z_UP, 2),
+         "Centauro": ("ES_CENTAURO.gr2", "ESCENTAURO_tex000.dds", Z_UP, 2),
+         "Dragon": ("ES_DRAGON.gr2", "ESDRAG.dds", Z_UP, 2),
+         "M109": ("ES_M109.gr2", "ESM109_tex00000000.dds", Z_UP, 2),
+         "M60": ("ES_M60.gr2", "ESM.dds", Z_UP, 2),
+         "Patriot": ("ES_ROLAND.gr2", "ESROLAND_tex.dds", Z_UP, 2)}
 SKIP = ("DMG", "ICE", "CARRIER2")                                    # mallas de daño, hielo y auxiliares
+
+def palas_tigre(meshes):
+    """Palas de los dos rotores del Tigre. En el mod no van en la malla (las dibuja el juego, girando): aqui se añaden para que se vea completo."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "ships"))
+    import tigre
+    tigre.PALAS = True
+    m = max(meshes, key=lambda m: len(m["pos"])); uv = m["uv"][max(range(len(m["pos"])), key=lambda i: m["pos"][i][1] - abs(m["pos"][i][2]) * .2)]    # verde del plato del rotor
+    pos, tris = [], []
+    for f in tigre.build().faces:
+        if not str(f["chart"]).startswith(("pala", "pcola")): continue
+        n = len(pos); pos += [(x, z, -y) for x, y, z in f["pts"]]; tris += [(n, n + k, n + k + 1) for k in range(1, len(f["pts"]) - 1)]
+    return dict(m, name="palas", pos=pos, uv=[uv] * len(pos), tris=tris)
+def palas_nh90(meshes):
+    """Lo mismo para el NH90: cada pieza toma el color del punto de la textura que mas se le parece."""
+    import numpy as np
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "ships"))
+    import nh90
+    nh90.PALAS = True
+    m = max(meshes, key=lambda m: len(m["pos"])); T = np.asarray(Image.open(os.path.join(MODELS, "ESNH90_te.dds")).convert("RGB")).astype(int)
+    def tono(k): y, x = divmod(int(abs(T - np.array(nh90.COLOURS[k])).sum(2).argmin()), T.shape[1]); return (x + .5) / T.shape[1], (y + .5) / T.shape[0]
+    uv = {k: tono(k) for k in ("pala", "pala_c", "rojo")}
+    pos, uvs, tris = [], [], []
+    for f in nh90.build().faces:
+        if not str(f["chart"]).startswith(("pala", "pcola")): continue
+        n = len(pos); pos += f["pts"]; uvs += [uv[f["kind"]]] * len(f["pts"]); tris += [(n, n + k, n + k + 1) for k in range(1, len(f["pts"]) - 1)]
+    return dict(m, name="palas", pos=pos, uv=uvs, tris=tris)
+EXTRA = {"Tigre": palas_tigre, "NH90": palas_nh90}
 
 def preview(name, width=1200, gap=20):
     gr2, tex, views, up = SHIPS[name]
     tex = Image.open(os.path.join(MODELS, tex)).convert("RGB")
     only = lambda m: not any(k in m["name"].upper() for k in SKIP)
-    ims = [gm.render(os.path.join(MODELS, gr2), tex, view=v, up=up, size=width, only=only) for v in views]
+    ms = gm.Granny(os.path.join(MODELS, gr2)).meshes()
+    if name in EXTRA: ms.append(EXTRA[name](ms))
+    ims = [gm.render(os.path.join(MODELS, gr2), tex, view=v, up=up, size=width, meshes=ms, only=only) for v in views]
     out = Image.new("RGB", (width, sum(i.height for i in ims) + gap * (len(ims) - 1)), gm.BG)
     y = 0
     for im in ims:

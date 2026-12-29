@@ -1,771 +1,563 @@
 """F-75 Extremadura (clase Baleares), para tools/shipgen.py.
 
-Unidades del modelo plantilla (Type 45, la misma de la F-110): unos 3,1 por metro, proa en -Y y flotacion en z = 0.
-Medidas reales: 133,6 m de eslora, 14,3 m de manga y 4,7 m de calado. Casco de cubierta corrida con mucho arrufo y proa
-muy lanzada (la de la clase Knox), superestructura continua desde el puente hasta el lanzador de popa y un solo
-"mack" (chimenea y mastil en una pieza) con el radar 3D SPS-52.
-Armas y sensores: cañon Mk42 de 127/54 a proa, lanzador ASROC de 8 celdas delante del puente, dos lanzadores
-cuadruples de Harpoon, lanzador Mk22 de misiles Standard SM-1 a popa con sus dos directores SPG-51 y el director Mk68
-del cañon sobre el puente.
-Ronda 1: tamaño y proporcion, con barandillas, balsas, mastil de celosia, ventanas y marcas.
+Modelo propio. Medidas sacadas de siete fotos ajustadas a la vez (dos de la F-75 y cinco de su gemela, la F-71), con unos 30 cm
+de error en altura y 1 o 2 m a lo largo: casco de cubierta corrida con la proa lanzada, costado que sube sin escalon hasta la
+cubierta 01 (de 40 a 99,8 m a babor y a 97,2 m a estribor), puente bajo de frente plano con chaflanes, torre unica («mack») con
+el radar SPS-52, dos Meroka a popa de la torre, cubierta abierta con grua y bote, y caseta de popa con Harpoon, SPG-51 y Mk22.
+
+Unidades del modelo plantilla (Type 45): ~3,1 por metro, proa en -Y, flotacion z = 0, babor = +X.
+Aqui todo se escribe en metros: x (babor +), s (desde la punta de la proa) y z (sobre la flotacion).
 """
 import math, os
 from PIL import Image, ImageDraw, ImageFont
 import numpy as np
 import shipgen as sg
 
-NUMERAL = "F75"
+NUMERAL = "F 75"
 K = 3.1                                   # unidades del modelo por metro
-L, MANGA, CALADO = 133.6, 14.3, 4.7
+L, MANGA, CALADO = 133.6, 14.3, 4.7       # medidas publicadas
 Y_BOW = -247.0; Y_STERN = Y_BOW + L * K
 HB = MANGA / 2 * K
-Y = lambda s: Y_BOW + s * K               # s: metros desde la proa
-Z = lambda h: h * K                       # h: metros sobre la flotacion
+Y = lambda s: Y_BOW + s * K
+Z = lambda h: h * K
+def M(p): return (p[0] * K, Y_BOW + p[1] * K, p[2] * K)
 
-def francobordo(s):
-    """Altura de la cubierta sobre la flotacion: proa alta (10 m) que baja con arrufo hasta 6 m en el centro y 5,9 m en popa."""
-    if s < 48: return 6.1 + 4.0 * (1 - s / 48) ** 1.7
-    return 6.1 - 0.2 * (s - 48) / (L - 48)
+# ----------------------------------------------------------------------------- piezas sueltas, en metros
+def cara(s, P, kind, dentro, chart=None):
+    P = [p for i, p in enumerate(P) if math.dist(p, P[i - 1]) > 1e-4]
+    if len(P) >= 3: s.face([M(p) for p in P], kind, M(dentro), chart=chart)
+def cil(s, a, b, r, kind, seg=8): s.cylinder(M(a), M(b), r * K, kind, seg=seg)
+def caja(s, c, h, kind, yaw=0.0, pitch=0.0, inset=0.0): s.obox(M(c), tuple(q * K for q in h), kind, yaw=yaw, pitch=pitch, inset=inset)
+def prisma(s, x0, x1, s0, s1, z0, z1, kind, **k): s.prism(x0 * K, x1 * K, Y(s0), Y(s1), z0 * K, z1 * K, kind, **k)
+def bola(s, c, r, kind, seg=10, rings=3): s.dome(M(c), r * K, kind, seg=seg, rings=rings)
+def esp(p): return (-p[0], p[1], p[2])
+def bloque(s, bot, top, kinds, tk):
+    """Pieza de caras planas entre dos poligonos con el mismo numero de puntos."""
+    n = len(bot); c = tuple(sum(p[q] for p in bot + top) / (2 * n) for q in range(3))
+    for i in range(n):
+        j = (i + 1) % n; k = kinds[i] if isinstance(kinds, (list, tuple)) else kinds
+        if k: cara(s, [bot[i], bot[j], top[j], top[i]], k, c)
+    if tk: cara(s, top, tk, c)
+def planta(s, P, z0, z1, kind, tk=None, kinds=None): bloque(s, [(x, v, z0) for x, v in P], [(x, v, z1) for x, v in P], kinds or kind, tk)
+def sim(P): return P + [(-x, v) for x, v in P[::-1] if abs(x) > 1e-6]          # media planta de babor -> planta entera
+def anillo(c, a, b, n, g=.5): return [(c[0] + a * math.cos(2 * math.pi * (k + g) / n), c[1] + b * math.sin(2 * math.pi * (k + g) / n)) for k in range(n)]
+def baranda(s, P, alto=1.0, paso=2.6):
+    """Barandilla sobre la polilinea P: candeleros y dos pasamanos."""
+    for p0, p1 in zip(P, P[1:]):
+        n = max(1, round(math.dist(p0, p1) / paso))
+        for k in range(n):
+            a = tuple(p0[i] + (p1[i] - p0[i]) * k / n for i in range(3)); cil(s, a, (a[0], a[1], a[2] + alto), .045, "rail", 3)
+        for f in (.52, 1.0): cil(s, (p0[0], p0[1], p0[2] + alto * f), (p1[0], p1[1], p1[2] + alto * f), .032, "rail", 3)
+def escala(s, a, b, ancho=.6, eje=0):
+    """Escala entre los puntos a (pie) y b (cabeza); eje = 0 si los peldaños van en x, 1 si van en s."""
+    d = (ancho / 2, 0, 0) if eje == 0 else (0, ancho / 2, 0); n = max(2, round((b[2] - a[2]) / .55))
+    for q in (-1, 1): cil(s, tuple(a[i] + q * d[i] for i in range(3)), tuple(b[i] + q * d[i] for i in range(3)), .04, "rail", 3)
+    for k in range(1, n):
+        c = [a[i] + (b[i] - a[i]) * k / n for i in range(3)]; cil(s, tuple(c[i] - d[i] for i in range(3)), tuple(c[i] + d[i] for i in range(3)), .03, "rail", 3)
+def disco(s, c, r, eje, kind, prof=.35, seg=12, detras=True):
+    """Antena de plato: c = centro de la boca, eje = hacia donde mira."""
+    e = sg.norm(eje); u = sg.norm(sg.cross(e, (0, 0, 1) if abs(e[2]) < .9 else (1, 0, 0))); v = sg.cross(e, u)
+    R = [tuple(c[i] + r * (math.cos(t) * u[i] + math.sin(t) * v[i]) for i in range(3)) for t in (2 * math.pi * k / seg for k in range(seg))]; f = tuple(c[i] - prof * e[i] for i in range(3))
+    for k in range(seg):
+        a, b = R[k], R[(k + 1) % seg]; cara(s, [a, b, f], kind, tuple(c[i] - 9 * e[i] for i in range(3))); cara(s, [a, b, f], "tower2", tuple(c[i] + 9 * e[i] for i in range(3)))
+
+def lin(T, v):
+    for (a, p), (b, q) in zip(T, T[1:]):
+        if v <= b: return p + (q - p) * (max(v, a) - a) / (b - a)
+    return T[-1][1]
+def suave(T, v):
+    """Curva suave y sin ondas que pasa por los puntos de la tabla (Hermite monotona)."""
+    n = len(T); d = [(T[i + 1][1] - T[i][1]) / (T[i + 1][0] - T[i][0]) for i in range(n - 1)]
+    m = [d[0]] + [0 if d[i - 1] * d[i] <= 0 else 2 * d[i - 1] * d[i] / (d[i - 1] + d[i]) for i in range(1, n - 1)] + [d[-1]]
+    if v <= T[0][0]: return T[0][1]
+    for i in range(n - 1):
+        if v <= T[i + 1][0]:
+            h = T[i + 1][0] - T[i][0]; t = (v - T[i][0]) / h
+            return (1 + 2 * t) * (1 - t) ** 2 * T[i][1] + t * (1 - t) ** 2 * h * m[i] + t * t * (3 - 2 * t) * T[i + 1][1] + t * t * (t - 1) * h * m[i + 1]
+    return T[-1][1]
+
+# ----------------------------------------------------------------------------- casco
+BORDA = [(0, 7.4), (13.1, 6.68), (27.4, 5.77), (40.2, 5.1), (57.2, 4.53), (72.5, 4.2), (90.4, 4.07), (99.8, 4.05), (112.3, 4.08), (130.7, 4.23), (133.6, 4.25)]
+CUB01 = [(40.0, 7.65), (46, 7.5), (57, 7.25), (70.8, 6.95), (76, 6.75), (134, 6.75)]     # cubierta 01, con su caida hacia popa
+CANTO = [(0, 0), (1.4, .36), (2.9, .98), (4.9, 1.8), (7.05, 2.7), (11.8, 4.1), (16.3, 4.95), (21, 5.4), (26, 5.72), (31, 5.98), (36, 5.95), (40.3, 6.15), (47, 6.62), (56, 7.05), (62, 7.15), (84, 7.15), (92, 6.98), (100, 6.68), (109, 6.12), (118, 5.58), (126, 5.02), (131, 4.58), (133.6, 4.32)]
+FLOTA = [(5.8, 0), (7.5, .55), (10, 1.2), (16.6, 2.7), (25.5, 4.1), (35.4, 5.2), (45, 6.0), (55, 6.55), (65, 6.8), (90, 6.8), (100, 6.4), (109, 5.9), (118, 5.3), (126, 4.75), (132.4, 4.28)]
+SA, SB, SP, SE = 40.0, 45.95, 118.2, 121.4     # costado alto: empieza; acaba el antepecho de la galeria; empieza y acaba la curva de popa de la caseta
+SF = {1: 99.8, -1: 97.2}                       # donde acaba el costado alto en cada banda (babor, estribor) y empieza el pasillo
+HUECO = (71.9, 85.3)                           # hueco de los botes
+def francobordo(v): return suave(BORDA, v)
 def deck(y): return Z(francobordo((y - Y_BOW) / K))
-
-# alturas de la superestructura (m sobre la flotacion)
-N01, N02, N03, PUENTE = 9.4, 12.2, 14.8, 18.0
-
-def caja(s, s0, s1, b, h0, h1, kind="super", inset=0.0):
-    """Bloque de la superestructura entre s0 y s1 (m), semimanga b (m), de h0 a h1 (m sobre la flotacion)."""
-    s.prism(-b * K, b * K, Y(s0), Y(s1), Z(h0), Z(h1), kind, inset=inset)
-
-def mk42(s, sg_, zg):
-    """Cañon Mk42 de 127/54 como en tus fotos: anillo de base, torre de casco redondeado con la parte de atras en cupula,
-    frente partido por una ranura vertical profunda entre dos mejillas redondeadas, cuna y manguito oscuros en la ranura,
-    caña larga elevada, dos capuchas de punteria arriba (la de estribor mas alta, con visor), faja, escotillas y puerta."""
-    y = Y(sg_); zd = francobordo(sg_)
-    revolucion(s, [(zd - .3, 2.9, 2.9), (zd + .45, 2.9, 2.9), (zd + .45, 2.6, 2.6), (zd + .7, 2.6, 2.6)], y, "super", seg=18)
-    revolucion(s, [(zd + .62, 2.45, 2.85), (zd + .78, 2.45, 2.85)], y + Z(.4), "dark", seg=24, n=2.4)          # junta oscura de giro
-    z0 = zd + .7; yb = y + Z(.4)
-    # cuerpo: casco redondeado (planta de esquinas redondas) que se cierra en cupula por arriba
-    revolucion(s, [(z0, 2.2, 2.6), (z0 + 2.9, 2.25, 2.65), (z0 + 3.8, 2.05, 2.4), (z0 + 4.4, 1.55, 1.85), (z0 + 4.7, .8, 1.0)], yb, "gun", seg=24, n=2.4)
-    revolucion(s, [(z0 + .55, 2.27, 2.67), (z0 + .75, 2.27, 2.67)], yb, "gun", seg=24, n=2.4)                  # faja
-    # mejillas delanteras: dos medios cilindros a los lados de la ranura, la de babor mas baja
-    for sx, alto in ((1, 4.5), (-1, 3.6)):
-        xc = sx * 1.2
-        s.cylinder((Z(xc), y - Z(1.9), Z(z0)), (Z(xc), y - Z(1.9), Z(z0 + alto - .55)), Z(1.0), "gun", seg=14)
-        s.dome((Z(xc), y - Z(1.9), Z(z0 + alto - .55)), Z(1.0), "gun", seg=14, rings=3)
-    # ranura central profunda, con la cuna y el manguito de la caña
-    s.obox((0, y - Z(2.25), Z(z0 + 2.0)), (Z(.4), Z(.45), Z(1.9)), "black")
-    s.obox((0, y - Z(2.75), Z(z0 + 1.45)), (Z(.48), Z(.4), Z(.6)), "dark")                                        # cuna
-    e = math.radians(15); L0, L1 = 3.0, 9.9
-    P = lambda d: (0, y - Z(d * math.cos(e)), Z(z0 + 1.45 + (d - 3.0) * math.sin(e)))
-    s.cylinder(P(L0), P(4.0), Z(.34), "dark", seg=10)                                                            # manguito
-    s.cylinder(P(4.0), P(L1), Z(.16), "barrel", seg=8)
-    s.cylinder(P(L1 - .45), P(L1), Z(.2), "barrel", seg=8)                                                        # boca
-    # capuchas de punteria: la de estribor alta y cuadrada con cupula y visor; la de babor baja y redonda
-    s.obox((Z(1.2), y - Z(1.2), Z(z0 + 4.35)), (Z(.6), Z(.7), Z(.5)), "gun")
-    s.dome((Z(1.2), y - Z(1.2), Z(z0 + 4.85)), Z(.6), "gun", seg=10, rings=3)
-    s.obox((Z(1.2), y - Z(1.92), Z(z0 + 4.8)), (Z(.42), Z(.04), Z(.16)), "black")                               # visor
-    s.dome((-Z(1.2), y - Z(.9), Z(z0 + 3.9)), Z(.6), "gun", seg=10, rings=3)
-    s.obox((-Z(1.2), y - Z(1.45), Z(z0 + 4.05)), (Z(.3), Z(.04), Z(.12)), "black")
-    # escotillas en el techo, respiraderos y registros oscuros en los costados, puerta trasera y asideros
-    for x, yy in ((-.6, .9), (.6, 1.5)): s.obox((Z(x), yb + Z(yy), Z(z0 + 4.35)), (Z(.35), Z(.35), Z(.05)), "dark", pitch=-20)
-    for sx in (-1, 1):
-        for zz in (1.6, 2.7): s.obox((sx * Z(2.25), yb + Z(1.0), Z(z0 + zz)), (Z(.06), Z(.18), Z(.18)), "black")
-        s.obox((sx * Z(2.2), yb + Z(1.8), Z(z0 + 1.2)), (Z(.06), Z(.45), Z(.35)), "dark")
-    s.obox((0, yb + Z(2.65), Z(z0 + 1.1)), (Z(.7), Z(.06), Z(1.0)), "door")
-    for sx in (-1, 1): s.cylinder((sx * Z(.9), yb + Z(2.7), Z(z0 + .4)), (sx * Z(.9), yb + Z(2.7), Z(z0 + 2.0)), Z(.04), "rail", seg=3)
-
-def asroc(s, sa, za):
-    """Lanzador ASROC Mk16 delante del puente, como en tus fotos: caseta de recarga con rejillas, puertas y paneles;
-    base de giro oscura y ancha; caja de dos mitades con 8 puertas cuadradas a proa (4 x 2), cada una con su agujero,
-    juntas oscuras entre puertas, costados con paneles y bisagras, techo con registros."""
-    y = Y(sa); zd = francobordo(sa)
-    # caseta de recarga
-    s.prism(-Z(2.9), Z(2.9), y - Z(2.3), Y(45.0), Z(zd - .2), Z(zd + 1.9), "super")
-    for x in (-1.75, 1.75):                                                                                     # rejillas oscuras del frente
-        s.obox((Z(x), y - Z(2.34), Z(zd + .85)), (Z(.4), Z(.05), Z(.75)), "black")
-        for k in range(4): s.obox((Z(x), y - Z(2.4), Z(zd + .3 + k * .35)), (Z(.37), Z(.03), Z(.04)), "tower2")
-    s.obox((0, y - Z(2.34), Z(zd + .8)), (Z(.5), Z(.05), Z(.8)), "door")                                        # puerta
-    for x in (-.95, .95): s.obox((Z(x), y - Z(2.34), Z(zd + 1.35)), (Z(.25), Z(.04), Z(.25)), "tower2")        # cajetines
-    for sx in (-1, 1):
-        s.obox((sx * Z(2.92), y + Z(.6), Z(zd + .8)), (Z(.06), Z(.5), Z(.8)), "door")
-        s.obox((sx * Z(2.92), y + Z(2.6), Z(zd + 1.2)), (Z(.06), Z(.4), Z(.28)), "black")
-        for v in (-1.4, 1.8, 4.2): s.obox((sx * Z(2.92), y + Z(v), Z(zd + .85)), (Z(.03), Z(.03), Z(1.0)), "tower2")   # juntas
-    zp = zd + 1.9
-    # base de giro: repisa oscura mas ancha que la caja, y anillo
-    revolucion(s, [(zp, 1.6, 1.6), (zp + .35, 1.6, 1.6)], y + Z(.2), "dark", seg=16)
-    s.prism(-Z(2.65), Z(2.65), y - Z(2.55), y + Z(2.5), Z(zp + .35), Z(zp + .6), "black")
-    # caja del lanzador: dos mitades, elevada A grados (la boca de las celdas mira arriba, como al disparar)
-    z1 = zp + .6; H = 2.8; A = 15.0; a = math.radians(A)
-    yc, zc0, oy, oz = 1.0, z1 + 1.3, -.95, .45                                                                  # eje de elevacion (m), mas bajo y a popa
-    def T(x, dy, dz):                                                                                           # gira (dy, dz) del centro de la caja alrededor del eje
-        dy, dz = dy + oy, dz + oz
-        return (Z(x), y + Z(yc + dy * math.cos(a) + dz * math.sin(a)), Z(zc0 + dz * math.cos(a) - dy * math.sin(a)))
-    def caja_(x, dy, dz, hx, hy, hz, kind): s.obox(T(x, dy, dz), (Z(hx), Z(hy), Z(hz)), kind, pitch=-A)
-    for sx in (-1, 1): caja_(sx * 1.2, 0, 0, 1.15, 2.25, H / 2, "asroc")
-    caja_(0, 0, 0, .06, 2.24, H / 2 - .02, "black")                                                             # junta entre mitades
-    # frente: placa oscura y 8 puertas con su agujero y bisagra
-    caja_(0, -2.27, 0, 2.3, .03, H / 2 - .05, "black")
-    for c in range(4):
-        xc = -1.73 + c * 1.12 + (.08 if c > 1 else -.08)
-        for r in range(2):
-            dz = -H / 2 + .74 + r * 1.32
-            caja_(xc, -2.32, dz, .5, .05, .6, "asroc")
-            s.cylinder(T(xc, -2.4, dz + .12), T(xc, -2.33, dz + .12), Z(.09), "black", seg=6)
-            caja_(xc + .44, -2.38, dz, .04, .03, .14, "dark")
-    # costados: dos paneles grandes con juntas, cierres y asas
-    for sx in (-1, 1):
-        for v in (-1.1, 1.2):
-            caja_(sx * 2.37, v, 0, .03, 1.05, H / 2 - .12, "asroc")
-            caja_(sx * 2.4, v - .9, 0, .03, .06, .25, "dark")
-        caja_(sx * 2.4, 0, 0, .02, .05, H / 2 - .1, "black")
-        s.cylinder(T(sx * 2.45, 1.6, H / 2 - .4), T(sx * 2.45, 2.0, H / 2 - .4), Z(.04), "rail", seg=3)
-    # techo y trasera
-    for sx in (-1, 1):
-        for v in (-1.2, .8): caja_(sx * 1.2, v, H / 2 + .03, .6, .6, .03, "asroc")
-    caja_(0, 1.9, H / 2 + .08, 1.8, .12, .08, "dark")
-    for sx in (-1, 1): caja_(sx * 1.0, 2.3, -H / 2 + .9, .4, .08, .35, "tower2")
-    # cuna: dos brazos laterales con los munones del eje, y el cilindro de elevacion bajo la caja
-    for sx in (-1, 1):
-        s.obox((sx * Z(2.55), y + Z(yc), Z((zp + .6 + zc0) / 2)), (Z(.12), Z(.35), Z((zc0 - zp - .6) / 2 + .1)), "tower2")   # brazos grises, mas cortos
-        s.cylinder((sx * Z(2.4), y + Z(yc), Z(zc0)), (sx * Z(2.72), y + Z(yc), Z(zc0)), Z(.32), "tower2", seg=10)
-    s.cylinder((0, y + Z(1.2), Z(zp + .6)), T(0, -.8, -H / 2), Z(.18), "dark", seg=8)
-
-def harpoon(s, sh, zh, sx):
-    """Lanzador cuadruple de Harpoon como en tus fotos: cuatro tubos redondos de 4,6 m en dos filas, con la boca hacia
-    proa y arriba (unos 28 grados), sobre un soporte alto, algo abiertos hacia la banda; soporte en A y aros de sujecion."""
-    e, g = math.radians(28), math.radians(sx * 12)
-    d = (math.sin(g), -math.cos(g) * math.cos(e), math.sin(e))                                                   # eje del tubo (hacia proa y arriba)
-    c0 = (sx * Z(1.3), Y(sh), zh + Z(2.9))
-    for a in (-.33, .33):
-        for b in (-.33, .33):
-            o = (c0[0] + Z(a) * math.cos(g), c0[1] + Z(a) * math.sin(g), c0[2] + Z(b))
-            s.cylinder((o[0] - Z(2.3) * d[0], o[1] - Z(2.3) * d[1], o[2] - Z(2.3) * d[2]), (o[0] + Z(2.3) * d[0], o[1] + Z(2.3) * d[1], o[2] + Z(2.3) * d[2]), Z(.34), "launcher", seg=4)
-    for f in (-1.5, 1.2):                                                                                           # aros y patas del soporte
-        q = (c0[0] + Z(f) * d[0], c0[1] + Z(f) * d[1], c0[2] + Z(f) * d[2])
-        s.obox(q, (Z(.82), Z(.12), Z(.82)), "launcher", yaw=math.degrees(g), pitch=-28)
-        s.cylinder((q[0], q[1], q[2] - Z(.6)), (q[0], q[1], zh), Z(.1), "launcher", seg=3)
-
-def casetas_popa(s):
-    """Lo que hay encima del bloque que va de la torre a popa (02 de 76 a 92 m, 03 de 76 a 86 m y plataforma 02 de
-    92 a 104 m), segun tus fotos de popa en 3/4, en la mar y de Malaga: barandillas en los bordes, escalas entre
-    niveles, lanzadores de señuelos de seis tubos junto a la torre, respiraderos, escotillas, taquillas y balsas."""
-    # barandillas: techo 03, techo 02 (por fuera del 03) y plataforma 02 de popa
-    for sx in (-1, 1):
-        baranda(s, [(sx * Z(3.6), Y(76.3), Z(N03)), (sx * Z(3.6), Y(85.8), Z(N03))], .9, 2.0)
-        baranda(s, [(sx * Z(4.8), Y(76.6), Z(N02)), (sx * Z(4.8), Y(91.8), Z(N02))], 1.0, 2.0)
-        baranda(s, [(sx * Z(2.8), Y(92.2), Z(N02)), (sx * Z(2.8), Y(103.8), Z(N02))], 1.0, 2.0)
-    baranda(s, [(-Z(3.6), Y(85.8), Z(N03)), (Z(3.6), Y(85.8), Z(N03))], .9, 2.0)
-    baranda(s, [(-Z(2.8), Y(103.8), Z(N02)), (-Z(.8), Y(103.8), Z(N02))], 1.0, 2.0); baranda(s, [(Z(.8), Y(103.8), Z(N02)), (Z(2.8), Y(103.8), Z(N02))], 1.0, 2.0)
-    # escalas: del 01 al 02 (mamparo de popa de la plataforma), del 02 al 03 y del pasillo del 02 a la plataforma
-    def escala(x, v0, z0, v1, z1):
-        for dx in (-.35, .35): s.cylinder((Z(x + dx), Y(v0), Z(z0)), (Z(x + dx), Y(v1), Z(z1)), Z(.04), "rail", seg=3)
-        for f in range(1, int((z1 - z0) / .3)):
-            q = f * .3 / (z1 - z0); yy, zz = Y(v0 + (v1 - v0) * q), Z(z0 + (z1 - z0) * q)
-            s.cylinder((Z(x - .35), yy, zz), (Z(x + .35), yy, zz), Z(.025), "rail", seg=3)
-    escala(0.0, 105.4, N01, 104.05, N02)
-    escala(2.4, 87.4, N02, 86.05, N03)
-    # lanzadores de señuelos de seis tubos junto a la torre (tambores con las bocas oscuras en tu foto de popa en 3/4)
-    for sx in (-1, 1):
-        for v in (78.5,):
-            xs, yy = sx * Z(4.1), Y(v)
-            s.obox((xs, yy, Z(N02 + .35)), (Z(.45), Z(.45), Z(.35)), "launcher")
-            for a in range(4):
-                cx, cy = (a % 2 - .5) * .3, (a // 2 - .5) * .3
-                p0 = (xs + Z(cx), yy + Z(cy), Z(N02 + .7)); p1 = (p0[0] + sx * Z(.35), p0[1], p0[2] + Z(.75))
-                s.cylinder(p0, p1, Z(.1), "dark", seg=3)                                                    # tubos (oscuros, como las bocas en la foto)
-    # respiraderos, escotillas y taquillas en el techo 02 y en la plataforma de popa
-    for sx in (-1, 1):
-        for v in (88.0, 90.6):
-            s.obox((sx * Z(3.7), Y(v), Z(N02 + .35)), (Z(.4), Z(.6), Z(.35)), "tower2")                          # respiradero de caja
-            s.obox((sx * Z(4.12), Y(v), Z(N02 + .35)), (Z(.02), Z(.45), Z(.22)), "black")                         # rejilla
-        s.cylinder((sx * Z(2.2), Y(99.0), Z(N02)), (sx * Z(2.2), Y(99.0), Z(N02 + .6)), Z(.16), "tower2", seg=5)   # seta
-        s.cylinder((sx * Z(2.2), Y(99.0), Z(N02 + .6)), (sx * Z(2.2), Y(99.0), Z(N02 + .75)), Z(.32), "tower2", seg=6)
-        s.obox((sx * Z(2.1), Y(102.6), Z(N02 + .45)), (Z(.4), Z(.55), Z(.45)), "tower2")                         # taquilla
-        s.cylinder((sx * Z(4.2), Y(82.5) - Z(.75), Z(N02 + .45)), (sx * Z(4.2), Y(82.5) + Z(.75), Z(N02 + .45)), Z(.42), "raft", seg=6)   # balsa
-    for v, x in ((81.0, 0.0), (89.6, -1.2), (97.8, 0.0)):
-        s.obox((Z(x), Y(v), Z(N02 + .04) if v > 86 else Z(N03 + .04)), (Z(.45), Z(.45), Z(.04)), "dark")          # escotillas
-
-def costados_casetas(s):
-    """Fase 5: las caras grandes que quedaban lisas en los costados de las casetas de popa de la torre (02 de 76 a 92 m,
-    03 de 76 a 86 m y plataforma de 92 a 104 m). En tus fotos de Malaga y Venecia tienen puertas, ventanillos cuadrados,
-    rejillas y una caja de manguera."""
-    for sx in (-1, 1):
-        x2, x3, xp = sx * Z(5.0 + .03), sx * Z(3.8 + .03), sx * Z(3.0 + .03)
-        for v in (78.6, 89.2): s.obox((x2, Y(v), Z(N01 + .95)), (Z(.05), Z(.45), Z(.95)), "door")                 # puertas del 02
-        for v in (80.8, 82.4, 84.0): s.obox((x2, Y(v), Z(N01 + 1.85)), (Z(.04), Z(.22), Z(.22)), "black")        # ventanillos del 02
-        s.obox((x2, Y(86.8), Z(N01 + 1.5)), (Z(.04), Z(.35), Z(.25)), "black")                                    # rejilla
-        s.obox((x2, Y(91.0), Z(N01 + 1.2)), (Z(.08), Z(.3), Z(.4)), "flag")                                       # caja de manguera
-        for v in (79.2, 81.2): s.obox((x3, Y(v), Z(N02 + 1.6)), (Z(.04), Z(.22), Z(.22)), "black")               # ventanillos del 03
-        s.obox((x3, Y(84.6), Z(N02 + .95)), (Z(.05), Z(.42), Z(.95)), "door")                                     # puerta del 03
-        s.obox((xp, Y(95.2), Z(N01 + .95)), (Z(.05), Z(.42), Z(.95)), "door")                                     # puerta de la plataforma
-        for v in (97.6, 99.2): s.obox((xp, Y(v), Z(N01 + 1.85)), (Z(.04), Z(.22), Z(.22)), "black")
-        s.obox((xp, Y(101.8), Z(N01 + 1.5)), (Z(.04), Z(.35), Z(.25)), "black")
-
-def techo_popa(s):
-    """Techo 01 de la caseta de popa (de 104 a 124 m) alrededor del Mk22, como en tus fotos de Malaga, en la mar y desde
-    atras: taquillas a proa del lanzador, respiraderos de seta, escotilla y caja de equipos a popa."""
-    z = Z(N01)
-    for sx in (-1, 1):
-        s.obox((sx * Z(1.5), Y(113.8), z + Z(.55)), (Z(.55), Z(.4), Z(.55)), "tower2")                              # taquillas
-        s.cylinder((sx * Z(1.4), Y(109.5), z), (sx * Z(1.4), Y(109.5), z + Z(.6)), Z(.15), "tower2", seg=5)          # setas
-        s.cylinder((sx * Z(1.4), Y(109.5), z + Z(.6)), (sx * Z(1.4), Y(109.5), z + Z(.75)), Z(.32), "tower2", seg=6)
-    s.obox((0, Y(107.0), z + Z(.04)), (Z(.5), Z(.5), Z(.04)), "dark")                                                 # escotilla
-    s.obox((0, Y(122.4), z + Z(.45)), (Z(.9), Z(.4), Z(.45)), "tower2", inset=0)                                      # caja de equipos
-
-def mk22(s, sl, zl):
-    """Lanzador Mk22 de un brazo (Standard SM-1) al final de la caseta de popa, en posicion de carga como en tus fotos:
-    pañol redondo elevado con su tapa de carga de dos hojas, base giratoria con faldon y pernos, pedestal con las dos
-    mejillas de los muñones, cilindro de elevacion, brazo con carril, zapata delantera y retén trasero, cable umbilical
-    y el misil colgado debajo, con aletas largas, aletas de cola, anillo y ojiva azul."""
-    y = Y(sl)
-    s.cylinder((0, y, zl), (0, y, zl + Z(.5)), Z(2.1), "super", seg=12)                                           # pañol redondo elevado
-    s.cylinder((0, y, zl + Z(.5)), (0, y, zl + Z(.56)), Z(2.2), "super", seg=12)                                  # reborde
-    for h in (-1, 1):                                                                                               # tapa de carga de dos hojas, a proa
-        s.obox((Z(h * .42), y - Z(1.35), zl + Z(.6)), (Z(.38), Z(.5), Z(.04)), "launcher")
-    s.obox((0, y - Z(1.35), zl + Z(.57)), (Z(.03), Z(.52), Z(.03)), "black")                                       # junta entre hojas
-    zb = zl + Z(.56)
-    s.cylinder((0, y, zb), (0, y, zb + Z(.18)), Z(1.55), "launcher", seg=12)                                       # faldon de la base giratoria
-    s.cylinder((0, y, zb + Z(.18)), (0, y, zb + Z(.5)), Z(1.3), "launcher", seg=12)                                # base giratoria
-    for k in range(4):                                                                                              # pernos del faldon
-        a = 2 * math.pi * (k + .5) / 4; s.obox((Z(1.45) * math.cos(a), y + Z(1.45) * math.sin(a), zb + Z(.22)), (Z(.06), Z(.06), Z(.05)), "dark")
-    s.obox((0, y + Z(.15), zb + Z(.95)), (Z(.7), Z(.75), Z(.45)), "launcher")                                       # caja del pedestal
-    s.cylinder((0, y + Z(.15), zb + Z(1.4)), (0, y + Z(.15), zb + Z(1.6)), Z(.6), "launcher", seg=10)
-    for sx in (-1, 1):                                                                                              # mejillas grandes de los muñones (tu foto en la mar)
-        s.obox((sx * Z(.68), y, zb + Z(1.35)), (Z(.07), Z(.72), Z(.95)), "launcher")                              # placa alta
-        s.cylinder((sx * Z(.42), y, zb + Z(1.95)), (sx * Z(.68), y, zb + Z(1.95)), Z(.26), "dark", seg=8)          # tapa del muñon
-    e = math.radians(75); d = (0, -math.cos(e), math.sin(e)); n = (0, math.sin(e), math.cos(e))              # brazo casi vertical, como en tus fotos
-    P = lambda a, b, x=0.0: (Z(x), y + Z(a * d[1] + b * n[1]), zb + Z(1.95 + a * d[2] + b * n[2]))
-    s.obox(P(.6, .1), (Z(.3), Z(1.9), Z(.22)), "launcher", pitch=-75)                                             # brazo (signo de obox al reves que P)
-    s.obox(P(.6, -.16), (Z(.14), Z(1.95), Z(.05)), "dark", pitch=-75)                                              # carril bajo el brazo
-    s.obox(P(2.35, -.2), (Z(.22), Z(.15), Z(.14)), "launcher", pitch=-75)                                          # zapata delantera
-    s.obox(P(-1.15, -.2), (Z(.24), Z(.18), Z(.18)), "launcher", pitch=-75)                                         # reten trasero
-    s.obox(P(-1.0, .2), (Z(.38), Z(.45), Z(.32)), "launcher", pitch=-75)                                           # contrapeso
-    s.cylinder((0, y + Z(.75), zb + Z(.9)), P(.7, .25), Z(.09), "dark", seg=5)                                      # cilindro de elevacion
-    s.cylinder(P(-1.6, -.42), P(2.9, -.42), Z(.17), "missile", seg=6)                                              # SM-1
-    s.cylinder(P(1.6, -.42), P(1.72, -.42), Z(.18), "dark", seg=6)                                                 # anillo
-    s.cylinder(P(2.9, -.42), P(3.3, -.42), Z(.09), "badge", seg=6)                                                 # ojiva azul
-    for a in (45, 135, 225, 315):
-        ca, sa = math.cos(math.radians(a)), math.sin(math.radians(a))
-        for p0, p1, r in ((-.6, 1.4, .3), (-1.6, -1.05, .42)):                                                     # aletas largas y de cola
-            q0, q1 = P(p0, -.42 + sa * .17, ca * .17), P(p1, -.42 + sa * (.17 + r * .4), ca * (.17 + r))
-            s.face([q0, P(p1, -.42 + sa * .17, ca * .17), q1], "missile", P(p0, -.42 - sa, -ca))
-
-def popa(s):
-    """Alcazar y espejo, como en tus fotos de popa: gateras redondas del espejo, barandilla del espejo, bitas, cabirones,
-    guias de amarre en la regala, escotillas, taquillas y armarios del mamparo de popa, puertas del costado alto,
-    pluma de carga, aros salvavidas, farol de alcance y luces de popa."""
-    zd = lambda v: deck(Y(v))
-    for sx in (-1, 1):
-        x = sx * Z(4.7)                                                                                           # gateras del espejo
-        s.cylinder((x, Y_STERN - Z(.35), Z(2.9)), (x, Y_STERN + Z(.04), Z(2.9)), Z(.5), "black", seg=8)
-        s.cylinder((x, Y_STERN - Z(.05), Z(2.9)), (x, Y_STERN + Z(.06), Z(2.9)), Z(.62), "super", seg=8)
-        for v in (126.0, 130.4):                                                                                  # bitas dobles
-            xb = sx * Z(semimanga(v) - 1.1)
-            for dy in (-.45, .45): s.cylinder((xb, Y(v + dy), zd(v)), (xb, Y(v + dy), zd(v) + Z(.6)), Z(.22), "dark", seg=6)
-            s.obox((xb, Y(v), zd(v) + Z(.08)), (Z(.3), Z(.75), Z(.08)), "dark")
-        for v in (125.0, 128.4, 132.6):                                                                           # guias de amarre en la regala
-            xg = sx * Z(semimanga(v) - .25)
-            for dy in (-.25, .25): s.obox((xg, Y(v + dy), zd(v) + Z(.35)), (Z(.12), Z(.08), Z(.35)), "dark")
-        s.cylinder((sx * Z(2.6), Y(128.2), zd(128.2)), (sx * Z(2.6), Y(128.2), zd(128.2) + Z(.3)), Z(.6), "dark", seg=8)   # cabirones
-        s.cylinder((sx * Z(2.6), Y(128.2), zd(128.2) + Z(.3)), (sx * Z(2.6), Y(128.2), zd(128.2) + Z(.95)), Z(.38), "launcher", seg=8)
-        s.cylinder((sx * Z(2.6), Y(128.2), zd(128.2) + Z(.95)), (sx * Z(2.6), Y(128.2), zd(128.2) + Z(1.05)), Z(.48), "launcher", seg=8)
-        s.obox((sx * Z(3.4), Y(S1 + .45), zd(S1 + .5) + Z(.7)), (Z(.6), Z(.35), Z(.7)), "flag")                  # armarios rojos del mamparo
-        s.obox((sx * Z(1.9), Y(S1 + .3), zd(S1 + .5) + Z(1.2)), (Z(.45), Z(.25), Z(.5)), "tower2")               # taquillas
-        s.obox((sx * Z(1.2), Y(S1 + .05), Z(N01 - .9)), (Z(.35), Z(.04), Z(.3)), "black")                          # rejillas
-        for v in (110.0, 119.5): s.obox((sx * Z(semimanga(v) - METE + .03), Y(v), Z(N01 - 1.9)), (Z(.05), Z(.45), Z(1.0)), "door")   # puertas del costado
-        xa = sx * Z(semimanga(129.6) - .3)                                                                        # aros salvavidas en la barandilla
-        s.cylinder((xa, Y(129.6), zd(129.6) + Z(.55)), (xa + sx * Z(.08), Y(129.6), zd(129.6) + Z(.55)), Z(.35), "ring", seg=6)
-    for v in (126.4,): s.obox((0, Y(v), zd(v) + Z(.03)), (Z(.6), Z(.6), Z(.04)), "dark")                          # escotilla
-    s.obox((0, Y(131.4), zd(131.4) + Z(.4)), (Z(.85), Z(.7), Z(.4)), "launcher")                                  # caseta baja del sonar remolcado (aproximada)
-    s.obox((0, Y(131.4), zd(131.4) + Z(.82)), (Z(.6), Z(.5), Z(.04)), "dark")
-    baranda(s, [(-Z(semimanga(L) - .3), Y(L - .35), zd(L)), (Z(semimanga(L) - .3), Y(L - .35), zd(L))], 1.0)       # barandilla del espejo
-    s.obox((0, Y_STERN - Z(.06), Z(5.2)), (Z(.15), Z(.05), Z(.15)), "dish")                                       # luz de popa
-    # pluma de carga en la 01, a popa de estribor
-    xp, vp = -Z(4.2), 121.5
-    s.cylinder((xp, Y(vp), Z(N01)), (xp, Y(vp), Z(N01 + 2.6)), Z(.18), "tower2", seg=6)
-    s.cylinder((xp, Y(vp), Z(N01 + 1.0)), (xp + Z(1.2), Y(vp - 5.0), Z(N01 + 4.4)), Z(.1), "tower2", seg=5)
-
-def plato(s, c, r, mira=-1):
-    """Director de tiro con antena de plato (SPG-51 o Mk68) que mira a proa (mira = -1) o a popa."""
-    x, y, z = c
-    s.cylinder((x, y, z - Z(1.2)), (x, y, z), Z(.7), "super", seg=8)
-    s.obox((x, y, z + Z(.5)), (Z(.8), Z(.8), Z(.5)), "super")
-    n = 10; R = [(x + r * math.cos(2 * math.pi * k / n), y + mira * Z(.9), z + Z(1.2) + r * math.sin(2 * math.pi * k / n)) for k in range(n)]
-    for k in range(n): s.face([R[k], R[(k + 1) % n], (x, y + mira * Z(1.5), z + Z(1.2))], "dish", (x, y - mira * Z(2), z + Z(1.2)))
-
-def interp(perfil, z):
-    """Semiejes (m) del perfil de revolucion a la altura z (m)."""
-    for (z0, a0, b0), (z1, a1, b1) in zip(perfil, perfil[1:]):
-        if z0 <= z <= z1 and z1 > z0: f = (z - z0) / (z1 - z0); return a0 + (a1 - a0) * f, b0 + (b1 - b0) * f
-    return perfil[-1][1], perfil[-1][2]
-
-def revolucion(s, perfil, yc, kind, seg=20, n=2.0):
-    """Cuerpo vertical de planta eliptica (n = 2) o de rectangulo con esquinas redondeadas (n > 2):
-    perfil = [(z, semieje x, semieje y), ...] en metros, de abajo arriba; con tapa."""
-    sp = lambda c: math.copysign(abs(c) ** (2 / n), c)
-    ring = lambda z, a, b: [(Z(a) * sp(math.cos(2 * math.pi * (k + .5) / seg)), yc + Z(b) * sp(math.sin(2 * math.pi * (k + .5) / seg)), Z(z)) for k in range(seg)]
-    R = [ring(*p) for p in perfil]
-    for (z0, _, _), (z1, _, _), r0, r1 in zip(perfil, perfil[1:], R, R[1:]):
-        c = (0, yc, Z((z0 + z1) / 2))
-        for k in range(seg):
-            q = [r0[k], r0[(k + 1) % seg], r1[(k + 1) % seg], r1[k]]
-            if math.dist(q[0], q[3]) > 1e-6 or math.dist(q[1], q[2]) > 1e-6: s.face(q, kind, c)
-    top = R[-1]; zt = perfil[-1][0]; ct = (0, yc, Z(zt))
-    for k in range(seg): s.face([top[k], top[(k + 1) % seg], ct], kind, (0, yc, Z(zt) - Z(1)))
-
-def mack(s):
-    """Torre central (mack) como en las fotos: tronco redondo, bloque alto de esquinas achaflanadas con puertas y escala,
-    remate negro con la verga grande, celosia negra con plataforma y barandilla, radar SPS-52 inclinado y mastelero."""
-    yc = Y(70.0)
-    oval = lambda a, b, n=16: [(Z(a) * math.cos(2 * math.pi * k / n), yc + Z(b) * math.sin(2 * math.pi * k / n)) for k in range(n)]
-    ocho = lambda a, b, c: [(Z(x), yc + Z(y)) for x, y in ((a - c, -b), (a, -b + c), (a, b - c), (a - c, b), (-a + c, b), (-a, b - c), (-a, -b + c), (-a + c, -b))]
-    # tronco de la torre: mas estrecho, casi recto (se estrecha un poco hacia arriba); nace de la caseta que lo rodea
-    perfil = [(N02 + .9, 2.6, 2.8), (15.5, 2.35, 2.55), (19.1, 2.05, 2.25)]                                  # conico: se estrecha hacia arriba (tus fotos de cerca)
-    R = lambda z: interp(perfil, z)[0]
-    revolucion(s, perfil, yc, "tower", seg=16)
-    for k in range(6):                                                                                          # nervios verticales
-        a = 2 * math.pi * (k + .5) / 6; f = lambda z: interp(perfil, z)
-        s.cylinder((Z(f(N02 + 1)[0] + .05) * math.cos(a), yc + Z(f(N02 + 1)[1] + .05) * math.sin(a), Z(N02 + 1)),
-                   (Z(f(19.0)[0] + .05) * math.cos(a), yc + Z(f(19.0)[1] + .05) * math.sin(a), Z(19)), Z(.06), "tower", seg=3)
-    for sx in (-1, 1):                                                                                          # puertas, ventanillos, rejillas y escala del tronco
-        s.obox((sx * Z(R(N02 + 2.0) + .02), yc + Z(.3), Z(N02 + 2.0)), (Z(.08), Z(.45), Z(.95)), "door")
-        for dy in (-1.1, -.7, -.3): s.obox((sx * Z(R(15.0) - .02), yc + Z(dy), Z(15.0)), (Z(.07), Z(.13), Z(.55)), "black")   # tres ventanillos altos (tus fotos de Malaga y de frente)
-        xe = sx * Z(R(16.6) - .05); s.cylinder((xe, yc - Z(1.5), Z(16.6)), (xe + sx * Z(.6), yc - Z(1.5), Z(16.6)), Z(.14), "dish", seg=5)   # tubo blanco con codo
-        s.cylinder((xe + sx * Z(.6), yc - Z(1.5), Z(16.6)), (xe + sx * Z(.6), yc - Z(1.5), Z(16.0)), Z(.14), "dish", seg=5)
-        for f in range(int((18.9 - N02 - 1.2) / .6)):
-            z = N02 + 1.2 + f * .6; r = Z(.22) + Z(interp(perfil, z)[0])
-            s.cylinder((sx * r, yc - Z(1.4), Z(z)), (sx * r, yc - Z(.9), Z(z)), Z(.03), "rail", seg=3)
-        for dy in (-1.4, -.9): s.cylinder((sx * Z(R(N02 + 1.0) + .22), yc + Z(dy), Z(N02 + 1.0)), (sx * Z(R(19.1) + .22), yc + Z(dy), Z(19.1)), Z(.035), "rail", seg=3)
-    # bloque alto: rectangulo con esquinas redondeadas, mas ancho que el tronco; reborde estrecho abajo, sin barandilla
-    revolucion(s, [(18.9, 2.1, 2.3), (19.3, 3.9, 4.0), (19.5, 4.05, 4.15), (19.65, 3.85, 3.95)], yc, "tower2", seg=20, n=3.2)
-    revolucion(s, [(19.6, 3.85, 3.95), (23.0, 3.85, 3.95)], yc, "tower2", seg=20, n=3.2)
-    # pasillo plano en la base del bloque, medio metro mas ancho, con cartelas en diagonal debajo (sin barandilla, como en tus fotos)
-    revolucion(s, [(19.42, 3.9, 4.0), (19.44, 4.5, 4.6), (19.56, 4.5, 4.6)], yc, "tower2", seg=12, n=3.2)
-    for k in range(8):
-        a = 2 * math.pi * (k + .5) / 8; ca, sa = math.cos(a), math.sin(a)
-        s.cylinder((Z(R(18.2)) * ca, yc + Z(R(18.2) + .2) * sa, Z(18.2)), (Z(4.3) * ca, yc + Z(4.4) * sa, Z(19.42)), Z(.06), "tower2", seg=3)
-    for x in (-2.4, -1.2, 0, 1.2, 2.4):                                                                         # paneles verticales de proa y popa
-        for sy in (-1, 1): s.obox((Z(x), yc + sy * Z(3.97), Z(21.3)), (Z(.06), Z(.06), Z(1.7)), "tower2")
-    for sx in (-1, 1):
-        for y in (-2.0, 0.6, 2.2): s.obox((sx * Z(3.87), yc + Z(y), Z(21.3)), (Z(.06), Z(.06), Z(1.7)), "tower2")
-        s.obox((sx * Z(3.9), yc - Z(.7), Z(20.43)), (Z(.07), Z(.45), Z(.95)), "door")
-        s.obox((sx * Z(4.15), yc + Z(1.5), Z(22.02)), (Z(.3), Z(.5), Z(.6)), "tower2")                      # cajas de equipos
-        s.obox((sx * Z(4.1), yc - Z(2.6), Z(22.32)), (Z(.25), Z(.35), Z(.4)), "tower2")
-        s.cylinder((sx * Z(4.3), yc - Z(1.8), Z(22.55)), (sx * Z(4.3), yc - Z(1.8), Z(22.85)), Z(.16), "dish", seg=6)
-    for dx in (-.3, .3): s.cylinder((Z(dx), yc - Z(4.1), Z(19.68)), (Z(dx), yc - Z(4.1), Z(23)), Z(.04), "rail", seg=3)
-    for f in range(5): s.cylinder((-Z(.3), yc - Z(4.1), Z(19.85 + f * .6)), (Z(.3), yc - Z(4.1), Z(19.85 + f * .6)), Z(.03), "rail", seg=3)
-    # remate del bloque (tus fotos de cerca del mastil): el bloque sigue gris hasta arriba, con una banda de hollin;
-    # los humos salen por dos campanas negras grandes a babor y estribor, inclinadas hacia fuera
-    revolucion(s, [(23.0, 3.85, 3.95), (23.3, 3.85, 3.95)], yc, "black", seg=20, n=3.2)
-    for sx in (-1, 1):
-        s.obox((sx * Z(3.8), yc + Z(.4), Z(24.0)), (Z(1.6), Z(1.15), Z(.7)), "black", yaw=90, pitch=sx * 45)   # campana de humos
-        for dy in (-1.2, 1.2): s.obox((sx * Z(3.98), yc + Z(dy), Z(19.95)), (Z(.1), Z(.32), Z(.3)), "dark")      # tomas de aire bajo el bloque
-    # barandilla ligera en el pasillo de la base del bloque (se ve en tu foto de la Baleares)
-    baranda(s, [(Z(4.45) * math.cos(2 * math.pi * k / 8), yc + Z(4.55) * math.sin(2 * math.pi * k / 8), Z(19.56)) for k in range(9)], .9, 2.5)
-    # celosia negra pesada de cuatro patas desde el techo del bloque (23,3 m) hasta la plataforma del radar (28,2 m),
-    # con dos pisos de riostras en aspa
-    pat = lambda f, sx, sy: (sx * Z(2.1 - .55 * f), yc + Z(.4) + sy * Z(2.1 - .5 * f), Z(23.3 + 5.5 * f))          # estrecha, como en tus fotos de cerca
-    for sx in (-1, 1):
-        for sy in (-1, 1): s.cylinder(pat(0, sx, sy), pat(1, sx, sy), Z(.15), "black", seg=4)
-    for f0, f1 in ((0, .5), (.5, 1)):
-        for a_, b_ in (((-1, -1), (1, -1)), ((1, -1), (1, 1)), ((1, 1), (-1, 1)), ((-1, 1), (-1, -1))):
-            s.cylinder(pat(f0, *a_), pat(f1, *b_), Z(.06), "black", seg=3); s.cylinder(pat(f0, *b_), pat(f1, *a_), Z(.06), "black", seg=3)
-    # brazo largo hacia proa: sale de la celosia a media altura (unos 25,9 m), cae un poco hacia proa hasta unos 8 m
-    # de la torre y acaba en gancho; tirante desde arriba y puntal desde abajo (tus fotos de cerca)
-    yb0, yb1 = yc - Z(1.6), yc - Z(8.3)
-    s.cylinder((0, yb0, Z(25.9)), (0, yb1, Z(24.7)), Z(.14), "black", seg=4)
-    s.cylinder((0, yb1, Z(24.7)), (0, yb1, Z(24.1)), Z(.07), "black", seg=4)
-    s.cylinder((0, yc - Z(1.2), Z(28.2)), (0, yc - Z(6.0), Z(25.05)), Z(.06), "black", seg=3)                         # tirante
-    s.cylinder((0, yc - Z(1.8), Z(23.35)), (0, yc - Z(4.4), Z(25.5)), Z(.08), "black", seg=3)                         # puntal
-    s.cylinder((0, yc + Z(2.6), Z(23.6)), (0, yc + Z(6.8), Z(23.4)), Z(.1), "black", seg=4)                           # brazo de popa, mas bajo
-    s.cylinder((0, yc + Z(6.8), Z(23.4)), (0, yc + Z(6.8), Z(22.9)), Z(.06), "black", seg=3)
-    s.prism(-Z(3.0), Z(3.0), yc + Z(2.0), yc + Z(2.3), Z(25.7), Z(25.9), "black")                          # verga corta de popa
-    # cables de las antenas de HF (plano lateral y maqueta): abanico desde el gancho del brazo de proa hasta la popa del
-    # techo del puente, y desde la verga corta y el brazo de popa hasta la plataforma del palo de celosia (88,6 m)
-    gancho = (0, yb1, Z(24.1))
-    for x in (-4.6, -2.4, 2.4, 4.6):
-        s.cylinder(gancho, (Z(x), Y(54.3), Z(PUENTE + .95)), Z(.035), "black", seg=3)
-    for x in (-1, 1):
-        s.cylinder((x * Z(2.9), yc + Z(2.15), Z(25.8)), (x * Z(1.2), Y(88.6) - Z(1.25), Z(N02 + 6.5 + .9)), Z(.035), "black", seg=3)
-        s.cylinder((0, yc + Z(6.8), Z(23.0)), (x * Z(1.2), Y(88.6) - Z(1.25), Z(N02 + 6.5 + .9)), Z(.035), "black", seg=3)
-    # plataforma rectangular bajo el radar, con barandilla, rejilla y cajas de equipos
-    zp = 28.8
-    s.prism(-Z(2.4), Z(2.4), yc - Z(2.0), yc + Z(2.9), Z(zp - .15), Z(zp), "black")
-    baranda(s, [(Z(x), yc + Z(y), Z(zp)) for x, y in ((-2.3, -1.9), (2.3, -1.9), (2.3, 2.8), (-2.3, 2.8), (-2.3, -1.9))], .9, 1.8)
-    for x, y in ((-1.7, 2.2), (1.7, 2.2), (1.7, -1.3)):
-        s.obox((Z(x), yc + Z(y), Z(zp + .4)), (Z(.3), Z(.3), Z(.4)), "tower2")
-    s.cylinder((-Z(2.3), yc - Z(1.7), Z(zp)), (-Z(2.3), yc - Z(1.7), Z(zp + 2.0)), Z(.04), "black", seg=3)           # anemometro de babor
-    s.cylinder((-Z(2.8), yc - Z(1.7), Z(zp + 2.0)), (-Z(1.8), yc - Z(1.7), Z(zp + 2.0)), Z(.04), "black", seg=3)
-    # radar de superficie SPS-10 en su balcon a proa de la celosia: rejilla curva clara de unos 3 m
-    s.prism(-Z(1.3), Z(1.3), yc - Z(2.9), yc - Z(1.6), Z(26.75), Z(26.9), "black")
-    for k, g in enumerate((-22, 0, 22)):
-        s.obox((Z((k - 1) * 1.0), yc - Z(2.7) - Z(abs(k - 1) * .2), Z(27.5)), (Z(.52), Z(.06), Z(.3)), "rail", yaw=g)
-    s.cylinder((0, yc - Z(2.3), Z(26.9)), (0, yc - Z(2.5), Z(27.3)), Z(.08), "black", seg=4)
-    for sx in (-1, 1):
-        s.cylinder((sx * Z(1.9), yc + Z(1.6), Z(zp)), (sx * Z(1.9), yc + Z(1.6), Z(zp + .75)), Z(.22), "tower2", seg=6)
-    # SPS-52: antena plana grande inclinada hacia atras, con marco, pedestal y bocina (de unos 30,5 a 34,5 m)
-    s.cylinder((0, yc + Z(.6), Z(29.00)), (0, yc + Z(.6), Z(29.90)), Z(.5), "black", seg=8)
-    s.obox((0, yc + Z(.6), Z(30.10)), (Z(.8), Z(.8), Z(.25)), "black")
-    s.obox((0, yc + Z(1), Z(32.20)), (Z(3.1), Z(.5), Z(2.2)), "rad3d", pitch=-22, inset=0.06)
-    s.obox((0, yc + Z(.48), Z(32.00)), (Z(3.25), Z(.12), Z(2.35)), "black", pitch=-22)
-    s.cylinder((0, yc + Z(.4), Z(30.30)), (0, yc - Z(1.2), Z(30.90)), Z(.12), "black", seg=4)
-    s.obox((0, yc - Z(1.3), Z(31.00)), (Z(.45), Z(.3), Z(.3)), "black")
-    # mastelero detras del radar hasta unos 40,6 m, con dos vergas pequeñas, caja de guerra electronica y luz de tope
-    s.cylinder((0, yc + Z(2.3), Z(29.00)), (0, yc + Z(2.3), Z(40.60)), Z(.13), "black", seg=6)
-    s.cylinder((0, yc + Z(2.3), Z(35.10)), (0, yc + Z(1.6), Z(29.20)), Z(.06), "black", seg=3)
-    s.cylinder((-Z(1.6), yc + Z(2.3), Z(35.80)), (Z(1.6), yc + Z(2.3), Z(35.80)), Z(.07), "black", seg=4)
-    s.cylinder((-Z(.9), yc + Z(2.3), Z(36.80)), (Z(.9), yc + Z(2.3), Z(36.80)), Z(.05), "black", seg=4)
-    s.obox((0, yc + Z(2.3), Z(38.20)), (Z(.35), Z(.35), Z(.35)), "black")                                             # caja de tope
-    s.cylinder((0, yc + Z(2.3), Z(40.20)), (0, yc + Z(2.3), Z(40.70)), Z(.45), "black", seg=8)                        # cupula negra de tope (tu foto de la Baleares)
-    s.dome((0, yc + Z(2.3), Z(40.70)), Z(.45), "black", seg=8, rings=2)
-
-S0, S1, HUECO, METE, S2 = 44.0, 124.0, (80.5, 91.0), 1.3, 96.0    # HUECO: botes justo a popa de la torre (tu plano de costado y la maqueta); S2: empieza la caseta metida con pasillo; METE: la caseta de popa va 1,3 m adentro, con pasillo; S1: llega a 9,6 m del espejo (tus fotos de popa en 3/4 y desde atras)                  # casco alto (caseta de costado a costado) y hueco de los botes
-
-def casco_alto(s):
-    """Costado alto: de 44 a 114,6 m el costado del casco sube sin escalon hasta la cubierta 01 (en el mismo dibujo de
-    textura que el casco), como en las fotos; a proa queda el castillo y a popa el alcazar. Entre 87,4 y 100 m se abre el
-    hueco de los botes: el costado baja a la cubierta principal, la pared del fondo queda 2 m adentro y la cubierta 01
-    sigue por encima como techo. Mamparos de proa, del hueco y de popa, cubierta 01, portillos, puertas y escalas."""
-    def tramo(a, b, mete=0.0):
-        vs = [v for v in EST if a < v < b]; vs = [a] + vs + [b]; W = lambda w: semimanga(w) - mete
-        for sx, k in ((1, "hull_s"), (-1, "hull_p")):
-            for u, v in zip(vs, vs[1:]):
-                P = [(sx * Z(W(w)), Y(w), z) for w, z in ((u, deck(Y(u))), (v, deck(Y(v))), (v, Z(N01)), (u, Z(N01)))]
-                if mete: s.face(P, "super", (0, (Y(u) + Y(v)) / 2, Z(N01 - 1)))
-                else: s.face(P, k, (0, (Y(u) + Y(v)) / 2, Z(N01 - 1)), chart=k)
-        for u, v in zip(vs, vs[1:]):
-            s.face([(Z(W(u)), Y(u), Z(N01)), (Z(W(v)), Y(v), Z(N01)), (-Z(W(v)), Y(v), Z(N01)), (-Z(W(u)), Y(u), Z(N01))],
-                   "cub01", (0, (Y(u) + Y(v)) / 2, -100), chart="cub01")
-        for w, d in ((a, -1), (b, 1)):                                                                       # mamparos
-            P = [(Z(W(w)), Y(w), deck(Y(w))), (Z(W(w)), Y(w), Z(N01)), (-Z(W(w)), Y(w), Z(N01)), (-Z(W(w)), Y(w), deck(Y(w)))]
-            s.face(P, "super", (0, Y(w) - d * 20, Z(N01 - 1)))
-    tramo(S0, HUECO[0]); tramo(HUECO[1], S2); tramo(S2, S1, METE)
-    # hueco de los botes: pared del fondo metida 2 m, techo de la 01 por encima y vigas de los pescantes
-    a, b = HUECO
-    for sx in (1, -1):
-        x = sx * Z(semimanga(a) - 2.0)
-        s.face([(x, Y(a), deck(Y(a))), (x, Y(b), deck(Y(b))), (x, Y(b), Z(N01 - .3)), (x, Y(a), Z(N01 - .3))], "pocket", (0, Y((a + b) / 2), Z(8)))
-    s.prism(-Z(semimanga(a)), Z(semimanga(a)), Y(a), Y(b), Z(N01 - .3), Z(N01), "super", faces_kind={"top": "cub01"})
-    for sx in (1, -1):
-        for v in (a + .3, b - .3): s.cylinder((sx * Z(semimanga(v) - .15), Y(v), deck(Y(v))), (sx * Z(semimanga(v) - .15), Y(v), Z(N01 - .3)), Z(.15), "super", seg=6)
-    for sx in (-1, 1):
-        for v in [63.0, 64.5] + list(range(103, 122, 3)):                                                          # portillos (en la parte corrida solo los dos de tu foto en la mar)
-            x = sx * Z(semimanga(v) - (METE if v > S2 else 0))
-            s.cylinder((x - sx * Z(.1), Y(v), Z(N01 - 1.3)), (x + sx * Z(.06), Y(v), Z(N01 - 1.3)), Z(.2), "black", seg=8)
-        for v in (66.0, 105.0):                                                                                    # puertas
-            s.obox((sx * Z(semimanga(v) - (METE if v > S2 else 0) + .03), Y(v), Z(N01 - 1.9)), (Z(.05), Z(.45), Z(1.0)), "door")
-        # escala del alcazar a la 01 en el mamparo de popa
-        xe = sx * Z(5.0)
-        for d in (-.35, .35):
-            s.cylinder((xe + Z(d), Y(S1 + 2.4), deck(Y(S1 + 2.4))), (xe + Z(d), Y(S1 + .05), Z(N01)), Z(.04), "rail", seg=3)
-        for k in range(1, 9):
-            f = k / 9; yy = Y(S1 + 2.4) + (Y(S1 + .05) - Y(S1 + 2.4)) * f; zz = deck(Y(S1 + 2.4)) + (Z(N01) - deck(Y(S1 + 2.4))) * f
-            s.cylinder((xe - Z(.35), yy, zz), (xe + Z(.35), yy, zz), Z(.03), "rail", seg=3)
-    s.obox((0, Y(S1) + Z(.03), Z(N01 - 1.9)), (Z(.5), Z(.05), Z(1.0)), "door")                                  # puerta de popa
-
-def puente(s):
-    """Puente y estructura de detras, como en tu foto de costado (Malaga): torre del puente alta y de caras rectas
-    (44,5 a 54,6 m, techo a 18 m) con la fila de ventanas arriba, visera, alerones cerrados y puertas; en el techo,
-    barandilla, director Mk68 con su cupula sobre bastidor, radar de navegacion, palo con verga y antena de cuadro;
-    detras, caseta 02 mas estrecha (54,6 a 61,6 m) con el escudo, ventanillos y pasillo con barandilla en la 01,
-    y la cupula de comunicaciones sobre su pedestal (63,4 m)."""
-    y0, y1, b = Y(44.5), Y(54.6), Z(5.0)
-    s.prism(-b, b, y0, y1, Z(N01 - .1), Z(PUENTE), "bridge", faces_kind={"front": "bridge_front", "left": "bridge_side", "right": "bridge_side"})
-    s.prism(-b - Z(.12), b + Z(.12), y0 - Z(.12), y1, Z(PUENTE - 1.7), Z(PUENTE - 1.55), "super")                  # visera sobre las ventanas
-    s.prism(-b - Z(.08), b + Z(.08), y0 - Z(.08), y1 + Z(.08), Z(PUENTE - .15), Z(PUENTE + .05), "super")           # remate del techo
-    for sx in (-1, 1):
-        # saliente del costado, como en tus fotos de frente y de proa: bloque macizo sin ventanas que empieza justo
-        # bajo la fila de ventanas y baja unos 2 m; por detras sigue la terraza con su amurada a la misma altura
-        lo, hi = sorted((sx * b, sx * Z(6.4)))
-        s.prism(lo, hi, Y(44.8), Y(46.6), Z(PUENTE - 4.7), Z(PUENTE - 2.6), "super")
-        s.prism(lo - Z(.06), hi + Z(.06), Y(44.74), Y(46.66), Z(PUENTE - 2.67), Z(PUENTE - 2.6), "super")            # remate
-        s.obox((sx * Z(5.9), Y(45.4), Z(PUENTE - 4.85)), (Z(.2), Z(.2), Z(.15)), "dark")                              # foco bajo el saliente
-        for v, z in ((49.5, N01 + 1.05), (53.0, N01 + 1.05)):                                                      # puertas a la cubierta 01
-            s.obox((sx * (b + Z(.04)), Y(v), Z(z)), (Z(.05), Z(.45), Z(1.0)), "door")
-        for v in (46.5, 48.0, 49.5, 51.0, 52.5): s.cylinder((sx * (b - Z(.05)), Y(v), Z(N01 + 3.2)), (sx * (b + Z(.06)), Y(v), Z(N01 + 3.2)), Z(.22), "black", seg=8)   # portillos
-        s.obox((sx * (b + Z(.05)), Y(54.3), Z((N01 + PUENTE) / 2)), (Z(.05), Z(.04), Z((PUENTE - N01) / 2 - .2)), "tower2")   # bajante
-    # terraza saliente a la altura del suelo del puente: vuela sobre la planta de abajo a las dos bandas
-    zt = PUENTE - 3.6
-    s.prism(-Z(6.4), Z(6.4), Y(46.6), Y(54.4), Z(zt - .25), Z(zt), "super")                                     # suelo de la terraza, desde el aleron
-    for sx in (-1, 1):
-        lo, hi = sorted((sx * Z(6.22), sx * Z(6.4)))
-        s.prism(lo, hi, Y(46.6), Y(54.4), Z(zt), Z(zt + 1.0), "super")                                           # amurada maciza del costado
-        lo, hi = sorted((sx * b, sx * Z(6.4)))
-        s.prism(lo, hi, Y(54.22), Y(54.4), Z(zt), Z(zt + 1.0), "super")                                           # amurada de popa
-        lo, hi = sorted((sx * Z(6.18), sx * Z(6.46)))
-        s.prism(lo, hi, Y(46.55), Y(54.45), Z(zt + .93), Z(zt + 1.0), "super")                                     # remate de la amurada
-        for v in (49.0, 52.5): s.obox((sx * Z(5.9), Y(v), Z(zt - .6)), (Z(.4), Z(.06), Z(.35)), "super")             # cartelas
-    # techo del puente
-    baranda(s, [(Z(x), Y(v), Z(PUENTE + .05)) for x, v in ((4.85, 44.7), (4.85, 54.4), (-4.85, 54.4), (-4.85, 44.7), (4.85, 44.7))], .9)
-    for x in (-2.0, 2.0): s.obox((Z(x), Y(46.0), Z(PUENTE + .35)), (Z(.6), Z(.4), Z(.3)), "tower2")                   # cajas de equipos
-    s.cylinder((0, Y(47.4), Z(PUENTE)), (0, Y(47.4), Z(PUENTE + .9)), Z(.07), "mast", seg=4)                          # antena de cuadro
-    for k in range(8):
-        a0, a1 = 2 * math.pi * k / 8, 2 * math.pi * (k + 1) / 8
-        s.cylinder((0, Y(47.4) + Z(.45 * math.cos(a0)), Z(PUENTE + 1.4 + .45 * math.sin(a0))), (0, Y(47.4) + Z(.45 * math.cos(a1)), Z(PUENTE + 1.4 + .45 * math.sin(a1))), Z(.05), "mast", seg=3)
-    s.cylinder((0, Y(50.4), Z(PUENTE)), (0, Y(50.4), Z(23.5)), Z(.1), "mast", seg=6)                                   # palo con verga
-    s.cylinder((-Z(2.0), Y(50.4), Z(21.8)), (Z(2.0), Y(50.4), Z(21.8)), Z(.06), "mast", seg=4)
-    xr, yr = -Z(3.9), Y(45.4)                                                                                         # radar de navegacion en la esquina de babor (tu foto)
-    s.cylinder((xr, yr, Z(PUENTE)), (xr, yr, Z(PUENTE + 2.4)), Z(.1), "mast", seg=6)
-    s.obox((xr, yr, Z(PUENTE + 2.55)), (Z(1.3), Z(.13), Z(.13)), "dish")
-    s.obox((xr, yr, Z(PUENTE + 2.3)), (Z(.3), Z(.3), Z(.15)), "tower2")
-    s.cylinder((xr, yr - Z(.1), Z(PUENTE + 1.0)), (xr, yr - Z(.7), Z(PUENTE + 1.0)), Z(.3), "dark", seg=6)             # proyector o altavoz bajo el radar
-    # director Mk68: bastidor de cuatro patas, plataforma, cuerpo y cupula blanca
-    yc = Y(53.0)                                                                                     # entero sobre el techo (antes las patas de popa quedaban fuera del borde, en el aire)
-    for sx in (-1, 1):
-        for sy in (-1, 1): s.cylinder((sx * Z(1.0), yc + sy * Z(.8), Z(PUENTE)), (sx * Z(.7), yc + sy * Z(.6), Z(20.0)), Z(.08), "tower2", seg=4)
-    s.prism(-Z(1.1), Z(1.1), yc - Z(.9), yc + Z(.9), Z(20.0), Z(20.2), "super")
-    s.obox((0, yc, Z(20.55)), (Z(.75), Z(.75), Z(.35)), "tower2")
-    s.cylinder((0, yc, Z(20.9)), (0, yc, Z(21.6)), Z(1.25), "dish", seg=12)                                           # radomo del Mk68, grande y blanco como en tu foto
-    s.dome((0, yc, Z(21.6)), Z(1.25), "dish", seg=12, rings=3)
-    # detras del puente, como en tu foto: caseta 02 metida hacia dentro (en sombra), cubierta 02 abierta con
-    # barandilla y escalas, y encima la caseta 03 mas ancha que vuela sobre ella, con el escudo en el costado
-    b2, b3 = Z(3.6), Z(4.6)
-    s.prism(-b2, b2, y1 - Z(.1), Y(66.2), Z(N01 - .1), Z(12.5), "super")
-    s.prism(-b3, b3, y1 - Z(.1), Y(66.2), Z(12.4), Z(14.6), "super")
-    s.prism(-b3 - Z(.1), b3 + Z(.1), y1 - Z(.1), Y(66.2), Z(14.5), Z(14.7), "super")
-    for sx in (-1, 1):
-        for v in (56.0, 57.4, 60.2, 63.0): s.obox((sx * (b2 + Z(.04)), Y(v), Z(11.2)), (Z(.04), Z(.3), Z(.3)), "black")   # ventanillos de la 02
-        s.obox((sx * (b2 + Z(.04)), Y(58.8), Z(N01 + 1.05)), (Z(.05), Z(.45), Z(1.0)), "door")
-        for v, k in ((56.4, "dark"), (58.0, "badge")):                                                                     # dos distintivos, como en tus fotos
-            s.cylinder((sx * (b3 - Z(.02)), Y(v), Z(13.5)), (sx * (b3 + Z(.06)), Y(v), Z(13.5)), Z(.62), "dish", seg=10)
-            s.cylinder((sx * (b3 + Z(.02)), Y(v), Z(13.5)), (sx * (b3 + Z(.08)), Y(v), Z(13.5)), Z(.44), k, seg=10)
-        for v in (60.4, 62.0, 63.6): s.obox((sx * (b3 + Z(.04)), Y(v), Z(13.6)), (Z(.04), Z(.3), Z(.3)), "black")
-        baranda(s, [(sx * (b3 - Z(.05)), Y(54.8), Z(14.7)), (sx * (b3 - Z(.05)), Y(65.0), Z(14.7))], .9)                # techo de la 03
-        x = sx * (b2 + Z(.45))                                                                                              # escala de la 01 a la 02
-        for d in (-.35, .35):
-            s.cylinder((x + sx * Z(d), Y(59.6), Z(N01)), (x + sx * Z(d), Y(57.4), Z(12.4)), Z(.04), "rail", seg=3)
-        for k in range(1, 8):
-            f = k / 8; yy, zz = Y(59.6) + (Y(57.4) - Y(59.6)) * f, Z(N01) + (Z(12.4) - Z(N01)) * f
-            s.cylinder((x - Z(.35), yy, zz), (x + Z(.35), yy, zz), Z(.03), "rail", seg=3)
-    # cupula de comunicaciones sobre su pedestal, a popa de la caseta
-    s.cylinder((0, Y(62.6), Z(14.6)), (0, Y(62.6), Z(15.65)), Z(.35), "tower2", seg=8)                     # hasta tocar la cupula
-    s.prism(-Z(.9), Z(.9), Y(61.7), Y(63.5), Z(15.4), Z(15.6), "super")
-    s.dome((0, Y(62.6), Z(16.0)), Z(.95), "dish", seg=10, rings=3)
-    s.cylinder((0, Y(62.6), Z(16.0)), (0, Y(62.6), Z(15.6)), Z(.95), "dish", seg=10)
-
-# ----------------------------------------------------------------------------- casco por secciones (tecnica del r11)
-# Medidas de la hoja de la fase 0. Las posiciones van en metros desde la roda (s); la tabla da tambien su valor desde la popa.
-ROD_F = 6.5                                  # la roda en la flotacion queda 6,5 m a popa de su punta en cubierta (foto de Malaga)
-WL, WD = 6.8, 7.15                           # semimanga en la flotacion y en la cubierta (manga maxima publicada: 14,3 m)
-
-def roda(z):
-    """Posicion de la roda (m desde su punta) a la altura z (m): recta lanzada hasta el agua y algo menos lanzada debajo."""
-    return ROD_F * (1 - z / francobordo(0)) if z >= 0 else ROD_F + (-z) * 0.55
-
-def calado(s):
-    """Profundidad de la quilla: 4,7 m; sube en la popa hasta el canto bajo del espejo (1 m bajo el agua)."""
-    return CALADO - (CALADO - 1.0) * max(0.0, (s - 108.0) / (L - 108.0)) ** 1.6
-
-def manga(s, z):
-    """Semimanga (m) en la posicion s y la altura z: abierta arriba (abanico de proa), fina abajo en la proa, algo
-    mas estrecha en la popa; bajo el agua se cierra hacia la quilla."""
-    fb = francobordo(s)
-    if z >= 0:
-        h = min(1.0, z / fb); W = WL + (WD - WL) * h ** 1.4
-        pop = 1 - (0.10 + 0.12 * (1 - h)) * max(0.0, (s - 98.0) / (L - 98.0)) ** 1.5
-        t = (s - roda(z)) / (40.0 + 14.0 * h)
-        return W * pop * (0.0 if t <= 0 else 1.0 if t >= 1 else math.sin(t * math.pi / 2) ** (0.85 + 0.45 * (1 - h)))
-    D = calado(s)
-    if z <= -D: return 0.0
-    pop = 1 - 0.22 * max(0.0, (s - 98.0) / (L - 98.0)) ** 1.5
-    t = (s - roda(z)) / 40.0; f = 0.0 if t <= 0 else 1.0 if t >= 1 else math.sin(t * math.pi / 2) ** 1.3
-    return WL * pop * f * (0.06 + 0.94 * math.sin((z + D) / D * math.pi / 2) ** 0.45)
-
-def semimanga(s, h=None):
-    """Semimanga del casco (m) en el canto de la cubierta."""
-    return manga(s, francobordo(s))
-
-ALT = (0.0, 0.18, 0.36, 0.54, 0.7, 0.84, 0.94, 1.0)       # niveles de la obra muerta (fraccion del francobordo)
-BAJO = (1.0, 0.96, 0.86, 0.7, 0.5, 0.3, 0.12, 0.0)          # niveles de la obra viva (fraccion del calado), de la quilla arriba
-
-def seccion(sx, s0):
-    """Media seccion de la quilla a la cubierta principal. s0 es la posicion en cubierta; cada nivel arranca en su punto
-    de la roda, asi la proa sale lanzada y lisa."""
-    P = []
-    for f in BAJO:
-        D = calado(s0); z = -D * f
-        s = roda(z) + s0 * (L - roda(z)) / L if s0 < L else L
-        P.append((sx * Z(manga(s, z)), Y(s), Z(z)))
-    for h in ALT[1:]:
-        z = h * francobordo(s0); s = roda(z) + s0 * (L - roda(z)) / L if s0 < L else L
-        P.append((sx * Z(manga(s, z)), Y(s), Z(z)))
-    return P
-
-EST = sorted(set([0.0, .6, 1.3, 2.1, 3.0, 4.0, 5.2, 6.5, 8.0, 9.6, 11.4, 13.4, 15.6, 18.0, 21.0, 24.5, 28.5, 33.0, 38.0, 44.0, 50.0,
-                  58.0, 66.0, 74.0, 82.0, 87.4, 94.0, 100.0, 106.0, 110.0, 114.6, 118.0, 122.0, 126.0, 129.0, 131.5, L]))
+def z01(v): return lin(CUB01, v)
+def semimanga(v): return suave(CANTO, v)
+def roda(z): return 5.8 * (1 - z / 7.4) if z >= 0 else 5.8 - z * .55
+def popa_z(z): return L - 1.25 * max(0.0, 1 - z / 4.25) if z >= 0 else L - 1.25 + z * .3      # espejo inclinado
+def quilla(v): return CALADO - (CALADO - .9) * max(0.0, (v - 104.0) / (L - 104.0)) ** 1.5
+OBRA = (0.0, .22, .48, .75, 1.0)               # niveles de la obra muerta
+VIVA = (1.0, .93, .78, .55, .28)               # niveles de la obra viva (fraccion del calado)
+EST = sorted({0.0, .7, 1.6, 2.9, 4.4, 6.2, 8.4, 11, 14, 17.5, 21.5, 26, 31, 35.5, SA, SB, 51, 57, 62, 68.2, 70.6, HUECO[0], 78.5, HUECO[1], 91, SF[-1], SF[1], 105, 111, SP, 123, 127.5, 131, L})
+CASCO = set()
+def punto(v0, n):
+    """Punto de la seccion v0 (medida en la cubierta): n >= 0, nivel de la obra muerta; n < 0, de la viva."""
+    lleva = lambda z: roda(z) + v0 * (popa_z(z) - roda(z)) / L
+    if n >= 0:
+        fb = francobordo(v0); z = n * fb; w = suave(FLOTA, lleva(0.0)); return (0.0 if v0 == 0 else w + (semimanga(v0) - w) * n ** 1.3, lleva(0.0) + (v0 - lleva(0.0)) * n, z)
+    v = lleva(-CALADO * -n * .5); D = quilla(v); z = D * n; v = lleva(z)
+    return (0.0 if v0 == 0 else suave(FLOTA, lleva(0.0)) * (.05 + .95 * math.sin((1 + n) * math.pi / 2) ** .5), v, z)
 
 def casco(s):
-    """Casco por secciones: costados (un solo dibujo de textura por banda), cubierta principal, espejo y domo del sonar."""
-    G = {sx: [seccion(sx, m) for m in EST] for sx in (1, -1)}
-    for sx, k in ((1, "hull_s"), (-1, "hull_p")):
-        for A, B in zip(G[sx], G[sx][1:]):
-            for j in range(len(A) - 1):
-                Q = [A[j], A[j + 1], B[j + 1], B[j]]
-                if max(abs(q[0]) for q in Q) < 1e-4: continue
-                Q = [q for i, q in enumerate(Q) if math.dist(q, Q[i - 1]) > 1e-4]
-                if len(Q) < 3: continue
-                c = (0, (A[j][1] + B[j][1]) / 2 + 20, (A[j][2] + A[j + 1][2]) / 2)
-                for tri in ([Q] if len(Q) == 3 else [[Q[0], Q[1], Q[2]], [Q[0], Q[2], Q[3]]]):
-                    s.face(tri, k, c, chart=k)
-    for A, B, C, D in zip(G[1], G[1][1:], G[-1], G[-1][1:]):                                       # cubierta principal
-        Q = [A[-1], B[-1], D[-1], C[-1]]; Q = [q for i, q in enumerate(Q) if math.dist(q, Q[i - 1]) > 1e-4]
-        if len(Q) >= 3: s.face(Q, "deck", (0, (A[-1][1] + B[-1][1]) / 2, -100), chart="deck")
-    A, C = G[1][-1], G[-1][-1]                                                                        # espejo
-    for j in range(len(A) - 1):
-        Q = [A[j], A[j + 1], C[j + 1], C[j]]; Q = [q for i, q in enumerate(Q) if math.dist(q, Q[i - 1]) > 1e-4]
-        if len(Q) >= 3: s.face(Q, "transom", (0, Y_STERN - 30, Z(2)), chart="transom")
+    N = [-q for q in VIVA] + list(OBRA); G = [[punto(v, n) for n in N] for v in EST]; CASCO.clear(); CASCO.update(M((q * p[0], p[1], p[2])) for F in G for p in F for q in (1, -1))
+    for q, k in ((1, "hull_s"), (-1, "hull_p")):
+        m = lambda p: (q * p[0], p[1], p[2])
+        for A, B in zip(G, G[1:]):
+            for j in range(len(N) - 1):
+                a, b, c, d = m(A[j]), m(A[j + 1]), m(B[j + 1]), m(B[j]); e = (0, (a[1] + c[1]) / 2 + 3, (a[2] + b[2]) / 2 + (1 if a[2] < -.5 else 0))
+                cara(s, [a, b, c], k, e, k); cara(s, [a, c, d], k, e, k)
+        for A, B in zip(G, G[1:]): cara(s, [m(A[0]), m(B[0]), (0, B[0][1], B[0][2]), (0, A[0][1], A[0][2])], k, (0, A[0][1] + 2, 5), k)
+    for A, B in zip(G, G[1:]):                                                                           # cubierta principal
+        a, b = A[-1], B[-1]
+        if a[1] < SA + 1 or a[1] >= HUECO[0] - .01: cara(s, [a, b, esp(b), esp(a)], "deck", (0, a[1], -50), "deck")
+    for a, b in zip(G[-1], G[-1][1:]): cara(s, [a, b, esp(b), esp(a)], "transom", (0, L - 15, 1), "transom")
     # domo del sonar bajo el antepie: gota que asoma bajo la quilla y se funde con ella
-    for sx, k in ((1, "hull_s"), (-1, "hull_p")):
+    for q, k in ((1, "hull_s"), (-1, "hull_p")):
         R = []
-        for v in (8.0, 9.2, 11.0, 13.5, 16.5, 20.0, 24.0, 28.0):
-            u = (v - 8.0) / 20.0; r = 1.55 * math.sin(math.pi * min(1.0, u * 1.25) ** .8) if u < .8 else 1.55 * (1 - (u - .8) / .2) ** .7 * .55 + .2
-            zc, zr = -4.6, 1.9 * (0.3 + 0.7 * math.sin(math.pi * min(1.0, u * 1.15) ** .7))
-            R.append([(sx * Z(r * math.cos(a)), Y(v), Z(zc - zr * math.sin(a) * 1.05)) for a in (math.pi / 2 * q / 4 for q in range(5))] +
-                     [(sx * Z(r * math.cos(a) * .7), Y(v), Z(zc + zr * .9 * math.sin(a))) for a in (math.pi / 2 * q / 3 for q in range(1, 4))])
+        for v in (8.8, 10.5, 13.5, 17.5, 22.0, 28.0):
+            u = (v - 8.0) / 20.0; r = 1.55 * math.sin(math.pi * min(1.0, u * 1.25) ** .8) if u < .8 else 1.55 * (1 - (u - .8) / .2) ** .7 * .55 + .2; h = 1.9 * (0.3 + 0.7 * math.sin(math.pi * min(1.0, u * 1.15) ** .7))
+            zc = -4.6 + .9 * max(0.0, (v - 17.5) / 10.5); R.append([(q * r * math.cos(a), v, zc - h * math.sin(a) * 1.05) for a in (math.pi / 2, math.pi / 4, 0)] + [(q * r * math.cos(a) * .7, v, zc + h * .9 * math.sin(a)) for a in (math.pi / 4, math.pi / 2)])
         for A, B in zip(R, R[1:]):
-            for j in range(len(A) - 1):
-                Q = [A[j], A[j + 1], B[j + 1], B[j]]; c = (0, (A[j][1] + B[j][1]) / 2, Z(-4.4))
-                s.face([Q[0], Q[1], Q[2]], k, c, chart=k); s.face([Q[0], Q[2], Q[3]], k, c, chart=k)
-        tip = (0, Y(7.2), Z(-4.6)); A = R[0]
-        for a, b in zip(A, A[1:]): s.face([tip, a, b], k, (0, Y(12), Z(-4.6)), chart=k)
+            for j in range(4): cara(s, [A[j], A[j + 1], B[j + 1]], k, (0, (A[j][1] + B[j][1]) / 2, -4.4), k); cara(s, [A[j], B[j + 1], B[j]], k, (0, (A[j][1] + B[j][1]) / 2, -4.4), k)
+        for a, b in zip(R[0], R[0][1:]): cara(s, [(0, 7.2, -4.6), a, b], k, (0, 12, -4.6), k)
 
-def baranda(s, P, alto=1.0, paso=1.25):
-    """Barandilla sobre la polilinea P (puntos en unidades del modelo): candeleros y dos pasamanos."""
-    for p0, p1 in zip(P, P[1:]):
-        n = max(1, int(math.dist(p0, p1) / Z(paso)))
-        for k in range(n):                                                                                         # candeleros
-            a = [p0[i] + (p1[i] - p0[i]) * k / n for i in range(3)]
-            s.cylinder(tuple(a), (a[0], a[1], a[2] + Z(alto)), Z(.04), "rail", seg=3)
-        for f in (.5, 1.0):                                                                                        # pasamanos de una pieza por tramo
-            s.cylinder((p0[0], p0[1], p0[2] + Z(alto * f)), (p1[0], p1[1], p1[2] + Z(alto * f)), Z(.03), "rail", seg=3)
+def costado(s):
+    """Costado alto: la plancha del casco sigue hasta la cubierta 01, con el antepecho de la galeria del puente, el panel a paño
+    junto a la torre, el hueco de los botes y el pasillo de popa. Cubierta 01 y sus mamparos."""
+    vs = [v for v in EST if SA <= v <= SF[1]]; H0, H1 = HUECO
+    for q, k in ((1, "hull_s"), (-1, "hull_p")):
+        f = lambda v, z: (q * semimanga(v), v, z); C = lambda P: cara(s, P, k, (0, sum(p[1] for p in P) / len(P), 6), k)
+        for a, b in zip(vs, vs[1:]):
+            if a >= SF[q]: continue
+            if H0 <= a < H1: C([f(a, 6.32), f(b, 6.32), f(b, z01(b)), f(a, z01(a))]); continue             # dintel del hueco
+            ta, tb = (8.13, 8.05) if a < SB else (z01(a), z01(b)); C([f(a, francobordo(a)), f(b, francobordo(b)), f(b, tb), f(a, ta)])
+        C([f(68.2, z01(68.2)), f(70.6, z01(70.6)), f(70.6, 9.0), f(68.2, 9.0)])                           # panel a paño junto a la torre
+        g = lambda v, z, e=.12: (q * (semimanga(v) - e), v, z); cara(s, [g(68.2, z01(68.2)), g(70.6, z01(70.6)), g(70.6, 9.0), g(68.2, 9.0)], "super", (q * 20, 69.4, 8))
+        for v, d in ((68.2, 1), (70.6, -1)): cara(s, [g(v, z01(v)), f(v, z01(v)), f(v, 9.0), g(v, 9.0)], "super", (q * 7, v + d * 5, 8))
+        cara(s, [g(SA, z01(SA)), g(SB, z01(SB)), g(SB, 8.05), g(SA, 8.13)], "super", (q * 20, 43, 7.8)); cara(s, [f(SA, 8.13), f(SB, 8.05), g(SB, 8.05), g(SA, 8.13)], "super_top", (q * 6, 43, 0)); cara(s, [f(SB, z01(SB)), g(SB, z01(SB)), g(SB, 8.05), f(SB, 8.05)], "super", (q * 6, 40, 7.8))
+        # hueco de los botes: pared del fondo, mamparos de los extremos, techo y postes
+        w = 4.6
+        cara(s, [(q * w, H0, 4.0), (q * w, H1, 4.0), (q * w, H1, 6.5), (q * w, H0, 6.5)], "pocket", (0, 78, 5.5))
+        for v, d in ((H0, -1), (H1, 1)): cara(s, [(q * w, v, 3.9), f(v, francobordo(v)), f(v, 6.75), (q * w, v, 6.75)], "super", (q * 6, v + d * 9, 5.5))
+        cara(s, [f(H0, 6.32), f(78.5, 6.32), f(H1, 6.32), (q * w, H1, 6.32), (q * w, H0, 6.32)], "pocket", (q * 5, 78, 20))
+        for v in (75.2, 79.2, 83.5): cil(s, g(v, 4.1, .2), g(v, 6.4, .2), .12, "super", 6)
+        for a, b in ((75.2, 79.2), (79.2, 83.5)):
+            for z in (4.65, 5.15): cil(s, g(a, z, .2), g(b, z, .2), .04, "rail", 3)
+        # pasillo de popa: pared de la caseta metida y el mamparo del extremo del costado
+        E = SF[q]; W = lambda v: lin([(97, 5.0), (99.8, 4.9), (SP, 3.85)], v); u = sorted({E, 105, 111, SP})
+        cara(s, [(q * W(E), E, 4.0), f(E, francobordo(E)), f(E, z01(E)), (q * W(E), E, z01(E))], "super", (q * 6, E - 9, 5.5))
+        for a, b in zip(u, u[1:]): cara(s, [(q * W(a), a, 3.95), (q * W(b), b, 3.95), (q * W(b), b, 6.75), (q * W(a), a, 6.75)], "super", (0, (a + b) / 2, 5), "caseta_s" if q > 0 else "caseta_p")
+    R = CURVA; [cara(s, [(a[0], a[1], 4.0), (b[0], b[1], 4.0), (b[0], b[1], 6.75), (a[0], a[1], 6.75)], "super", (0, 117, 5)) for a, b in zip(R, R[1:])]     # frente curvo de popa de la caseta
+    # cubierta 01, de una pieza en el atlas
+    A = lambda q, v: q * (semimanga(v) if v <= SF[q] else lin([(97, 5.0), (99.8, 4.9), (SP, 3.85)], v)); ds = sorted(set(vs) | {105, 111, SP})
+    for a, b in zip(ds, ds[1:]):
+        x = [A(1, a) if a < SF[1] else A(1, a + .01), A(1, b), A(-1, b), A(-1, a) if a < SF[-1] else A(-1, a + .01)]
+        cara(s, [(x[0], a, z01(a)), (x[1], b, z01(b)), (x[2], b, z01(b)), (x[3], a, z01(a))], "cub01", (0, a, -50), "cub01")
+    cara(s, [(x, v, 6.75) for x, v in R], "cub01", (0, 118, -50), "cub01")
+CURVA = [(3.85, SP), (3.55, 119.5), (2.65, 120.7), (1.4, 121.3), (0, SE), (-1.4, 121.3), (-2.65, 120.7), (-3.55, 119.5), (-3.85, SP)]
+
+# ----------------------------------------------------------------------------- proa
+def mk42(s, v):
+    """Cañon Mk42 de 127/54, medido en seis fotos (torre de 4,4 x 3,8 m): aro de base, coraza de esquinas redondas con el techo abombado, frente
+    partido por una ranura entre dos mejillas, caña a 7,1 m del eje y dos capuchas (la grande a babor, con su cupula; la chica en el eje)."""
+    zd = francobordo(v); P = lambda x, d, z: (x, v + d, zd + z)
+    revolucion(s, [(zd - .25, 2.05, 2.25), (zd + .14, 2.05, 2.25)], v - .16, "dark", 18); revolucion(s, [(zd + .1, 1.7, 1.95), (zd + .76, 1.7, 1.95)], v - .16, "super", 18, 2.6)
+    coraza(s, [(zd + z, 1.9 * k, 1.85 * k) for z, k in ((.74, 1.0), (2.45, 1.0), (2.84, .94), (3.12, .79), (3.27, .52))], v + .22, .85, "gun")
+    for q, h in ((1, 2.3), (-1, 2.15)):                                                                  # mejillas
+        cil(s, P(q * 1.115, -1.575, .74), P(q * 1.115, -1.575, h), .785, "gun", 16); bola(s, P(q * 1.115, -1.575, h), .785, "gun", 16, 3)
+    caja(s, P(0, -1.62, 1.85), (.36, .06, 1.02), "black"); caja(s, P(0, -1.85, 1.98), (.27, .4, .32), "dark")
+    b = lambda d: P(0, d, 2.02 - (d + 2.4) * .072); cil(s, b(-2.1), b(-3.28), .21, "dark", 10); cil(s, b(-3.28), b(-7.1), .11, "barrel", 8)
+    cil(s, P(1.28, -.56, 2.44), P(1.28, -.56, 3.62), .57, "gun", 14); bola(s, P(1.28, -.56, 3.6), .46, "gun", 12, 3)
+    f = lambda d, z: [P(.88, -.8, z), P(1.52, -.8, z), P(1.52, d, z), P(.88, d, z)]                       # visor, con el frente inclinado arriba
+    bloque(s, f(-1.53, 3.05), f(-1.53, 3.34), "gun", None); bloque(s, f(-1.53, 3.34), f(-1.2, 3.61), "gun", "gun"); caja(s, P(1.2, -1.54, 3.17), (.24, .03, .08), "black")
+    bola(s, P(0, .54, 3.24), .37, "gun", 10, 3); caja(s, P(0, .2, 3.36), (.2, .04, .06), "black")
+    for q in (-1, 1):                                                                                    # bisagras de las dos puertas laterales
+        for z in (1.04, 1.77): caja(s, P(q * 1.91, .42, z), (.04, .13, .08), "black")
+        caja(s, P(q * 1.9, .84, 1.9), (.04, .16, .05), "black")
+    for k in range(6): cil(s, P(.5, -2.13, 1.05 + k * .34), P(.88, -2.38, 1.05 + k * .34), .03, "rail", 3)
+
+def coraza(s, perfil, v, r, kind, m=5):
+    """Cuerpo vertical de planta rectangular con esquinas en arco de radio r: perfil = [(z, semiancho, semilargo), ...]; el radio encoge con la planta."""
+    A = [[(qx, qy, math.radians(a0 + 90 * k / (m - 1))) for k in range(m)] for qx, qy, a0 in ((1, 1, 0), (-1, 1, 90), (-1, -1, 180), (1, -1, 270))]; A = sum(A, []); n = len(A); R = []
+    for z, a, b in perfil:
+        q = r * a / perfil[0][1]; R.append([(qx * (a - q) + q * math.cos(w), v + qy * (b - q) + q * math.sin(w), z) for qx, qy, w in A])
+    s.ncyl += 1
+    for P, Q in zip(R, R[1:]):
+        for k in range(n): cara(s, [P[k], P[(k + 1) % n], Q[(k + 1) % n], Q[k]], kind, (0, v, (P[k][2] + Q[k][2]) / 2), f"rev{s.ncyl}_{k}")
+    for k in range(1, n - 1): cara(s, [R[-1][0], R[-1][k], R[-1][k + 1]], kind, (0, v, R[-1][0][2] - 1))
+
+def asroc(s, v):
+    """Lanzador ASROC de ocho celdas sobre su base giratoria, apoyado en la cubierta, con la caja horizontal y mirando a proa."""
+    zd = francobordo(v); P = lambda x, d, z: (x, v + d, zd + z)
+    cil(s, P(0, 0, -.1), P(0, 0, .3), 1.65, "dark", 16)
+    b = [(1.75, -1.25), (1.75, 1.1), (-1.75, 1.1), (-1.75, -1.25)]; t = [(1.75, -.75), (1.75, .75), (-1.75, .75), (-1.75, -.75)]     # caseta de giro, con el frente en rampa
+    bloque(s, [P(x, d, .28) for x, d in b], [P(x, d, 1.25) for x, d in b], "asroc", None); bloque(s, [P(x, d, 1.25) for x, d in b], [P(x, d, 1.75) for x, d in t], "asroc", "asroc")
+    for x in (-1.05, 1.05):
+        caja(s, P(x, -1.27, .8), (.36, .04, .36), "black")
+        for k in range(3): caja(s, P(x, -1.32, .58 + k * .22), (.34, .03, .035), "asroc")
+    caja(s, P(0, -1.28, .85), (.34, .04, .34), "asroc")
+    for q in (-1, 1):                                                                                   # brazos de los muñones
+        a = [(q * 1.83, -.6, .55), (q * 1.83, .75, .55), (q * 1.83, .45, 2.75), (q * 1.83, -.05, 2.75)]; e = [(q * 2.02, y, z) for _, y, z in a]
+        bloque(s, [P(*p) for p in a], [P(*p) for p in e], "tower2", "tower2"); cil(s, P(q * 1.8, .2, 2.45), P(q * 2.1, .2, 2.45), .24, "dark", 8)
+    c, zc = .35, 2.93                                                                                    # caja: 5,4 x 3,6 x 1,95 m
+    for q in (-1, 1):
+        caja(s, P(q * .9, c, zc), (.87, 2.7, .97), "asroc")
+        for d in (-1.35, 1.3): caja(s, P(q * 1.79, c + d, zc), (.03, 1.2, .82), "asroc")
+        for d in (-1.7, .2, 1.8): caja(s, P(q * .9, c + d, zc + 1.0), (.7, .7, .04), "asroc")
+    caja(s, P(0, c, zc), (.05, 2.69, .95), "black"); caja(s, P(0, c - 2.72, zc), (1.74, .03, .94), "black")
+    for k in range(4):
+        x = -1.33 + k * .87 + (.03 if k > 1 else -.03)
+        for r in (-.48, .48): caja(s, P(x, c - 2.77, zc + r), (.39, .05, .43), "asroc"); cil(s, P(x + .12, c - 2.85, zc + r + .08), P(x + .12, c - 2.8, zc + r + .08), .09, "black", 6)
+
+def revolucion(s, perfil, v, kind, seg=20, n=2.0, x=0.0):
+    """Cuerpo vertical de planta eliptica (n = 2) o de rectangulo de esquinas redondas (n > 2): perfil = [(z, semieje x, semieje s), ...]."""
+    e = lambda c: math.copysign(abs(c) ** (2 / n), c)
+    R = [[(x + a * e(math.cos(2 * math.pi * (k + .5) / seg)), v + b * e(math.sin(2 * math.pi * (k + .5) / seg)), z) for k in range(seg)] for z, a, b in perfil]
+    s.ncyl += 1
+    for A, B in zip(R, R[1:]):
+        for k in range(seg): cara(s, [A[k], A[(k + 1) % seg], B[(k + 1) % seg], B[k]], kind, (x, v, (A[k][2] + B[k][2]) / 2), f"rev{s.ncyl}_{k}")
+    for k in range(1, seg - 1): cara(s, [R[-1][0], R[-1][k], R[-1][k + 1]], kind, (x, v, R[-1][0][2] - 1))
+
+def proa(s):
+    d = francobordo; w = lambda v, z=None: semimanga(v)
+    for q in (1, -1):
+        for v in (5.6, 14.5, 30.5):                                                                      # bitas dobles
+            x = q * (w(v) - .75)
+            for e in (-.4, .4): cil(s, (x, v + e, d(v) - .05), (x, v + e, d(v) + .5), .18, "dark", 5)
+        cil(s, (q * 1.25, 9.4, d(9.4) - .1), (q * 1.25, 9.4, d(9.4) + .65), .55, "dark", 10); caja(s, (q * 1.25, 11.2, d(11.2) + .3), (.4, .8, .35), "dark")     # molinetes y sus motores
+        for v in (2.6, 9.0, 24.5):                                                                         # guias de amarre en la regala
+            caja(s, (q * (w(v) - .2), v, d(v) + .2), (.1, .3, .22), "dark")
+        for v in (17.0, 28.8, 36.5): x = q * (w(v) - 1.3); cil(s, (x, v, d(v) - .05), (x, v, d(v) + .5), .13, "tower2", 5); cil(s, (x, v, d(v) + .5), (x, v, d(v) + .68), .3, "tower2", 8)    # respiraderos de seta
+        caja(s, (q * 2.4, 30.0, d(30) + .35), (.5, .4, .4), "tower2")
+        # ancla estibada en la amura: bloque de las uñas, ranura y caña, lobulo de la corona y boca del escoben, como en las fotos
+        v, zc, f = 4.75, d(4.75) - .85, 1.0; nx = lambda vv, z: xcasco(vv, z); r = 24
+        def P(dy, dz, o=0.0):
+            a = math.radians(r); vv, z = v + dy * math.cos(a) - dz * math.sin(a), zc + dy * math.sin(a) + dz * math.cos(a); return (q * (nx(vv, z) + o), vv, z)
+        caja(s, P(.1, .35, .12), (.24, .95, .52), "anchor", yaw=q * -22, pitch=r, inset=.12); caja(s, P(.15, .42, .36), (.05, .72, .05), "dark", yaw=q * -22, pitch=r)
+        cil(s, P(-.3, -.62, -.2), P(-.3, -.62, .34), .68, "anchor", 14)
+        cil(s, (q * (w(7.0) - .5), 7.0, d(7.0) + .05), (q * 1.25, 9.0, d(9) + .3), .1, "black", 4)          # cadena
+        baranda(s, [(q * max(0.0, w(v) - .2), v, d(v)) for v in (.8, 3, 6, 10, 15, 20, 26, 32, 39.2)], 1.0)
+    cil(s, (0, .7, d(0) - .05), (0, .5, d(0) + 5.0), .05, "antenna", 4); [cil(s, (q * .75, 2.9, d(3)), (0, .55, d(0) + 2.6), .035, "antenna", 3) for q in (-1, 1)]     # asta de proa
+    caja(s, (0, 3.4, d(3.4) + .2), (.28, .28, .25), "dark"); caja(s, (0, 16.6, d(16.6) + .05), (.45, .45, .08), "dark"); mk42(s, 21.35); asroc(s, 34.3)
+def xcasco(v, z):
+    """Semimanga del casco en la posicion real (v, z) de la obra muerta, para apoyar piezas en el costado."""
+    n = max(0.0, min(1.0, z / francobordo(v))); a, b = 0.0, L
+    for _ in range(40):
+        c = (a + b) / 2
+        if punto(c, n)[1] < v: a = c
+        else: b = c
+    return punto((a + b) / 2, n)[0]
+
+# ----------------------------------------------------------------------------- puente
+Z2, ZR, ZW, ZT = 11.05, 9.3, 11.87, 14.15      # techo de la caseta de proa; cubierta 02 de la torre; canto del aleron; canto del antepecho del puente
+def puente(s):
+    """Frente plano con chaflanes hasta el castillo, galeria abierta con barandilla, alerones cerrados y, encima, la fila de ventanas
+    y el antepecho alto; detras, la caseta del director Mk68 y la caseta 02 con las balsas y el radomo."""
+    F, G = 39.35, 40.15; c = (0, 43, 9); zd = francobordo(F)                                            # frente y fin del chaflan
+    P = [(4.2, F), (5.25, G), (5.25, 44.9)]; T = lambda z, e=0.0: [(x + (e if x > 0 else -e), v - (e if v < 44 else 0), z) for x, v in sim(P)]
+    bloque(s, T(zd - .1), T(8.13), "super", None); bloque(s, T(8.13), T(10.3), ["super", "sombra", "super", "sombra", "super", "super"], None); bloque(s, T(10.3), T(ZW), "super", None); bloque(s, T(ZW), T(12.72), ["ventanas", "ventanas", "super", "ventanas", "ventanas", "ventanas"], None)
+    bloque(s, T(12.72), T(12.86, .16), "super", None); bloque(s, T(12.86, .16), T(13.1, .16), "super", "super_top"); antepecho = [(x, v) for x, v, _ in T(0, .16)]
+    A = antepecho[2:] + antepecho[:2] if False else [antepecho[2], antepecho[1], antepecho[0], antepecho[5], antepecho[4], antepecho[3]]
+    for a, b in zip(A, A[1:]):                                                                            # antepecho alto del puente descubierto: cara de fuera, de dentro y canto
+        i = lambda p: (p[0] * .965, p[1] + (.18 if p[1] < 44 else 0)); cara(s, [(*a, 13.1), (*b, 13.1), (*b, ZT), (*a, ZT)], "super", (0, 43, 13.5)); cara(s, [(*i(a), 13.1), (*i(b), 13.1), (*i(b), ZT), (*i(a), ZT)], "super", ((a[0] + b[0]) * 5, (a[1] + b[1]) / 2 * 10 - 9 * 43, 13.5)); cara(s, [(*a, ZT), (*b, ZT), (*i(b), ZT), (*i(a), ZT)], "super_top", (0, 43, 0))
+    for q in (1, -1):
+        m = lambda x, v, z: (q * x, v, z); W = 6.45
+        # frente del costado alto, a los lados del frente plano, con la pantalla de la galeria y su montante inclinado
+        cara(s, [m(4.2, F, zd), m(4.2, F, 8.13), m(semimanga(SA), SA, 8.13), m(semimanga(SA), SA, francobordo(SA))], "super", (0, 60, 7)); cara(s, [m(4.75, 39.6, 8.13), m(5.8, 39.85, 8.13), m(5.6, 39.82, 9.4), m(4.75, 39.6, 9.4)], "super", (0, 60, 9)); cara(s, [m(4.75, 39.67, 8.13), m(5.8, 39.92, 8.13), m(5.6, 39.89, 9.4), m(4.75, 39.67, 9.4)], "super", (0, 0, 9))
+        cara(s, [m(4.15, F + .05, 7.66), m(semimanga(SA) - .05, SA, 7.66), m(5.2, 40.3, 7.66)], "cub01", m(5, 40, 0))
+        cil(s, m(6.05, SA + .1, 8.1), m(5.85, SA + .25, 10.3), .08, "super", 5); caja(s, m(5.35, 39.72, 6.35), (.36, .06, .85), "door", yaw=q * 18)
+        # aleron: caja cerrada por fuera, abierta por arriba, con el suelo a 10,25 m
+        f = [m(5.2, G - .1, 10.25), m(6.05, G + .1, 10.25), m(W + .1, 46.6, 10.25), m(5.2, 46.6, 10.25)]; t = [(p[0], p[1], ZW) for p in f]; e = m(5.9, 43, 11)
+        for i in (0, 1, 2): cara(s, [f[i], f[i + 1], t[i + 1], t[i]], "super", e)
+        cara(s, f, "super", m(5.9, 43, 12)); g = [m(5.2, G + .05, 0), m(5.9, G + .25, 0), m(W - .05, 46.45, 0), m(5.2, 46.45, 0)]
+        for i in (0, 1, 2): p, r = g[i], g[i + 1]; cara(s, [(p[0], p[1], 10.6), (r[0], r[1], 10.6), (r[0], r[1], ZW), (p[0], p[1], ZW)], "super", ((p[0] + r[0]) / 2 * (4 if i == 1 else 1), (p[1] + r[1]) / 2 + (0 if i == 1 else -5 if i == 0 else 5), 11)); cara(s, [t[i], t[i + 1], (r[0], r[1], ZW), (p[0], p[1], ZW)], "super_top", m(5.9, 43, 0))
+        cara(s, [(p[0], p[1], 10.6) for p in g], "deck01", m(5.9, 43, 0)); caja(s, m(5.65, G + .0, 11.55), (.42, .2, .24), "super")
+        cil(s, m(6.1, 41.9, 11.1), m(6.28, 41.92, 11.1), .52, "dish", 14); cil(s, m(6.1, 41.9, 11.1), m(6.31, 41.92, 11.1), .36, "badge", 12)      # escudo del barco
+        for v in (42.2, 44.5): cil(s, m(semimanga(v) - .05, v, 7.45), m(semimanga(v) + .07, v, 7.45), .3, "super", 10)                                      # tapas redondas
+        baranda(s, [m(6.0, 40.2, 8.05), m(6.42, SB - .1, 8.0)], 1.0, 1.9); escala(s, m(5.75, 45.6, 7.6), m(5.75, 43.7, 10.25), .6)
+        caja(s, m(5.28, 42.4, 8.75), (.05, .42, .95), "door"); caja(s, m(5.28, 44.55, 12.3), (.05, .3, .5), "door")
+        # techo del puente, por detras del antepecho
+        baranda(s, [m(5.1, 45.1, 12.85), m(5.1, 46.2, 12.85)], 1.0)
+        caja(s, m(3.6, 41.0, 13.55), (.35, .3, .45), "tower2")
+    caja(s, (2.55, F - .03, 6.15), (.48, .05, .95), "door"); caja(s, (1.1, F - .04, 6.9), (.45, .05, .6), "tower2"); caja(s, (1.35, F - .3, 13.35), (.38, .2, .26), "tower2")     # puerta, registro y caja del frente
+    for x in (-3.27, -2.33, -1.4, -.47, .47, 1.4, 2.33, 3.27): caja(s, (x, F - .06, 12.3), (.04, .06, .5), "super")                      # montantes entre ventanas
+    cil(s, (-.4, F + .3, ZT), (-.4, F + .3, ZT + .4), .05, "mast", 4); [cil(s, (-.4, F + .3 + .42 * math.cos(a), ZT + .8 + .42 * math.sin(a)), (-.4, F + .3 + .42 * math.cos(b), ZT + .8 + .42 * math.sin(b)), .05, "mast", 3) for a, b in ((2 * math.pi * k / 8, 2 * math.pi * (k + 1) / 8) for k in range(8))]    # antena de cuadro
+    # palo del puente, radar de navegacion y proyectores
+    cil(s, (0, 41.4, 13.0), (0, 41.4, 19.1), .09, "tower2", 6); cil(s, (0, 43.4, 13.0), (0, 41.5, 16.4), .08, "tower2", 5); caja(s, (0, 41.4, 17.0), (.75, .06, .06), "tower2"); caja(s, (0, 41.4, 19.1), (.22, .22, .13), "dark"); caja(s, (0, 41.4, 16.4), (.4, .3, .05), "tower2")
+    cil(s, (-2.6, 42.3, 13.0), (-2.6, 42.3, 15.9), .15, "tower2", 8); cil(s, (-2.6, 42.3, 15.2), (-2.6, 42.3, 15.32), .55, "tower2", 10); caja(s, (-2.6, 42.3, 16.2), (.28, .28, .34), "tower2"); caja(s, (-2.6, 42.3, 16.65), (1.25, .13, .1), "dish", yaw=20)
+    for x, v in ((-3.4, 40.6), (2.9, 41.6)): cil(s, (x, v, 13.0), (x, v, 14.3), .1, "tower2", 6); cil(s, (x, v - .35, 14.5), (x, v + .4, 14.6), .36, "tower2", 10); cil(s, (x, v - .4, 14.49), (x, v - .35, 14.5), .3, "dark", 10)
+    prisma(s, -4.6, 4.6, 44.8, 46.4, Z2 - .1, 12.85, "super")
+    # caseta del director, con los costados en talud, y el Mk68
+    b = sim([(1.6, 45.2), (2.9, 46.3), (2.9, 49.6), (2.2, 50.4)]); t = sim([(1.5, 45.4), (2.6, 46.4), (2.6, 49.0), (2.0, 49.7)])
+    planta_t = lambda P, z: [(x, v, z) for x, v in P]; bloque(s, planta_t(b, Z2 - .05), planta_t(t, 13.65), "super", "super_top"); prisma(s, -3.4, 3.4, 49.2, 51.2, Z2 - .05, 13.0, "super")
+    for q in (-1, 1): caja(s, (q * 2.8, 48.0, 12.15), (.1, .42, .9), "door"); escala(s, (q * 3.4, 46.9, Z2), (q * 2.75, 46.9, 13.6), .6, 1)
+    baranda(s, [(x, v, 13.65) for x, v in ((-1.4, 45.55), (-2.45, 46.45), (-2.45, 48.9), (-1.9, 49.55), (1.9, 49.55), (2.45, 48.9), (2.45, 46.45), (1.4, 45.55), (-1.4, 45.55))], .95, 1.6); mk68(s, 47.0)
+    # caseta 02 (hasta 57,3 m) y su techo; detras, la 02 de la torre
+    planta(s, sim([(5.25, 44.7), (5.85, 45.95), (5.85, 57.3)]), 7.0, Z2, "super", "deck01", ["super"] * 5 + ["super"])
+    for q in (1, -1):
+        m = lambda x, v, z: (q * x, v, z); x = 5.85
+        for v in (47.4, 53.9, 55.4, 56.7): balsa(s, m(6.15, v, 11.5), q)
+        baranda(s, [m(5.7, 46.2, Z2), m(5.7, 48.6, Z2), m(5.7, 53.0, Z2), m(5.7, 57.1, Z2)], 1.0); baranda(s, [m(5.7, 57.1, Z2), m(2.0, 57.1, Z2)], 1.0)
+        for v in (48.3, 57.0 - .5): caja(s, m(x + .03, v, z01(v) + 1.0), (.05, .42, .95), "door")
+        for v, z, a, h in ((50.2, 9.0, .4, .3), (52.0, 8.7, .25, .25), (53.4, 9.4, .3, .22), (54.6, 8.6, .22, .3)): caja(s, m(x + .06, v, z), (.08, a, h), "tower2")
+        cil(s, m(x + .12, 46.9, 7.5), m(x + .12, 46.9, 10.9), .1, "super", 6); cil(s, m(x + .12, 51.2, 7.4), m(x + .12, 51.2, 10.0), .13, "super", 6); caja(s, m(x + .3, 50.6, 10.5), (.32, .5, .45), "super")
+        cil(s, m(semimanga(56.2) + .02, 56.2, .6), m(semimanga(56.2) + .02, 56.2, 7.2), .1, "super", 6)                                                          # tubo vertical del costado
+        cil(s, m(x + .35, 49.6, 7.6), m(x + .35, 49.0, 7.6), .22, "tower2", 8); cil(s, m(4.6, 54.0, Z2), m(4.7, 54.2, 17.8), .05, "antenna", 3)
+    cil(s, (.3, 54.9, Z2 - .05), (.3, 54.9, 13.2), .16, "tower2", 8); revolucion(s, [(13.15, .35, .35), (13.4, .58, .58), (13.95, .7, .7), (14.4, .6, .6), (14.65, .32, .32)], 54.9, "dish", 10, 2.0, .3)   # radomo de comunicaciones
+    for x, v, a, b_, h in ((-3.4, 52.6, .7, .5, .55), (3.2, 53.2, .5, .7, .5), (-1.4, 56.3, .9, .4, .4), (2.4, 56.2, .5, .5, .7)): caja(s, (x, v, Z2 + h), (a, b_, h), "tower2")
+
+def balsa(s, c, q):
+    """Balsa salvavidas en su soporte de tubos, volada sobre el borde de la caseta."""
+    cil(s, (c[0], c[1] - .62, c[2]), (c[0], c[1] + .62, c[2]), .34, "raft", 8)
+    for e in (-.42, .42): cil(s, (c[0] - q * .5, c[1] + e, c[2] - .75), (c[0] + q * .35, c[1] + e, c[2] - .28), .05, "rail", 3)
+
+def mk68(s, v):
+    """Director Mk68 del cañon: pedestal, cuerpo de cajon con las dos orejas y el plato del SPG-53 encima, sobre su bastidor."""
+    z = 13.65; cil(s, (0, v + .1, z), (0, v + .1, z + .55), 1.15, "tower2", 14)
+    a = [(.7, v - 1.2), (1.15, v - .7), (1.15, v + 1.0), (.8, v + 1.35)]; b = [(.6, v - .95), (1.05, v - .55), (1.05, v + .9), (.7, v + 1.2)]
+    bloque(s, [(x, y, z + .5) for x, y in sim([(p[0] * .82, p[1]) for p in a])], [(x, y, z + 1.1) for x, y in sim(a)], "tower2", None); bloque(s, [(x, y, z + 1.1) for x, y in sim(a)], [(x, y, z + 2.1) for x, y in sim(a)], "tower2", None); bloque(s, [(x, y, z + 2.1) for x, y in sim(a)], [(x, y, z + 2.45) for x, y in sim(b)], "tower2", "tower2")
+    for q in (-1, 1): cil(s, (q * 1.1, v - .2, z + 1.65), (q * 1.55, v - .2, z + 1.65), .3, "tower2", 8); caja(s, (q * 1.2, v + .7, z + 1.5), (.1, .3, .4), "tower2"); cil(s, (q * .55, v + .5, z + 2.4), (q * .25, v - .05, z + 3.5), .07, "tower2", 4); cil(s, (q * .55, v - .5, z + 2.4), (q * .25, v - .2, z + 3.4), .06, "tower2", 4)
+    caja(s, (0, v + .25, z + 3.7), (.34, .5, .26), "tower2"); disco(s, (0, v - .55, z + 3.75), .85, (0, -1, .1), "dish", .4, 14); cil(s, (0, v - .45, z + 3.75), (0, v - 1.0, z + 3.8), .05, "dark", 4)
+
+# ----------------------------------------------------------------------------- torre y palo
+VT = 65.4                                       # eje de la torre
+def cub02(s):
+    """Cubierta 02 de la torre: caseta estrecha con pasillo a las dos bandas y el vuelo de la cubierta hasta el costado."""
+    planta(s, sim([(5.35, 57.2), (5.35, 71.6)]), 6.85, ZR - .06, "super")
+    P = [(0, 57.3), (5.35, 57.3), (5.35, 61.8), (7.02, 68.2), (7.05, 71.9), (0, 71.9)]
+    for q in (1, -1):
+        m = lambda x, v, z: (q * x, v, z)
+        cara(s, [m(x, v, ZR) for x, v in P], "deck01", (0, 65, 0), "cub02_s" if q > 0 else "cub02_p")
+        for a, b in zip(P[2:], P[3:]): cara(s, [m(*a, ZR - .3), m(*b, ZR - .3), m(*b, ZR), m(*a, ZR)], "super", m(3, 66, 9))
+        cara(s, [m(x, v, ZR - .3) for x, v in P[2:5] + [(5.35, 71.9)]], "pocket", m(6, 68, 20)); caja(s, m(5.38, 63.6, 8.05), (.05, .42, .9), "door"); caja(s, m(5.38, 62.2, 8.2), (.05, .3, .5), "black"); caja(s, m(5.38, 66.3, 8.3), (.06, .5, .5), "tower2")
+        escala(s, m(5.45, 60.9, 7.2), m(5.45, 60.9, ZR), .5, 1); baranda(s, [m(5.25, 57.6, ZR), m(5.25, 61.8, ZR), m(6.6, 67.2, ZR)], 1.0)
+        baranda(s, [m(semimanga(v) - .15, v, z01(v)) for v in (46.2, 51, 57, 62, 68.0)], 1.0)
+        escala(s, m(4.6, 74.6, 6.8), m(4.6, 72.0, ZR), .6)
+        meroka(s, q * 5.25, 69.95, q)
+        caja(s, m(3.6, 58.6, ZR + .7), (.9, .6, .7), "tower2"); caja(s, m(2.2, 60.4, ZR + .45), (.5, .7, .45), "tower2"); cil(s, m(3.9, 60.9, ZR), m(3.9, 60.9, ZR + 1.0), .28, "tower2", 8)
+    cara(s, [(5.35, 71.6, 6.85), (-5.35, 71.6, 6.85), (-5.35, 71.6, ZR - .06), (5.35, 71.6, ZR - .06)], "super", (0, 60, 8))
+
+def meroka(s, x, v, q):
+    """Montaje Meroka de 20 mm: plataforma redonda con barandilla, pedestal, torre redondeada con la faja oscura de la boca, los tubos,
+    y encima el plato del radar y la mira. Estibado hacia popa, algo abierto hacia fuera."""
+    z = ZR; g = math.radians(18) * q; ca, sa = math.cos(g), math.sin(g); P = lambda a, b, h: (x + a * ca + b * sa, v - a * sa + b * ca, z + h)      # b: hacia la boca (popa)
+    A = anillo((x, v), 1.95, 1.95, 12); planta(s, A, z + .42, z + .58, "tower2", "deck01"); cil(s, (x, v, z - .02), (x, v, z + .45), 1.35, "super", 10); baranda(s, [(a, b, z + .58) for a, b in A + A[:1]], .95, 3.0)
+    cil(s, (x, v, z + .55), (x, v, z + 1.8), 1.08, "gun", 14)
+    pf = [(-1.15, 1.78), (-1.3, 2.1), (-1.22, 2.65), (-.9, 3.05), (-.4, 3.2), (.45, 3.2), (.95, 3.02), (1.25, 2.6), (1.3, 2.1), (1.1, 1.78)]          # perfil (b, h)
+    for e in (-1, 1):
+        for (a0, k0), (a1, k1) in (((.3, 1.0), (1.05, 1.0)), ((1.05, 1.0), (1.25, .84))):                    # cuerpo y canto rebajado de fuera
+            F = lambda a, k, b, h: P(e * a, b * k, 2.45 + (h - 2.45) * k)
+            for (b0, h0), (b1, h1) in zip(pf, pf[1:] + pf[:1]): cara(s, [F(a0, k0, b0, h0), F(a1, k1, b0, h0), F(a1, k1, b1, h1), F(a0, k0, b1, h1)], "gun", P(e * .6, 0, 2.45))
+        cara(s, [P(e * 1.25, b * .84, 2.45 + (h - 2.45) * .84) for b, h in pf], "gun", P(0, 0, 2.45)); cara(s, [P(e * .3, b, h) for b, h in pf], "black", P(e * .6, 0, 2.45))
+    for (b0, h0), (b1, h1) in zip(pf, pf[1:]): cara(s, [P(q_, b * .93, 2.45 + (h - 2.45) * .93) for q_, b, h in ((-.3, b0, h0), (.3, b0, h0), (.3, b1, h1), (-.3, b1, h1))], "black", P(0, 0, 2.45))
+    cil(s, P(0, 1.0, 2.25), P(0, 2.95, 2.4), .19, "barrel", 8); cil(s, P(0, 1.1, 2.26), P(0, 1.5, 2.29), .26, "dark", 8)
+    cil(s, P(-.2, -.1, 3.1), P(-.2, -.1, 3.75), .16, "tower2", 6); disco(s, P(-.2, .35, 3.95), .42, (sa * .97, ca * .97, .22), "dish", .22, 10); caja(s, P(-.2, 0, 3.9), (.2, .3, .16), "tower2", yaw=-math.degrees(g)); cil(s, P(.45, -.35, 3.1), P(.45, -.35, 3.4), .1, "tower2", 5); caja(s, P(.45, -.25, 3.6), (.24, .3, .22), "gun", yaw=-math.degrees(g))
+
+TR = [(ZR - .05, 2.92, 3.36), (11.5, 2.75, 3.24), (14.2, 2.55, 3.04), (17.1, 2.4, 2.92)]       # tronco: (z, semieje x, semieje s)
+def mack(s):
+    """Torre unica: tronco ancho que se afina hacia arriba con su contrafuerte a popa, pasillo, bloque alto de doce caras, remate negro
+    con las dos salidas de humos abiertas hacia las bandas, celosia, plataforma del SPS-52, mastelero y vergas."""
+    revolucion(s, TR, VT, "tower", 20, 2.15); r = lambda z: tuple(lin([(t[0], t[i]) for t in TR], z) for i in (1, 2))
+    C = [(17.12, 68.5, .8), (14.2, 68.55, 1.0), (12.8, 68.7, 1.15), (11.6, 69.0, 1.3), (10.4, 69.45, 1.5), (ZR - .02, 70.05, 1.75)]      # contrafuerte de popa: (z, s, media anchura); recto arriba y abierto en curva hacia la base
+    for (z0, v0, w0), (z1, v1, w1) in zip(C, C[1:]):
+        cara(s, [(-w0, v0, z0), (w0, v0, z0), (w1, v1, z1), (-w1, v1, z1)], "tower", (0, 65, z1), "contrafuerte")
+        for q in (1, -1): cara(s, [(q * w0, v0, z0), (q * (w0 + .55), 67.6, z0), (q * (w1 + .55), 67.6, z1), (q * w1, v1, z1)], "tower", (0, 66, z1), f"contrafuerte{q}")
+    for q in (1, -1):
+        m = lambda x, v, z: (q * x, v, z)
+        for v in (62.95, 63.5, 64.05): caja(s, m(r(12)[0] * (.62 if v < 63.2 else .8 if v < 63.8 else .92) + .03, v, 12.1), (.12, .17, .75), "black", yaw=q * (38 if v < 63.2 else 27 if v < 63.8 else 17))   # rejillas altas de proa
+        caja(s, m(r(10.3)[0] - .02, 65.9, 10.25), (.1, .42, .92), "door"); caja(s, m(r(10.4)[0] * .9, 63.9, 10.6), (.12, .28, .3), "black", yaw=q * 20)
+        for z in (11.45, 15.6): caja(s, m(r(z)[0] + .1, 66.8, z), (.12, .14, .12), "tower2")
+        cil(s, m(r(10)[0] * .72 + .1, 67.75, 9.6), m(r(16)[0] * .72 + .1, 67.5, 17.1), .07, "tower2", 4)      # bajante
+    escala(s, (-1.15, VT - 3.3, ZR), (-1.0, VT - 2.95, 17.2), .5)
+    caja(s, (.4, 61.4, 15.05), (.85, .75, .06), "tower2"); cil(s, (.4, 62.2, 14.2), (.4, 61.2, 15.0), .07, "tower2", 4); cil(s, (.4, 61.3, 15.1), (.4, 61.3, 15.5), .1, "tower2", 5); cil(s, (.4, 61.05, 15.75), (.4, 61.55, 15.75), .26, "dark", 8)    # repisa del proyector de señales
+    baranda(s, [(1.2, 62.1, 15.1), (1.2, 60.7, 15.1), (-.4, 60.7, 15.1), (-.4, 62.1, 15.1)], .9)
+    # pasillo y bloque alto
+    A = anillo((0, 65.2), 4.1, 3.98, 12); planta(s, A, 17.15, 17.35, "tower2", "deck01"); cara(s, [(x, v, 17.15) for x, v in A], "tower2", (0, 65, 30)); baranda(s, [(x * .985, 65.2 + (v - 65.2) * .985, 17.35) for x, v in A + A[:1]], .9, 3.0)
+    for k in range(8): a = 2 * math.pi * (k + .5) / 8; cil(s, (2.4 * math.cos(a), VT + 2.8 * math.sin(a), 16.1), (3.8 * math.cos(a), 65.2 + 3.7 * math.sin(a), 17.17), .06, "tower2", 4)
+    B = anillo((0, 65.35), 3.62, 3.55, 12); planta(s, B, 17.3, 20.45, "tower2", "black")
+    for q in (1, -1):
+        m = lambda x, v, z: (q * x, v, z)
+        for x, v, y in ((3.38, 63.7, 28), (3.38, 67.0, -28), (2.1, 62.0, 62), (2.1, 68.75, -62)): caja(s, m(x * 1.02, v, 18.95), (.1, .16, 1.05), "tower2", yaw=q * y); caja(s, m(x * .99, v, 17.8), (.2, .16, .14), "tower2", yaw=q * y)         # antenas verticales
+        caja(s, m(3.68, 65.6, 18.6), (.22, .42, .36), "tower2"); caja(s, m(3.62, 64.4, 18.4), (.06, .32, .8), "door"); caja(s, m(3.9, 65.6, 18.95), (.16, .5, .06), "tower2")
+        # salidas de humos: dos bocas negras en cuña, abiertas hacia las bandas
+        b = [m(.35, 62.35, 20.45), m(3.05, 62.55, 20.45), m(3.35, 66.9, 20.45), m(.35, 67.7, 20.45)]; t = [m(2.0, 63.2, 22.25), m(4.35, 63.5, 22.2), m(4.35, 66.5, 22.2), m(2.0, 66.7, 22.25)]
+        bloque(s, b, t, "black", None); i = m(3.0, 65, 21.8); o = [tuple(p[k] + (i[k] - p[k]) * (.12 if k < 2 else 0) for k in range(3)) for p in t]; f = [(p[0] - q * .35, p[1], 21.5) for p in o]
+        for k in range(4): j = (k + 1) % 4; cara(s, [t[k], t[j], o[j], o[k]], "black", (q * 3.0, 65, 0)); cara(s, [o[k], o[j], f[j], f[k]], "hollin", tuple(3 * (o[k][n] + o[j][n]) - 5 * i[n] for n in range(3)))
+        cara(s, f, "hollin", (q * 3.0, 65, 0))
+        cil(s, m(.9, 66.8, 20.4), m(.95, 67.1, 25.1), .14, "black", 5); cil(s, m(1.25, 69.0, 19.9), m(.95, 68.8, 25.1), .15, "black", 5)                     # patas de la celosia
+        for z0, z1 in ((20.6, 22.0), (22.0, 23.5), (23.5, 25.0)): cil(s, m(.92, 66.95, z0), m(1.05, 68.85, z1), .06, "black", 3); cil(s, m(1.1, 68.9, z0), m(.93, 67.0, z1), .06, "black", 3)
+        for z in (21.9, 23.45): cil(s, m(.95, 67.0, z), m(1.0, 71.0 if z > 23 else 70.0, z), .06, "black", 4)
+        cil(s, m(1.15, 69.0, 19.8), m(1.4, 72.4, 25.1), .1, "black", 4); cil(s, m(1.0, 68.85, 23.0), m(1.3, 70.6, 25.1), .06, "black", 3); cil(s, m(.95, 67.0, 23.2), m(1.3, 64.2, 25.1), .08, "black", 4); cil(s, m(1.0, 71.0, 23.45), m(1.0, 68.8, 21.9), .05, "black", 3)
+        cil(s, m(3.0, 67.3, 20.75), m(5.7, 67.5, 20.65), .12, "black", 5)                                      # vergas cortas de popa
+        cil(s, m(1.3, 62.6, 22.0), m(1.3, 59.95, 21.95), .1, "black", 4); cil(s, m(1.3, 62.3, 20.5), m(1.3, 60.1, 21.9), .08, "black", 4); cil(s, m(1.3, 60.1, 21.9), m(3.6, 62.9, 21.2), .06, "black", 3)
+        cil(s, m(6.35, 59.9, 21.95), m(6.35, 59.9, 21.3), .1, "black", 5)
+        for x, h in ((2.0, 1.0), (4.4, 1.5)): cil(s, m(x, 59.9, 21.9), m(x, 59.9, 21.95 + h), .05, "black", 3)
+        cil(s, m(5.9, 59.9, 21.9), m(4.9, 57.2, 11.0), .025, "black", 3); cil(s, m(3.0, 59.9, 21.9), m(3.4, 57.2, 11.0), .025, "black", 3)                         # drizas
+    for a, z in ((-1, 21.4), (1, 22.7)): cil(s, (-.95, 67.0, z), (.95, 67.05, z + 1.3), .06, "black", 3); cil(s, (1.05, 68.85, z), (-1.05, 68.85, z + 1.3), .06, "black", 3)
+    cil(s, (-6.4, 59.9, 21.95), (6.4, 59.9, 21.95), .13, "black", 6); prisma(s, -1.4, 1.4, 60.0, 62.8, 21.95, 22.03, "black", bottom=True)
+    # radar de superficie: rejilla curva clara sobre su pedestal, a proa del remate
+    prisma(s, -1.3, 1.3, 62.3, 64.3, 22.2, 22.3, "black", bottom=True); baranda(s, [(x, v, 22.3) for x, v in ((1.2, 64.2), (1.2, 62.4), (-1.2, 62.4), (-1.2, 64.2))], .8, 1.4); cil(s, (0, 63.3, 20.4), (0, 63.3, 23.5), .16, "black", 6)
+    for k, g in enumerate((26, 9, -9, -26)): caja(s, ((k - 1.5) * .66, 63.0 + .16 * (abs(k - 1.5) - .5), 24.1), (.34, .05, .5), "rejilla", yaw=g, pitch=-12)
+    cil(s, (0, 63.3, 23.6), (0, 62.5, 23.7), .05, "black", 3); caja(s, (0, 62.4, 23.75), (.16, .1, .12), "dark")
+    # plataforma del radar principal
+    z = 25.25; prisma(s, -1.6, 1.6, 63.7, 72.6, z - .16, z, "black", bottom=True); baranda(s, [(x, v, z) for x, v in ((1.5, 72.4), (1.5, 68), (1.5, 63.8), (-1.5, 63.8), (-1.5, 68), (-1.5, 72.4), (1.5, 72.4))], .95, 1.9)
+    for f in s.faces:
+        if f["kind"] == "rail" and f["pts"][0][2] > 21 * K: f["kind"] = "black"
+    caja(s, (.9, 70.2, z + .7), (.3, .3, .7), "black"); cil(s, (-1.1, 64.6, z), (-1.1, 64.6, z + 1.2), .05, "black", 4); caja(s, (-1.1, 64.6, z + 1.4), (.24, .24, .24), "tower2")
+    # SPS-52: antena plana grande, inclinada hacia atras, con sus aletas de los cantos
+    cil(s, (0, 67.8, z), (0, 67.8, 27.0), .55, "black", 10); cil(s, (0, 67.8, 27.0), (0, 67.85, 28.6), .34, "black", 8); caja(s, (0, 67.8, 27.1), (.8, .7, .2), "black")
+    caja(s, (0, 67.75, 29.35), (2.45, .3, 1.72), "rad3d", pitch=-18); caja(s, (0, 67.42, 29.46), (2.37, .06, 1.64), "rad3d", pitch=-18)
+    for q in (-1, 1): caja(s, (q * 2.47, 67.6, 29.4), (.06, .6, 1.77), "black", pitch=-18)
+    for x in (-1.8, -.6, .6, 1.8): caja(s, (x, 68.15, 29.22), (.06, .14, 1.64), "black", pitch=-18)
+    cil(s, (0, 67.3, 27.4), (0, 65.6, 27.9), .08, "black", 4); caja(s, (0, 65.5, 28.0), (.5, .16, .16), "black")
+    # mastelero, crucetas y antenas de guerra electronica
+    cil(s, (0, 71.0, 22.6), (0, 71.0, 34.6), .13, "black", 6); cil(s, (0, 72.4, z), (0, 71.05, 28.4), .08, "black", 4); [cil(s, (q * 1.3, 71.0, z), (0, 71.0, 28.2), .06, "black", 3) for q in (-1, 1)]
+    cil(s, (-1.0, 71.0, 32.4), (1.0, 71.0, 32.4), .07, "black", 4); cil(s, (0, 70.2, 32.4), (0, 71.8, 32.4), .06, "black", 4); [cil(s, (q * .8, 71.0, 32.4), (q * .8, 71.0, 33.0), .05, "black", 3) for q in (-1, 1)]
+    caja(s, (0, 71.1, 33.4), (.2, .2, .25), "black"); cil(s, (0, 71.0, 34.4), (0, 71.5, 34.9), .07, "black", 4); caja(s, (0, 71.55, 35.2), (.42, .42, .24), "black"); cil(s, (0, 70.8, 34.4), (0, 70.75, 38.1), .05, "black", 4); [caja(s, (0, 70.76, h), (.22, .03, .03), "black") for h in (36.6, 37.5)]
+
+# ----------------------------------------------------------------------------- popa
+V3, Z3 = (82.4, 98.2), 9.5                    # caseta de popa y su techo
+def caseta_popa(s):
+    """Cubierta abierta con la grua (babor) y el bote (estribor), caseta de popa con el palo de celosia, los Harpoon y el SPG-51, y el
+    lanzador Mk22 en el techo de la caseta metida."""
+    P = sim([(2.6, 82.3), (4.3, 82.9), (5.25, 84.6), (5.45, 86.5), (5.45, 97.6), (4.9, 98.2)]); planta(s, P, 6.65, Z3, "super", "deck01")
+    grua(s); bote(s)
+    for q in (1, -1):
+        m = lambda x, v, z: (q * x, v, z)
+        baranda(s, [m(semimanga(v) - .15, v, 6.75) for v in (71.0, 80.0)], 1.0) if q > 0 else baranda(s, [m(semimanga(71.0) - .15, 71.0, 6.95), m(semimanga(73) - .15, 73.0, 6.85)], 1.0)
+        baranda(s, [m(semimanga(v) - .15, v, 6.75) for v in (82.0, 88, 94, SF[q] - .1)], 1.0); baranda(s, [m(5.3, 86.6, Z3), m(5.3, 88.4, Z3)], 1.0); baranda(s, [m(5.3, 90.5, Z3), m(5.3, 97.6, Z3), m(4.7, 98.05, Z3), m(1.0, 98.05, Z3)], 1.0)
+        for v in (86.6, 93.4, 95.0, 96.6): balsa(s, m(5.8, v, 9.95), q)
+        for v in (87.4, 91.9, 96.0): caja(s, m(5.48, v, 7.75), (.05, .42, .95), "door")
+        for v, z, a, h in ((85.3, 8.0, .3, .35), (89.4, 8.7, .4, .22), (90.5, 7.9, .25, .3), (94.2, 8.2, .3, .25)): caja(s, m(5.42 if v < 86 else 5.5, v, z), (.1, a, h), "tower2")
+        for v, x in ((84.6, 4.35), (92.2, 4.4)): seta(s, m(x, v, Z3), q)                                       # ventiladores de caja con el lomo redondo
+        cil(s, m(3.2, 82.9, Z3), m(3.2, 83.7, Z3 + .0), .05, "rail", 3); cil(s, m(3.0, 95.4, Z3 + .55), m(4.2, 95.4, Z3 + .55), .45, "tower2", 10); cil(s, m(2.0, 93.6, Z3), m(2.1, 93.8, 18.0), .05, "antenna", 3)
+        caja(s, m(2.4, 97.4, Z3 + .4), (.5, .35, .4), "tower2")
+    escala(s, (2.9, 100.6, 6.75), (2.9, 98.25, Z3), .7); caja(s, (-1.6, 98.23, 7.75), (.42, .05, .95), "door")
+    # palo de celosia con el radar de los Meroka
+    v = 83.7; pt = lambda f, a, b: (a * (1.15 - .55 * f), v + b * (1.05 - .45 * f), Z3 + 4.75 * f)
+    for a in (-1, 1):
+        for b in (-1, 1): cil(s, pt(0, a, b), pt(1, a, b), .1, "tower2", 5)
+    for f0, f1 in ((0, .5), (.5, 1)):
+        for a, b in (((-1, -1), (1, -1)), ((1, -1), (1, 1)), ((1, 1), (-1, 1)), ((-1, 1), (-1, -1))): cil(s, pt(f0, *a), pt(f1, *b), .05, "tower2", 3); cil(s, pt(f1, *a), pt(f1, *b), .05, "tower2", 3)
+    h = Z3 + 4.75; prisma(s, -1.35, 1.35, v - 1.4, v + 1.4, h, h + .14, "tower2", bottom=True); baranda(s, [(x, y, h + .14) for x, y in ((1.3, v + 1.35), (1.3, v - 1.35), (-1.3, v - 1.35), (-1.3, v + 1.35), (1.3, v + 1.35))], .95, 1.4)
+    cil(s, (0, v + .4, h), (0, v + .4, h + 1.5), .3, "tower2", 8); caja(s, (0, v + .4, h + 1.6), (.34, .5, .3), "tower2"); cil(s, (0, v + .4, h + 1.8), (0, v + .4, h + 2.2), .12, "tower2", 5)
+    for k, g in enumerate((20, 0, -20)): caja(s, ((k - 1) * .68, v + .1 + .1 * abs(k - 1), h + 2.5), (.36, .07, .3), "dish", yaw=g, pitch=-10)
+    cil(s, (0, v - .1, h + 2.2), (0, v - .75, h + 2.15), .06, "tower2", 4); cil(s, (-.9, v - 1.0, h + .1), (-.9, v - 1.0, h + 1.5), .06, "tower2", 4); revolucion(s, [(h + 1.45, .16, .16), (h + 1.75, .34, .34), (h + 2.05, .26, .26)], v - 1.0, "dish", 8, 2.0, -.9)
+    # Harpoon: un cuadruple por banda, atravesado y con la boca hacia el centro (foto de popa de la F-75)
+    harpoon(s, (-4.1, 89.4, 11.45), 90); harpoon(s, (4.1, 89.4, 11.45), -90)
+    # director SPG-51: tambor con su caja, anillo de barandilla y plato grande
+    v = 96.4; cil(s, (0, v, Z3 - .05), (0, v, 12.45), 1.36, "super", 16); prisma(s, .55, 1.5, v + .2, v + 1.55, Z3 - .05, 12.55, "super"); caja(s, (1.38, v - .3, 10.6), (.06, .4, .85), "door")
+    baranda(s, [(x, y, 12.45) for x, y in anillo((0, v), 1.42, 1.42, 9) + anillo((0, v), 1.42, 1.42, 9)[:1]], .75, 3.0)
+    cil(s, (0, v, 12.4), (0, v, 13.9), .55, "tower2", 12); caja(s, (0, v - .1, 14.35), (.62, .55, .55), "tower2"); disco(s, (0, v + 1.05, 14.6), 1.2, (0, .94, .34), "dish", .5, 16); cil(s, (0, v + .6, 14.45), (0, v + 1.75, 14.85), .06, "tower2", 4); caja(s, (.95, v - .15, 14.4), (.3, .35, .28), "tower2")
+    cil(s, (0, v + .55, 15.7), (0, v + 1.7, 15.95), .06, "tower2", 4)
+    # techo de la caseta metida: Mk22, barandillas y equipos
+    mk22(s, 116.9, 6.75)
+    for q in (1, -1):
+        W = lambda u: lin([(97, 5.0), (99.8, 4.9), (SP, 3.85)], u) - .12
+        baranda(s, [(q * W(u), u, 6.75) for u in (SF[q] + .1, 105, 111, SP)] + [(q * (x - .12), u - .1, 6.75) for x, u in ((3.55, 119.5), (2.65, 120.7), (1.4, 121.3), (0.12, SE))], 1.0)
+        cil(s, (q * 2.6, 104.5, 6.7), (q * 2.6, 104.5, 7.4), .15, "tower2", 5); cil(s, (q * 2.6, 104.5, 7.35), (q * 2.6, 104.5, 7.55), .32, "tower2", 8); caja(s, (q * 2.4, 109.6, 7.1), (.5, .4, .38), "tower2")
+        for u in (102.0, 104.6, 108.4, 111.6, 114.6): caja(s, (q * (W(u) + .15), u, 5.2), (.05, .42, .95), "door", yaw=q * 3.4)
+        for u in (103.3, 106.5, 113.0): caja(s, (q * (W(u) + .15), u, 5.6), (.05, .22, .3), "black", yaw=q * 3.4)
+        balsa(s, (q * (W(106.5) + .1), 106.5, 7.3), q); balsa(s, (q * (W(112.5) + .1), 112.5, 7.3), q)
+    caja(s, (0, 103.0, 6.8), (.5, .5, .06), "dark"); alcazar(s)
+
+def seta(s, c, q):
+    x, v, z = c; prisma(s, x - .42, x + .42, v - .62, v + .62, z - .05, z + .75, "tower2"); cil(s, (x - .42, v, z + .75), (x + .42, v, z + .75), .62, "tower2", 10); cara(s, [(x - .42, v + .62 * math.cos(a), z + .75 + .62 * math.sin(a)) for a in (2 * math.pi * k / 10 for k in range(10))], "tower2", c)
+def grua(s):
+    x, v = 5.5, 81.0; cil(s, (x, v, 6.6), (x, v, 9.35), .36, "tower2", 10); cil(s, (x - .55, v - .4, 6.7), (x - .55, v - .4, 9.0), .16, "tower2", 6); caja(s, (x + .1, v + .5, 8.1), (.28, .3, .4), "tower2"); caja(s, (x, v, 9.55), (.42, .7, .28), "tower2")
+    a, b = (x, v - .3, 9.6), (5.0, 76.2, 11.9); c = tuple((p + r) / 2 for p, r in zip(a, b)); l = math.dist(a, b); caja(s, c, (.17, l / 2, .24), "tower2", yaw=-6, pitch=-math.degrees(math.asin((b[2] - a[2]) / l))); cil(s, (x, v - .5, 8.6), tuple(a[i] + (b[i] - a[i]) * .45 for i in range(3)), .09, "tower2", 5); cil(s, (b[0], b[1], b[2] - .1), (b[0], b[1], 9.9), .03, "rail", 3)
+def bote(s):
+    """Bote semirrigido en sus pescantes, en la banda de estribor."""
+    x = -6.0; s.boat(M((x, 77.3, 6.95)), 6.8 * K, 2.2 * K, .95 * K); caja(s, (x, 78.0, 8.1), (.45, .6, .3), "tower2")
+    for v in (75.0, 79.8): cil(s, (x + 1.5, v, 6.6), (x + 1.3, v, 9.2), .13, "tower2", 5); cil(s, (x + 1.3, v, 9.2), (x, v, 9.5), .11, "tower2", 5); cil(s, (x, v, 9.5), (x, v, 7.8), .03, "rail", 3); caja(s, (x, v, 6.85), (.8, .12, .14), "tower2")
+
+def harpoon(s, c, rumbo):
+    """Lanzador cuadruple: cuatro botes de 4,6 m a 35 grados, sobre un bastidor en A. rumbo: grados desde la proa hacia babor."""
+    g, e = math.radians(rumbo), math.radians(35); d = (math.sin(g) * math.cos(e), -math.cos(g) * math.cos(e), math.sin(e)); u = (math.cos(g), math.sin(g), 0.0); w = sg.cross(u, d); w = w if w[2] > 0 else sg.mul(w, -1); P = lambda a, b, t: tuple(c[i] + a * u[i] + b * w[i] + t * d[i] for i in range(3))
+    for a in (-.38, .38):
+        for b in (-.38, .38):
+            cil(s, P(a, b, -2.3), P(a, b, 2.3), .3, "launcher", 8)
+            for t in (-2.25, 0, 2.15): cil(s, P(a, b, t), P(a, b, t + .14), .35, "launcher", 8)
+    for t in (-1.25, 1.05):
+        for a in (-.75, .75): p = P(a, -.7, t); cil(s, p, (p[0], p[1], Z3 - .02), .08, "tower2", 4)
+        cil(s, P(-.8, -.74, t), P(.8, -.74, t), .09, "tower2", 4)
+    p, r = P(0, -.74, 1.05), P(0, -.74, -1.25); cil(s, p, (r[0], r[1], Z3), .07, "tower2", 4)
+
+def mk22(s, v, z):
+    """Lanzador Mk22 de un brazo: base redonda, dos mejillas altas de cabeza redonda con las tapas de los muñones, y el brazo en vertical
+    con el SM-1 en el carril (posicion de carga)."""
+    cil(s, (0, v, z - .05), (0, v, z + .16), 1.72, "super", 20); cil(s, (0, v, z + .15), (0, v, z + .34), 1.45, "launcher", 18); zb = z + .34; P = lambda x, a, h: (x, v + a, zb + h)
+    for q in (-1, 1):
+        pf = [(-.85, 0), (-.42, 1.75), (-.36, 2.1), (-.18, 2.36), (.12, 2.42), (.36, 2.24), (.44, 1.9), (.62, 0)]; a = [P(q * .45, *p) for p in pf]; b = [P(q * .92, *p) for p in pf]; c = P(q * .7, 0, 1.1)
+        cara(s, a, "launcher", c); cara(s, b, "launcher", c)
+        for i in range(len(pf)): j = (i + 1) % len(pf); cara(s, [a[i], a[j], b[j], b[i]], "launcher", c)
+        cil(s, P(q * .9, .04, 1.98), P(q * .98, .04, 1.98), .32, "launcher", 12); cil(s, P(q * .2, .04, 1.98), P(q * .46, .04, 1.98), .22, "dark", 8)
+    caja(s, P(0, .1, .3), (.5, .5, .32), "launcher"); caja(s, P(0, .1, 1.9), (.19, .3, 1.75), "launcher"); caja(s, P(0, .12, 3.5), (.24, .34, .28), "launcher"); caja(s, P(0, -.22, 1.95), (.1, .05, 1.7), "dark")
+    m = -.46; cil(s, P(0, m, .35), P(0, m, 4.15), .17, "missile", 10); cil(s, P(0, m, 4.15), P(0, m, 4.5), .1, "badge", 8); cil(s, P(0, m, 3.0), P(0, m, 3.12), .178, "dark", 10)
+    for k in range(4):
+        a = math.pi / 4 + k * math.pi / 2; ca, sa = math.cos(a), math.sin(a); F = lambda r, h: P(r * ca, m + r * sa, h)
+        for h0, h1, r in ((.4, .85, .5), (1.2, 2.7, .3)):
+            for t in (1, -1): cara(s, [F(.16, h0), F(r, h0), F(r, h1 - .15), F(.16, h1)], "missile", P(ca * .3 + t * sa, m + sa * .3 - t * ca, (h0 + h1) / 2))
+
+def alcazar(s):
+    """Toldilla: bitas, cabirantes, escotillas, escalas del mamparo de popa, barandillas y asta de la bandera."""
+    d = francobordo
+    for q in (-1, 1):
+        w = lambda v: semimanga(v) - .15
+        for v in (124.6, 130.2):
+            x = q * (w(v) - .6)
+            for e in (-.4, .4): cil(s, (x, v + e, d(v) - .05), (x, v + e, d(v) + .5), .18, "dark", 5)
+        for v in (122.6, 127.6, 132.4):
+            caja(s, (q * (w(v) - .05), v, d(v) + .2), (.1, .3, .22), "dark")
+        cil(s, (q * 1.9, 127.2, d(127) - .05), (q * 1.9, 127.2, d(127) + .2), .5, "dark", 10); cil(s, (q * 1.9, 127.2, d(127) + .2), (q * 1.9, 127.2, d(127) + .85), .32, "launcher", 10)
+        escala(s, (q * 2.6, 122.7, d(122.7)), (q * 2.05, 120.95, 6.75), .7); baranda(s, [(q * w(v), v, d(v)) for v in (SF[q] + .3, 105, 111, 118, 126, 131, 133.35)], 1.0)
+        cil(s, (q * (w(129) - .02), 129.0, d(129) + .55), (q * (w(129) + .06), 129.0, d(129) + .55), .33, "ring", 8)
+        cil(s, (q * 2.9, 124.3, d(124) + .5), (q * 1.8, 124.3, d(124) + .5), .42, "dark", 10); caja(s, (q * 1.5, 121.5, 4.95), (.3, .3, .8), "tower2")
+    caja(s, (0, 121.45, 5.1), (.45, .05, .95), "door"); caja(s, (0, 125.6, d(125) + .05), (.6, .6, .08), "dark"); caja(s, (0, 130.8, d(130) + .3), (.95, .8, .32), "launcher"); caja(s, (0, 130.8, d(130) + .64), (.7, .6, .04), "dark")
+    b = semimanga(133.35) - .15; baranda(s, [(-b, 133.35, d(133)), (b, 133.35, d(133))], 1.0)
+    v = 133.0; z = d(v); cil(s, (0, v, z), (0, v + .5, z + 4.6), .06, "antenna", 5)
+    P = [(0, v + .52, z + 4.5), (0, v + 3.4, z + 4.5), (0, v + 3.4, z + 2.55), (0, v + .32, z + 2.55)]
+    for x, k in ((1, "flag_s"), (-1, "flag_p")): cara(s, P, "flag", (-x, v, z + 3), k)
 
 def build():
     s = sg.Ship()
-    casco(s)
-    # --- castillo: cabrestantes y regala de la proa
-    for x in (-1, 1):
-        s.cylinder((x * Z(1.6), Y(9), deck(Y(9))), (x * Z(1.6), Y(9), deck(Y(9)) + Z(.6)), Z(.7), "dark", seg=8)
-    # --- bitas de amarre por las dos bandas y anclas en la amura
-    for sx in (1, -1):
-        for v in (6.0, 15.0):
-            x = sx * (semimanga(v) * K - Z(1.2)); z = deck(Y(v))
-            for dy in (-.5, .5): s.cylinder((x, Y(v + dy), z), (x, Y(v + dy), z + Z(.55)), Z(.22), "dark", seg=6)
-
-    # --- escobenes redondos con el ancla en la amura (como en tus fotos), cadenas hasta los molinetes
-    for sx in (1, -1):
-        v = 5.8; zc = francobordo(5.8) - 1.8; xs = sx * Z(manga(v, zc) + .02); f = 1.45                              # f: escala del ancla
-        # ancla sin cepo estibada contra el casco, gris como el casco: bloque grande de las unas con esquinas redondeadas,
-        # ranura en L entre una y caña, lobulo de la corona abajo a proa y boca del escoben arriba
-        xa = xs + sx * Z(.08); r = 20
-        def P(dy, dz):
-            a = math.radians(r); return Y(v) + Z(dy * math.cos(a) - dz * math.sin(a)), Z(zc + dy * math.sin(a) + dz * math.cos(a))
-        yy, zz = P(.15, 0); s.cylinder((xs - sx * Z(.1), yy, zz), (xs + sx * Z(.04), yy, zz), Z(1.65), "nicho", seg=10)   # nicho del ancla, algo mas oscuro
-        yy, zz = P(.3 * f, 0); s.obox((xa, yy, zz), (Z(.22), Z(1.35 * f), Z(.85 * f)), "anchor", pitch=r, inset=0.12)
-        yy, zz = P(1.55 * f, .5 * f); s.cylinder((xa - sx * Z(.2), yy, zz), (xa + sx * Z(.2), yy, zz), Z(.36 * f), "anchor", seg=10)   # esquina redondeada
-        yy, zz = P(.5 * f, .3 * f); s.obox((xa + sx * Z(.24), yy, zz), (Z(.04), Z(.95 * f), Z(.045)), "dark", pitch=r)         # ranura larga
-        yy, zz = P(-.42 * f, .05 * f); s.obox((xa + sx * Z(.24), yy, zz), (Z(.04), Z(.045), Z(.28 * f)), "dark", pitch=r)       # codo de la L
-        yy, zz = P(-1.2 * f, -.95 * f); s.cylinder((xa - sx * Z(.15), yy, zz), (xa + sx * Z(.2), yy, zz), Z(.55 * f), "anchor", seg=12)   # lobulo
-        a1 = P(1.6 * f, 1.0 * f); s.cylinder((xs - sx * Z(.2), a1[0], a1[1]), (xs + sx * Z(.2), a1[0], a1[1]), Z(.4), "black", seg=10)   # boca del escoben
-        x1 = sx * Z(1.6); z1 = deck(Y(9.0)) + Z(.35)
-        s.cylinder((sx * (semimanga(6.5) * K - Z(.6)), Y(6.5), deck(Y(6.5)) + Z(.05)), (x1, Y(9.0) - Z(.6), z1), Z(.12), "black", seg=4)   # cadena
-        s.cylinder((sx * (semimanga(6.5) * K - Z(.6)), Y(6.5), deck(Y(6.5))), (sx * (semimanga(6.5) * K - Z(.6)), Y(6.5), deck(Y(6.5)) + Z(.25)), Z(.35), "dark", seg=8)   # gateras
-        s.obox((sx * Z(1.6), Y(11.0), deck(Y(11.0)) + Z(.35)), (Z(.45), Z(.9), Z(.35)), "dark")                 # motor del molinete
-        # rompeolas bajo de la roda: amurada maciza de unos 8 m a cada banda
-        for v0, v1 in ((.4, 2.5), (2.5, 5.0), (5.0, 8.0)):
-            a0 = (sx * semimanga(v0) * K, Y(v0), deck(Y(v0))); a1 = (sx * semimanga(v1) * K, Y(v1), deck(Y(v1)))
-            s.face([a0, a1, (a1[0], a1[1], a1[2] + Z(1.0)), (a0[0], a0[1], a0[2] + Z(1.0))], "hull_s" if sx > 0 else "hull_p", (0, (a0[1] + a1[1]) / 2, a0[2]))
-    s.cylinder((0, Y(.6), deck(Y(.6))), (0, Y(.6), deck(Y(.6)) + Z(.6)), Z(.12), "dark", seg=6)                    # pie del asta (asta abatida en la mar)
-    for sx in (1, -1):
-        P0 = [(sx * (semimanga(v) * K - Z(.25)), Y(v), deck(Y(v)) + Z(h)) for v, h in ((.5, .8), (2.0, .45), (4.0, .1), (6.0, 0))]
-        baranda(s, [(0, Y(.35), deck(Y(.35)) + Z(.9))] + P0, 1.0)                                             # pulpito de proa, mas alto
-        xg = sx * Z(semimanga(1.6) - .3)                                                                        # guias de amarre de la roda
-        for dy in (-.25, .25): s.obox((xg, Y(1.6 + dy), deck(Y(1.6)) + Z(.3)), (Z(.12), Z(.08), Z(.3)), "dark")
-        xa = sx * Z(semimanga(3.2) - .28)                                                                       # aro salvavidas en la proa
-        s.cylinder((xa, Y(3.2), deck(Y(3.2)) + Z(.6)), (xa + sx * Z(.08), Y(3.2), deck(Y(3.2)) + Z(.6)), Z(.35), "ring", seg=6)
-        for v in (19.0, 34.5):                                                                                  # respiraderos de seta
-            xv = sx * Z(semimanga(v) - 1.6); zv = deck(Y(v))
-            s.cylinder((xv, Y(v), zv), (xv, Y(v), zv + Z(.7)), Z(.15), "tower2", seg=4)
-            s.cylinder((xv, Y(v), zv + Z(.7)), (xv, Y(v), zv + Z(.9)), Z(.35), "tower2", seg=6)
-        s.obox((sx * Z(2.3), Y(35.5), deck(Y(35.5)) + Z(.5)), (Z(.6), Z(.45), Z(.5)), "tower2")               # taquillas de municion de servicio
-    s.obox((0, Y(2.5), deck(Y(2.5)) + Z(.25)), (Z(.3), Z(.3), Z(.25)), "dark")                                    # guia
-    # --- cañon Mk42 y ASROC
-    mk42(s, 25.5, deck(Y(25.5)))                                                                         # 25,5 m: tu plano da 23,6 y la foto de Venecia 25,2
-    asroc(s, 41.0, deck(Y(41.0)))
-    # --- superestructura: cubierta 01 continua, puente, bloques a proa y a popa del mack, caseta del Mk22
-    d = deck(Y(60))
-    casco_alto(s)
-    puente(s)
-    caja(s, 76.0, 92.0, 5.0, N01 - .1, N02)
-    s.prism(-Z(5.0), Z(5.0), Y(63.5), Y(76.5), Z(N01 - .1), Z(N02), "super")                                # caseta bajo la torre
-    s.poly_prism([(Z(x), Y(70.0) + Z(y)) for x, y in ((3.6, -4.2), (3.9, -3.4), (3.9, 3.6), (3.4, 4.4), (-3.4, 4.4), (-3.9, 3.6), (-3.9, -3.4), (-3.6, -4.2))], Z(N02 - .1), Z(N02 + 1.0), "super", shrink=0.06)   # zocalo del tronco
-    caja(s, 76.0, 86.0, 3.8, N02 - .1, N03)
-    mack(s)
-    plato(s, (0, Y(84.0), Z(N03 + 1.2)), Z(1.4), mira=-1)                                                   # SPG-51 de proa, apoyado en el techo (antes flotaba)
-    casetas_popa(s)
-    costados_casetas(s)
-    # plataforma de la cubierta 02 de popa (de 92 a 104 m, mas estrecha que el casco), con los Harpoon y el SPG-51 de popa
-    # encima, como en tus fotos de Malaga, en la mar y de popa en 3/4
-    caja(s, 92.0, 104.0, 3.0, N01 - .1, N02)
-    s.cylinder((0, Y(101.0), Z(N02)), (0, Y(101.0), Z(N02 + 3.2)), Z(1.0), "super", seg=10)                    # tambor alto del SPG-51 (grueso, como en tu foto de popa en 3/4)
-    plato(s, (0, Y(101.0), Z(N02 + 4.4)), Z(1.35), mira=1)                                                   # SPG-51 de popa, mas alto
-    harpoon(s, 94.0, Z(N02), 1); harpoon(s, 96.8, Z(N02), -1)                                               # dos cuadruples escalonados
-    # palo de celosia a popa de la torre (88,6 m): caseta de equipos, cuatro patas, plataforma con barandilla y antena plana
-    yl = Y(88.6)
-    s.prism(-Z(1.1), Z(1.1), yl - Z(1.1), yl + Z(1.1), Z(N02 - .05), Z(N02 + 1.5), "super")
-    pl = lambda f, sx, sy: (sx * Z(.9 - .4 * f), yl + sy * Z(.9 - .4 * f), Z(N02 + 1.5 + 5.0 * f))
-    for sx in (-1, 1):
-        for sy in (-1, 1): s.cylinder(pl(0, sx, sy), pl(1, sx, sy), Z(.08), "tower2", seg=3)
-    for a_, b_ in (((-1, -1), (1, -1)), ((1, 1), (-1, 1)), ((1, -1), (1, 1)), ((-1, 1), (-1, -1))):
-        s.cylinder(pl(0, *a_), pl(1, *b_), Z(.04), "tower2", seg=3)
-    zt = N02 + 6.5
-    s.prism(-Z(1.3), Z(1.3), yl - Z(1.3), yl + Z(1.3), Z(zt - .12), Z(zt), "tower2")
-    baranda(s, [(Z(x), yl + Z(y), Z(zt)) for x, y in ((-1.25, -1.25), (1.25, -1.25), (1.25, 1.25), (-1.25, 1.25), (-1.25, -1.25))], .9)
-    s.cylinder((0, yl, Z(zt)), (0, yl, Z(zt + 1.0)), Z(.15), "tower2", seg=5)
-    s.obox((0, yl, Z(zt + 1.25)), (Z(1.0), Z(.2), Z(.25)), "dish")                                            # antena plana blanca
-    mk22(s, 118.0, Z(N01))
-    techo_popa(s)
-    popa(s)
-    # --- botes y bandera de popa
-    for sx in (1, -1):                                                                                          # botes en sus pescantes sobre el hueco del costado
-        s.boat((sx * Z(semimanga(85.8) - 1.0), Y(85.8), deck(Y(85.8)) + Z(1.2)), Z(6.5), Z(2.2), Z(1.0))
-        for v in (83.1, 88.5):
-            s.cylinder((sx * Z(semimanga(v) - 2.0), Y(v), Z(N01 - .3)), (sx * Z(semimanga(v) - .9), Y(v), Z(N01 - 1.2)), Z(.1), "tower2", seg=4)
-    ys = Y_STERN - Z(1.0); zs = deck(ys)
-    s.cylinder((0, ys, zs), (0, ys, zs + Z(4.5)), Z(.08), "antenna", seg=4)
-    s.face([(0, ys + Z(.2), zs + Z(4.4)), (0, ys + Z(3.2), zs + Z(4.4)), (0, ys + Z(3.2), zs + Z(2.4)), (0, ys + Z(.2), zs + Z(2.4))], "flag", (1, ys, zs), chart="flag_s")
-    s.face([(0, ys + Z(.2), zs + Z(4.4)), (0, ys + Z(3.2), zs + Z(4.4)), (0, ys + Z(3.2), zs + Z(2.4)), (0, ys + Z(.2), zs + Z(2.4))], "flag", (-1, ys, zs), chart="flag_p")
-    # --- balsas salvavidas en sus soportes, lanzacohetes de señuelos y antenas de latigo
-    for sx in (1, -1):
-        for v in (57.5, 59.5, 61.5, 104.0, 106.0, 108.0, 110.0, 112.0, 121.0, 123.0):
-            x = sx * (semimanga(v) * K - Z(.7 + (METE if v > S2 else 0))); s.cylinder((x, Y(v) - Z(.75), Z(N01 + .45)), (x, Y(v) + Z(.75), Z(N01 + .45)), Z(.42), "raft", seg=6)   # las de proa, en el borde de su caseta
-        s.obox((sx * Z(4.7), Y(62.8), Z(N01 + .5)), (Z(.5), Z(.6), Z(.45)), "launcher", pitch=25)
-        for v, h in ((47.0, 6.0), (94.0, 8.0)): z0 = Z(N01) if v < S1 else deck(Y(v)); s.cylinder((sx * (semimanga(v) * K - Z(.4)), Y(v), z0), (sx * (semimanga(v) * K - Z(.2)), Y(v), z0 + Z(h)), Z(.06), "antenna", seg=3)
-    # --- barandillas: borda de proa a popa (a las dos bandas), cubierta 01 y techo del puente
-    for sx in (1, -1):
-        ss = [6.0 + k * 2.0 for k in range(20)] + [44.2]                                                        # borda del castillo
-        baranda(s, [(sx * (semimanga(v) * K - Z(.25)), Y(v), deck(Y(v))) for v in ss], 1.0)
-        ss = [S1 + .2 + k * 2.0 for k in range(int((L - S1 - 1) / 2.0))] + [L - .6]                             # borda del alcazar
-        baranda(s, [(sx * (semimanga(v) * K - Z(.25)), Y(v), deck(Y(v))) for v in ss], 1.0)
-        ss = [44.6 + k * 2.0 for k in range(26)] + [S2 - .2]                                                 # borde de la cubierta 01
-        baranda(s, [(sx * (semimanga(v) * K - Z(.2)), Y(v), Z(N01)) for v in ss], 1.0)
-        baranda(s, [(sx * (semimanga(v) * K - Z(METE + .2)), Y(v), Z(N01)) for v in (S2 + .1, 100.0, 104.0, 108.0, 112.0, 116.0, 120.0, S1 - .2)], 1.0)   # techo de la caseta de popa
-        baranda(s, [(sx * (semimanga(v) * K - Z(.25)), Y(v), deck(Y(v))) for v in (S2 + .1, 100.0, 104.0, 108.0, 112.0, 116.0, 120.0, S1)], 1.0)   # pasillo
-    baranda(s, [(-(semimanga(S1) - METE) * K + Z(.2), Y(S1 - .2), Z(N01)), ((semimanga(S1) - METE) * K - Z(.2), Y(S1 - .2), Z(N01))], 1.0)
+    casco(s); costado(s); proa(s); puente(s); cub02(s); mack(s); caseta_popa(s)
+    for f in s.faces:
+        if f["kind"] in ("rail", "antenna") or (f["kind"] in ("black", "tower2") and str(f["chart"] or "").startswith("cyl") and len(f["pts"]) == 4 and max(math.dist(f["pts"][0], f["pts"][1]), math.dist(f["pts"][1], f["pts"][2])) > 12 * min(math.dist(f["pts"][0], f["pts"][1]), math.dist(f["pts"][1], f["pts"][2]))): f["esc"] = .3     # tubos finos: no gastan atlas
+        if f["kind"] == "ventanas": f["esc"] = 2.0
+        ys = [p[1] for p in f["pts"]]; xs = [p[0] for p in f["pts"]]
+        if f["chart"] in ("deck", "cub01", "cub02_s", "cub02_p") or (f["n"][2] > .8 and not f["chart"] and max(ys) - min(ys) > max(12, max(xs) - min(xs))): f["axes"] = ((0, -1, 0), (1, 0, 0))
     return s
 
+def normales(verts, tope=.86):
+    """Suaviza las normales del casco (caras vecinas a menos de unos 30 grados), para que no se vean los triangulos."""
+    G = {}
+    for v in verts:
+        if v["pos"] in CASCO: G.setdefault(v["pos"], []).append(v)
+    for A in G.values():
+        N = [v["normal"] for v in A]
+        for v, n in zip(A, N): m = [q for q in N if sg.dot(q, n) > tope]; v["normal"] = sg.norm(tuple(sum(q[i] for q in m) for i in range(3)))
+
 # ----------------------------------------------------------------------------- pintura
-GRIS = (160, 168, 157)                                     # gris verdoso de la Armada (medido en tus fotos)
-COLOURS = {"super": GRIS, "bridge": GRIS, "tower": GRIS, "gun": GRIS, "asroc": (166, 173, 163), "launcher": (120, 124, 122), "launcher_top": (120, 124, 122),
-           "hull_s": GRIS, "hull_p": GRIS, "transom": GRIS, "dish": (196, 198, 196), "rad3d": (40, 42, 44), "rad3d_top": (40, 42, 44), "missile": (226, 228, 226),
-           "flag": (190, 30, 34), "rail": (170, 172, 170), "mast": (58, 60, 62), "bridge_front": GRIS, "bridge_side": GRIS, "ventanas": GRIS, "raft": (170, 172, 168),
-           "tower2": GRIS, "door": (128, 135, 126), "black": (34, 35, 37), "dark": (44, 46, 48), "anchor": GRIS, "nicho": (140, 147, 138), "badge": (52, 92, 150), "pocket": (70, 74, 71), "barrel": (138, 145, 136), "deck01": (128, 133, 128), "cub01": (110, 114, 112), "ring": (214, 96, 40), "boat": (196, 200, 194), "boat_top": (150, 156, 150)}
+GRIS = (160, 168, 157)                                     # gris verdoso de la Armada (medido en las fotos)
+COLOURS = {"super": GRIS, "tower": GRIS, "gun": GRIS, "asroc": (166, 173, 163), "launcher": (120, 124, 122), "launcher_top": (120, 124, 122),
+           "hull_s": GRIS, "hull_p": GRIS, "transom": GRIS, "dish": (196, 198, 196), "dish_top": (196, 198, 196), "rad3d": (40, 42, 44), "rad3d_top": (40, 42, 44), "missile": (226, 228, 226),
+           "flag": (190, 30, 34), "rail": (170, 172, 170), "mast": (58, 60, 62), "ventanas": GRIS, "raft": (170, 172, 168), "tower2": GRIS, "door": (128, 135, 126), "black": (34, 35, 37), "black_top": (34, 35, 37),
+           "hollin": (22, 22, 23), "dark": (44, 46, 48), "anchor": GRIS, "badge": (52, 92, 150), "pocket": (70, 74, 71), "barrel": (138, 145, 136), "deck01": (110, 114, 112), "cub01": (110, 114, 112),
+           "ring": (214, 96, 40), "boat": (196, 200, 194), "boat_top": (150, 156, 150), "sombra": (118, 124, 116), "rejilla": (150, 152, 150), "rejilla_top": (150, 152, 150), "tower2_top": (128, 134, 126), "door_top": (128, 135, 126)}
 PLAIN = set()
 
-def rotulo(img, c, to_px, P0, du, txt, alto, col, fuente=None):
+def rotulo(img, c, to_px, P0, du, txt, alto, col, fuente=None, ancho=1.0):
     """Texto apoyado en la pieza c: P0 es el centro y du el sentido de lectura (vector unitario en el modelo); arriba es +z."""
     f = ImageFont.truetype(fuente or sg.FONT, 96); x0, y0, x1, y1 = f.getbbox(txt)
     im = Image.new("L", (x1 - x0 + 8, y1 - y0 + 8), 0); ImageDraw.Draw(im).text((4 - x0, 4 - y0), txt, fill=255, font=f)
     k = alto / (y1 - y0); p0 = np.array(to_px(c, P0)); U = np.array(to_px(c, tuple(a + b for a, b in zip(P0, du)))) - p0; V = np.array(to_px(c, (P0[0], P0[1], P0[2] + 1))) - p0
-    A = np.stack([U * k, -V * k], 1); c0 = np.array(im.size) / 2; Ai = np.linalg.inv(A)
+    A = np.stack([U * k * ancho, -V * k], 1); c0 = np.array(im.size) / 2; Ai = np.linalg.inv(A)
     C = [p0 + A @ (np.array(p) - c0) for p in ((0, 0), (im.width, 0), (0, im.height), (im.width, im.height))]
     X0, Y0 = np.floor(np.min(C, 0)).astype(int); X1, Y1 = np.ceil(np.max(C, 0)).astype(int)
     o = Ai @ (np.array([X0, Y0]) - p0) + c0
@@ -778,50 +570,54 @@ def recorta(img, c, to_px, capa):
     for f in c["faces"]: e.polygon([to_px(c, p) for p in f["pts"]], fill=255)
     img.paste(capa, (0, 0), Image.composite(capa.getchannel("A"), Image.new("L", img.size, 0), m))
 
-def extra(img, d0, charts, density, to_px):
-    OSC = (82, 88, 84, 255)
+def extra(img, d0, charts, density, to_px0):
+    OSC = (82, 88, 84, 255); m = lambda p: to_px0
+    def to_px(c, p):                                       # lo pintado en el espejo sigue su inclinacion
+        if c["key"] == "transom": p = (p[0], Y(popa_z(p[2] / K)), p[2])
+        return to_px0(c, p)
+    NAR = "/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Bold.ttf"
+    if not os.path.exists(NAR): NAR = sg.FONT.replace("Sans-Bold", "SansCondensed-Bold")          # si no esta instalada, la estrecha de DejaVu
     for key, sx in (("hull_s", 1), ("hull_p", -1)):
         c = sg.chart(charts, key); p = lambda y, z: to_px(c, (sx * HB, y, z))
         capa = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(capa)
-        # obra viva roja hasta 0,45 m sobre la flotacion: en tu foto en la mar la franja que asoma es roja, no negra
-        d.polygon([p(Y_BOW - 20, -Z(CALADO) - 5), p(Y_STERN + 20, -Z(CALADO) - 5), p(Y_STERN + 20, Z(.45)), p(Y_BOW - 20, Z(.45))], fill=(122, 50, 44, 255))
-        d.line([p(Y_BOW - 20, Z(.45)), p(Y_STERN + 20, Z(.45))], fill=(88, 40, 36, 255), width=2)                                                             # filo de la franja
-        # numeral: debajo de la parte de popa del puente (unos 56 m), alto (2,8 m) y estrecho, gris oscuro con filete claro (tus fotos)
-        NAR = "/usr/share/fonts/truetype/liberation/LiberationSansNarrow-Bold.ttf"
-        if not os.path.exists(NAR): NAR = sg.FONT.replace("Sans-Bold", "SansCondensed-Bold")          # si no esta instalada, la estrecha de DejaVu
-        P0 = (sx * HB, Y(56.0), Z(3.0))
-        for off in ((-.06, 0), (.06, 0), (0, -.06), (0, .06)):                                                                                              # filete claro
-            rotulo(capa, c, to_px, (P0[0], P0[1] + sx * Z(off[0]), P0[2] + Z(off[1])), (0, sx, 0), NUMERAL, Z(2.8), (190, 194, 190, 255), NAR)
-        rotulo(capa, c, to_px, P0, (0, sx, 0), NUMERAL, Z(2.8), OSC, NAR)
-        # nombre del barco en letras pequeñas junto a la cubierta, a popa (la marca rojiza de tu foto en la mar)
-        rotulo(capa, c, to_px, (sx * HB, Y(117.0), Z(francobordo(117.0) - .8)), (0, sx, 0), "EXTREMADURA", Z(.42), (128, 52, 44, 255), NAR)
-        # churretes suaves (fase 4): bajo las gateras del ancla y bajo los imbornales de la cubierta, como en tu foto de Malaga
+        # obra viva roja hasta 0,45 m sobre la flotacion, con su filo
+        d.polygon([p(Y_BOW - 20, -Z(8)), p(Y_STERN + 20, -Z(8)), p(Y_STERN + 20, Z(.45)), p(Y_BOW - 20, Z(.45))], fill=(122, 50, 44, 255))
+        d.line([p(Y_BOW - 20, Z(.45)), p(Y_STERN + 20, Z(.45))], fill=(88, 40, 36, 255), width=2)
+        # numeral bajo el frente del puente (de 39,8 a 44,2 m), gris oscuro con filete claro
+        P0 = (sx * HB, Y(42.0), Z(2.68))
+        for off in ((-.06, 0), (.06, 0), (0, -.06), (0, .06)): rotulo(capa, c, to_px, (P0[0], P0[1] + sx * Z(off[0]), P0[2] + Z(off[1])), (0, sx, 0), NUMERAL, Z(2.25), (190, 194, 190, 255), NAR, .86)
+        rotulo(capa, c, to_px, P0, (0, sx, 0), NUMERAL, Z(2.25), OSC, NAR, .86)
+        # nombre del barco en letras rojizas, a popa
+        rotulo(capa, c, to_px, (sx * HB, Y(123.8), Z(francobordo(123.8) - .85)), (0, sx, 0), "EXTREMADURA", Z(.42), (150, 58, 48, 255), NAR)
+        # churretes suaves bajo las gateras del ancla y bajo los imbornales
         sucio = Image.new("RGBA", img.size, (0, 0, 0, 0)); ds = ImageDraw.Draw(sucio)
-        for v, z0, largo in [(5.8, francobordo(5.8) - 3.4, 2.6)] + [(w, francobordo(w) - .25, 1.6 + .6 * ((w * 7) % 3)) for w in range(14, 130, 9)]:
-            for k in range(6):                                                                                         # degradado: mas oscuro arriba
-                za = z0 - largo * k / 6; zb = z0 - largo * (k + 1) / 6; a = int(46 * (1 - k / 6))
-                q0, q1 = p(Y(v) - sx * Z(.12), Z(za)), p(Y(v) + sx * Z(.12), Z(zb))
+        for v, z0, largo in [(4.9, francobordo(4.9) - 2.4, 2.2)] + [(w, francobordo(w) - .25, 1.3 + .5 * ((w * 7) % 3)) for w in range(14, 130, 9)]:
+            for k in range(6):
+                za = z0 - largo * k / 6; zb = z0 - largo * (k + 1) / 6; a = int(46 * (1 - k / 6)); q0, q1 = p(Y(v) - sx * Z(.12), Z(za)), p(Y(v) + sx * Z(.12), Z(zb))
                 ds.rectangle([min(q0[0], q1[0]), min(q0[1], q1[1]), max(q0[0], q1[0]), max(q0[1], q1[1])], fill=(96, 74, 58, a))
-        capa.alpha_composite(sucio)
-        # salida de agua oscura en la flotacion, cerca de la popa (mancha negra de tus fotos de Malaga y en la mar)
-        yb = Y(121.5); d.ellipse([min(p(yb - Z(.5), Z(1.7))[0], p(yb + Z(.5), Z(.2))[0]), min(p(yb - Z(.5), Z(1.7))[1], p(yb + Z(.5), Z(.2))[1]),
-                                  max(p(yb - Z(.5), Z(1.7))[0], p(yb + Z(.5), Z(.2))[0]), max(p(yb - Z(.5), Z(1.7))[1], p(yb + Z(.5), Z(.2))[1])], fill=(30, 32, 33, 255))
+        capa.alpha_composite(sucio); ov = lambda v, z, a, b, col: d.ellipse([min(p(Y(v - a), 0)[0], p(Y(v + a), 0)[0]), p(0, Z(z + b))[1], max(p(Y(v - a), 0)[0], p(Y(v + a), 0)[0]), p(0, Z(z - b))[1]], fill=col)
+        # salida de agua: mancha oscura en triangulo sobre la flotacion (107 m a babor, 115 m a estribor)
+        v = 107.1 if sx > 0 else 115.1; d.polygon([p(Y(v + e), Z(z)) for e, z in ((-.95, .3), (-.75, .75), (-.32, 2.0), (.32, 2.0), (.75, .75), (.95, .3))], fill=(34, 36, 36, 255))
+        for v in (61.3, 69.2): ov(v, 5.95, .3, .19, (38, 42, 42, 255)); ov(v, 4.42, .22, .15, (38, 42, 42, 255))            # portillos ovalados y desagues
+        j = [p(Y(q), Z(francobordo(q))) for q in np.linspace(SA, SF[sx], 60)]; d.line(j, fill=(112, 118, 110, 120), width=1); d.line([(x, y - 1) for x, y in j], fill=(190, 198, 186, 110), width=1)      # cordon de la cubierta principal en el costado alto
         recorta(img, c, to_px, capa)
-    for c in charts:                                                                                                    # ventanas del puente y de la cubierta 02
+    for c in charts:                                                                                                    # ventanas del puente
         for f in c["faces"]:
-            if f["kind"] not in ("bridge_front", "bridge_side", "ventanas"): continue
-            P = f["pts"]; zs = [p[2] for p in P]; z0, z1 = min(zs), max(zs)
-            if f["kind"] == "bridge_front": x0, x1 = min(p[0] for p in P), max(p[0] for p in P); n = 11; ya = sum(p[1] for p in P) / len(P)
-            else: y0, y1 = min(p[1] for p in P), max(p[1] for p in P); n = 4; xa = sum(p[0] for p in P) / len(P); y0, y1 = y0 + (y1 - y0) * .31, y0 + (y1 - y0) * .66   # solo detras del aleron, en la parte de proa
-            for k in range(n):
-                f0, f1 = (k + .17) / n, (k + .83) / n; za, zb = z1 - Z(2.45), z1 - Z(1.9)                             # fila de ventanas apaisadas bajo la visera (tus fotos)
-                if f["kind"] == "bridge_front": Q = [(x0 + (x1 - x0) * f0, ya, zb), (x0 + (x1 - x0) * f1, ya, zb), (x0 + (x1 - x0) * f1, ya, za), (x0 + (x1 - x0) * f0, ya, za)]
-                else: Q = [(xa, y0 + (y1 - y0) * f0, zb), (xa, y0 + (y1 - y0) * f1, zb), (xa, y0 + (y1 - y0) * f1, za), (xa, y0 + (y1 - y0) * f0, za)]
-                d0.polygon([to_px(c, q) for q in Q], fill=(44, 50, 56, 255))
-    c = sg.chart(charts, "transom"); capa = Image.new("RGBA", img.size, (0, 0, 0, 0))
-    for off in ((-.06, 0), (.06, 0), (0, -.06), (0, .06)):                                                              # filete claro, como en tus fotos de popa
-        rotulo(capa, c, to_px, (Z(off[0]), Y_STERN, Z(3.1 + off[1])), (-1, 0, 0), "F 75", Z(2.5), (190, 194, 190, 255))
-    rotulo(capa, c, to_px, (0, Y_STERN, Z(3.1)), (-1, 0, 0), "F 75", Z(2.5), OSC); recorta(img, c, to_px, capa)
+            if f["kind"] != "ventanas": continue
+            q = [to_px(c, p) for p in f["pts"]]; x0, x1 = min(p[0] for p in q), max(p[0] for p in q); y0, y1 = min(p[1] for p in q), max(p[1] for p in q); w, h = x1 - x0, y1 - y0; a = max(p[1] for p in f["pts"]) - min(p[1] for p in f["pts"]); r = w / (density * c["k"] * K)
+            if a > 3 * K:                                    # costado: cuatro ventanas, en la parte de proa
+                pr = to_px(c, min(f["pts"], key=lambda p: p[1]))[0]; g = 1 if pr < (x0 + x1) / 2 else -1; u = density * c["k"] * K; V = [(pr + g * (.35 + k * .95) * u, pr + g * (1.1 + k * .95) * u) for k in range(4)]
+            else: n = max(1, round(r / .94)); V = [(x0 + w * (k + .12) / n, x0 + w * (k + .88) / n) for k in range(n)]
+            for a, b in V: d0.rectangle((min(a, b), y0 + h * .16, max(a, b), y0 + h * .80), fill=(44, 50, 56, 255))
+    c = sg.chart(charts, "transom"); TB = lambda x, z: to_px(c, (Z(x), Y_STERN, Z(z)))
+    capa = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(capa)
+    d.polygon([to_px(c, (x, 0, Z(z))) for x, z in ((-20, .45), (20, .45), (20, -8), (-20, -8))], fill=(122, 50, 44, 255))
+    for off in ((-.06, 0), (.06, 0), (0, -.06), (0, .06)): rotulo(capa, c, to_px, (Z(off[0]), Y_STERN, Z(2.15 + off[1])), (-1, 0, 0), "F 75", Z(2.05), (190, 194, 190, 255), NAR, .88)
+    for x in (-3.35, 3.35):                                                                                            # aberturas de amarre a los lados del numeral
+        for e, col in ((.09, (122, 130, 121, 255)), (0, (30, 32, 33, 255))):
+            a, b = TB(x - .62 - e, 2.0 - .51 - e), TB(x + .62 + e, 2.0 + .51 + e); d.rounded_rectangle([min(a[0], b[0]), min(a[1], b[1]), max(a[0], b[0]), max(a[1], b[1])], radius=abs(a[0] - b[0]) * .2, fill=col)
+        a, b = TB(x - .27, 1.73), TB(x + .27, 2.27); d.ellipse([min(a[0], b[0]), min(a[1], b[1]), max(a[0], b[0]), max(a[1], b[1])], fill=(74, 78, 77, 255))
+    rotulo(capa, c, to_px, (0, Y_STERN, Z(2.15)), (-1, 0, 0), "F 75", Z(2.05), OSC, NAR, .88); recorta(img, c, to_px, capa)
     for key in ("flag_s", "flag_p"):                                                                                    # bandera de España
-        c = sg.chart(charts, key); P = lambda y, z: to_px(c, (0, y, z)); ys = Y_STERN - Z(1.0); zs = deck(ys)
-        d0.polygon([P(ys + Z(.2), zs + Z(3.9)), P(ys + Z(3.2), zs + Z(3.9)), P(ys + Z(3.2), zs + Z(2.9)), P(ys + Z(.2), zs + Z(2.9))], fill=(240, 190, 20, 255))
+        c = sg.chart(charts, key); z = francobordo(133.0); P = lambda v, h: to_px(c, (0, Y(v), Z(h)))
+        d0.polygon([P(133.2, z + 4.01), P(136.5, z + 4.01), P(136.5, z + 3.04), P(133.2, z + 3.04)], fill=(240, 190, 20, 255))

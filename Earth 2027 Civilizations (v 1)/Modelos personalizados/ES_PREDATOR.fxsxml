@@ -5,7 +5,7 @@
 	<TimedTrigger file="fx_triggers_WAW_CW_predator.ftsxml"/>
 
 	<Texture file="ESPREDATOR_tex000000.dds"/>
-	<Texture file="WAW_CW_Predator_sref.dds"/>
+	<Texture file="ESPREDATOR_tex000001.dds"/>
 
 	<Animation file="Fighter_Run.gr2" ec="1400"/>
 	<Animation file="Fighter_Idle.gr2" ec="1000"/>

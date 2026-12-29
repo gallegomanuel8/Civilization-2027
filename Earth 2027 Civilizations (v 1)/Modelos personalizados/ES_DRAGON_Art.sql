@@ -21,5 +21,5 @@ FROM ArtDefine_UnitMemberCombatWeapons WHERE UnitMemberType = 'ART_DEF_UNIT_MEMB
 
 INSERT INTO ArtDefine_UnitMemberInfos 	
 		(Type, 								Scale,  ZOffset, Domain, Model, 					MaterialTypeTag, MaterialTypeSoundOverrideTag)
-SELECT	'ART_DEF_UNIT_MEMBER_ES_DRAGON',	Scale,	ZOffset, Domain, 'ES_DRAGON.fxsxml',	MaterialTypeTag, MaterialTypeSoundOverrideTag
+SELECT	'ART_DEF_UNIT_MEMBER_ES_DRAGON',	0.12626,	ZOffset, Domain, 'ES_DRAGON.fxsxml',	MaterialTypeTag, MaterialTypeSoundOverrideTag
 FROM ArtDefine_UnitMemberInfos WHERE Type = 'ART_DEF_UNIT_MEMBER_MECHANIZEDINFANTRY';

@@ -15,14 +15,14 @@ Parte de *Earth 2021 Civilizations* e incorpora las unidades de *Earth 2022 (v2)
     - LHD *Juan Carlos I* (L-61).
     - Portaaviones *Príncipe de Asturias*.
     - Submarino S-81 *Isaac Peral*.
-  - **Aire:** F-35B, Eurofighter, Harrier, EF-18.
-  - **Tierra:** Leopardo 2E (modelo propio) y Boinas Verdes (MOE).
+  - **Aire:** F-35B, Eurofighter, Harrier, EF-18 y dron MQ-9A Predator B.
+  - **Tierra:** Leopardo 2E, M60A3 TTS, VCI Pizarro, VRC-105 Centauro, VCR 8x8 Dragón, obús M109A5E, lanzador Patriot y helicópteros Tigre HAD-E y NH90 Caimán (modelos propios) y Boinas Verdes (MOE).
 - **Nuevas civilizaciones:** Ucrania, Sudáfrica, Argelia y Palestina.
 - **Unidades de Earth 2022** asignadas a cada país.
 
 ## Modelos 3D propios
 
-Estos seis barcos, el carro Leopardo 2E y los aviones AV-8B+, EF-18M, Eurofighter C.16 y F-35B tienen modelos 3D generados por código para este mod (`tools/shipgen.py` y `tools/ships/`). Son vistas previas del modelo tal como está en el mod: desde proa, desde popa y de costado. Todos están hechos a partir de fotos, planos y datos publicados de las unidades reales.
+Estos seis barcos, los carros Leopardo 2E y M60A3 TTS, el VCI Pizarro, el VRC-105 Centauro, el VCR 8x8 Dragón, el obús M109A5E, el lanzador Patriot, los aviones AV-8B+, EF-18M, Eurofighter C.16 y F-35B, el dron MQ-9A Predator B y los helicópteros Tigre HAD-E y NH90 Caimán tienen modelos 3D generados por código para este mod (`tools/shipgen.py` y `tools/ships/`). Son vistas previas del modelo tal como está en el mod: desde proa, desde popa y de costado. Todos están hechos a partir de fotos, planos y datos publicados de las unidades reales.
 
 ### Fragata F-110 *Bonifaz* (F-111)
 
@@ -50,7 +50,45 @@ Estos seis barcos, el carro Leopardo 2E y los aviones AV-8B+, EF-18M, Eurofighte
 
 ### Carro de combate Leopardo 2E
 
+Con la bandera de España en la antena.
+
 ![Leopardo 2E](docs/previews/Leopardo-2E.png)
+
+### Vehículo de combate Pizarro
+
+Con los colores y las marcas de un Pizarro de la fase I del RIMZ 31, con blindaje reactivo en el glacis y la torre y la bandera de España en la antena.
+
+![Pizarro](docs/previews/Pizarro.png)
+
+### Vehículo de reconocimiento Centauro
+
+Con los colores y las marcas de un VRC-105 del Regimiento «Numancia» n.º 9, con el blindaje añadido en la torre y la bandera de España en la antena.
+
+![Centauro](docs/previews/Centauro.png)
+
+### Vehículo de combate sobre ruedas Dragón
+
+Con los colores y las marcas de los primeros VCR 8x8 de serie, con la torre Guardian 30, su cañón de 30 mm y la bandera de España en la antena.
+
+![Dragón](docs/previews/Dragon.png)
+
+### Carro de combate M60A3 TTS
+
+Con el 313, el letrero y el emblema de la Infantería de Marina, el último cuerpo español que lo usó, y la bandera de España en la antena.
+
+![M60](docs/previews/M60.png)
+
+### Obús autopropulsado M109A5E
+
+Con el 14 y el escudo del Grupo de Artillería de Campaña XII, como en el desfile del 12 de octubre de 2022, y la bandera de España en la antena.
+
+![M109](docs/previews/M109.png)
+
+### Lanzador antiaéreo Patriot
+
+Lanzador M901 sobre camión MAN KAT1 8x8, como los del Ejército de Tierra en Incirlik (Turquía): en posición de tiro, con sus cuatro contenedores, la matrícula ET-VE 118658 y la bandera de España en el mástil.
+
+![Patriot](docs/previews/Patriot.png)
 
 ### Avión AV-8B+ *Harrier II Plus*
 
@@ -69,6 +107,24 @@ Estos seis barcos, el carro Leopardo 2E y los aviones AV-8B+, EF-18M, Eurofighte
 España no tiene este avión: los colores y las marcas de la Armada son hipotéticos.
 
 ![F-35B](docs/previews/F-35B.png)
+
+### Dron MQ-9A *Predator B*
+
+Con el 233-01 y la matrícula NR.05-01 del 233 Escuadrón, Ala 23, en Talavera la Real. Va sin armas, como los del Ejército del Aire y del Espacio.
+
+![Predator B](docs/previews/Predator-B.png)
+
+### Helicóptero Tigre HAD-E
+
+Con los colores y las marcas del ET-709 de las FAMET, ocho misiles Spike ER y cuatro Mistral. En el juego, las palas de los dos rotores las dibuja el propio juego, girando; en la imagen se han añadido quietas.
+
+![Tigre HAD-E](docs/previews/Tigre.png)
+
+### Helicóptero NH90 *Caimán* (HT.29)
+
+Con los colores y las marcas del ET-805 de las FAMET, la puerta derecha abierta y una ametralladora. Como en el Tigre, las palas las dibuja el juego; en la imagen se han añadido quietas.
+
+![NH90 Caimán](docs/previews/NH90.png)
 
 ## Requisitos
 

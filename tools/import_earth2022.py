@@ -104,7 +104,7 @@ ASSIGN = [
     ("MODERN_SPAIN", "STEALTH_FIGHTER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_F35B"}}),
     ("MODERN_SPAIN", "NAVAL_FIGHTER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_HARRIER"}}),
     ("MODERN_SPAIN", "EXTRA_JET_FIGHTER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_EF18"}}),
-    ("MODERN_SPAIN", "MOBILE_SAM", "MODERN_MOBILE_SAM888ALLIED", None, {"art_only": True, "art": "ART_DEF_UNIT_ES_ROLAND"}),   # unica antiaerea: Roland/AMX-30 repintado
+    ("MODERN_SPAIN", "MOBILE_SAM", "MODERN_MOBILE_SAM888ALLIED", None, {"art_only": True, "art": "ART_DEF_UNIT_ES_ROLAND"}),   # unica antiaerea: Patriot con modelo propio (tools/ships/patriot.py)
     ("MODERN_SPAIN", "MBT", None, None, {"art": "ART_DEF_UNIT_ES_M60"}),   # M60 compartido con otras civs: copia espanola con el M60 repintado
     ("MODERN_SPAIN", "MISSILE_DESTROYER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_F110"}}),  # F-110: Type 45 repintado (tools/repaint_units.py)
     ("MODERN_SPAIN", "MISSILE_CRUISER", None, None, {"art_only": True, "set": {"UnitArtInfo": "ART_DEF_UNIT_ES_F100"}}),   # F-100: Arleigh Burke repintado (tools/repaint_units.py)

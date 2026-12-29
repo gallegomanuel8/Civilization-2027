@@ -33,7 +33,7 @@
 	<Animation file="Tank_DeathB.gr2" ec="2200"/>
 	<Animation file="Tank_DeathB_Idle.gr2" ec="2220"/>
 	<Texture file="Tank_DIFF.dds"/>
-	<Texture file="Tank_SREF.dds"/>
+	<Texture file="ESM60_tex.dds"/>
 	<AnimGraph file="AIM_FORTIFY_GRAPH.dge"/>
 	<AnimGraph file="AIM_IDLE_GRAPH.dge"/>
 	<AnimGraph file="AIM_MELEE_ATTACKS.dge"/>

@@ -400,7 +400,11 @@ def extra(img, d, charts, density, to_px):
 # Letras y numeros de trazo, en una caja de 1 de alto; valen para cualquier cara
 LETRAS = {"0": [[(.12, 0), (.40, 0), (.52, .14), (.52, .86), (.40, 1), (.12, 1), (0, .86), (0, .14), (.12, 0)]], "1": [[(.08, .80), (.26, 1), (.26, 0)]], "2": [[(0, .80), (.10, 1), (.42, 1), (.52, .86), (.52, .62), (0, .06), (0, 0), (.52, 0)]], "3": [[(0, .88), (.12, 1), (.40, 1), (.52, .88), (.52, .62), (.40, .52), (.18, .52)], [(.40, .52), (.52, .40), (.52, .12), (.40, 0), (.12, 0), (0, .12)]], "4": [[(.40, 0), (.40, 1), (0, .28), (.55, .28)]],
           "R": [[(0, 0), (0, 1), (.38, 1), (.50, .88), (.50, .62), (.38, .50), (0, .50)], [(.26, .50), (.52, 0)]], "I": [[(.10, 0), (.10, 1)]], "M": [[(0, 0), (0, 1), (.30, .35), (.60, 1), (.60, 0)]], "Z": [[(0, 1), (.52, 1), (0, 0), (.52, 0)]], "E": [[(.48, 1), (0, 1), (0, 0), (.48, 0)], [(0, .52), (.40, .52)]], "T": [[(0, 1), (.56, 1)], [(.28, 1), (.28, 0)]], " ": []}
+LETRAS.update({"5": [[(.50, 1), (.04, 1), (0, .56), (.14, .64), (.38, .64), (.52, .50), (.52, .14), (.38, 0), (.12, 0), (0, .12)]], "P": [[(0, 0), (0, 1), (.38, 1), (.50, .88), (.50, .58), (.38, .46), (0, .46)]],
+               "A": [[(0, 0), (.27, 1), (.54, 0)], [(.09, .32), (.45, .32)]], "C": [[(.52, .84), (.40, 1), (.12, 1), (0, .86), (0, .14), (.12, 0), (.40, 0), (.52, .16)]]})
 ANCHO = {"I": .20, "1": .34, "M": .60, " ": .24}
+# Marcas de la unidad. pizarro_bripac.py las cambia por las de la BRIPAC; ESCUDO(D, q, z, u, sx) dibuja un escudo distinto del leon
+UNIDAD, NUMERAL, CIRCULO, ESCUDO = "RIMZ 31", "240", "31", None
 def pinta(D, charts, density, to_px, lona):
     u = density * M; lw = max(2, round(.010 * u)); JU, TO, LU, NE, MA = tono(.45), tono(.62), tono(1.20), (22, 23, 21), (40, 45, 36); rnd = random.Random(2); ch = {}
     CANTOS = {"glacis", "techo", "capo", "puerta", "cofre", "marco", "caja_l", "caja_t", "porton", "techo2", "hombro", "frente", "mantelete", "techo_t", "pisa"}
@@ -465,7 +469,7 @@ def pinta(D, charts, density, to_px, lona):
             elif k == "verde" and str(c["key"]) == "t_cofre" and n[1] > .9: linea(T(-.315, 1.405, .455), T(.27, 1.405, .455), JU, 2); [punto(T(x, 1.405, h), .014, JU) for x in (-.24, .19) for h in (.50, .36)]
     ruedas(D, ch, to_px, density * M); bandera_pinta(D, ch, to_px); torre_pinta(D, ch, to_px, density * M); u = density * M * ch["era"]["k"]
     # el 31 en su circulo, sobre las placas
-    q = lambda *p: to_px(ch["era"], Q(*p)); a = [q(*G(-.71 + .112 * math.cos(w), .33 + .112 * math.sin(w))) for w in (2 * math.pi * j / 40 for j in range(41))]; D.line(a, fill=(48, 54, 50), width=int(.013 * u), joint="curve"); letras(D, q, lambda a, b: G(-.775 + a, .270 + b), "31", .120, (48, 54, 50), .018 * u)
+    q = lambda *p: to_px(ch["era"], Q(*p)); a = [q(*G(-.71 + .112 * math.cos(w), .33 + .112 * math.sin(w))) for w in (2 * math.pi * j / 40 for j in range(41))]; D.line(a, fill=(48, 54, 50), width=int(.013 * u), joint="curve"); letras(D, q, lambda a, b: G((-.775 if len(CIRCULO) > 1 else -.741) + a, .270 + b), CIRCULO, .120, (48, 54, 50), .018 * u)
 def placa_glacis(mn, mx, linea, punto, perno):
     """Losetas de 20 x 46 cm con su aspa grabada, pernos en las juntas y en los cantos."""
     x0, x1, v0, v1 = mn[0], mx[0], (mn[1] + 3.478) / .958, (mx[1] + 3.478) / .958; w = .2035; vm = (v0 + v1) / 2; a0 = 0 if x1 - x0 > .5 else (x1 if x0 < 0 else x0); cols = [a0 + w * j for j in range(-12, 13)]
@@ -548,9 +552,11 @@ def torre_pinta(D, ch, to_px, u0):
         for A in ((.668, -1.25, .36), (.682, -1.10, .16), (.690, -1.02, .44), (.692, -1.01, .30), (.692, -1.01, .13)): p = to_px(c, Q(*f(*A))); g = .013 * u; D.ellipse((p[0] - g, p[1] - g, p[0] + g, p[1] + g), fill=tono(.46)); g *= .6; D.ellipse((p[0] - g * 1.4, p[1] - g * 1.6, p[0] + g * .6, p[1] + g * .4), fill=tono(1.18))
         # costado: escudo, RIMZ 31 y numeral 240. s: a la derecha de quien mira
         c = ch["t_torre_" + k]; u = u0 * c["k"]; lw = max(2, round(.010 * u)); q = lambda *p: to_px(c, Q(*p)); X = lambda d: .97 - .06 * max(0, d - .1); z = lambda d, h: f(X(d), d, h); s_ = sx
-        E_ = [(-.020, .377), (.210, .377), (.210, .255), (.185, .205), (.095, .177), (.005, .205), (-.020, .255)]; P = [q(*z(d, h)) for d, h in E_]; D.line(P + P[:1], fill=MA, width=int(.008 * u))
-        for A in ([(.05, .345), (.09, .355), (.14, .345), (.15, .32), (.11, .31), (.06, .30), (.05, .275), (.10, .27), (.15, .28)], [(.10, .27), (.12, .235), (.09, .205)], [(.05, .275), (.035, .24)], [(.15, .28), (.165, .245)]): D.line([q(*z(d, h)) for d, h in A], fill=MA, width=int(.012 * u), joint="curve")
+        if ESCUDO: ESCUDO(D, q, z, u, sx)
+        else:
+            E_ = [(-.020, .377), (.210, .377), (.210, .255), (.185, .205), (.095, .177), (.005, .205), (-.020, .255)]; P = [q(*z(d, h)) for d, h in E_]; D.line(P + P[:1], fill=MA, width=int(.008 * u))
+            for A in ([(.05, .345), (.09, .355), (.14, .345), (.15, .32), (.11, .31), (.06, .30), (.05, .275), (.10, .27), (.15, .28)], [(.10, .27), (.12, .235), (.09, .205)], [(.05, .275), (.035, .24)], [(.15, .28), (.165, .245)]): D.line([q(*z(d, h)) for d, h in A], fill=MA, width=int(.012 * u), joint="curve")
         B = [(.012, .150), (.292, .150), (.292, .072), (.012, .072)]; P = [q(*z(d, h)) for d, h in B]; D.line(P + P[:1], fill=MA, width=int(.008 * u))
-        ini = .034 if s_ > 0 else .270; letras(D, q, lambda a, b: z(ini + s_ * a, .090 + b), "RIMZ 31", .043, MA, .0085 * u)
-        ini = .505 if s_ > 0 else .765; alto, base = (.190, .176) if s_ > 0 else (.170, .155); letras(D, q, lambda a, b: z(ini + s_ * a * .72, base + b), "240", alto, MA, .024 * u)
+        ini = .034 if s_ > 0 else .270; letras(D, q, lambda a, b: z(ini + s_ * a, .090 + b), UNIDAD, .043, MA, .0085 * u)
+        ini = .505 if s_ > 0 else .765; alto, base = (.190, .176) if s_ > 0 else (.170, .155); letras(D, q, lambda a, b: z(ini + s_ * a * .72, base + b), NUMERAL, alto, MA, .024 * u)
         for d in (.45,): D.line([q(*z(d, .05)), q(*z(d, .42))], fill=tono(.80), width=lw)

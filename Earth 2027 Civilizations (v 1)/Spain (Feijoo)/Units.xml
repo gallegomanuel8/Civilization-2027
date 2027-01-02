@@ -33,6 +33,38 @@
 			<UnitArtInfo>ART_DEF_UNIT_MODERN_ARMOR</UnitArtInfo>
 			<MoveRate>WHEELED</MoveRate>
 		</Row>
+		<!-- Mismas caracteristicas que UNIT_LEOPARD2A7+ (Alemania) -->
+		<Row>
+			<Class>UNITCLASS_MECH</Class>
+			<Type>UNIT_ES_LEOPARDO_2EM2</Type>
+			<PrereqTech>TECH_NUCLEAR_FUSION</PrereqTech>
+			<Combat>120</Combat>
+			<Cost>500</Cost>
+			<FaithCost>900</FaithCost>
+			<RequiresFaithPurchaseEnabled>true</RequiresFaithPurchaseEnabled>
+			<Moves>6</Moves>
+			<CombatClass>UNITCOMBAT_ARMOR</CombatClass>
+			<Domain>DOMAIN_LAND</Domain>
+			<DefaultUnitAI>UNITAI_FAST_ATTACK</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_ES_LEOPARDO_2EM2</Description>
+			<Civilopedia>TXT_KEY_CIVILOPEDIA_UNITS_ES_LEOPARDO_2EM2_TEXT</Civilopedia>
+			<Strategy>TXT_KEY_UNIT_MODERN_ARMOR_STRATEGY</Strategy>
+			<Help>TXT_KEY_UNIT_HELP_ES_LEOPARDO_2EM2</Help>
+			<MilitarySupport>true</MilitarySupport>
+			<MilitaryProduction>true</MilitaryProduction>
+			<Pillage>true</Pillage>
+			<IgnoreBuildingDefense>true</IgnoreBuildingDefense>
+			<Mechanized>true</Mechanized>
+			<AdvancedStartCost>70</AdvancedStartCost>
+			<XPValueAttack>3</XPValueAttack>
+			<XPValueDefense>3</XPValueDefense>
+			<PortraitIndex>20</PortraitIndex>
+			<IconAtlas>MODERN_SPAIN_UNIT_ATLAS</IconAtlas>
+			<UnitFlagAtlas>WAW_UNIT_FLAG_ATLAS_B</UnitFlagAtlas>
+			<UnitFlagIconOffset>34</UnitFlagIconOffset>
+			<UnitArtInfo>ART_DEF_UNIT_ES_LEO2EM2</UnitArtInfo>
+			<MoveRate>WHEELED</MoveRate>
+		</Row>
 		<Row>
 			<Class>UNITCLASS_MECHANIZED_INFANTRY</Class>
 			<Type>UNIT_ES_PIZARRO</Type>
@@ -164,6 +196,45 @@
 			<PortraitIndex>4</PortraitIndex>
 			<UnitFlagAtlas>WAW_UNIT_FLAG_ATLAS_B</UnitFlagAtlas>
 			<UnitFlagIconOffset>43</UnitFlagIconOffset>
+		</Row>
+		<!-- Mismas caracteristicas que UNIT_ROCKET_ARTILLERY, el lanzacohetes generico del juego -->
+		<Row>
+			<Class>UNITCLASS_ROCKET_ARTILLERY</Class>
+			<Type>UNIT_ES_TERUEL</Type>
+			<Description>TXT_KEY_UNIT_ES_TERUEL</Description>
+			<Civilopedia>TXT_KEY_CIVILOPEDIA_UNITS_ES_TERUEL_TEXT</Civilopedia>
+			<Strategy>TXT_KEY_UNIT_ROCKET_ARTILLERY_STRATEGY</Strategy>
+			<Help>TXT_KEY_UNIT_HELP_ES_TERUEL</Help>
+			<Combat>45</Combat>
+			<RangedCombat>60</RangedCombat>
+			<Cost>425</Cost>
+			<FaithCost>850</FaithCost>
+			<RequiresFaithPurchaseEnabled>1</RequiresFaithPurchaseEnabled>
+			<Moves>3</Moves>
+			<Range>3</Range>
+			<BaseSightRange>2</BaseSightRange>
+			<CombatClass>UNITCOMBAT_SIEGE</CombatClass>
+			<Domain>DOMAIN_LAND</Domain>
+			<DefaultUnitAI>UNITAI_CITY_BOMBARD</DefaultUnitAI>
+			<MilitarySupport>1</MilitarySupport>
+			<MilitaryProduction>1</MilitaryProduction>
+			<Pillage>1</Pillage>
+			<IgnoreBuildingDefense>1</IgnoreBuildingDefense>
+			<Mechanized>1</Mechanized>
+			<PrereqTech>TECH_ROCKETRY</PrereqTech>
+			<AdvancedStartCost>60</AdvancedStartCost>
+			<MinAreaSize>-1</MinAreaSize>
+			<NukeDamageLevel>-1</NukeDamageLevel>
+			<CombatLimit>100</CombatLimit>
+			<XPValueAttack>3</XPValueAttack>
+			<XPValueDefense>3</XPValueDefense>
+			<ShowInPedia>1</ShowInPedia>
+			<MoveRate>WHEELED</MoveRate>
+			<UnitArtInfo>ART_DEF_UNIT_ES_TERUEL</UnitArtInfo>
+			<IconAtlas>MODERN_SPAIN_UNIT_ATLAS</IconAtlas>
+			<PortraitIndex>21</PortraitIndex>
+			<UnitFlagAtlas>WAW_UNIT_FLAG_ATLAS_A</UnitFlagAtlas>
+			<UnitFlagIconOffset>23</UnitFlagIconOffset>
 		</Row>
 		<Row>
 			<Class>UNITCLASS_SPECIALFORCES</Class>
@@ -430,7 +501,7 @@
 			<Type>UNIT_ES_F110</Type>
 			<Range>3</Range>
 			<RangedCombat>100</RangedCombat>
-			<PrereqTech>TECH_LASERS</PrereqTech>
+			<PrereqTech>TECH_NANOTECHNOLOGY</PrereqTech>
 			<Combat>80</Combat>
 			<Cost>425</Cost>
 			<Moves>8</Moves>
@@ -491,6 +562,41 @@
 			<PortraitIndex>14</PortraitIndex>
 			<UnitFlagAtlas>WAW_UNIT_FLAG_ATLAS_B</UnitFlagAtlas>
 			<UnitFlagIconOffset>24</UnitFlagIconOffset>
+			<MoveRate>SUB</MoveRate>
+		</Row>
+		<!-- Mismas caracteristicas que UNIT_VIRGINIA_CLASS, pero con una tecnologia posterior y aluminio en vez de uranio -->
+		<Row>
+			<Class>UNITCLASS_NUCLEAR_SUBMARINE</Class>
+			<Type>UNIT_ES_S90</Type>
+			<PrereqTech>TECH_PARTICLE_PHYSICS</PrereqTech>
+			<Combat>60</Combat>
+			<RangedCombat>95</RangedCombat>
+			<Cost>525</Cost>
+			<Moves>6</Moves>
+			<Range>3</Range>
+			<CombatClass>UNITCOMBAT_SUBMARINE</CombatClass>
+			<Domain>DOMAIN_SEA</Domain>
+			<DefaultUnitAI>UNITAI_ASSAULT_SEA</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_ES_S90</Description>
+			<Civilopedia>TXT_KEY_CIVILOPEDIA_UNITS_ES_S90_TEXT</Civilopedia>
+			<Strategy>TXT_KEY_UNIT_NUCLEAR_SUBMARINE_STRATEGY</Strategy>
+			<Help>TXT_KEY_UNIT_HELP_ES_S90</Help>
+			<MilitarySupport>true</MilitarySupport>
+			<MilitaryProduction>true</MilitaryProduction>
+			<Pillage>true</Pillage>
+			<IgnoreBuildingDefense>true</IgnoreBuildingDefense>
+			<Mechanized>true</Mechanized>
+			<AdvancedStartCost>60</AdvancedStartCost>
+			<MinAreaSize>10</MinAreaSize>
+			<RangeAttackOnlyInDomain>true</RangeAttackOnlyInDomain>
+			<XPValueAttack>3</XPValueAttack>
+			<XPValueDefense>3</XPValueDefense>
+			<SpecialCargo>SPECIALUNIT_MISSILE</SpecialCargo>
+			<DomainCargo>DOMAIN_AIR</DomainCargo>
+			<UnitArtInfo>ART_DEF_UNIT_ES_S90</UnitArtInfo>
+			<IconAtlas>MODERN_SPAIN_UNIT_ATLAS</IconAtlas>
+			<PortraitIndex>22</PortraitIndex>
+			<UnitFlagIconOffset>81</UnitFlagIconOffset>
 			<MoveRate>SUB</MoveRate>
 		</Row>
 		<Row>
@@ -816,6 +922,38 @@
 			<UnitType>UNIT_ES_F35B</UnitType>
 			<UnitAIType>UNITAI_CARRIER_AIR</UnitAIType>
 		</Row>
+		<Row>
+			<UnitType>UNIT_ES_LEOPARDO_2EM2</UnitType>
+			<UnitAIType>UNITAI_DEFENSE</UnitAIType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_LEOPARDO_2EM2</UnitType>
+			<UnitAIType>UNITAI_FAST_ATTACK</UnitAIType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_TERUEL</UnitType>
+			<UnitAIType>UNITAI_CITY_BOMBARD</UnitAIType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_TERUEL</UnitType>
+			<UnitAIType>UNITAI_RANGED</UnitAIType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_S90</UnitType>
+			<UnitAIType>UNITAI_ASSAULT_SEA</UnitAIType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_S90</UnitType>
+			<UnitAIType>UNITAI_RESERVE_SEA</UnitAIType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_S90</UnitType>
+			<UnitAIType>UNITAI_EXPLORE_SEA</UnitAIType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_S90</UnitType>
+			<UnitAIType>UNITAI_MISSILE_CARRIER_SEA</UnitAIType>
+		</Row>
 	</Unit_AITypes>
 	<Unit_ClassUpgrades>
 		<Row>
@@ -1122,6 +1260,56 @@
 			<UnitType>UNIT_ES_F35B</UnitType>
 			<FlavorType>FLAVOR_ANTIAIR</FlavorType>
 			<Flavor>15</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_LEOPARDO_2EM2</UnitType>
+			<FlavorType>FLAVOR_OFFENSE</FlavorType>
+			<Flavor>25</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_LEOPARDO_2EM2</UnitType>
+			<FlavorType>FLAVOR_DEFENSE</FlavorType>
+			<Flavor>12</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_LEOPARDO_2EM2</UnitType>
+			<FlavorType>FLAVOR_MOBILE</FlavorType>
+			<Flavor>15</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_TERUEL</UnitType>
+			<FlavorType>FLAVOR_OFFENSE</FlavorType>
+			<Flavor>8</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_TERUEL</UnitType>
+			<FlavorType>FLAVOR_DEFENSE</FlavorType>
+			<Flavor>8</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_TERUEL</UnitType>
+			<FlavorType>FLAVOR_RANGED</FlavorType>
+			<Flavor>15</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_TERUEL</UnitType>
+			<FlavorType>FLAVOR_MOBILE</FlavorType>
+			<Flavor>4</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_S90</UnitType>
+			<FlavorType>FLAVOR_NAVAL</FlavorType>
+			<Flavor>35</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_S90</UnitType>
+			<FlavorType>FLAVOR_NUKE</FlavorType>
+			<Flavor>3</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_S90</UnitType>
+			<FlavorType>FLAVOR_NAVAL_RECON</FlavorType>
+			<Flavor>5</Flavor>
 		</Row>
 	</Unit_Flavors>
 	<Unit_FreePromotions>
@@ -1502,6 +1690,70 @@
 			<UnitType>UNIT_ES_F100</UnitType>
 			<PromotionType>PROMOTION_COASTAL_RAIDER_2</PromotionType>
 		</Row>
+		<Row>
+			<UnitType>UNIT_ES_LEOPARDO_2EM2</UnitType>
+			<PromotionType>PROMOTION_NO_DEFENSIVE_BONUSES</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_LEOPARDO_2EM2</UnitType>
+			<PromotionType>PROMOTION_CAN_MOVE_AFTER_ATTACKING</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_LEOPARDO_2EM2</UnitType>
+			<PromotionType>PROMOTION_SIEGE</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_TERUEL</UnitType>
+			<PromotionType>PROMOTION_INDIRECT_FIRE</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_TERUEL</UnitType>
+			<PromotionType>PROMOTION_ONLY_DEFENSIVE</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_TERUEL</UnitType>
+			<PromotionType>PROMOTION_CITY_SIEGE</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_TERUEL</UnitType>
+			<PromotionType>PROMOTION_NO_DEFENSIVE_BONUSES</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_TERUEL</UnitType>
+			<PromotionType>PROMOTION_SIGHT_PENALTY</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_TERUEL</UnitType>
+			<PromotionType>PROMOTION_CAN_MOVE_AFTER_ATTACKING</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_S90</UnitType>
+			<PromotionType>PROMOTION_INVISIBLE_SUBMARINE</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_S90</UnitType>
+			<PromotionType>PROMOTION_SEE_INVISIBLE_SUBMARINE</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_S90</UnitType>
+			<PromotionType>PROMOTION_CARGO_II</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_S90</UnitType>
+			<PromotionType>PROMOTION_CAN_MOVE_IMPASSABLE</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_S90</UnitType>
+			<PromotionType>PROMOTION_ONLY_DEFENSIVE</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_S90</UnitType>
+			<PromotionType>PROMOTION_SILENT_HUNTER</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_S90</UnitType>
+			<PromotionType>PROMOTION_EXTRA_SIGHT_I</PromotionType>
+		</Row>
 	</Unit_FreePromotions>
 	<Unit_ResourceQuantityRequirements>
 		<Row>
@@ -1561,14 +1813,6 @@
 			<ResourceType>RESOURCE_OIL</ResourceType>
 		</Row>
 		<Row>
-			<UnitType>UNIT_ES_NH90</UnitType>
-			<ResourceType>RESOURCE_ALUMINUM</ResourceType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_NH90</UnitType>
-			<ResourceType>RESOURCE_OIL</ResourceType>
-		</Row>
-		<Row>
 			<UnitType>UNIT_ES_F100</UnitType>
 			<ResourceType>RESOURCE_IRON</ResourceType>
 		</Row>
@@ -1578,7 +1822,7 @@
 		</Row>
 		<Row>
 			<UnitType>UNIT_ES_F110</UnitType>
-			<ResourceType>RESOURCE_IRON</ResourceType>
+			<ResourceType>RESOURCE_ALUMINUM</ResourceType>
 		</Row>
 		<Row>
 			<UnitType>UNIT_ES_F110</UnitType>
@@ -1609,20 +1853,40 @@
 			<ResourceType>RESOURCE_IRON</ResourceType>
 		</Row>
 		<Row>
-			<UnitType>UNIT_ES_SCANEAGLE</UnitType>
-			<ResourceType>RESOURCE_OIL</ResourceType>
-		</Row>
-		<Row>
-			<UnitType>UNIT_ES_SCANEAGLE</UnitType>
-			<ResourceType>RESOURCE_ALUMINUM</ResourceType>
-		</Row>
-		<Row>
 			<UnitType>UNIT_ES_F35B</UnitType>
 			<ResourceType>RESOURCE_ALUMINUM</ResourceType>
 		</Row>
 		<Row>
 			<UnitType>UNIT_ES_F35B</UnitType>
 			<ResourceType>RESOURCE_OIL</ResourceType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_LEOPARDO_2EM2</UnitType>
+			<ResourceType>RESOURCE_ALUMINUM</ResourceType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_LEOPARDO_2EM2</UnitType>
+			<ResourceType>RESOURCE_IRON</ResourceType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_LEOPARDO_2EM2</UnitType>
+			<ResourceType>RESOURCE_OIL</ResourceType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_TERUEL</UnitType>
+			<ResourceType>RESOURCE_OIL</ResourceType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_TERUEL</UnitType>
+			<ResourceType>RESOURCE_ALUMINUM</ResourceType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_S90</UnitType>
+			<ResourceType>RESOURCE_ALUMINUM</ResourceType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_ES_S90</UnitType>
+			<ResourceType>RESOURCE_IRON</ResourceType>
 		</Row>
 	</Unit_ResourceQuantityRequirements>
 </GameData>

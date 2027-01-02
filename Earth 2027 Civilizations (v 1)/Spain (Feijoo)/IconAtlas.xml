@@ -70,35 +70,70 @@
 			<IconSize>256</IconSize>
 			<Filename>ModernSpainUnitAtlas256.dds</Filename>
 			<IconsPerRow>8</IconsPerRow>
-			<IconsPerColumn>3</IconsPerColumn>
+			<IconsPerColumn>5</IconsPerColumn>
 		</Row>
 		<Row>
 			<Atlas>MODERN_SPAIN_UNIT_ATLAS</Atlas>
 			<IconSize>128</IconSize>
 			<Filename>ModernSpainUnitAtlas128.dds</Filename>
 			<IconsPerRow>8</IconsPerRow>
-			<IconsPerColumn>3</IconsPerColumn>
+			<IconsPerColumn>5</IconsPerColumn>
 		</Row>
 		<Row>
 			<Atlas>MODERN_SPAIN_UNIT_ATLAS</Atlas>
 			<IconSize>80</IconSize>
 			<Filename>ModernSpainUnitAtlas80.dds</Filename>
 			<IconsPerRow>8</IconsPerRow>
-			<IconsPerColumn>3</IconsPerColumn>
+			<IconsPerColumn>5</IconsPerColumn>
 		</Row>
 		<Row>
 			<Atlas>MODERN_SPAIN_UNIT_ATLAS</Atlas>
 			<IconSize>64</IconSize>
 			<Filename>ModernSpainUnitAtlas64.dds</Filename>
 			<IconsPerRow>8</IconsPerRow>
-			<IconsPerColumn>3</IconsPerColumn>
+			<IconsPerColumn>5</IconsPerColumn>
 		</Row>
 		<Row>
 			<Atlas>MODERN_SPAIN_UNIT_ATLAS</Atlas>
 			<IconSize>45</IconSize>
 			<Filename>ModernSpainUnitAtlas45.dds</Filename>
 			<IconsPerRow>8</IconsPerRow>
-			<IconsPerColumn>3</IconsPerColumn>
+			<IconsPerColumn>5</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>MODERN_SPAIN_BUILDING_ATLAS</Atlas>
+			<IconSize>256</IconSize>
+			<Filename>ModernSpainBuildingAtlas256.dds</Filename>
+			<IconsPerRow>2</IconsPerRow>
+			<IconsPerColumn>1</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>MODERN_SPAIN_BUILDING_ATLAS</Atlas>
+			<IconSize>128</IconSize>
+			<Filename>ModernSpainBuildingAtlas128.dds</Filename>
+			<IconsPerRow>2</IconsPerRow>
+			<IconsPerColumn>1</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>MODERN_SPAIN_BUILDING_ATLAS</Atlas>
+			<IconSize>80</IconSize>
+			<Filename>ModernSpainBuildingAtlas80.dds</Filename>
+			<IconsPerRow>2</IconsPerRow>
+			<IconsPerColumn>1</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>MODERN_SPAIN_BUILDING_ATLAS</Atlas>
+			<IconSize>64</IconSize>
+			<Filename>ModernSpainBuildingAtlas64.dds</Filename>
+			<IconsPerRow>2</IconsPerRow>
+			<IconsPerColumn>1</IconsPerColumn>
+		</Row>
+		<Row>
+			<Atlas>MODERN_SPAIN_BUILDING_ATLAS</Atlas>
+			<IconSize>45</IconSize>
+			<Filename>ModernSpainBuildingAtlas45.dds</Filename>
+			<IconsPerRow>2</IconsPerRow>
+			<IconsPerColumn>1</IconsPerColumn>
 		</Row>
 	</IconTextureAtlases>
 </GameData>

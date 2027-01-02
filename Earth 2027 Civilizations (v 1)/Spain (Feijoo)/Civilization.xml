@@ -336,6 +336,11 @@
 		</Row>
 		<Row>
 			<CivilizationType>CIVILIZATION_MODERN_SPAIN</CivilizationType>
+			<UnitClassType>UNITCLASS_MECH</UnitClassType>
+			<UnitType>UNIT_ES_LEOPARDO_2EM2</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_MODERN_SPAIN</CivilizationType>
 			<UnitClassType>UNITCLASS_MECHANIZED_INFANTRY</UnitClassType>
 			<UnitType>UNIT_ES_PIZARRO</UnitType>
 		</Row>
@@ -353,6 +358,11 @@
 			<CivilizationType>CIVILIZATION_MODERN_SPAIN</CivilizationType>
 			<UnitClassType>UNITCLASS_BAZOOKA</UnitClassType>
 			<UnitType>UNIT_ES_M109A5E</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_MODERN_SPAIN</CivilizationType>
+			<UnitClassType>UNITCLASS_ROCKET_ARTILLERY</UnitClassType>
+			<UnitType>UNIT_ES_TERUEL</UnitType>
 		</Row>
 		<Row>
 			<CivilizationType>CIVILIZATION_MODERN_SPAIN</CivilizationType>
@@ -406,6 +416,11 @@
 		</Row>
 		<Row>
 			<CivilizationType>CIVILIZATION_MODERN_SPAIN</CivilizationType>
+			<UnitClassType>UNITCLASS_NUCLEAR_SUBMARINE</UnitClassType>
+			<UnitType>UNIT_ES_S90</UnitType>
+		</Row>
+		<Row>
+			<CivilizationType>CIVILIZATION_MODERN_SPAIN</CivilizationType>
 			<UnitClassType>UNITCLASS_HELICOPTER_CARRIER</UnitClassType>
 			<UnitType>UNIT_ES_JUAN_CARLOS_I</UnitType>
 		</Row>
@@ -435,6 +450,19 @@
 			<UnitType>UNIT_M60</UnitType>
 		</Row>
 	</Civilization_UnitClassOverrides>
+	<!-- Inicio junto al mar, y con prioridad si faltan sitios de costa -->
+	<Civilization_Start_Along_Ocean>
+		<Row>
+			<CivilizationType>CIVILIZATION_MODERN_SPAIN</CivilizationType>
+			<StartAlongOcean>true</StartAlongOcean>
+		</Row>
+	</Civilization_Start_Along_Ocean>
+	<Civilization_Start_Place_First_Along_Ocean>
+		<Row>
+			<CivilizationType>CIVILIZATION_MODERN_SPAIN</CivilizationType>
+			<PlaceFirst>true</PlaceFirst>
+		</Row>
+	</Civilization_Start_Place_First_Along_Ocean>
 	<Colors>
 		<Row>
 			<Type>COLOR_PLAYER_MODERN_SPAIN_ICON</Type>

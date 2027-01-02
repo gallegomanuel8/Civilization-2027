@@ -54,7 +54,7 @@
 			<Text>Marca España</Text>
 		</Row>
 		<Row Tag="TXT_KEY_TRAIT_MODERN_SPAIN">
-			<Text>+50% [ICON_TOURISM] Tourism during Golden Ages. Plantations (olive groves, vineyards and orchards) provide +1 [ICON_GOLD] Gold and +1 [ICON_CULTURE] Culture.</Text>
+			<Text>+50% [ICON_TOURISM] Tourism during Golden Ages. Plantations (olive groves, vineyards and orchards) provide +1 [ICON_GOLD] Gold and +1 [ICON_CULTURE] Culture. +2 [ICON_GOLD] Gold per different trading partner. Influence with city-states falls 25% more slowly, and your units may cross their territory without offending them.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_0">
 			<Text>Madrid</Text>
@@ -261,6 +261,216 @@
 		</Row>
 		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_9">
 			<Text>Diego</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_AMIGO_X1">
+			<Text>It is always a pleasure to receive you. The doors of Spain are open.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_AMIGO_X2">
+			<Text>Welcome back. Among friends, things are discussed calmly.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_NEUTRAL_X1">
+			<Text>Good day. Spain is listening.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_NEUTRAL_X2">
+			<Text>Come in. What matter brings you here?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_HOSTIL_X1">
+			<Text>Say what you came to say. Spain has other matters to attend to.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_HOSTIL_X2">
+			<Text>We were not expecting your visit. Be brief.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_ALIADO_X1">
+			<Text>Our friendship is good for both countries. How can we help each other?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_GUERRA_QUIERE_PAZ_X1">
+			<Text>This war has already cost too much. Spain is willing to talk about peace.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_GUERRA_SIN_PAZ_X1">
+			<Text>While we remain at war, there is little to talk about.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_TRAS_DENUNCIARLE_X1">
+			<Text>Spain has already said in public what it thinks of your conduct. Nothing has changed since.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_DENUNCIADOS_X1">
+			<Text>You denounced Spain before the world. Do not expect a warm welcome.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_NORMAL_X1">
+			<Text>Spain has exhausted the path of dialogue. As of today, we are at war.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_NORMAL_X2">
+			<Text>It is not an easy decision, but it has been made: Spain declares war on you.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_TIERRA_X1">
+			<Text>These lands are not enough for both of us. Spain will defend its place by force of arms.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_CONQUISTA_X1">
+			<Text>Spain looks beyond its borders once more, and your country stands in the way.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_OCASION_X1">
+			<Text>You have neglected your defences, and Spain will not let the chance go by.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_DESESPERADA_X1">
+			<Text>We know you are stronger. Even so, Spain has no other way out.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_TRAICION_X1">
+			<Text>Our good relations end today. The interests of Spain lie elsewhere.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_TRAICION_DEBIL_X1">
+			<Text>Perhaps you expected something else from us. Spain cannot go on living in your shadow.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_PESAR_X1">
+			<Text>We would have preferred another ending. Spain goes to war with regret, but without doubts.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_RECHAZO_X1">
+			<Text>You refused a reasonable request. Now the armies will speak.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_NORMAL_X1">
+			<Text>We saw it coming. Spain is ready and will respond.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_FLOJA_X1">
+			<Text>You may have more troops, but this country does not give up easily.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_FUERTE_X1">
+			<Text>You have chosen the wrong opponent. The Navy is already putting to sea.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_CON_GANAS_X1">
+			<Text>You wanted war? You shall have it.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_PENA_X1">
+			<Text>We do not understand this aggression. Spain thought it had a good neighbour in you.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_TRAICION_X1">
+			<Text>You shook our hand and now you attack us. Spain will not forget this betrayal.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_PROMESA_X1">
+			<Text>You assured us those troops were no threat. Your word is worth nothing in Spain any more.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_OFRECE_X1">
+			<Text>Let us put an end to this war. Spain offers you peace.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_CONDICIONES_X1">
+			<Text>Spain wants peace, but not at any price. What do you offer?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_FIRMADA_X1">
+			<Text>May it be a lasting peace. Now it is time to rebuild.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_RECHAZADA_X1">
+			<Text>No. As long as the situation does not change, Spain will keep fighting.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_PRONTO_X1">
+			<Text>It is too soon to talk about peace. The wounds are still open.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_COMERCIO_LUJO_X1">
+			<Text>We have goods that would be very popular in your country. Shall we trade?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_COMERCIO_LUJO_X2">
+			<Text>Good trade makes good neighbours. Spain proposes this deal.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_FRONTERAS_MUTUAS_X1">
+			<Text>Let us open our borders: travellers, trade and ideas in both directions.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_FRONTERAS_OFERTA_X1">
+			<Text>Spain is interested in an open borders agreement. Shall we look into it?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_EMBAJADAS_MUTUAS_X1">
+			<Text>Let us exchange embassies. It is the first step towards understanding each other.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_EMBAJADAS_OFERTA_X1">
+			<Text>Spain is interested in an agreement on embassies. What do you think?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_INVESTIGACION_X1">
+			<Text>Our universities will go further if they work together. Shall we sign?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_RENOVAR_X1">
+			<Text>Our deal is ending, and it has worked well. Shall we renew it?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PIDE_AYUDA_X1">
+			<Text>Spain needs the help of a friend. Can we count on you?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_EXIGE_X1">
+			<Text>Spain expects you to meet this request. You would do well to think it over.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_GENEROSO_X1">
+			<Text>That is a very generous offer. Spain thanks you.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_ACEPTADO_X1">
+			<Text>It seems a fair deal to us. Agreed.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_NO_X1">
+			<Text>We cannot accept it like this. Improve the offer a little.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_OFENSIVO_X1">
+			<Text>That proposal is not serious. Spain expects better.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_IMPOSIBLE_X1">
+			<Text>Right now we do not see a possible deal.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_OFRECE_X1">
+			<Text>Spain wishes to declare its friendship with you before the world. Do you accept?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_SI_X1">
+			<Text>With great pleasure. From today, your country and Spain are friends.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_NO_X1">
+			<Text>We thank you, but the time has not come yet.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ELOGIO_X1">
+			<Text>Your country is making progress, and Spain is glad to see it.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_FIN_X1">
+			<Text>Our declaration of friendship ends here. Each country will go its own way.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_FALLIDA_X1">
+			<Text>Friendship is proven when it is needed. Spain expected more from you.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DENUNCIA_X1">
+			<Text>Today Spain denounces your conduct before the world. Other countries should know.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DENUNCIA_AMIGO_X1">
+			<Text>We trusted you and we were wrong. That friendship is over, and Spain is making it public.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DENUNCIADA_X1">
+			<Text>Your accusations are unfair. Spain takes note.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ENEMISTAD_X1">
+			<Text>After what has happened, Spain can no longer see you as a friendly country.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_BELICISTA_X1">
+			<Text>The world is beginning to fear your wars, and so is Spain.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AVISO_TROPAS_X1">
+			<Text>Your troops are very close to our borders. Should we be worried?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AVISO_TROPAS_DURO_X1">
+			<Text>You have an army next to our border. Explain yourself, and soon.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AVISO_CIUDADES_X1">
+			<Text>You are founding cities too close to Spain. We ask you to stop.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_PARADOR">
+			<Text>Parador</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_PARADOR_HELP">
+			<Text>+50% [ICON_TOURISM] Tourism output from Great Works in the City. 50% of the [ICON_CULTURE] Culture from Wonders and Improvements in the City is added to its [ICON_TOURISM] Tourism output.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_PARADOR_STRATEGY">
+			<Text>The Parador is a Spanish unique building that replaces the Hotel. It does everything the Hotel does, costs less to build and also provides [ICON_CULTURE] Culture and [ICON_GOLD] Gold. Build it first in the Cities with the most Wonders and Great Works.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_PARADOR_PEDIA">
+			<Text>Paradores is the state-owned hotel chain of Spain. The first one opened in 1928 in the Gredos mountains, and today there are about a hundred. Many of them occupy castles, convents and palaces, which are preserved by staying in use; others stand in remarkable natural settings. The one shown here, in Cardona, sits inside a fortress founded in the 9th century.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_NAVANTIA">
+			<Text>Navantia Shipyard</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_NAVANTIA_HELP">
+			<Text>+25% [ICON_PRODUCTION] Production when building Naval Units. Naval Units built in this City start with 10 Experience. +1 [ICON_PRODUCTION] Production and +1 [ICON_GOLD] Gold from each Sea Resource worked by the City.[NEWLINE][NEWLINE]The City must be on the coast and have a Harbor.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_NAVANTIA_STRATEGY">
+			<Text>The Navantia Shipyard is a Spanish unique building that replaces the Seaport. It builds ships faster, adds [ICON_PRODUCTION] Production to the City and gives every new ship enough Experience for its first promotion. Build it in the coastal City where you produce your fleet.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_NAVANTIA_PEDIA">
+			<Text>Navantia is Spain's state-owned shipbuilding company. It was created in 2005, but its shipyards are much older: they descend from the arsenals that the Navy built in the 18th century at La Carraca (Cádiz), Cartagena and Ferrol.[NEWLINE][NEWLINE]Cartagena builds the S-80 submarines, and Ferrol built the F-100 frigates and the Juan Carlos I and is now building the F-110 frigates. The picture shows the San Fernando yard, in the Bay of Cádiz.</Text>
 		</Row>
 	</Language_en_US>
 	<Language_es_ES>
@@ -316,7 +526,7 @@
 			<Text>Marca España</Text>
 		</Row>
 		<Row Tag="TXT_KEY_TRAIT_MODERN_SPAIN">
-			<Text>+50% de [ICON_TOURISM] Turismo durante las Edades de Oro. Las plantaciones (olivares, viñedos y huertas) proporcionan +1 de [ICON_GOLD] Oro y +1 de [ICON_CULTURE] Cultura.</Text>
+			<Text>+50% de [ICON_TOURISM] Turismo durante las Edades de Oro. Las plantaciones (olivares, viñedos y huertas) proporcionan +1 de [ICON_GOLD] Oro y +1 de [ICON_CULTURE] Cultura. +2 de [ICON_GOLD] Oro por cada socio comercial distinto. La influencia en las ciudades-estado baja un 25% más despacio y las unidades cruzan su territorio sin ofenderlas.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_0">
 			<Text>Madrid</Text>
@@ -523,6 +733,216 @@
 		</Row>
 		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_9">
 			<Text>Diego</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_AMIGO_X1">
+			<Text>Siempre es un placer recibirle. Las puertas de España están abiertas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_AMIGO_X2">
+			<Text>Bienvenido de nuevo. Con los amigos las cosas se hablan con calma.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_NEUTRAL_X1">
+			<Text>Buenos días. España le escucha.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_NEUTRAL_X2">
+			<Text>Adelante. ¿Qué asunto le trae hasta aquí?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_HOSTIL_X1">
+			<Text>Diga lo que haya venido a decir. España tiene otros asuntos que atender.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_HOSTIL_X2">
+			<Text>No esperábamos su visita. Sea breve.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_ALIADO_X1">
+			<Text>Nuestra amistad es buena para los dos países. ¿En qué podemos ayudarnos?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_GUERRA_QUIERE_PAZ_X1">
+			<Text>Esta guerra ya ha costado demasiado. España está dispuesta a hablar de paz.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_GUERRA_SIN_PAZ_X1">
+			<Text>Mientras sigamos en guerra, hay poco de que hablar.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_TRAS_DENUNCIARLE_X1">
+			<Text>España ya dijo en público lo que piensa de su conducta. Nada ha cambiado desde entonces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_DENUNCIADOS_X1">
+			<Text>Denunció a España ante el mundo. No espere un recibimiento cordial.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_NORMAL_X1">
+			<Text>España ha agotado la vía del diálogo. Desde hoy estamos en guerra.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_NORMAL_X2">
+			<Text>No es una decisión fácil, pero está tomada: España le declara la guerra.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_TIERRA_X1">
+			<Text>Estas tierras no dan para los dos. España defenderá su sitio por las armas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_CONQUISTA_X1">
+			<Text>España vuelve a mirar más allá de sus fronteras, y su país está en el camino.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_OCASION_X1">
+			<Text>Ha descuidado sus defensas, y España no va a dejar pasar la ocasión.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_DESESPERADA_X1">
+			<Text>Sabemos que son más fuertes. Aun así, a España no le queda otra salida.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_TRAICION_X1">
+			<Text>Nuestra buena relación termina hoy. Los intereses de España son otros.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_TRAICION_DEBIL_X1">
+			<Text>Quizá esperaba otra cosa de nosotros. España no puede seguir viviendo a su sombra.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_PESAR_X1">
+			<Text>Habríamos preferido otro final. España entra en guerra con pesar, pero sin dudas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_RECHAZO_X1">
+			<Text>Rechazó una petición razonable. Ahora hablarán los ejércitos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_NORMAL_X1">
+			<Text>Se veía venir. España está preparada y responderá.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_FLOJA_X1">
+			<Text>Puede que tenga más tropas, pero este país no se rinde a la primera.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_FUERTE_X1">
+			<Text>Ha elegido mal a su adversario. La Armada ya se hace a la mar.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_CON_GANAS_X1">
+			<Text>¿Quería guerra? La tendrá.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_PENA_X1">
+			<Text>No entendemos esta agresión. España creía tener en ustedes a un buen vecino.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_TRAICION_X1">
+			<Text>Nos dio la mano y ahora nos ataca. España no olvidará esta traición.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_PROMESA_X1">
+			<Text>Nos aseguró que esas tropas no eran una amenaza. Su palabra ya no vale nada en España.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_OFRECE_X1">
+			<Text>Pongamos fin a esta guerra. España le propone la paz.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_CONDICIONES_X1">
+			<Text>España quiere la paz, pero no a cualquier precio. ¿Qué ofrece?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_FIRMADA_X1">
+			<Text>Que sea una paz duradera. Ahora toca reconstruir.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_RECHAZADA_X1">
+			<Text>No. Mientras la situación no cambie, España seguirá luchando.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_PRONTO_X1">
+			<Text>Es demasiado pronto para hablar de paz. Las heridas siguen abiertas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_COMERCIO_LUJO_X1">
+			<Text>Tenemos productos que en su país gustarían mucho. ¿Hacemos un intercambio?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_COMERCIO_LUJO_X2">
+			<Text>El buen comercio hace buenos vecinos. España le propone este trato.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_FRONTERAS_MUTUAS_X1">
+			<Text>Abramos las fronteras: viajeros, comercio e ideas en las dos direcciones.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_FRONTERAS_OFERTA_X1">
+			<Text>A España le interesa un acuerdo de fronteras abiertas. ¿Lo estudiamos?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_EMBAJADAS_MUTUAS_X1">
+			<Text>Intercambiemos embajadas. Es el primer paso para entendernos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_EMBAJADAS_OFERTA_X1">
+			<Text>A España le interesa un acuerdo sobre embajadas. ¿Qué le parece?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_INVESTIGACION_X1">
+			<Text>Nuestras universidades llegarán más lejos si trabajan juntas. ¿Firmamos?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_RENOVAR_X1">
+			<Text>Nuestro acuerdo termina, y ha funcionado bien. ¿Lo renovamos?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PIDE_AYUDA_X1">
+			<Text>España necesita la ayuda de un amigo. ¿Podemos contar con ustedes?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_EXIGE_X1">
+			<Text>España espera que atienda esta petición. Le conviene pensarlo bien.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_GENEROSO_X1">
+			<Text>Es una oferta muy generosa. España se lo agradece.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_ACEPTADO_X1">
+			<Text>Nos parece un trato justo. De acuerdo.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_NO_X1">
+			<Text>Así no podemos aceptarlo. Mejore un poco la oferta.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_OFENSIVO_X1">
+			<Text>Esa propuesta no es seria. España espera otro trato.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_IMPOSIBLE_X1">
+			<Text>Ahora mismo no vemos un acuerdo posible.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_OFRECE_X1">
+			<Text>España quiere declarar su amistad con ustedes ante el mundo. ¿Acepta?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_SI_X1">
+			<Text>Con mucho gusto. Desde hoy, su país y España son amigos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_NO_X1">
+			<Text>Se lo agradecemos, pero todavía no es el momento.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ELOGIO_X1">
+			<Text>Su país progresa, y en España lo vemos con buenos ojos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_FIN_X1">
+			<Text>Nuestra declaración de amistad termina aquí. Cada país seguirá su camino.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_FALLIDA_X1">
+			<Text>La amistad se demuestra cuando hace falta. España esperaba más de ustedes.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DENUNCIA_X1">
+			<Text>España denuncia hoy su conducta ante el mundo. Los demás países deben saberlo.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DENUNCIA_AMIGO_X1">
+			<Text>Confiamos en ustedes y nos equivocamos. Esa amistad ha terminado, y España lo hace público.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DENUNCIADA_X1">
+			<Text>Sus acusaciones son injustas. España toma nota.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ENEMISTAD_X1">
+			<Text>Después de lo ocurrido, España ya no puede verles como un país amigo.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_BELICISTA_X1">
+			<Text>El mundo empieza a temer sus guerras, y España también.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AVISO_TROPAS_X1">
+			<Text>Sus tropas están muy cerca de nuestras fronteras. ¿Debemos preocuparnos?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AVISO_TROPAS_DURO_X1">
+			<Text>Tiene un ejército junto a nuestra frontera. Explíquese, y que sea pronto.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AVISO_CIUDADES_X1">
+			<Text>Está fundando ciudades demasiado cerca de España. Le pedimos que pare.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_PARADOR">
+			<Text>Parador</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_PARADOR_HELP">
+			<Text>+50% de [ICON_TOURISM] Turismo por las Grandes Obras de la ciudad. El 50% de la [ICON_CULTURE] Cultura de las maravillas y las mejoras de la ciudad se suma a su [ICON_TOURISM] Turismo.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_PARADOR_STRATEGY">
+			<Text>El parador es un edificio propio de España que sustituye al hotel. Hace lo mismo que el hotel, cuesta menos y además da [ICON_CULTURE] Cultura y [ICON_GOLD] Oro. Constrúyelo primero en las ciudades con más maravillas y Grandes Obras.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_PARADOR_PEDIA">
+			<Text>Paradores es la cadena hotelera del Estado español. El primero abrió en 1928 en la sierra de Gredos y hoy son alrededor de cien. Muchos ocupan castillos, conventos y palacios, que así se conservan en uso; otros están en parajes naturales singulares. El de la imagen, en Cardona, está dentro de una fortaleza fundada en el siglo IX.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_NAVANTIA">
+			<Text>Astillero de Navantia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_NAVANTIA_HELP">
+			<Text>+25% de [ICON_PRODUCTION] Producción al construir unidades navales. Las unidades navales construidas en esta ciudad empiezan con 10 de experiencia. +1 de [ICON_PRODUCTION] Producción y +1 de [ICON_GOLD] Oro por cada recurso marino que explote la ciudad.[NEWLINE][NEWLINE]La ciudad debe estar en la costa y tener un puerto.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_NAVANTIA_STRATEGY">
+			<Text>El Astillero de Navantia es un edificio propio de España que sustituye al puerto marítimo. Construye barcos más deprisa, añade [ICON_PRODUCTION] Producción a la ciudad y da a cada barco nuevo la experiencia justa para su primer ascenso. Constrúyelo en la ciudad costera donde produzcas tu flota.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_NAVANTIA_PEDIA">
+			<Text>Navantia es la empresa pública española de construcción naval. Se creó en 2005, pero sus astilleros son mucho más antiguos: vienen de los arsenales que la Armada levantó en el siglo XVIII en La Carraca (Cádiz), Cartagena y Ferrol.[NEWLINE][NEWLINE]En Cartagena se construyen los submarinos S-80. En Ferrol se hicieron las fragatas F-100 y el Juan Carlos I, y ahora se hacen las F-110. La imagen es del astillero de San Fernando, en la bahía de Cádiz.</Text>
 		</Row>
 	</Language_es_ES>
 </GameData>

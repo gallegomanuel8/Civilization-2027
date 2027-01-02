@@ -8,19 +8,19 @@
 			<Civilopedia>TXT_KEY_LEADER_HARPER_PEDIA</Civilopedia>
 			<CivilopediaTag>TXT_KEY_CIVILOPEDIA_LEADERS_HARPER</CivilopediaTag>
 			<ArtDefineTag>Harper_Scene.xml</ArtDefineTag>
-			<VictoryCompetitiveness>5</VictoryCompetitiveness>
+			<VictoryCompetitiveness>4</VictoryCompetitiveness>
 			<WonderCompetitiveness>5</WonderCompetitiveness>
 			<MinorCivCompetitiveness>5</MinorCivCompetitiveness>
-			<Boldness>5</Boldness>
-			<DiploBalance>5</DiploBalance>
-			<WarmongerHate>5</WarmongerHate>
+			<Boldness>4</Boldness>
+			<DiploBalance>7</DiploBalance>
+			<WarmongerHate>7</WarmongerHate>
 			<DenounceWillingness>5</DenounceWillingness>
-			<DoFWillingness>6</DoFWillingness>
-			<Loyalty>6</Loyalty>
+			<DoFWillingness>8</DoFWillingness>
+			<Loyalty>8</Loyalty>
 			<Neediness>5</Neediness>
-			<Forgiveness>6</Forgiveness>
-			<Chattiness>5</Chattiness>
-			<Meanness>5</Meanness>
+			<Forgiveness>7</Forgiveness>
+			<Chattiness>6</Chattiness>
+			<Meanness>2</Meanness>
 			<PortraitIndex>3</PortraitIndex>
 			<IconAtlas>EARTH2027_LEADER_ATLAS</IconAtlas>
 		</Row>
@@ -29,37 +29,37 @@
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_WAR</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>2</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_HOSTILE</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>3</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_DECEPTIVE</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>2</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_GUARDED</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>4</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_AFRAID</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>4</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_FRIENDLY</MajorCivApproachType>
-			<Bias>6</Bias>
+			<Bias>8</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_NEUTRAL</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>6</Bias>
 		</Row>
 	</Leader_MajorCivApproachBiases>
 	<Leader_MinorCivApproachBiases>
@@ -71,29 +71,29 @@
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
 			<MinorCivApproachType>MINOR_CIV_APPROACH_FRIENDLY</MinorCivApproachType>
-			<Bias>6</Bias>
+			<Bias>7</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
 			<MinorCivApproachType>MINOR_CIV_APPROACH_PROTECTIVE</MinorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>7</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
 			<MinorCivApproachType>MINOR_CIV_APPROACH_CONQUEST</MinorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>2</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
 			<MinorCivApproachType>MINOR_CIV_APPROACH_BULLY</MinorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>2</Bias>
 		</Row>
 	</Leader_MinorCivApproachBiases>
 	<Leader_Flavors>
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
 			<FlavorType>FLAVOR_OFFENSE</FlavorType>
-			<Flavor>5</Flavor>
+			<Flavor>3</Flavor>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
@@ -213,7 +213,7 @@
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
 			<FlavorType>FLAVOR_DIPLOMACY</FlavorType>
-			<Flavor>7</Flavor>
+			<Flavor>8</Flavor>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
@@ -228,12 +228,12 @@
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
 			<FlavorType>FLAVOR_NUKE</FlavorType>
-			<Flavor>3</Flavor>
+			<Flavor>1</Flavor>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>
 			<FlavorType>FLAVOR_USE_NUKE</FlavorType>
-			<Flavor>3</Flavor>
+			<Flavor>1</Flavor>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_HARPER</LeaderType>

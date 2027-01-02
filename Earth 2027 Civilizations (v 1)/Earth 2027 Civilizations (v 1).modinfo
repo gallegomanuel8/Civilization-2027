@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Mod id="e54a75c6-8ced-4966-9be0-05707382ea4d" version="1">
+<Mod id="e54a75c6-8ced-4966-9be0-05707382ea4d" version="2">
   <Properties>
-    <Name>Earth 2027 Civilizations</Name>
+    <Name>Earth 2027 Civilizations V2</Name>
     <Stability>Alpha</Stability>
     <Teaser>Civilizations and unique units for use in the 2021 earth scenario.</Teaser>
     <Description>Civilizations and unique units for use in the 2021 earth scenario.</Description>
@@ -329,28 +329,29 @@
     <File md5="963CB79BB8EEEB1B09B1F92E3A8CC85D" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_Turkey.xml</File>
     <File md5="EC2C7F4BF9554DE775D0F016415E1941" import="0">civs (based on 2014 ones)/XML/Civilizations/Civ_UK.xml</File>
     <File md5="AA014798AC8EAD93310F9AC1BC80AF6F" import="0">civs (based on 2014 ones)/XML/GameInfo/CityDistance.xml</File>
+    <File md5="7C60D23327E27B5F4A9BD6B18BA24CCB" import="0">civs (based on 2014 ones)/XML/GameInfo/Diplomacia2027.xml</File>
     <File md5="736B737823E179F4A37F2931E060F10B" import="0">civs (based on 2014 ones)/XML/Interface/PlayerColors.xml</File>
-    <File md5="40FE0970B3DAEDB8B47F8B0786FBA086" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Abbott.xml</File>
-    <File md5="3EDAA78B4DDA481D8A8364AD969DAECA" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_AlSaud.xml</File>
-    <File md5="C5E5F3C6020706235D06DABDBF833FE3" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Cameron.xml</File>
-    <File md5="A35A1CE0EAD15581C1E795FF5F757833" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Erdogan.xml</File>
-    <File md5="7C223C95C4AB901167DD29729A7D1321" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Harper.xml</File>
-    <File md5="21D46A02A346D02609CD5C0C7FC59C48" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Hollande.xml</File>
-    <File md5="40C2F4F86EAF89724928F9E3BBC11533" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Hussain.xml</File>
-    <File md5="5E28969CCDF24FFE28A005C1CAC0C25C" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Kim.xml</File>
-    <File md5="7A0104448BB0764850C2D1F65E672CCA" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Merkel.xml</File>
-    <File md5="9A7556EE8BB6F3E26CC6F4B18B6196AA" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Netanyahu.xml</File>
-    <File md5="22AB1FB043DD870AD3F8395F6ABCC474" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Nieto.xml</File>
-    <File md5="5A73F56B0D9594C397D0E4EAB9E33233" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Obama.xml</File>
-    <File md5="DC744E6CAC216A6E3A0D93929E578286" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Park.xml</File>
-    <File md5="6A398E9F6F29FCDD436658C8B9571E93" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Rouhani.xml</File>
-    <File md5="6E4E3E7E165D53F97399F27998112926" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Rousseff.xml</File>
-    <File md5="BD192E90F5C42F628B8CD05BBB364102" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Shinzo.xml</File>
-    <File md5="2EF3C2DD48A00554A7BC42F940DAB7F4" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Singh.xml</File>
-    <File md5="3AE2D901A53CC073C836C5297656DA86" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Yudhoyono.xml</File>
-    <File md5="626B797E385583E2E8FA189BAC81C00B" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Putin.xml</File>
-    <File md5="AF14CFCC651BF8FEE2A4C6BCA36AA5D4" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Sisi.xml</File>
-    <File md5="41CFB802A3EACB1E545B7C88252E16D8" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Xi.xml</File>
+    <File md5="181A147110536651E15D856E4099325D" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Abbott.xml</File>
+    <File md5="D5D8F734D80FABBABEF185B228E37A3A" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_AlSaud.xml</File>
+    <File md5="8E11953C41E1B114C0CD1A1B28A3A514" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Cameron.xml</File>
+    <File md5="DC1AF9324790BCABFF09437847516DA6" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Erdogan.xml</File>
+    <File md5="30DD6FB9386480628F4841555EF0973D" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Harper.xml</File>
+    <File md5="22B0E923E5CFADD82D1D197E57E6556B" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Hollande.xml</File>
+    <File md5="A1C5AC0A1C15B929698B9D47C003A699" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Hussain.xml</File>
+    <File md5="ACD0C435DD5FC21A19D46C751942668A" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Kim.xml</File>
+    <File md5="D8A287A399DC600CCA5B03066716ABC8" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Merkel.xml</File>
+    <File md5="0F948451BCEB0FB32F889FC9F1CB4E80" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Netanyahu.xml</File>
+    <File md5="EA5DA06AE6B138E4B231B0CAE33287E4" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Nieto.xml</File>
+    <File md5="0A7CCF4738CCF65D59E7D505A21850FD" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Obama.xml</File>
+    <File md5="F28B5D7C4396694C99D3A9FFD8373799" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Park.xml</File>
+    <File md5="FB854B2A9063E2C60EB6C56D902B3434" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Rouhani.xml</File>
+    <File md5="8C8A00AE508679FE443482BF2C0DE684" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Rousseff.xml</File>
+    <File md5="4B8C96A875654DB1358E06F43D32EE0C" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Shinzo.xml</File>
+    <File md5="97E98FA33BBDD4E79CBB9A3CF7B820A7" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Singh.xml</File>
+    <File md5="A5EEC100702F9C021DD1806C69F1E3B4" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Yudhoyono.xml</File>
+    <File md5="A4DF4D9C219764CB132CACBD0A204ED0" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Putin.xml</File>
+    <File md5="87CD134E4ADF3F931AB91EE4D40E7B62" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Sisi.xml</File>
+    <File md5="87E0A94B0B7D3A49EC86149B5F68D1AF" import="1">civs (based on 2014 ones)/XML/Leaders/CIV5Leaders_Xi.xml</File>
     <File md5="ED778522069674A37AB3AF8E5F2D7BE0" import="1">cruise missile/Art/TomahawkCM128.dds</File>
     <File md5="E7E2A7F35AFFE2347A51BB2393BB49BE" import="1">cruise missile/Art/TomahawkCM256.dds</File>
     <File md5="1E328E39DC3202956B9D6349666960BF" import="1">cruise missile/Art/TomahawkCM45.dds</File>
@@ -716,7 +717,7 @@
     <File md5="93C1A884DAB9ABC7646C4DD0EAC4C4AC" import="1">DPurdy/XML/RUS_Art_defines.xml</File>
     <File md5="21EF3772B2BD1FB17B4A08E368DA129B" import="0">Italy (Rome)/Civilization.xml</File>
     <File md5="5A9B743D8C70A682E9C142DEABC69A0E" import="1">Italy (Rome)/Draghi_Scene.xml</File>
-    <File md5="6BF84C3A6A1493267DAA023AE530A558" import="0">Italy (Rome)/Leader.xml</File>
+    <File md5="D4007D22E27B764E1287369DB67B8F4A" import="0">Italy (Rome)/Leader.xml</File>
     <File md5="3BA5EC01F6F5E2DFF981D522FA96AA12" import="0">Italy (Rome)/Trait.xml</File>
     <File md5="6E3D685AF7FA6978E42D48C40932E826" import="0">Italy (Rome)/Units.xml</File>
     <File md5="74B55B3C96723A68EEDEA8B083D50DBC" import="0">jet bomber and UAV (2014 civs)/art/civ5artdefines_viseffects.xml</File>
@@ -1284,19 +1285,34 @@
     <File md5="004187EDDEA2E82076BDCE922265E1C3" import="1">Spain (Feijoo)/Art/ModernSpainAtlas64.dds</File>
     <File md5="68D84B4AA4A21917628195BADE5ADF87" import="1">Spain (Feijoo)/Art/ModernSpainAtlas80.dds</File>
     <File md5="0B3ABB4D5E5CF371A1430D88FE4905D2" import="1">Spain (Feijoo)/Feijoo_Scene.xml</File>
-    <File md5="192D246A7D99E75FED97EF07BB3852A4" import="0">Spain (Feijoo)/IconAtlas.xml</File>
-    <File md5="1C41D6084363A03D6837160B1F284CA9" import="0">Spain (Feijoo)/Civilization.xml</File>
-    <File md5="1D5C1520DA9D3DCF6E2CC7AB53529D0F" import="0">Spain (Feijoo)/Leader.xml</File>
-    <File md5="ADAEC1088189B9EF3FD42A07FF1CEC6A" import="0">Spain (Feijoo)/Trait.xml</File>
-    <File md5="D54D30A8144908C21FAC9590C42C995B" import="0">Spain (Feijoo)/Text.xml</File>
-    <File md5="D040D15664A16384752DF29D9466FB4B" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas256.dds</File>
-    <File md5="2E9912915EED91BC3506255F67E4557A" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas128.dds</File>
-    <File md5="A5DE6B912051F62BE85B280F99FCEC92" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas80.dds</File>
-    <File md5="33698FD4F940405A73A8B8E4ECF2BD21" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas64.dds</File>
-    <File md5="BC7DDB984EECFF01C45BE4821FBF7B6A" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas45.dds</File>
-    <File md5="2F54BF1F298A73EFCB14C988AF900E27" import="0">Spain (Feijoo)/Units.xml</File>
-    <File md5="61CB55D48326235267F5709DC36FFAA5" import="0">Spain (Feijoo)/UnitText.xml</File>
+    <File md5="90881F2A498F05719631F930DEF29223" import="0">Spain (Feijoo)/IconAtlas.xml</File>
+    <File md5="8C085B063B076B59EF6AEC4C39D495D3" import="0">Spain (Feijoo)/Civilization.xml</File>
+    <File md5="0D16F0AB2296C3A9B8189D737062894F" import="0">Spain (Feijoo)/Leader.xml</File>
+    <File md5="0AD46E52F0729D9CD1E261C3AE96F34A" import="0">Spain (Feijoo)/Trait.xml</File>
+    <File md5="50DCB11DDDD536C257A98AFD187733B4" import="0">Spain (Feijoo)/Text.xml</File>
+    <File md5="F1BB745BA01D7469BBD156AADCA7D340" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas256.dds</File>
+    <File md5="EDC7BE9E50746FB42181A0A9E57DA1F3" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas128.dds</File>
+    <File md5="0D15BA6B9BBFCD867C472A00E4378FE8" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas80.dds</File>
+    <File md5="208294B08257AF8E3036A430D3A97051" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas64.dds</File>
+    <File md5="744E21E7EDEF8D5F44D3673730A6A848" import="1">Spain (Feijoo)/Art/ModernSpainUnitAtlas45.dds</File>
+    <File md5="B7A9EBD5089DD28836228ADE0B4ADDB3" import="1">Spain (Feijoo)/Art/ModernSpainBuildingAtlas256.dds</File>
+    <File md5="7178BA4097D98B9B5332595AA620F5B9" import="1">Spain (Feijoo)/Art/ModernSpainBuildingAtlas128.dds</File>
+    <File md5="8779891925A869A4DECAE2FA7EB7CB19" import="1">Spain (Feijoo)/Art/ModernSpainBuildingAtlas80.dds</File>
+    <File md5="060D56426A9147E9F077CC6163166CC6" import="1">Spain (Feijoo)/Art/ModernSpainBuildingAtlas64.dds</File>
+    <File md5="F7AE79AF5ADDC8C4878390F4941A52FB" import="1">Spain (Feijoo)/Art/ModernSpainBuildingAtlas45.dds</File>
+    <File md5="7388A86E9481D85FDCFF0327C2E189C0" import="0">Spain (Feijoo)/Units.xml</File>
+    <File md5="A6EF1489E275E05CAD72B4B17833C4E7" import="0">Spain (Feijoo)/UnitText.xml</File>
     <File md5="2A4439D927DDC6667DA17D204C61B4E1" import="0">Spain (Feijoo)/ES_F75.sql</File>
+    <File md5="A97A55AD6EAD7563329B7F27E639F362" import="0">Spain (Feijoo)/ES_Submarino.sql</File>
+    <File md5="5060E6845BB6B00E2FB0DED0524BA7E2" import="0">Spain (Feijoo)/ES_Edificios.sql</File>
+    <File md5="EEEF6C24ECF5413A4EFCA38C52B352FC" import="0">Spain (Feijoo)/ES_InfanteriaMarina.sql</File>
+    <File md5="0118978F5B2DD30748BC98E634ABCE22" import="0">Spain (Feijoo)/ES_Bripac.sql</File>
+    <File md5="37822A2F777F74A5D042120D6E2308BD" import="0">Spain (Feijoo)/ES_Legion.sql</File>
+    <File md5="01AEAF9BE21E97E0013285A4062E13E2" import="0">Spain (Feijoo)/ES_Spike.sql</File>
+    <File md5="7E9AB1AF21DB686F4C6055A30A9D1978" import="0">Spain (Feijoo)/ES_Taurus.sql</File>
+    <File md5="360461206B7C78741FA6D464BC488A83" import="0">Spain (Feijoo)/ES_Dedalo.sql</File>
+    <File md5="367A5053B5F406A939571D820CF654E4" import="0">Spain (Feijoo)/ES_Evolucion.sql</File>
+    <File md5="A91C3E7005CF2F10926FFAC6CE2EC121" import="0">Spain (Feijoo)/NombresBarcos.lua</File>
     <File md5="BC8E2A06769401474EFDEAD9A8F5ED70" import="1">civs (based on 2014 ones)/art/Leaders2027/Albanese_DOM.dds</File>
     <File md5="ACD2106CC7C015AB93A5FDCA7169DF78" import="1">civs (based on 2014 ones)/art/Leaders2027/Albanese_Leader.dds</File>
     <File md5="159810420B3CFB9D3541979D5DF27F91" import="1">civs (based on 2014 ones)/art/Leaders2027/Burnham_DOM.dds</File>
@@ -1376,7 +1392,7 @@
     <File md5="C0C32A439DB90BCD1FCC92D80FFFB362" import="1">Nuevas civilizaciones/Zelensky_Scene.xml</File>
     <File md5="74CD39EB7DE7E1C352504E87CBAA0615" import="0">Nuevas civilizaciones/Atlas.xml</File>
     <File md5="B5B5EDCA0C54D7C158861EAB4739051A" import="0">Nuevas civilizaciones/Civilizations.xml</File>
-    <File md5="8910D1F336EA7F6EB5732388C5815520" import="0">Nuevas civilizaciones/Leaders.xml</File>
+    <File md5="2927878B4794A7F2FF69038CD4299D2D" import="0">Nuevas civilizaciones/Leaders.xml</File>
     <File md5="B7084CCD1A635E064F76856E8818F799" import="0">Nuevas civilizaciones/Traits.xml</File>
     <File md5="6967EFABFAB10308D0A4AE43735C6A59" import="0">Nuevas civilizaciones/Text.xml</File>
     <File md5="23B37C0BA2F67E46D2B3901CF8189D26" import="1">Earth 2022 import/Art/052d.dds</File>
@@ -1702,6 +1718,14 @@
     <File md5="28AA754161CFDCED13785623E4CC1708" import="1">Modelos personalizados/ESR11_tex0000.dds</File>
     <File md5="0F085AC529EB59FD41513C6D8B5B47D6" import="1">Modelos personalizados/ES_R11.gr2</File>
     <File md5="2E20928C63B1A8B6A6F03C263E05C0FA" import="1">Modelos personalizados/ES_R11.fxsxml</File>
+    <File md5="5A8E4020897F00996EF4089DEE7FB069" import="1">Modelos personalizados/ESR01D_tex0000000.dds</File>
+    <File md5="7940F8B679CABC066F16ED6BF7F47A74" import="1">Modelos personalizados/ESR01_tex0000.dds</File>
+    <File md5="1594CC07B3309043CE385CD2C96BFD83" import="1">Modelos personalizados/ES_R01.gr2</File>
+    <File md5="161DA746335D3D8DB6BB9682B49C7767" import="1">Modelos personalizados/ES_R01.fxsxml</File>
+    <File md5="B7704A0A3A5C0BAE7320B5435D2CD0DF" import="1">Modelos personalizados/ESR21D_tex0000000.dds</File>
+    <File md5="967DAABCD0B52F2464EB5C1CE4306DA7" import="1">Modelos personalizados/ESR21_tex0000.dds</File>
+    <File md5="15285A8D8325C7ECFAE8A8940176A488" import="1">Modelos personalizados/ES_R21.gr2</File>
+    <File md5="597634DAFC6443A8D9BCEF8E1CE9B12B" import="1">Modelos personalizados/ES_R21.fxsxml</File>
     <File md5="7E0D2A71F139C6CAAF5D63083F4D70A9" import="1">Modelos personalizados/ESF35B_t1.dds</File>
     <File md5="98F3681661B125F25A2036E76529EACF" import="1">Modelos personalizados/ESF35B_te.dds</File>
     <File md5="E76520FD4A6E915A0189E85FDA691667" import="1">Modelos personalizados/ES_F35B.gr2</File>
@@ -1722,15 +1746,55 @@
     <File md5="D20213E0EA9B4290C911ABD72C3AC3F4" import="1">Modelos personalizados/ESLEOPAR.dds</File>
     <File md5="0A426DB8A65EB1945F7E9862B163A622" import="1">Modelos personalizados/ES_LEOPARDO.gr2</File>
     <File md5="D8DE599781EB619EB46818B0ED1AE2E7" import="1">Modelos personalizados/ES_LEOPARDO.fxsxml</File>
-    <File md5="B876F6EB5671E5C66B04669F50CC0DEE" import="1">Modelos personalizados/ESS81D_tex0000000.dds</File>
+    <File md5="426E8888D574A3204DA4EBD0F286869B" import="1">Modelos personalizados/ESLE1.dds</File>
+    <File md5="820CA8178E739193B91CD5DDDE2CA14C" import="1">Modelos personalizados/ESLEO2EM.dds</File>
+    <File md5="E8598ED1BD8D7339AE64B2C0DC038061" import="1">Modelos personalizados/ES_LEO2EM2.gr2</File>
+    <File md5="1AB44FA3FA63C12BCEA4D8F2C64A2493" import="1">Modelos personalizados/ES_LEO2EM2.fxsxml</File>
+    <File md5="8CF3A46B067ECB70766861C4076B4807" import="1">Modelos personalizados/ESS81D_tex0000000.dds</File>
     <File md5="4492181D3A8DF098A8D8DDA5C2B5DC38" import="1">Modelos personalizados/ESS81_tex0001.dds</File>
     <File md5="F6A14181DAA7B146F5A108FBF5545C05" import="1">Modelos personalizados/ESS81_tex00000000.dds</File>
-    <File md5="FB2A3A78FAFF1B6258ED03F4C020F946" import="1">Modelos personalizados/ESS81_tex0000.dds</File>
-    <File md5="103D54E1860F133E6B4BB0300FE62D10" import="1">Modelos personalizados/ES_S81.gr2</File>
+    <File md5="64A705E7C4E35C661FFCEFC081DCEE2C" import="1">Modelos personalizados/ESS81_tex0000.dds</File>
+    <File md5="72B1A23005970CB650105A1C47FF50BA" import="1">Modelos personalizados/ES_S81.gr2</File>
     <File md5="F0A67269E4422C3777A8F3C887AB7335" import="1">Modelos personalizados/ES_S81.fxsxml</File>
-    <File md5="06017416A9F6280726A7645E7A1F64B4" import="1">Modelos personalizados/ESBOINAS_tex0000000000000000.dds</File>
-    <File md5="71A906872AC29A5AD6E8D96E349F6691" import="1">Modelos personalizados/ES_BOINAS.gr2</File>
-    <File md5="105DDCA462139F3069829FBDC7416F99" import="1">Modelos personalizados/ES_BOINAS.fxsxml</File>
+    <File md5="AE9DF5E1D588CEB5D2E31AFF816B905C" import="1">Modelos personalizados/ESS90D_tex0000000.dds</File>
+    <File md5="4492181D3A8DF098A8D8DDA5C2B5DC38" import="1">Modelos personalizados/ESS90_tex0001.dds</File>
+    <File md5="F6A14181DAA7B146F5A108FBF5545C05" import="1">Modelos personalizados/ESS90_tex00000000.dds</File>
+    <File md5="C28E0238D3D4410FD20BB4BA2141D8C5" import="1">Modelos personalizados/ESS90_tex0000.dds</File>
+    <File md5="7BBC14E844B1F1CCB2C9EB33DB0A39AC" import="1">Modelos personalizados/ES_S90.gr2</File>
+    <File md5="3930EEC50F42213D057C7B9C8819CF1A" import="1">Modelos personalizados/ES_S90.fxsxml</File>
+    <File md5="4492181D3A8DF098A8D8DDA5C2B5DC38" import="1">Modelos personalizados/ESBOINAS_tex0000.dds</File>
+    <File md5="2B749151C0B19E1A0781A16FE670D3A2" import="1">Modelos personalizados/ESBOINAS_tex0000000000000000.dds</File>
+    <File md5="3645F93674CDD3F13FDF7371DD4634E7" import="1">Modelos personalizados/ES_BOINAS.gr2</File>
+    <File md5="48D4055711F28110D50F3DF117D87790" import="1">Modelos personalizados/ES_BOINAS.fxsxml</File>
+    <File md5="4492181D3A8DF098A8D8DDA5C2B5DC38" import="1">Modelos personalizados/ESINFMARINA_tex0.dds</File>
+    <File md5="5254D0AE997DEA4FCA7017CEF2A1E5EF" import="1">Modelos personalizados/ESINFMARINA_tex0000000000000.dds</File>
+    <File md5="423D478A636C2563D130C298917E11F4" import="1">Modelos personalizados/ES_INFMARINA.gr2</File>
+    <File md5="04D4C28696774953D3339F67E6C1C31F" import="1">Modelos personalizados/ES_INFMARINA.fxsxml</File>
+    <File md5="4492181D3A8DF098A8D8DDA5C2B5DC38" import="1">Modelos personalizados/ESBRIPAC_tex0000.dds</File>
+    <File md5="6B811B523BBFE51C95A7898AC8160F64" import="1">Modelos personalizados/ESBRIPAC_tex0000000000000000.dds</File>
+    <File md5="23242AD1EC072F825A2BEB2D4CAAF6D0" import="1">Modelos personalizados/ES_BRIPAC.gr2</File>
+    <File md5="5A59E64B029E6323F5CC9145D30816FA" import="1">Modelos personalizados/ES_BRIPAC.fxsxml</File>
+    <File md5="4492181D3A8DF098A8D8DDA5C2B5DC38" import="1">Modelos personalizados/ESLEGION_tex0000.dds</File>
+    <File md5="BDA49ED6C25DCF159EDCC13F74A33CE5" import="1">Modelos personalizados/ESLEGION_tex0000000000000000.dds</File>
+    <File md5="9B563BAC9F1532F98D3F9E494B3857C3" import="1">Modelos personalizados/ES_LEGION.gr2</File>
+    <File md5="E85B7DFC2DD534FFEEAC3C9C33FA3542" import="1">Modelos personalizados/ES_LEGION.fxsxml</File>
+    <File md5="3384DBB88DBC845B4234218C1B7F9EFF" import="1">Modelos personalizados/FX_ES_SPIKE.ftsxml</File>
+    <File md5="8AB16E77F2C2EAF69C31FC2E01E099C4" import="1">Modelos personalizados/ESSPIKE_tex000000.dds</File>
+    <File md5="426E8888D574A3204DA4EBD0F286869B" import="1">Modelos personalizados/ESSPIKE_tex000000000000.dds</File>
+    <File md5="456D5BDC5C0994E5216B227780D972EB" import="1">Modelos personalizados/ES_SPIKE.gr2</File>
+    <File md5="46CF5C04FD9FE0121E943B57079DDDDB" import="1">Modelos personalizados/ES_SPIKE.fxsxml</File>
+    <File md5="230640EF5357455461ACA4CC5366252C" import="1">Modelos personalizados/ESTAURUS_.dds</File>
+    <File md5="406588DB2DE4C56B81FFDE1FDE4911DE" import="1">Modelos personalizados/ESTAURUS1.dds</File>
+    <File md5="FA7FF00674DC726D5CDA062F80D4BC45" import="1">Modelos personalizados/ES_TAURUS.gr2</File>
+    <File md5="9187D4B6E04471489817FD62AB347E12" import="1">Modelos personalizados/ES_TAURUS.fxsxml</File>
+    <File md5="A0E92A6B537921601D89953C73BD2E6B" import="1">Modelos personalizados/ESFCAS_t1.dds</File>
+    <File md5="013097A6551819418159F540E8FEE1C3" import="1">Modelos personalizados/ESFCAS_te.dds</File>
+    <File md5="1A8F2C4221BD7083F272C5D2C33455A1" import="1">Modelos personalizados/ES_FCAS.gr2</File>
+    <File md5="73C67E92C61A796EADA68FC3BB635EDF" import="1">Modelos personalizados/ES_FCAS.fxsxml</File>
+    <File md5="DD13433DAE5A474CDB87C4349626E4A2" import="1">Modelos personalizados/ESBRIPACMEC_tex01.dds</File>
+    <File md5="F812BE1FBE12F5C667E78DABF26B8359" import="1">Modelos personalizados/ESBRIPACMEC_tex00.dds</File>
+    <File md5="650DEF0D1064BEFC09A772DE79709F7E" import="1">Modelos personalizados/ES_BRIPAC_MEC.gr2</File>
+    <File md5="5F053F07758FD0082F4D446864722AB6" import="1">Modelos personalizados/ES_BRIPAC_MEC.fxsxml</File>
     <File md5="426E8888D574A3204DA4EBD0F286869B" import="1">Modelos personalizados/ESCENTAURO_tex000000000.dds</File>
     <File md5="D63F04E75DC049698E012E1D2E0073E9" import="1">Modelos personalizados/ESCENTAURO_tex000.dds</File>
     <File md5="B05D9E51CAB890E354DBE862C6476DA8" import="1">Modelos personalizados/ES_CENTAURO.gr2</File>
@@ -1742,10 +1806,20 @@
     <File md5="AAE0C4948DE803C9F06FB05313B3974B" import="1">Modelos personalizados/ESM109_tex00000000.dds</File>
     <File md5="F465D25C9215A97C919DDFDA6FA3EFBD" import="1">Modelos personalizados/ES_M109.gr2</File>
     <File md5="E5FEE6DA6AAEF88DFACBCD17820E5B35" import="1">Modelos personalizados/ES_M109.fxsxml</File>
+    <File md5="426E8888D574A3204DA4EBD0F286869B" import="1">Modelos personalizados/ESTERUEL_tex00.dds</File>
+    <File md5="91FA6B599C8A41AB5E7DB4DE64278A3F" import="1">Modelos personalizados/ESTERUEL_tex000000000000000.dds</File>
+    <File md5="E8F18A7032141DBD26D1D8BD3CFBF798" import="1">Modelos personalizados/ES_TERUEL.gr2</File>
+    <File md5="E41AC8F5D7FDCECCB3F86BB675EE9483" import="1">Modelos personalizados/FX_ES_TERUEL.ftsxml</File>
+    <File md5="1B257E14BE15CE723224E2E2A6A34C9F" import="1">Modelos personalizados/ES_TERUEL.fxsxml</File>
     <File md5="426E8888D574A3204DA4EBD0F286869B" import="1">Modelos personalizados/ESM60_tex.dds</File>
     <File md5="351C209A8B99A18A6CF8F00621AC6364" import="1">Modelos personalizados/ESM.dds</File>
     <File md5="B5DA78E095153AF3E581BA24D3246AFD" import="1">Modelos personalizados/ES_M60.gr2</File>
     <File md5="40D1F3FE68B34057C9396C18C12BDAAF" import="1">Modelos personalizados/ES_M60.fxsxml</File>
+    <File md5="AB959D9622F72A0A35DC62148DE89E7C" import="1">Modelos personalizados/ESF.dds</File>
+    <File md5="426E8888D574A3204DA4EBD0F286869B" import="1">Modelos personalizados/ESFT17_te.dds</File>
+    <File md5="48105FF57FD3849C51227269E8EDEEA2" import="1">Modelos personalizados/ES_FT17.gr2</File>
+    <File md5="DE8146AC44DE6C704F0728782C1AE500" import="1">Modelos personalizados/FX_ES_FT17.ftsxml</File>
+    <File md5="2D5224B3ABC984C55C49B437F9D8CF19" import="1">Modelos personalizados/ES_FT17.fxsxml</File>
     <File md5="426E8888D574A3204DA4EBD0F286869B" import="1">Modelos personalizados/ESDRAGON_tex00000000000.dds</File>
     <File md5="EBC3522794A3C29E8BECD1CAE9122B18" import="1">Modelos personalizados/ESDRAG.dds</File>
     <File md5="D4AA81A18A9B0A16DAE229E407091503" import="1">Modelos personalizados/ES_DRAGON.gr2</File>
@@ -1768,14 +1842,16 @@
     <File md5="943CA2635A5FBD079562FC294CC96358" import="1">Modelos personalizados/ESPREDATOR_tex000001.dds</File>
     <File md5="EE602BE3655C951B416323BA8E460B77" import="1">Modelos personalizados/ES_PREDATOR.gr2</File>
     <File md5="CF1E88C6F31686B348F43CD79B0C40D9" import="1">Modelos personalizados/ES_PREDATOR.fxsxml</File>
-    <File md5="FCBBEB488A64AE4F6A57F0E4F22573E5" import="1">Modelos personalizados/ESS.dds</File>
-    <File md5="40531A67378339AF4488F867E4A914BA" import="1">Modelos personalizados/ES_SCANEAGLE.gr2</File>
-    <File md5="14EB09C1B39756886E244394AB9D47D7" import="1">Modelos personalizados/ES_SCANEAGLE.fxsxml</File>
+    <File md5="7EBBCA2A3CD4CA004386E43E3A8660A5" import="1">Modelos personalizados/ESS.dds</File>
+    <File md5="943CA2635A5FBD079562FC294CC96358" import="1">Modelos personalizados/ESSCANEA.dds</File>
+    <File md5="9EC93AA59CE0439487E76666420871D4" import="1">Modelos personalizados/ES_SCANEAGLE.gr2</File>
+    <File md5="AE9FE8347D4CC0F65993F537EB6EC727" import="1">Modelos personalizados/ES_SCANEAGLE.fxsxml</File>
     <File md5="1652C8394017AD482A03697F925C1055" import="1">Modelos personalizados/Leopard2.fxsxml</File>
     <File md5="0C0C199ACCBEF0604974D82C13605FB1" import="1">Modelos personalizados/Leopard2.gr2</File>
     <File md5="29C76A1A48414AA06833D30A7D7D8340" import="1">Modelos personalizados/Leopard2.dds</File>
-    <File md5="59AD162BB5C28C508815418FFAE69AD3" import="0">Modelos personalizados/CustomArt.xml</File>
+    <File md5="D254995A5B683C9A5E8E6EF77AED3A84" import="0">Modelos personalizados/CustomArt.xml</File>
     <File md5="5CA5A920C42F28B4C25C21BBC9FDED97" import="0">Modelos personalizados/ES_DRAGON_Art.sql</File>
+    <File md5="5C9603356A38E6BA583A0C7C722338A0" import="0">Modelos personalizados/ES_TAURUS_Art.sql</File>
   </Files>
   <Actions>
     <OnModActivated>
@@ -1904,6 +1980,7 @@
       <UpdateDatabase>SMANs WAW assets/LAND - SP Artillery/WAW_CW_SPArty.xml</UpdateDatabase>
       <UpdateDatabase>civs (based on 2014 ones)/XML/GameInfo/MinorCivs.xml</UpdateDatabase>
       <UpdateDatabase>civs (based on 2014 ones)/XML/GameInfo/CityDistance.xml</UpdateDatabase>
+      <UpdateDatabase>civs (based on 2014 ones)/XML/GameInfo/Diplomacia2027.xml</UpdateDatabase>
       <UpdateDatabase>civs (based on 2014 ones)/newtext/BuildingText.xml</UpdateDatabase>
       <UpdateDatabase>civs (based on 2014 ones)/XML/Buildings/BuildingClasses.xml</UpdateDatabase>
       <UpdateDatabase>civs (based on 2014 ones)/XML/Buildings/ModernBuildings.xml</UpdateDatabase>
@@ -1981,6 +2058,14 @@
       <UpdateDatabase>Spain (Feijoo)/Units.xml</UpdateDatabase>
       <UpdateDatabase>Spain (Feijoo)/UnitText.xml</UpdateDatabase>
       <UpdateDatabase>Spain (Feijoo)/ES_F75.sql</UpdateDatabase>
+      <UpdateDatabase>Spain (Feijoo)/ES_Submarino.sql</UpdateDatabase>
+      <UpdateDatabase>Spain (Feijoo)/ES_Edificios.sql</UpdateDatabase>
+      <UpdateDatabase>Spain (Feijoo)/ES_InfanteriaMarina.sql</UpdateDatabase>
+      <UpdateDatabase>Spain (Feijoo)/ES_Bripac.sql</UpdateDatabase>
+      <UpdateDatabase>Spain (Feijoo)/ES_Legion.sql</UpdateDatabase>
+      <UpdateDatabase>Spain (Feijoo)/ES_Spike.sql</UpdateDatabase>
+      <UpdateDatabase>Spain (Feijoo)/ES_Taurus.sql</UpdateDatabase>
+      <UpdateDatabase>Spain (Feijoo)/ES_Dedalo.sql</UpdateDatabase>
       <UpdateDatabase>Nuevas civilizaciones/Atlas.xml</UpdateDatabase>
       <UpdateDatabase>Nuevas civilizaciones/Civilizations.xml</UpdateDatabase>
       <UpdateDatabase>Nuevas civilizaciones/Leaders.xml</UpdateDatabase>
@@ -1990,11 +2075,18 @@
       <UpdateDatabase>Earth 2022 import/E22_Units.xml</UpdateDatabase>
       <UpdateDatabase>Modelos personalizados/CustomArt.xml</UpdateDatabase>
       <UpdateDatabase>Modelos personalizados/ES_DRAGON_Art.sql</UpdateDatabase>
+      <UpdateDatabase>Modelos personalizados/ES_TAURUS_Art.sql</UpdateDatabase>
+      <UpdateDatabase>Spain (Feijoo)/ES_Evolucion.sql</UpdateDatabase>
     </OnModActivated>
   </Actions>
   <EntryPoints>
     <EntryPoint type="InGameUIAddin" file="SMANs WAW assets/theatre airbase/Airfield3-Theater/ImprovementAirbase.lua">
       <Name>theatre airbase</Name>
+      <Description>
+      </Description>
+    </EntryPoint>
+    <EntryPoint type="InGameUIAddin" file="Spain (Feijoo)/NombresBarcos.lua">
+      <Name>nombres de los barcos de la Armada</Name>
       <Description>
       </Description>
     </EntryPoint>

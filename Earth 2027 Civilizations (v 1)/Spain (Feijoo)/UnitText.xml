@@ -11,6 +11,15 @@
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_LEOPARDO_2E_TEXT">
 			<Text>The Leopardo 2E is the most advanced main battle tank of the Spanish Army. Derived from the German Leopard 2A6, it incorporates improved armour and Spanish systems, and most of the 219 units were assembled in Seville. It equips the heavy brigades of the Spanish Army.</Text>
 		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_LEOPARDO_2EM2">
+			<Text>Leopardo 2EM2+</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_LEOPARDO_2EM2">
+			<Text>Modernized Leopardo 2E, with the same capabilities as the German Leopard 2A7+. Replaces the Giant Death Robot and needs iron, oil and aluminum, but no uranium.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_LEOPARDO_2EM2_TEXT">
+			<Text>The Leopardo 2EM2+ is an imagined future version of the Leopardo 2E created for this mod: no real vehicle bears this name. It keeps the hull, turret and 120 mm L/55 gun of the Spanish tank, with modernized protection and electronics, and wears a black and grey camouflage.</Text>
+		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_PIZARRO">
 			<Text>Pizarro IFV</Text>
 		</Row>
@@ -47,6 +56,24 @@
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_M109A5E_TEXT">
 			<Text>The M109A5E is the Spanish modernised version of the American M109 self-propelled howitzer. Its 155 mm gun provides fire support to the heavy brigades of the Spanish Army.</Text>
 		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_FT17">
+			<Text>Renault FT-17</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_FT17">
+			<Text>First tank of the Spanish Army. Replaces the Tank, with slightly lower Combat Strength. Upgrades to the M60.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_FT17_TEXT">
+			<Text>The Renault FT-17 was the first production tank with a fully rotating turret. Spain bought its first ones from France and sent them to Morocco: in March 1922 they sailed from Málaga to Melilla, and on 8 September 1925 a company of them took part in the Alhucemas landing. More tanks of this type, armed with a 37 mm gun, arrived during the Civil War.[NEWLINE][NEWLINE]The one in this mod is the tank kept at the El Goloso base, near Madrid, which the Army restored and got running again in 2018.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_TERUEL">
+			<Text>Teruel MLRS</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_TERUEL">
+			<Text>Spanish multiple rocket launcher. Replaces the Rocket Artillery, with the same capabilities: it can attack at long range without setting up and move afterwards. Needs oil and aluminum.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_TERUEL_TEXT">
+			<Text>The Teruel was the multiple rocket launcher of the Spanish Army, developed entirely by Spanish industry. Mounted on a six-wheel-drive Pegaso 3055 truck with a double cab, it carries two packs of twenty 140 mm tubes and can empty all forty in less than half a minute. Its first rockets reached about 18 km, and the later ones 25 km. Four hydraulic jacks steady the truck before firing.[NEWLINE][NEWLINE]It served with the rocket artillery regiment in Astorga, León, until it was retired in 2011. The Spanish Army has had no rocket artillery since then.</Text>
+		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_MOE">
 			<Text>MOE Green Berets</Text>
 		</Row>
@@ -56,11 +83,56 @@
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_MOE_TEXT">
 			<Text>The Special Operations Command (MOE), whose members are known as the Green Berets, is the elite unit of the Spanish Army. Based in Alicante, its special operations groups carry out reconnaissance, direct action and military assistance missions all over the world.</Text>
 		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_INFMARINA">
+			<Text>Spanish Marine Infantry</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_INFMARINA">
+			<Text>Spanish naval infantry, specialized in amphibious landings. Replaces the Marine, with the same characteristics.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_INFMARINA_TEXT">
+			<Text>Created in 1537 under Charles I, the Spanish Marine Infantry is regarded as the oldest marine corps in the world. Its landing force is the Tercio de Armada Brigade, based in San Fernando (Cádiz), which operates from ships such as the Juan Carlos I with its own vehicles and artillery.[NEWLINE][NEWLINE]The marine in this mod wears the equipment of 2026: coyote brown helmet and vest, HK416A5 rifle and woodland pixelated uniform.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_BRIPAC">
+			<Text>BRIPAC Paratrooper</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_BRIPAC">
+			<Text>Paratroopers of the Spanish Army. Replaces the Paratrooper, with the same characteristics.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_BRIPAC_TEXT">
+			<Text>The 6th Paratrooper Brigade "Almogávares" (BRIPAC) is the airborne force of the Spanish Army. The Spanish Army founded its paratrooper forces on 23 February 1954, and the brigade is based at Príncipe Base, in Paracuellos de Jarama (Madrid). Its motto is "Triunfar o morir": triumph or die.[NEWLINE][NEWLINE]The paratrooper in this mod wears the equipment of 2026: helmet with a leaf camouflage net, G36KV rifle with a telescopic sight and woodland pixelated uniform.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_LEGION">
+			<Text>La Legión</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_LEGION">
+			<Text>Legionnaires of the Spanish Army. Replaces the Infantry, with the same characteristics.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_LEGION_TEXT">
+			<Text>La Legión is an infantry force of the Spanish Army. It was created in 1920 as the Tercio de Extranjeros (Foreigners Regiment) and today it has four tercios: 1st "Gran Capitán" in Melilla, 2nd "Duque de Alba" in Ceuta, 3rd "Don Juan de Austria" in Viator (Almería) and 4th "Alejandro Farnesio" in Ronda (Málaga). Its soldiers are known for the chapiri, the cap with a red tassel, and for the green shirt with rolled-up sleeves. A goat, their mascot, goes with them on parade.[NEWLINE][NEWLINE]The legionnaire in this mod wears the parade uniform of 2026: chapiri with its chinstrap, green shirt, black leather belt and straps, and G36E rifle with fixed bayonet.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_SPIKE">
+			<Text>VAMTAC Spike</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_SPIKE">
+			<Text>Spanish 4x4 vehicle with an anti-tank missile launcher. Replaces the Modern AT Gun, with the same characteristics.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_SPIKE_TEXT">
+			<Text>The VAMTAC is a 4x4 vehicle built by Urovesa in Santiago de Compostela, and the ST5 is its most recent version. The Spanish Army and the Marines use it for many jobs. One of them is to carry the Spike missile on the roof.[NEWLINE][NEWLINE]The Spike LR is a guided anti-tank missile with a range of 4 km. Spain chose it in 2007 and bought 260 launchers and 2,630 missiles. Its replacement, the Spike LR2, reaches 5.5 km.[NEWLINE][NEWLINE]The one in this mod has the markings of the "Guadarrama" XII Brigade.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_TAURUS">
+			<Text>Taurus Missile</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_TAURUS">
+			<Text>Long-range cruise missile of the Spanish Air and Space Force. Replaces the Guided Missile, with the same characteristics.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_TAURUS_TEXT">
+			<Text>The Taurus KEPD 350 is a cruise missile made in Germany and Sweden. It is 5.1 meters long, weighs 1,400 kg and flies close to the ground for more than 500 km. Its 480 kg warhead goes through several floors of a bunker before it explodes.[NEWLINE][NEWLINE]Spain ordered 43 missiles, and the last ones arrived in August 2010. The EF-18 carries them, and the Eurofighter will carry them too.[NEWLINE][NEWLINE]The one in this mod is painted like the live missiles of Wing 12: light gray, with a yellow band that marks a real warhead.</Text>
+		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_EUROFIGHTER">
 			<Text>Eurofighter C.16</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_EUROFIGHTER">
-			<Text>Main air superiority fighter of the Spanish Air and Space Force. Slightly stronger than the standard Eurofighter.</Text>
+			<Text>Air policing fighter of the Spanish Air and Space Force. Intercepts twice per turn and is better at interceptions, air sweeps and fighting other aircraft. Slightly stronger than the standard Eurofighter. Upgrades to the FCAS.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_EUROFIGHTER_TEXT">
 			<Text>The Eurofighter Typhoon, designated C.16 in Spain, is the most advanced fighter of the Spanish Air and Space Force. Spain is one of the four partner nations of the programme, and its aircraft are assembled at the Getafe plant near Madrid.</Text>
@@ -78,7 +150,7 @@
 			<Text>AV-8B+ Harrier II</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_HARRIER">
-			<Text>Vertical take-off naval attack aircraft of the Spanish Navy, operating from the Juan Carlos I. Slightly stronger than the standard Harrier.</Text>
+			<Text>Vertical take-off naval attack aircraft of the Spanish Navy, operating from its aircraft carriers. Bonus against armored units and a small bonus against cities. Slightly stronger than the standard Harrier. Upgrades to the F-35B.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_HARRIER_TEXT">
 			<Text>The AV-8B+ Harrier II is the fixed-wing combat aircraft of the Spanish Navy's air arm. Thanks to its vertical take-off and landing capability, it operates from the deck of the amphibious assault ship Juan Carlos I.</Text>
@@ -96,7 +168,7 @@
 			<Text>NH90 Caiman</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_NH90">
-			<Text>Tactical transport helicopter of the Spanish Armed Forces.</Text>
+			<Text>Tactical transport helicopter of the Spanish Armed Forces. It can operate from aircraft carriers, sees submarines and has a large bonus against them. Needs no resources.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_NH90_TEXT">
 			<Text>The NH90, known in Spain as the Caimán, is the new tactical transport helicopter of the Spanish Armed Forces. Assembled at Albacete, it can carry around twenty soldiers and is used by the Army, the Navy and the Air and Space Force.</Text>
@@ -111,7 +183,7 @@
 			<Text>The MQ-9A Predator B is the long-endurance unmanned aircraft of the Spanish Air and Space Force, based at Talavera la Real. It provides intelligence, surveillance and reconnaissance for Spanish forces at home and abroad.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_F100">
-			<Text>F-100 Alvaro de Bazan Frigate</Text>
+			<Text>F-100 Frigate</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_F100">
 			<Text>Spanish Aegis frigate specialised in land attack, air defence and shore bombardment: +100% against land units, +40% against cities, +33% against aircraft and the strongest interceptions. Carries 4 missiles, no aircraft.</Text>
@@ -120,7 +192,7 @@
 			<Text>The Álvaro de Bazán class frigates (F-100) are the air-defence backbone of the Spanish Navy. Built by Navantia in Ferrol and equipped with the Aegis combat system and SPY-1D radar, they protect the fleet against aircraft and missiles and can strike targets ashore.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_F110">
-			<Text>F-110 Bonifaz Frigate</Text>
+			<Text>F-110 Frigate</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_F110">
 			<Text>Spanish frigate, the same kind of ship as the F-100 (ranged, carries missiles), specialised in anti-submarine and anti-ship warfare: +100% to +133% against submarines, +45% against naval units, extra sight from its helicopter, sees submarines. Carries 2 missiles.</Text>
@@ -129,7 +201,7 @@
 			<Text>The Bonifaz class frigates (F-110) are the new generation of escorts of the Spanish Navy, built by Navantia in Ferrol. With the SPY-7 radar, an integrated mast and advanced sonar systems, they are designed above all for anti-submarine and anti-surface warfare, replacing the Santa María class.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_F75">
-			<Text>F-75 Extremadura Frigate</Text>
+			<Text>F-70 Frigate</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_F75">
 			<Text>Spanish frigate that replaces the Destroyer. Same strength as the Destroyer, with extra bonus against submarines.</Text>
@@ -138,13 +210,34 @@
 			<Text>The Baleares class frigates (F-71 to F-75) were built by Bazán in Ferrol from the American Knox design and served the Spanish Navy from 1973 to 2006. The Extremadura (F-75), the last of the five, carried a 127 mm gun, ASROC anti-submarine rockets, Standard SM-1 surface-to-air missiles and Harpoon anti-ship missiles.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_S81">
-			<Text>S-81 Isaac Peral Submarine</Text>
+			<Text>S-80 Submarine</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_S81">
 			<Text>Spanish air-independent propulsion (AIP) submarine. Based on the Soryu: faster and more powerful than the Scorpene, it can stay submerged for weeks.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_S81_TEXT">
 			<Text>The S-81 Isaac Peral is the first of the S-80 Plus class, the first submarines designed entirely in Spain. Built by Navantia in Cartagena and commissioned in 2023, it will be fitted with the BEST air-independent propulsion system, which lets it stay submerged for weeks.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_S90">
+			<Text>S-90 Submarine</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_S90">
+			<Text>Spanish next-generation submarine. Replaces the Nuclear Submarine: it arrives later, but is stronger and needs aluminum and iron instead of uranium. Carries up to two missiles.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_S90_TEXT">
+			<Text>The S-90 is the submarine the Spanish Navy hopes will succeed the S-80. No design has been published yet, so the one in this mod is imagined.[NEWLINE][NEWLINE]It starts from the hull of the S-80, made longer and wider, and adds twelve vertical missile launchers, flush with the deck behind the sail, and a shrouded propeller. Its propulsion is conventional, so it needs no uranium.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_PRINCESA_LEONOR">
+			<Text>Princesa Leonor Carrier</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_PRINCESA_LEONOR">
+			<Text>Imagined future aircraft carrier of the Spanish Navy. Replaces the Supercarrier, with room for 6 aircraft instead of 4, and needs uranium and aluminum. Carries the F-35B, Harriers, NH90 helicopters and ScanEagle drones.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_PRINCESA_LEONOR_STRATEGY">
+			<Text>The Princesa Leonor carries the F-35B, Harriers, NH90 helicopters and ScanEagle drones. It cannot attack by itself: its strength lies in the aircraft on board. Escort it with frigates and submarines.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_PRINCESA_LEONOR_TEXT">
+			<Text>The Princesa Leonor (R-21) does not exist: it is a ship imagined for this mod. In 2025 the Spanish Navy asked Navantia to study whether Spain could build a conventional aircraft carrier, larger than the Juan Carlos I, and this design imagines how it could look.[NEWLINE][NEWLINE]It is 261 m long, with an angled flight deck, two catapults and two deck-edge elevators. The island follows the style of the F-110 frigates, with flat radar panels on its mast. In this mod it is nuclear-powered.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_JUAN_CARLOS_I">
 			<Text>LHD Juan Carlos I</Text>
@@ -154,6 +247,15 @@
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_JUAN_CARLOS_I_TEXT">
 			<Text>The Juan Carlos I (L-61) is the largest warship ever built for the Spanish Navy. Built by Navantia in Ferrol, this strategic projection ship works both as an amphibious assault ship and as a carrier for Harrier aircraft, helicopters and drones, and its ski-jump deck is ready to operate the F-35B. Its design has been exported to Australia and Turkey.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_DEDALO">
+			<Text>Dédalo Carrier</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_DEDALO">
+			<Text>First aircraft carrier of the modern Spanish Navy. Replaces the Carrier, with the same characteristics. Upgrades to the Príncipe de Asturias.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_DEDALO_TEXT">
+			<Text>The Dédalo (R-01) began its life as the light aircraft carrier USS Cabot, which served with the United States Navy in the Pacific during the Second World War. It was loaned to Spain in 1967, which bought it some years later, and it served in the Spanish Navy until 1989, first with helicopters and later also with AV-8S Matador aircraft. The Príncipe de Asturias took its place.[NEWLINE][NEWLINE]The ship in this mod looks as it did in June 1988.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_PRINCIPE_ASTURIAS">
 			<Text>Principe de Asturias Carrier</Text>
@@ -168,7 +270,7 @@
 			<Text>ScanEagle Naval Drone</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_SCANEAGLE">
-			<Text>Light reconnaissance drone of the Spanish Navy. It can operate from the Juan Carlos I. Only Spain can build it.</Text>
+			<Text>Light reconnaissance drone of the Spanish Navy. It can operate from aircraft carriers, sees submarines and has a bonus against ships. Needs no resources. Only Spain can build it.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_SCANEAGLE_TEXT">
 			<Text>The ScanEagle is a light unmanned aircraft operated by the Spanish Navy from its ships, including the Juan Carlos I. Launched by catapult and recovered with a hook system, it provides long-endurance surveillance and reconnaissance at sea.</Text>
@@ -177,10 +279,268 @@
 			<Text>F-35B Lightning II</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_F35B">
-			<Text>Stealth fighter with short take-off and vertical landing. It can operate from the Juan Carlos I, replacing the Harrier.</Text>
+			<Text>Stealth fighter with short take-off and vertical landing, replacing the Harrier on board Spanish aircraft carriers. Bonus against cities and land units, above all armored ones: Spain has no bombers, and this aircraft takes over part of their work.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F35B_TEXT">
 			<Text>The F-35B Lightning II is the short take-off and vertical landing version of the American stealth fighter. In this scenario Spain acquires it to replace the AV-8B Harrier II aboard the Juan Carlos I, whose ski-jump deck was designed with this aircraft in mind.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_1">
+			<Text>Álvaro de Bazán</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_2">
+			<Text>Almirante Juan de Borbón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_3">
+			<Text>Blas de Lezo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_4">
+			<Text>Méndez Núñez</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_5">
+			<Text>Cristóbal Colón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_6">
+			<Text>Santa María</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_7">
+			<Text>Victoria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_8">
+			<Text>Numancia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_9">
+			<Text>Reina Sofía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_10">
+			<Text>Navarra</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_11">
+			<Text>Canarias</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_1">
+			<Text>Bonifaz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_2">
+			<Text>Roger de Lauria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_3">
+			<Text>Menéndez de Avilés</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_4">
+			<Text>Luis de Córdova</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_5">
+			<Text>Barceló</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_6">
+			<Text>Churruca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_7">
+			<Text>Gravina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_8">
+			<Text>Alcalá Galiano</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_9">
+			<Text>Jorge Juan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_10">
+			<Text>Lepanto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_11">
+			<Text>Almirante Valdés</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_1">
+			<Text>Extremadura</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_2">
+			<Text>Baleares</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_3">
+			<Text>Andalucía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_4">
+			<Text>Cataluña</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_5">
+			<Text>Asturias</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_6">
+			<Text>Descubierta</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_7">
+			<Text>Diana</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_8">
+			<Text>Infanta Elena</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_9">
+			<Text>Infanta Cristina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_10">
+			<Text>Cazadora</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_11">
+			<Text>Vencedora</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_1">
+			<Text>Isaac Peral</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_2">
+			<Text>Narciso Monturiol</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_3">
+			<Text>Cosme García</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_4">
+			<Text>Mateo García de los Reyes</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_5">
+			<Text>Galerna</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_6">
+			<Text>Siroco</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_7">
+			<Text>Mistral</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_8">
+			<Text>Tramontana</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_9">
+			<Text>Delfín</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_10">
+			<Text>Tonina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_11">
+			<Text>Marsopa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_12">
+			<Text>Narval</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_1">
+			<Text>Jerónimo de Ayanz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_2">
+			<Text>Antonio Sanjurjo Badía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_3">
+			<Text>Tiburón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_4">
+			<Text>Foca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_5">
+			<Text>Orca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_6">
+			<Text>Marrajo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_1">
+			<Text>Galicia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_2">
+			<Text>Castilla</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_3">
+			<Text>Hernán Cortés</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_4">
+			<Text>Velasco</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_5">
+			<Text>Martín Álvarez</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_PORTA_1">
+			<Text>Princesa de Asturias</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_AERONAVES_2">
+			<Text>Carries up to 2 aircraft</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_AERONAVES_3">
+			<Text>Carries up to 3 aircraft</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_AERONAVES_4">
+			<Text>Carries up to 4 aircraft</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_AERONAVES_6">
+			<Text>Carries up to 6 aircraft</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_R21_1">
+			<Text>Santísima Trinidad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_R21_2">
+			<Text>Real Felipe</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_R21_3">
+			<Text>San Juan Nepomuceno</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_DEDALO_1">
+			<Text>Emperador Carlos V</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_DEDALO_2">
+			<Text>Almirante Cervera</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_DEDALO_3">
+			<Text>Miguel de Cervantes</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_OBUS">
+			<Text>Howitzer</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_BRIPAC_BLINDADA">
+			<Text>Mechanized BRIPAC</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_BRIPAC_BLINDADA">
+			<Text>Spanish paratroopers with Pizarro armored vehicles. Replaces the Airborne IFV, with the same characteristics, but needs no resources.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_BRIPAC_BLINDADA_STRATEGY">
+			<Text>The Mechanized BRIPAC can parachute up to 9 tiles away from friendly territory. Use it to seize weakly defended positions behind the front line, or to reinforce a distant one.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_BRIPAC_BLINDADA_TEXT">
+			<Text>The Mechanized BRIPAC is a unit imagined for this mod: soldiers of the "Almogávares" Paratrooper Brigade who fight next to their Pizarro infantry fighting vehicles and parachute with them.[NEWLINE][NEWLINE]The real brigade moves on wheels. Its "Zaragoza" Regiment No. 5, in Javalí Nuevo (Murcia), is the one assigned armored vehicles, and the Pizarros in this mod carry its number and the badge of the brigade.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_FCAS">
+			<Text>FCAS Fighter</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_FCAS">
+			<Text>Sixth-generation fighter of the Spanish Air and Space Force. It keeps the air policing bonuses of the Eurofighter, with more strength and range, and is also slightly better against land units and cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_FCAS_STRATEGY">
+			<Text>The FCAS is the best Spanish aircraft to control the skies: leave some of them on interception duty. Since Spain has no bombers, it can also support attacks on land units and cities, a job that the F-35B does better.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_FCAS_TEXT">
+			<Text>The Future Combat Air System (FCAS) was a programme of France, Germany and Spain to develop a sixth-generation fighter and the drones that would fly with it. France and Germany cancelled it in June 2026.[NEWLINE][NEWLINE]In this mod the aircraft does enter service and replaces the Eurofighter. Its layout is that of the full-scale mock-up shown at Le Bourget in 2019: twin engines, V-tail and no horizontal tail. Everything that would turn it into a service aircraft (canopy, flat nozzles, sensors, swivelling wingtips) is imagined after the stealth fighters flying today, and so are its Spanish markings.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_POLICIA_AEREA">
+			<Text>Air Policing</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_POLICIA_AEREA_HELP">
+			<Text>+33% [ICON_STRENGTH] Combat Strength when intercepting and in air sweeps, +25% against aircraft and helicopters, and 1 additional interception per turn.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_APOYO_CERCANO">
+			<Text>Close Air Support</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_APOYO_CERCANO_HELP">
+			<Text>+33% [ICON_STRENGTH] Combat Strength against armored units and +15% against cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_ATAQUE_PRECISION">
+			<Text>Precision Strike</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_ATAQUE_PRECISION_HELP">
+			<Text>+33% [ICON_STRENGTH] Combat Strength against cities, +25% against land units and another +25% against armored units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_MULTIMISION">
+			<Text>Multirole</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_MULTIMISION_HELP">
+			<Text>+15% [ICON_STRENGTH] Combat Strength against land units and cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_ANTISUBMARINA">
+			<Text>Anti-Submarine Warfare</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_ANTISUBMARINA_HELP">
+			<Text>+100% [ICON_STRENGTH] Combat Strength against submarines.</Text>
 		</Row>
 	</Language_en_US>
 	<Language_es_ES>
@@ -192,6 +552,15 @@
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_LEOPARDO_2E_TEXT">
 			<Text>El Leopardo 2E es el carro de combate más avanzado del Ejército de Tierra. Derivado del Leopard 2A6 alemán, incorpora un blindaje mejorado y sistemas españoles, y la mayor parte de sus 219 unidades se montó en Sevilla. Equipa a las brigadas pesadas del Ejército.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_LEOPARDO_2EM2">
+			<Text>Leopardo 2EM2+</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_LEOPARDO_2EM2">
+			<Text>Leopardo 2E modernizado, con las mismas prestaciones que el Leopard 2A7+ alemán. Sustituye al robot gigante y necesita hierro, petróleo y aluminio, pero no uranio.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_LEOPARDO_2EM2_TEXT">
+			<Text>El Leopardo 2EM2+ es una versión futura del Leopardo 2E imaginada para este mod: no existe un carro real con este nombre. Conserva la barcaza, la torre y el cañón de 120 mm L/55 del carro español, con protección y electrónica modernizadas, y lleva un camuflaje negro y gris.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_PIZARRO">
 			<Text>VCI Pizarro</Text>
@@ -229,6 +598,24 @@
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_M109A5E_TEXT">
 			<Text>El M109A5E es la versión española modernizada del obús autopropulsado estadounidense M109. Su pieza de 155 mm proporciona apoyo de fuego a las brigadas pesadas del Ejército de Tierra.</Text>
 		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_FT17">
+			<Text>Renault FT-17</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_FT17">
+			<Text>Primer carro de combate del Ejército de Tierra. Sustituye al tanque, con algo menos de fuerza de combate. Se mejora a la M60.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_FT17_TEXT">
+			<Text>El Renault FT-17 fue el primer carro de combate fabricado en serie con una torre que giraba por completo. España compró los primeros a Francia y los mandó a Marruecos: en marzo de 1922 embarcaron en Málaga rumbo a Melilla, y el 8 de septiembre de 1925 una compañía participó en el desembarco de Alhucemas. Durante la Guerra Civil llegaron más, armados con un cañón de 37 mm.[NEWLINE][NEWLINE]El de este mod es el carro que se conserva en la base de El Goloso, cerca de Madrid, que el Ejército restauró y volvió a poner en marcha en 2018.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_TERUEL">
+			<Text>Lanzacohetes Teruel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_TERUEL">
+			<Text>Lanzacohetes múltiple español. Sustituye al lanzacohetes genérico con sus mismas prestaciones: ataca a larga distancia sin desplegarse y puede moverse después. Necesita petróleo y aluminio.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_TERUEL_TEXT">
+			<Text>El Teruel fue el lanzacohetes múltiple del Ejército de Tierra, desarrollado por completo por la industria española. Va montado en un camión Pegaso 3055 de cabina doble y seis ruedas motrices, lleva dos contenedores de veinte tubos de 140 mm y puede vaciar los cuarenta en menos de medio minuto. Sus primeros cohetes alcanzaban unos 18 km y los últimos, 25 km. Cuatro gatos hidráulicos estabilizan el camión antes de disparar.[NEWLINE][NEWLINE]Sirvió en el regimiento de artillería lanzacohetes de Astorga (León) hasta su retirada en 2011. Desde entonces el Ejército de Tierra no tiene artillería cohete.</Text>
+		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_MOE">
 			<Text>Boinas Verdes (MOE)</Text>
 		</Row>
@@ -238,11 +625,56 @@
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_MOE_TEXT">
 			<Text>El Mando de Operaciones Especiales (MOE), cuyos miembros son conocidos como Boinas Verdes, es la unidad de élite del Ejército de Tierra. Con base en Alicante, sus grupos de operaciones especiales realizan misiones de reconocimiento, acción directa y asistencia militar en todo el mundo.</Text>
 		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_INFMARINA">
+			<Text>Infantería de Marina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_INFMARINA">
+			<Text>Infantería naval española, especializada en desembarcos. Sustituye al marine, con sus mismas características.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_INFMARINA_TEXT">
+			<Text>Creada en 1537, con Carlos I, la Infantería de Marina española está considerada la más antigua del mundo. Su fuerza de desembarco es la Brigada «Tercio de Armada», con base en San Fernando (Cádiz), que actúa desde buques como el Juan Carlos I con sus propios vehículos y su artillería.[NEWLINE][NEWLINE]El infante de este mod lleva el equipo de 2026: casco y chaleco marrón coyote, fusil HK416A5 y uniforme boscoso pixelado.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_BRIPAC">
+			<Text>Paracaidista de la BRIPAC</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_BRIPAC">
+			<Text>Paracaidistas del Ejército de Tierra. Sustituye al paracaidista, con sus mismas características.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_BRIPAC_TEXT">
+			<Text>La Brigada «Almogávares» VI de Paracaidistas (BRIPAC) es la fuerza aerotransportada del Ejército de Tierra. Cada 23 de febrero celebra la fundación de las fuerzas paracaidistas, en 1954, y tiene su casa en la Base Príncipe, en Paracuellos de Jarama (Madrid). Su lema es «Triunfar o morir».[NEWLINE][NEWLINE]El paracaidista de este mod lleva el equipo de 2026: casco con red de hojas, fusil G36KV con visor y uniforme boscoso pixelado.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_LEGION">
+			<Text>La Legión</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_LEGION">
+			<Text>Legionarios del Ejército de Tierra. Sustituye a la infantería, con sus mismas características.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_LEGION_TEXT">
+			<Text>La Legión es una fuerza de infantería del Ejército de Tierra. Nació en 1920 como Tercio de Extranjeros y hoy tiene cuatro tercios: el 1.º «Gran Capitán», en Melilla; el 2.º «Duque de Alba», en Ceuta; el 3.º «Don Juan de Austria», en Viator (Almería), y el 4.º «Alejandro Farnesio», en Ronda (Málaga). A sus soldados se les reconoce por el chapiri, el gorro con la borla roja, y por la camisa verde remangada. En los desfiles los acompaña una cabra, su mascota.[NEWLINE][NEWLINE]El legionario de este mod lleva el uniforme de desfile de 2026: chapiri con barboquejo, camisa verde, correaje de cuero negro y fusil G36E con el machete calado.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_SPIKE">
+			<Text>VAMTAC Spike</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_SPIKE">
+			<Text>Vehículo 4x4 español con un lanzador de misiles contracarro. Sustituye al cañón contracarro moderno, con sus mismas características.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_SPIKE_TEXT">
+			<Text>El VAMTAC es un vehículo 4x4 que fabrica Urovesa en Santiago de Compostela, y el ST5 es su versión más reciente. El Ejército de Tierra y la Infantería de Marina lo usan para muchas tareas. Una de ellas es llevar en el techo el misil Spike.[NEWLINE][NEWLINE]El Spike LR es un misil contracarro guiado con un alcance de 4 km. España lo eligió en 2007 y compró 260 puestos de tiro y 2.630 misiles. Su relevo, el Spike LR2, llega a 5,5 km.[NEWLINE][NEWLINE]El de este mod lleva las marcas de la Brigada «Guadarrama» XII.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_TAURUS">
+			<Text>Misil Taurus</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_TAURUS">
+			<Text>Misil de crucero de largo alcance del Ejército del Aire y del Espacio. Sustituye al misil guiado, con sus mismas características.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_TAURUS_TEXT">
+			<Text>El Taurus KEPD 350 es un misil de crucero fabricado entre Alemania y Suecia. Mide 5,1 metros, pesa 1.400 kg y vuela pegado al suelo durante más de 500 km. Su cabeza de guerra, de 480 kg, atraviesa varias plantas de un búnker antes de explotar.[NEWLINE][NEWLINE]España encargó 43 misiles, y los últimos llegaron en agosto de 2010. Los lleva el EF-18, y está previsto que los lleve también el Eurofighter.[NEWLINE][NEWLINE]El de este mod va pintado como los misiles de combate del Ala 12: gris claro, con una banda amarilla que indica que la cabeza de guerra es real.</Text>
+		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_EUROFIGHTER">
 			<Text>Eurofighter C.16</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_EUROFIGHTER">
-			<Text>Caza de superioridad aérea principal del Ejército del Aire y del Espacio. Algo más fuerte que el Eurofighter estándar.</Text>
+			<Text>Caza de policía aérea del Ejército del Aire y del Espacio. Intercepta dos veces por turno y es mejor en interceptaciones, barridos aéreos y combate contra aeronaves. Algo más fuerte que el Eurofighter estándar. Se mejora al FCAS.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_EUROFIGHTER_TEXT">
 			<Text>El Eurofighter Typhoon, denominado C.16 en España, es el caza más avanzado del Ejército del Aire y del Espacio. España es una de las cuatro naciones socias del programa y sus aviones se ensamblan en la planta de Getafe, junto a Madrid.</Text>
@@ -260,7 +692,7 @@
 			<Text>AV-8B+ Harrier II</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_HARRIER">
-			<Text>Avión de ataque naval de despegue vertical de la Armada, que opera desde el Juan Carlos I. Algo más fuerte que el Harrier estándar.</Text>
+			<Text>Avión de ataque naval de despegue vertical de la Armada, que opera desde sus portaaviones. Mejor contra unidades blindadas y un poco mejor contra ciudades. Algo más fuerte que el Harrier estándar. Se mejora al F-35B.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_HARRIER_TEXT">
 			<Text>El AV-8B+ Harrier II es el avión de combate de ala fija de la Flotilla de Aeronaves de la Armada. Gracias a su capacidad de despegue y aterrizaje vertical, opera desde la cubierta del buque de proyección estratégica Juan Carlos I.</Text>
@@ -278,7 +710,7 @@
 			<Text>NH90 Caimán</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_NH90">
-			<Text>Helicóptero de transporte táctico de las Fuerzas Armadas españolas.</Text>
+			<Text>Helicóptero de transporte táctico de las Fuerzas Armadas españolas. Puede operar desde los portaaviones, detecta submarinos y es mucho mejor contra ellos. No gasta recursos.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_NH90_TEXT">
 			<Text>El NH90, conocido en España como Caimán, es el nuevo helicóptero de transporte táctico de las Fuerzas Armadas. Ensamblado en Albacete, puede transportar a unos veinte soldados y lo utilizan el Ejército de Tierra, la Armada y el Ejército del Aire y del Espacio.</Text>
@@ -293,7 +725,7 @@
 			<Text>El MQ-9A Predator B es el avión no tripulado de largo alcance del Ejército del Aire y del Espacio, con base en Talavera la Real. Proporciona inteligencia, vigilancia y reconocimiento a las fuerzas españolas dentro y fuera del país.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_F100">
-			<Text>Fragata F-100 Álvaro de Bazán</Text>
+			<Text>Fragata F-100</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_F100">
 			<Text>Fragata española con sistema Aegis especializada en ataque a tierra, defensa aérea y bombardeo de costa: +100% contra unidades terrestres, +40% contra ciudades, +33% contra aviones y las intercepciones más potentes. Lleva 4 misiles y ninguna aeronave.</Text>
@@ -302,7 +734,7 @@
 			<Text>Las fragatas de la clase Álvaro de Bazán (F-100) son la columna vertebral de la defensa aérea de la Armada. Construidas por Navantia en Ferrol y equipadas con el sistema de combate Aegis y el radar SPY-1D, protegen a la flota frente a aviones y misiles y pueden atacar objetivos en tierra.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_F110">
-			<Text>Fragata F-110 Bonifaz</Text>
+			<Text>Fragata F-110</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_F110">
 			<Text>Fragata española del mismo tipo que la F-100 (ataque a distancia, lleva misiles), especializada en guerra antisubmarina y antibuque: de +100% a +133% contra submarinos, +45% contra unidades navales, más visión gracias a su helicóptero y detecta submarinos. Lleva 2 misiles.</Text>
@@ -311,7 +743,7 @@
 			<Text>Las fragatas de la clase Bonifaz (F-110) son la nueva generación de escoltas de la Armada, construidas por Navantia en Ferrol. Con el radar SPY-7, un mástil integrado y sistemas de sonar avanzados, están pensadas sobre todo para la guerra antisubmarina y antisuperficie, y sustituyen a las fragatas de la clase Santa María.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_F75">
-			<Text>Fragata F-75 Extremadura</Text>
+			<Text>Fragata F-70</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_F75">
 			<Text>Fragata española que sustituye al destructor. Misma fuerza que el destructor, con bonificación adicional contra submarinos.</Text>
@@ -320,13 +752,34 @@
 			<Text>Las fragatas de la clase Baleares (F-71 a F-75) se construyeron en la Bazán de Ferrol a partir del diseño estadounidense Knox y sirvieron en la Armada de 1973 a 2006. La Extremadura (F-75), la última de las cinco, llevaba un cañón de 127 mm, cohetes antisubmarinos ASROC, misiles antiaéreos Standard SM-1 y misiles antibuque Harpoon.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_S81">
-			<Text>Submarino S-81 Isaac Peral</Text>
+			<Text>Submarino S-80</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_S81">
 			<Text>Submarino español con propulsión independiente del aire (AIP). Basado en el Soryu: más rápido y potente que el Scorpène, puede permanecer sumergido durante semanas.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_S81_TEXT">
 			<Text>El S-81 Isaac Peral es el primero de la clase S-80 Plus, los primeros submarinos diseñados íntegramente en España. Construido por Navantia en Cartagena y entregado en 2023, incorporará el sistema de propulsión independiente del aire BEST, que le permite permanecer sumergido durante semanas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_S90">
+			<Text>Submarino S-90</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_S90">
+			<Text>Submarino español de nueva generación. Sustituye al submarino nuclear: llega más tarde, pero es más fuerte y necesita aluminio y hierro en vez de uranio. Lleva hasta dos misiles.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_S90_TEXT">
+			<Text>El S-90 es el submarino con el que la Armada espera suceder al S-80. Todavía no hay un diseño publicado, así que el de este mod es imaginado.[NEWLINE][NEWLINE]Parte del casco del S-80, más largo y más ancho, y añade doce lanzadores verticales de misiles a ras de cubierta, detrás de la vela, y una hélice carenada. Su propulsión es convencional, por eso no necesita uranio.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_PRINCESA_LEONOR">
+			<Text>Portaaviones Princesa Leonor</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_PRINCESA_LEONOR">
+			<Text>Futuro portaaviones imaginado de la Armada. Sustituye al superportaaviones, con sitio para 6 aeronaves en lugar de 4, y necesita uranio y aluminio. Lleva F-35B, Harriers, helicópteros NH90 y drones ScanEagle.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_PRINCESA_LEONOR_STRATEGY">
+			<Text>El Princesa Leonor lleva F-35B, Harriers, helicópteros NH90 y drones ScanEagle. No puede atacar por sí mismo: su fuerza está en las aeronaves que embarca. Conviene escoltarlo con fragatas y submarinos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_PRINCESA_LEONOR_TEXT">
+			<Text>El Princesa Leonor (R-21) no existe: es un barco imaginado para este mod. En 2025 la Armada pidió a Navantia que estudiase si España podría construir un portaaviones convencional, mayor que el Juan Carlos I, y este diseño imagina cómo podría ser.[NEWLINE][NEWLINE]Mide 261 m, con cubierta de vuelo en ángulo, dos catapultas y dos ascensores en la banda. La isla sigue el estilo de las fragatas F-110, con radares planos en el palo. En este mod es de propulsión nuclear.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_JUAN_CARLOS_I">
 			<Text>LHD Juan Carlos I</Text>
@@ -336,6 +789,15 @@
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_JUAN_CARLOS_I_TEXT">
 			<Text>El Juan Carlos I (L-61) es el mayor buque de guerra construido nunca para la Armada. Construido por Navantia en Ferrol, este buque de proyección estratégica funciona a la vez como buque de asalto anfibio y como portaaviones de Harriers, helicópteros y drones, y su cubierta con rampa está preparada para operar el F-35B. Su diseño se ha exportado a Australia y Turquía.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_DEDALO">
+			<Text>Portaaviones Dédalo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_DEDALO">
+			<Text>Primer portaaviones de la Armada moderna. Sustituye al portaaviones, con sus mismas características. Se mejora al Príncipe de Asturias.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_DEDALO_TEXT">
+			<Text>El Dédalo (R-01) empezó su vida como el portaaviones ligero USS Cabot, que sirvió con la Marina de Estados Unidos en el Pacífico durante la Segunda Guerra Mundial. Fue cedido a España en 1967, que lo compró unos años después, y sirvió en la Armada hasta 1989, primero con helicópteros y más tarde también con aviones AV-8S Matador. El Príncipe de Asturias ocupó su lugar.[NEWLINE][NEWLINE]El barco de este mod tiene el aspecto que tenía en junio de 1988.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_ES_PRINCIPE_ASTURIAS">
 			<Text>Portaaviones Príncipe de Asturias</Text>
@@ -350,7 +812,7 @@
 			<Text>Dron naval ScanEagle</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_SCANEAGLE">
-			<Text>Dron ligero de reconocimiento de la Armada. Puede operar desde el Juan Carlos I. Solo España puede construirlo.</Text>
+			<Text>Dron ligero de reconocimiento de la Armada. Puede operar desde los portaaviones, detecta submarinos y es mejor contra buques. No gasta recursos. Solo España puede construirlo.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_SCANEAGLE_TEXT">
 			<Text>El ScanEagle es un avión no tripulado ligero que la Armada opera desde sus buques, incluido el Juan Carlos I. Se lanza con catapulta y se recupera con un sistema de gancho, y proporciona vigilancia y reconocimiento de larga duración en el mar.</Text>
@@ -359,10 +821,268 @@
 			<Text>F-35B Lightning II</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_HELP_ES_F35B">
-			<Text>Caza furtivo de despegue corto y aterrizaje vertical. Puede operar desde el Juan Carlos I como sustituto del Harrier.</Text>
+			<Text>Caza furtivo de despegue corto y aterrizaje vertical, sustituto del Harrier en los portaaviones españoles. Mejor contra ciudades y unidades terrestres, sobre todo blindadas: España no tiene bombarderos y este avión hace parte de su trabajo.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F35B_TEXT">
 			<Text>El F-35B Lightning II es la versión de despegue corto y aterrizaje vertical del caza furtivo estadounidense. En este escenario España lo adquiere para sustituir al AV-8B Harrier II a bordo del Juan Carlos I, cuya cubierta con rampa se diseñó pensando en este avión.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_1">
+			<Text>Álvaro de Bazán</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_2">
+			<Text>Almirante Juan de Borbón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_3">
+			<Text>Blas de Lezo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_4">
+			<Text>Méndez Núñez</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_5">
+			<Text>Cristóbal Colón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_6">
+			<Text>Santa María</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_7">
+			<Text>Victoria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_8">
+			<Text>Numancia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_9">
+			<Text>Reina Sofía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_10">
+			<Text>Navarra</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_11">
+			<Text>Canarias</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_1">
+			<Text>Bonifaz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_2">
+			<Text>Roger de Lauria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_3">
+			<Text>Menéndez de Avilés</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_4">
+			<Text>Luis de Córdova</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_5">
+			<Text>Barceló</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_6">
+			<Text>Churruca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_7">
+			<Text>Gravina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_8">
+			<Text>Alcalá Galiano</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_9">
+			<Text>Jorge Juan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_10">
+			<Text>Lepanto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_11">
+			<Text>Almirante Valdés</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_1">
+			<Text>Extremadura</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_2">
+			<Text>Baleares</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_3">
+			<Text>Andalucía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_4">
+			<Text>Cataluña</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_5">
+			<Text>Asturias</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_6">
+			<Text>Descubierta</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_7">
+			<Text>Diana</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_8">
+			<Text>Infanta Elena</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_9">
+			<Text>Infanta Cristina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_10">
+			<Text>Cazadora</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_11">
+			<Text>Vencedora</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_1">
+			<Text>Isaac Peral</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_2">
+			<Text>Narciso Monturiol</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_3">
+			<Text>Cosme García</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_4">
+			<Text>Mateo García de los Reyes</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_5">
+			<Text>Galerna</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_6">
+			<Text>Siroco</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_7">
+			<Text>Mistral</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_8">
+			<Text>Tramontana</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_9">
+			<Text>Delfín</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_10">
+			<Text>Tonina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_11">
+			<Text>Marsopa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_12">
+			<Text>Narval</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_1">
+			<Text>Jerónimo de Ayanz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_2">
+			<Text>Antonio Sanjurjo Badía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_3">
+			<Text>Tiburón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_4">
+			<Text>Foca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_5">
+			<Text>Orca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_6">
+			<Text>Marrajo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_1">
+			<Text>Galicia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_2">
+			<Text>Castilla</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_3">
+			<Text>Hernán Cortés</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_4">
+			<Text>Velasco</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_5">
+			<Text>Martín Álvarez</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_PORTA_1">
+			<Text>Princesa de Asturias</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_AERONAVES_2">
+			<Text>Lleva hasta 2 aeronaves</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_AERONAVES_3">
+			<Text>Lleva hasta 3 aeronaves</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_AERONAVES_4">
+			<Text>Lleva hasta 4 aeronaves</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_AERONAVES_6">
+			<Text>Lleva hasta 6 aeronaves</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_R21_1">
+			<Text>Santísima Trinidad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_R21_2">
+			<Text>Real Felipe</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_R21_3">
+			<Text>San Juan Nepomuceno</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_DEDALO_1">
+			<Text>Emperador Carlos V</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_DEDALO_2">
+			<Text>Almirante Cervera</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_DEDALO_3">
+			<Text>Miguel de Cervantes</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_OBUS">
+			<Text>Obús</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_BRIPAC_BLINDADA">
+			<Text>BRIPAC mecanizada</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_BRIPAC_BLINDADA">
+			<Text>Paracaidistas españoles con blindados Pizarro. Sustituye al blindado aerotransportado, con sus mismas características, pero no gasta recursos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_BRIPAC_BLINDADA_STRATEGY">
+			<Text>La BRIPAC mecanizada puede lanzarse en paracaídas a una distancia de hasta 9 casillas desde territorio amigo. Sirve para ocupar posiciones poco defendidas detrás del frente o para reforzar una lejana.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_BRIPAC_BLINDADA_TEXT">
+			<Text>La BRIPAC mecanizada es una unidad imaginada para este mod: soldados de la Brigada «Almogávares» de Paracaidistas que combaten junto a sus vehículos Pizarro y se lanzan en paracaídas con ellos.[NEWLINE][NEWLINE]La brigada real se mueve sobre ruedas. Su Regimiento «Zaragoza» 5, en Javalí Nuevo (Murcia), es el que tiene asignados los blindados, y los Pizarro de este mod llevan su número y el escudo de la brigada.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_FCAS">
+			<Text>Caza FCAS</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_FCAS">
+			<Text>Caza de sexta generación del Ejército del Aire y del Espacio. Conserva las ventajas de policía aérea del Eurofighter, con más fuerza y alcance, y además es un poco mejor contra unidades terrestres y ciudades.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_FCAS_STRATEGY">
+			<Text>El FCAS es el mejor avión español para dominar el cielo: conviene dejar algunos en misión de interceptación. Como España no tiene bombarderos, también puede apoyar los ataques a unidades terrestres y ciudades, aunque eso lo hace mejor el F-35B.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_FCAS_TEXT">
+			<Text>El Futuro Sistema Aéreo de Combate (FCAS) fue un programa de Francia, Alemania y España para desarrollar un caza de sexta generación y los drones que volarían con él. Francia y Alemania lo cancelaron en junio de 2026.[NEWLINE][NEWLINE]En este mod el avión sí llega a entrar en servicio y sustituye al Eurofighter. Su forma general es la de la maqueta a tamaño real que se enseñó en Le Bourget en 2019: dos motores, cola en V y sin planos horizontales. Lo que la convierte en un avión de serie (cabina, toberas planas, sensores, puntas de ala giratorias) está imaginado a partir de los cazas furtivos que vuelan hoy, igual que las marcas españolas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_POLICIA_AEREA">
+			<Text>Policía aérea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_POLICIA_AEREA_HELP">
+			<Text>+33% de [ICON_STRENGTH] fuerza de combate al interceptar y en barridos aéreos, +25% contra aeronaves y helicópteros y 1 interceptación adicional por turno.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_APOYO_CERCANO">
+			<Text>Apoyo aéreo cercano</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_APOYO_CERCANO_HELP">
+			<Text>+33% de [ICON_STRENGTH] fuerza de combate contra unidades blindadas y +15% contra ciudades.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_ATAQUE_PRECISION">
+			<Text>Ataque de precisión</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_ATAQUE_PRECISION_HELP">
+			<Text>+33% de [ICON_STRENGTH] fuerza de combate contra ciudades, +25% contra unidades terrestres y otro +25% contra unidades blindadas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_MULTIMISION">
+			<Text>Multimisión</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_MULTIMISION_HELP">
+			<Text>+15% de [ICON_STRENGTH] fuerza de combate contra unidades terrestres y ciudades.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_ANTISUBMARINA">
+			<Text>Guerra antisubmarina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_ANTISUBMARINA_HELP">
+			<Text>+100% de [ICON_STRENGTH] fuerza de combate contra submarinos.</Text>
 		</Row>
 	</Language_es_ES>
 </GameData>

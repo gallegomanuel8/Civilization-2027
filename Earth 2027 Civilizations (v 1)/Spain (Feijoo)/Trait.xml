@@ -7,6 +7,7 @@
 			<Description>TXT_KEY_TRAIT_MODERN_SPAIN</Description>
 			<ShortDescription>TXT_KEY_TRAIT_MODERN_SPAIN_SHORT</ShortDescription>
 			<GoldenAgeTourismModifier>50</GoldenAgeTourismModifier>
+			<CityStateFriendshipModifier>50</CityStateFriendshipModifier>
 		</Row>
 	</Traits>
 	<Trait_ImprovementYieldChanges>
@@ -23,4 +24,12 @@
 			<Yield>1</Yield>
 		</Row>
 	</Trait_ImprovementYieldChanges>
+	<!-- Oro por cada civilizacion o ciudad-estado distinta con la que haya ruta comercial -->
+	<Trait_YieldChangesPerTradePartner>
+		<Row>
+			<TraitType>TRAIT_MODERN_SPAIN</TraitType>
+			<YieldType>YIELD_GOLD</YieldType>
+			<Yield>2</Yield>
+		</Row>
+	</Trait_YieldChangesPerTradePartner>
 </GameData>

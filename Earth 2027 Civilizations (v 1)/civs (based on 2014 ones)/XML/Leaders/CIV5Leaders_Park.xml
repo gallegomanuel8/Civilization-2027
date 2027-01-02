@@ -8,19 +8,19 @@
 			<Civilopedia>TXT_KEY_LEADER_PARK_PEDIA</Civilopedia>
 			<CivilopediaTag>TXT_KEY_CIVILOPEDIA_LEADERS_PARK</CivilopediaTag>
 			<ArtDefineTag>Park_Scene.xml</ArtDefineTag>
-			<VictoryCompetitiveness>5</VictoryCompetitiveness>
+			<VictoryCompetitiveness>6</VictoryCompetitiveness>
 			<WonderCompetitiveness>5</WonderCompetitiveness>
 			<MinorCivCompetitiveness>5</MinorCivCompetitiveness>
-			<Boldness>5</Boldness>
-			<DiploBalance>5</DiploBalance>
+			<Boldness>4</Boldness>
+			<DiploBalance>6</DiploBalance>
 			<WarmongerHate>6</WarmongerHate>
 			<DenounceWillingness>5</DenounceWillingness>
-			<DoFWillingness>5</DoFWillingness>
+			<DoFWillingness>7</DoFWillingness>
 			<Loyalty>6</Loyalty>
 			<Neediness>5</Neediness>
-			<Forgiveness>5</Forgiveness>
+			<Forgiveness>6</Forgiveness>
 			<Chattiness>5</Chattiness>
-			<Meanness>5</Meanness>
+			<Meanness>3</Meanness>
 			<PortraitIndex>18</PortraitIndex>
 			<IconAtlas>EARTH2027_LEADER_ATLAS</IconAtlas>
 		</Row>
@@ -29,22 +29,22 @@
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_WAR</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>2</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_HOSTILE</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>3</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_DECEPTIVE</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>3</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_GUARDED</MajorCivApproachType>
-			<Bias>6</Bias>
+			<Bias>7</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
@@ -54,7 +54,7 @@
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_FRIENDLY</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>7</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
@@ -71,7 +71,7 @@
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
 			<MinorCivApproachType>MINOR_CIV_APPROACH_FRIENDLY</MinorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>6</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
@@ -81,19 +81,19 @@
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
 			<MinorCivApproachType>MINOR_CIV_APPROACH_CONQUEST</MinorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>2</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
 			<MinorCivApproachType>MINOR_CIV_APPROACH_BULLY</MinorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>3</Bias>
 		</Row>
 	</Leader_MinorCivApproachBiases>
 	<Leader_Flavors>
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
 			<FlavorType>FLAVOR_OFFENSE</FlavorType>
-			<Flavor>5</Flavor>
+			<Flavor>3</Flavor>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
@@ -213,12 +213,12 @@
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
 			<FlavorType>FLAVOR_DIPLOMACY</FlavorType>
-			<Flavor>5</Flavor>
+			<Flavor>6</Flavor>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
 			<FlavorType>FLAVOR_SPACESHIP</FlavorType>
-			<Flavor>5</Flavor>
+			<Flavor>8</Flavor>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
@@ -228,12 +228,12 @@
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
 			<FlavorType>FLAVOR_NUKE</FlavorType>
-			<Flavor>5</Flavor>
+			<Flavor>1</Flavor>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>
 			<FlavorType>FLAVOR_USE_NUKE</FlavorType>
-			<Flavor>5</Flavor>
+			<Flavor>1</Flavor>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_PARK</LeaderType>

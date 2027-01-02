@@ -237,39 +237,6 @@ def s81(t, frame):       # Scorpene -> S-81 Isaac Peral: casco negro antracita y
     pt = (88, 38)                                      # costado de la vela, mitad delantera y parte alta
     flag_frame(t, pt, 18, 12, frame(pt, want=lambda n, c: n[0] > 0))
 
-SF_GR2 = os.path.join(MOD, "SMANs WAW assets/04 - SF/ART/WAWUU_USA_SpecialForces.gr2")
-
-def boinas(t, frame):    # Fuerzas especiales -> Boinas Verdes (MOE): boina verde, pixelado boscoso y bandera en los hombros
-    import random
-    N = 256; src = t.resize((N, N), Image.NEAREST); out = src.copy()
-    m = gm.Granny(SF_GR2).meshes()[0]
-    zs = [p[2] for p in m["pos"]]; lo, hi = min(zs), max(zs)
-    label = Image.new("L", (N, N), 0); d = ImageDraw.Draw(label)
-    for tri in m["tris"]:                              # 1 = ropa (piernas a hombros), 2 = boina, 3 = cara/cuello, 4 = botas
-        h = (sum(m["pos"][i][2] for i in tri) / 3 - lo) / (hi - lo)
-        k = 4 if h < 0.09 else 1 if h < 0.84 else 3 if h < 0.93 else 2
-        d.polygon([(m["uv"][i][0] * N, m["uv"][i][1] * N) for i in tri], fill=k)
-    rnd = random.Random(81)
-    pal = [(150, 145, 104), (104, 110, 68), (64, 76, 44), (96, 76, 50), (44, 46, 36)]   # pixelado boscoso del ET
-    B = 3; cam = {}
-    for by in range(0, N, B):
-        for bx in range(0, N, B):
-            cam[(bx, by)] = pal[min(4, int(abs(rnd.gauss(0, 1.6))))] if rnd.random() < 0.85 else cam.get((bx - B, by), pal[1])
-    sp, op, lp = src.load(), out.load(), label.load()
-    for y in range(N):
-        for x in range(N):
-            r, g, b, a = sp[x, y]; k = lp[x, y]
-            skin = r > g + 18 and r > b + 25
-            L = (r + g + b) / 3 / 70.0                  # sombreado del original
-            if k == 1 and not skin and g >= b - 3:
-                c = cam[(x - x % B, y - y % B)]
-                op[x, y] = tuple(min(255, int(v * (0.55 + 0.45 * L))) for v in c) + (a,)
-            elif k == 2 and not skin:
-                op[x, y] = tuple(min(255, int(v * (0.6 + 0.5 * L))) for v in (46, 104, 52)) + (a,)
-    pt = (117, 25)                                     # parte exterior del brazo, a la altura del hombro
-    flag_frame(out, pt, 12, 8, frame((pt[0] * t.width / N, pt[1] * t.height / N), up=2, want=lambda n, c: n[0] * c[0] > 0))
-    return out
-
 def _tri_mask(gr2_path, tex_name, size, keep):
     """Mascara (PIL 'L') de la textura: 255 donde caen triangulos del modelo para los que keep(altura_relativa) es cierto.
     Solo mallas que usan 'tex_name'. Eje vertical Z."""
@@ -367,9 +334,6 @@ def decal(t, frame, view, up, frac, radius, kind="roundel", size=900):
     for k, vs in votes.items():                           # varios pixeles de pantalla por texel: gana el color mayoritario
         px[k] = max(vs, key=vs.get)
 
-def dron(t, frame):      # drones (Ejercito del Aire / Armada): escarapela en las alas (mismos pixeles en las dos)
-    roundel(t, (130, 70), 6)
-
 def ef18(t, frame):            # F/A-18 de la US Navy -> EF-18 del Ejercito del Aire
     for box in ((92, 89, 144, 108), (192, 89, 244, 108)): erase(t, box, keep_black=False)     # estrella y barras (negras)
     for box in ((438, 60, 450, 79), (259, 57, 270, 76), (458, 12, 505, 48), (440, 60, 492, 100), (486, 58, 508, 100),
@@ -397,10 +361,23 @@ REPAINTS = [
     ("ES_R11", None, "ART_DEF_UNIT_DDH_HYUGA", "AAS_diffJAPAN.dds",
      {"ship": ("r11", 1.0, None), "ship_frame": -24.0, "ship_scale": (0.9, 0.0),   # 90 %: como el L-61
       "ship_meshes": ["Carrier", "Carrier_DMG"], "ship_hide": ["Carrier2"], "ship_dmg": ["AAS_dmg_diffJAPAN.dds"]}),
+    # R-01 Dedalo: modelo propio (tools/ships/r01.py) sobre la misma plantilla y escala que el R-11
+    ("ES_R01", None, "ART_DEF_UNIT_DDH_HYUGA", "AAS_diffJAPAN.dds",
+     {"ship": ("r01", 1.0, None), "ship_frame": -24.0, "ship_scale": (0.9, 0.0), "strategic": "SV_Carrier.dds",   # 90 %: como el R-11 y el L-61
+      "ship_meshes": ["Carrier", "Carrier_DMG"], "ship_hide": ["Carrier2"], "ship_dmg": ["AAS_dmg_diffJAPAN.dds"]}),
+    # R-21 Princesa Leonor, portaaviones imaginado: modelo propio (tools/ships/r21.py) sobre la misma plantilla y escala
+    ("ES_R21", None, "ART_DEF_UNIT_DDH_HYUGA", "AAS_diffJAPAN.dds",
+     {"ship": ("r21", 1.0, None), "ship_frame": -24.0, "ship_scale": (0.9, 0.0), "strategic": "SV_Supercarrier.dds",   # 90 %: queda igual de largo que el superportaaviones generico
+      "ship_meshes": ["Carrier", "Carrier_DMG"], "ship_hide": ["Carrier2"], "ship_dmg": ["AAS_dmg_diffJAPAN.dds"]}),
     # F-35B Lightning II: modelo propio (tools/ships/f35b.py) sobre el esqueleto y las animaciones del F-35 de la plantilla
     ("ES_F35B", None, "ART_DEF_UNIT_F35_LIGHTNING_II55", "F-35_DIFF.dds",
      {"ship": ("f35b", 1.0, None), "ship_bone": "bone_BODY",
       "also": {"F-35_SREF.dds": lambda im: Image.new("RGBA", im.size, (22, 22, 22, 255))}}),
+    # FCAS (NGF), avion que no existe todavia: modelo propio (tools/ships/fcas.py), imaginado como avion de serie, sobre el esqueleto y las animaciones del F-35 de
+    # la plantilla (sus dos toberas y las puntas de las alas caen donde esta pone el fuego de los motores y las estelas)
+    ("ES_FCAS", None, "ART_DEF_UNIT_F35_LIGHTNING_II55", "F-35_DIFF.dds",
+     {"ship": ("fcas", 1.0, None), "ship_bone": "bone_BODY",
+      "also": {"F-35_SREF.dds": lambda im: __import__("fcas").brillo((1024, 1024))}}),          # brillo propio: cristales y metal brillan mas que la piel
     # Eurofighter Typhoon (C.16): modelo propio (tools/ships/c16.py) sobre el esqueleto y las animaciones del Eurofighter de la plantilla
     ("ES_EUROFIGHTER", None, "ART_DEF_UNIT_FIGHTER_EUROFIGHTERUE", "EurofighterGermany.dds",
      {"ship": ("c16", 1.0, None), "ship_bone": "bone_BODY",
@@ -418,30 +395,82 @@ REPAINTS = [
     ("ES_LEOPARDO", None, "ART_DEF_UNIT_LEOPARD2A5_BATTLETANK", "Leopard2.dds",
      {"fx": "Units/Art/Leopard2.fxsxml", "src": E22_SRC, "ship": ("leo2e", 1.0, None), "ship_bone": "tank_bone_body",
       "also": {"gloss.dds": lambda im: Image.new("RGBA", im.size, (24, 24, 24, 255))}}),
+    # Leopardo 2EM2+: la misma malla del 2E pintada de negro con camuflaje gris (tools/ships/leo2em2.py)
+    ("ES_LEO2EM2", None, "ART_DEF_UNIT_LEOPARD2A5_BATTLETANK", "Leopard2.dds",
+     {"fx": "Units/Art/Leopard2.fxsxml", "src": E22_SRC, "ship": ("leo2em2", 1.0, None), "ship_bone": "tank_bone_body",
+      "also": {"gloss.dds": lambda im: Image.new("RGBA", im.size, (24, 24, 24, 255))}}),
     ("ES_S81", None, "ART_DEF_UNIT_SCORPENE_CLASS_SUBMARINE888", "Scorpene_diff.dds",
      {"ship": ("s81", 1.0, None), "ship_frame": 0.0, "ship_dmg": ["Scorpene_DMG_diff.dds"], "ship_scale": (0.78, 72.0),
       # brillo mate propio: el SREF del Scorpene no corresponde a la nueva textura y daba reflejos extraños
       "also": {"Scorpene_sref.dds": lambda im: Image.new("RGBA", im.size, (10, 10, 10, 255)),
                "Scorpene_DMG_sref.dds": lambda im: Image.new("RGBA", im.size, (8, 8, 8, 255))},
       "ship_meshes": ["NuclearSubmarine", "NuclearSubmarine_ICE", "NuclearSubmarine_DMG", "NuclearSubmarine_DMG_ICE"]}),
-    ("ES_BOINAS", boinas, "ART_DEF_UNIT_WAW_USA_SPECIAL_FORCES", "WAWUU_USA_SpecialForces_diff.dds"),
+    # S-90: diseño propio a partir del S-81 (tools/ships/s90.py), sobre la misma plantilla y a su misma escala: sale un 18 % mas largo porque lo es
+    ("ES_S90", None, "ART_DEF_UNIT_SCORPENE_CLASS_SUBMARINE888", "Scorpene_diff.dds",
+     {"ship": ("s90", 1.0, None), "ship_frame": 0.0, "ship_dmg": ["Scorpene_DMG_diff.dds"], "ship_scale": (0.78, 72.0),
+      "also": {"Scorpene_sref.dds": lambda im: Image.new("RGBA", im.size, (10, 10, 10, 255)),
+               "Scorpene_DMG_sref.dds": lambda im: Image.new("RGBA", im.size, (8, 8, 8, 255))},
+      "ship_meshes": ["NuclearSubmarine", "NuclearSubmarine_ICE", "NuclearSubmarine_DMG", "NuclearSubmarine_DMG_ICE"]}),
+    # Boinas Verdes (MOE): el soldado animado del juego con sus mismos vertices, normales y pesos; boina, G36K, despliegue y pintura nuevos (tools/ships/boinas.py).
+    # Con el despliegue nuevo, el brillo del juego base (Paratrooper_SREF) ya no coincidiria: se cambia por uno mate propio
+    ("ES_BOINAS", None, "ART_DEF_UNIT_WAW_USA_SPECIAL_FORCES", "WAWUU_USA_SpecialForces_diff.dds",
+     {"ship": ("boinas", 1.0, None), "ship_bone": "gun", "ship_tex": 1024, "also": {"Paratrooper_SREF.dds": lambda im: Image.new("RGBA", im.size, (10, 10, 10, 255))}}),
+    # Infanteria de Marina: el mismo soldado animado, con casco, auriculares, HK416A5, funda y pintura propios (tools/ships/infmarina.py). En la vista
+    # estrategica lleva la ficha de la infanteria de marina del juego y no la del paracaidista de la plantilla
+    ("ES_INFMARINA", None, "ART_DEF_UNIT_WAW_USA_SPECIAL_FORCES", "WAWUU_USA_SpecialForces_diff.dds",
+     {"ship": ("infmarina", 1.0, None), "ship_bone": "gun", "ship_tex": 1024, "strategic": "SV_Marine.dds",
+      "also": {"Paratrooper_SREF.dds": lambda im: Image.new("RGBA", im.size, (10, 10, 10, 255))}}),
+    # BRIPAC: el mismo soldado animado, con casco y red de hojas, G36KV, esterilla y pintura propios (tools/ships/bripac.py)
+    ("ES_BRIPAC", None, "ART_DEF_UNIT_WAW_USA_SPECIAL_FORCES", "WAWUU_USA_SpecialForces_diff.dds",
+     {"ship": ("bripac", 1.0, None), "ship_bone": "gun", "ship_tex": 1024, "also": {"Paratrooper_SREF.dds": lambda im: Image.new("RGBA", im.size, (10, 10, 10, 255))}}),
+    # La Legion: el mismo soldado animado, en camisa: sin mochila ni bolsillos, con las mangas remangadas, correaje, chapiri y G36E propios
+    # (tools/ships/legion.py). En la vista estrategica lleva la ficha de la infanteria, que es a la que sustituye
+    ("ES_LEGION", None, "ART_DEF_UNIT_WAW_USA_SPECIAL_FORCES", "WAWUU_USA_SpecialForces_diff.dds",
+     {"ship": ("legion", 1.0, None), "ship_bone": "gun", "ship_tex": 1024, "strategic": "SV_Infantry.dds",
+      "also": {"Paratrooper_SREF.dds": lambda im: Image.new("RGBA", im.size, (10, 10, 10, 255))}}),
     # VRC-105 Centauro: modelo propio (tools/ships/centauro.py) sobre el esqueleto del Centauro: casco a tank_bone_body, torre a tank_bone_turret, tubo a
     # tank_bone_gun y tank_bone_reach. Las ruedas 1 y 4 van a su hueso; la 2 y la 3, repartidas entre los dos huesos del medio para que giren sobre su eje
     ("ES_CENTAURO", None, "ART_DEF_UNIT_CENTAURO", "B1Centauro_hull_D.dds",
      # el modelo va a 30,71 unidades por metro (y no a 36,5, como los demas carros) para que las ruedas caigan en sus huesos: se compensa con la escala
      {"ship": ("centauro", 1.0, None), "ship_bone": "tank_bone_body", "member_scale": "0.1189",
       "also": {"MechanizedInfantry_SREF.dds": lambda im: Image.new("RGBA", im.size, (24, 24, 24, 255))}}),
+    # VAMTAC ST5 con misil Spike: modelo propio (tools/ships/vamtac.py) sobre el mismo esqueleto del Centauro: las cuatro ruedas a los dos huesos de los extremos y el
+    # lanzador a tank_bone_turret, que gira. Los disparadores son los de la infanteria mecanizada (vienen con el Bradley), con el cañon cambiado por el misil:
+    # vamtac.efectos pone el cohete, el humo de delante y el de atras, y vamtac.HUESOS, los puntos de donde salen
+    ("ES_SPIKE", None, "ART_DEF_UNIT_CENTAURO", "B1Centauro_hull_D.dds",
+     {"ship": ("vamtac", 1.0, None), "ship_bone": "tank_bone_body", "member_scale": "0.0938", "strategic": "SV_AntiTankGun.dds",
+      "fx_triggers": ("FX_Triggers_MechanizedInfantry.ftsxml", "fx_triggers_bradley.ftsxml"),
+      "also": {"MechanizedInfantry_SREF.dds": lambda im: Image.new("RGBA", im.size, (24, 24, 24, 255))}}),
     # VCI Pizarro: modelo propio (tools/ships/pizarro.py) sobre el esqueleto del Warrior: el casco va a tank_bone_body, la torre a tank_bone_turret
     # (gira), la camisa del cañon a tank_bone_gun (eleva) y el tubo a tank_bone_reach (retrocede)
     ("ES_PIZARRO", None, "ART_DEF_UNIT_FV510_WARRIOR", "FV510Warrior_diff.dds",
      {"ship": ("pizarro", 1.0, None), "ship_bone": "tank_bone_body", "also": {"FV510Warrior_SREF.dds": lambda im: Image.new("RGBA", im.size, (24, 24, 24, 255))}}),
+    # BRIPAC mecanizada: tres Pizarro y diez soldados en la misma unidad, como los contratistas (ART_DEF_UNIT_WAW_CW_INFANTRY_3). El Pizarro es el de arriba
+    # con las marcas de la brigada (tools/ships/pizarro_bripac.py); "tropa" añade el soldado de ES_BRIPAC, con su mismo modelo, a la escala que le toca al lado
+    # del vehiculo: la misma proporcion que en los contratistas (13,4 de alto para 30,4 de largo)
+    ("ES_BRIPAC_MEC", None, "ART_DEF_UNIT_FV510_WARRIOR", "FV510Warrior_diff.dds",
+     {"ship": ("pizarro_bripac", 1.0, None), "ship_bone": "tank_bone_body", "tropa": ("ES_BRIPAC", 10, "0.09"),
+      "also": {"FV510Warrior_SREF.dds": lambda im: Image.new("RGBA", im.size, (24, 24, 24, 255))}}),
     # M109A5E: modelo propio (tools/ships/m109.py) sobre el esqueleto del obus de la plantilla: casco y cadenas a tank_bone_body, torre a
     # tank_bone_turret, cilindros y rotor a tank_bone_gun, tubo y freno de boca a tank_bone_reach. El .fxsxml ya usa un brillo nulo (no_gloss)
     ("ES_M109", None, "ART_DEF_UNIT_WAW_CW_SUPPORT_1", "WAW_CW_SPArty_diff.dds", {"ship": ("m109", 1.0, None), "ship_bone": "tank_bone_body"}),
+    # Lanzacohetes Teruel: modelo propio (tools/ships/teruel.py) sobre el esqueleto y las animaciones del BM-13 de la plantilla, que dispara tres cohetes
+    # seguidos. "fxs" pone en la lista las texturas que usa de verdad el modelo; "fx_edit" reparte los efectos entre los puntos de teruel.PUNTOS:
+    # el cohete sale de fire1, 4 y 7, el humo de delante de fire2, 5 y 8, y el de atras de fire3 y 6
+    ("ES_TERUEL", None, "ART_DEF_UNIT_WAW_WW2_SUPPORT_1_2_RUS", "WAW_RUS_RocketLauncher_diff.dds",
+     {"ship": ("teruel", 1.0, None), "ship_bone": "tank_bone_body", "fxs": lambda t: t.replace("Tank_DIFF.dds", "WAW_RUS_RocketLauncher_diff.dds").replace("Tank_SREF.dds", "no_gloss_16x16.dds"),
+      "also": {"no_gloss_16x16.dds": lambda im: Image.new("RGBA", im.size, (24, 24, 24, 255))},
+      "fx_edit": ("Edited_FX_Triggers_Katyusha.ftsxml", "edited_fx_triggers_Katyusha.ftsxml",
+                  [(f'KATYUSHA_LAUNCH_SMOKE{s}" bone="fire{a}"', f'KATYUSHA_LAUNCH_SMOKE{s}" bone="fire{b}"') for s, L in (("", ((1, 3), (4, 6), (7, 3))), ("_FRONT", ((1, 2), (4, 5), (7, 8)))) for a, b in L])}),
     # M60A3 TTS de la Infanteria de Marina: modelo propio (tools/ships/m60.py) sobre el esqueleto del M60 de DPurdy: casco y cadenas a tank_bone_body,
     # torre a tank_bone_turret, fuelle a tank_bone_gun y tubo a tank_bone_reach
     ("ES_M60", None, "ART_DEF_UNIT_M60", "M60.dds",
      {"ship": ("m60", 1.0, None), "ship_bone": "tank_bone_body", "also": {"Tank_SREF.dds": lambda im: Image.new("RGBA", im.size, (24, 24, 24, 255))}}),
+    # Carro ligero FT-17: modelo propio (tools/ships/ft17.py) sobre el mismo esqueleto del M60: casco y cadenas a tank_bone_body, torre a tank_bone_turret y cañon a
+    # tank_bone_gun. El fogonazo es el ligero que ya trae el mod para carros antiguos, y sale del hueso nuevo "fire", en la boca del cañon (ft17.HUESOS)
+    ("ES_FT17", None, "ART_DEF_UNIT_M60", "M60.dds",
+     {"ship": ("ft17", 1.0, None), "ship_bone": "tank_bone_body", "strategic": "SV_Tank.dds", "fx_triggers": ("FX_Triggers_Tank.ftsxml", "edited_fx_triggers_EarlyTank_1gun.ftsxml"),
+      "also": {"Tank_SREF.dds": lambda im: Image.new("RGBA", im.size, (24, 24, 24, 255))}}),
     # VCR 8x8 Dragón: modelo propio (tools/ships/dragon.py) sobre el esqueleto del Type 08: casco a tank_bone_body, torre a tank_bone_turret, mantelete a
     # tank_bone_gun y tubo a tank_bone_reach. La primera rueda va a su hueso; las otras tres, repartidas entre dos huesos para que giren sobre su eje
     ("ES_DRAGON", None, None, "Type08.dds",
@@ -468,8 +497,26 @@ REPAINTS = [
     # conservan su altura de vuelo y su envergadura; los puntos de estela y disparo se suben al avion (PUNTOS)
     ("ES_PREDATOR", None, "ART_DEF_UNIT_WAW_CW_RECON_2", "WAW_CW_Predator_diff.dds",
      {"ship": ("predator", 1.0, None), "ship_bone": "bone_BODY", "also": {"WAW_CW_Predator_sref.dds": lambda im: Image.new("RGBA", im.size, (24, 24, 24, 255))}}),
-    ("ES_SCANEAGLE", dron, "ART_DEF_UNIT_UAV", "UAV.dds"),
+    ("ES_SCANEAGLE", None, "ART_DEF_UNIT_UAV", "UAV.dds",
+     {"ship": ("scaneagle", 1.0, None), "ship_bone": "bone_BODY", "also": {"UAV_SREF.dds": lambda im: Image.new("RGBA", im.size, (24, 24, 24, 255))}}),
+    # Misil Taurus KEPD 350: modelo propio (tools/ships/taurus.py). El arte (tamaño aparte) se copia por SQL del misil guiado del juego base, que no esta en el
+    # mod: de ahi salen su ataque por choque y su explosion. Como el esqueleto de ese misil no se conoce, el modelo va sobre el del F-35 con su vuelo nivelado, y
+    # MISIL pone la maquina de estados, los graficos de animacion y los efectos (estela) del misil guiado
+    ("ES_TAURUS", None, None, "F-35_DIFF.dds",
+     {"fx": "Earth 2022 import/Art/F-35.fxsxml", "sql": ("DPurdy/ART/Atlases/CHI_Art_Defines.sql", "CHINA_TYPE08", "Type08.fxsxml"),
+      "sql_base": {"ART_DEF_UNIT_MECHANIZED_INFANTRY": "ART_DEF_UNIT_GUIDED_MISSILE", "ART_DEF_UNIT_MEMBER_MECHANIZEDINFANTRY": "ART_DEF_UNIT_MEMBER_GUIDEDMISSILE"},
+      "fxs": lambda t: MISIL(t), "ship": ("taurus", 1.0, None), "ship_bone": "bone_BODY", "member_scale": "0.09",
+      "also": {"F-35_SREF.dds": lambda im: Image.new("RGBA", im.size, (24, 24, 24, 255))}}),
 ]
+def MISIL(t):
+    """.fxsxml de un avion convertido en el de un misil guiado: animaciones de vuelo nivelado para los estados del misil, y su maquina de estados y efectos."""
+    nl = "\r\n" if "\r\n" in t else "\n"; lin = lambda L: "".join(f"\t{x}{nl}" for x in L)
+    anim = lin(f'<Animation file="JetFighter_{a}.gr2" ec="{e}"/>' for a, e in (("Run", 1400), ("Run", 1420), ("Idle", 1000), ("Run", 1100), ("DeathA", 1200), ("DeathA_Idle", 1220)))
+    motor = lin(['<TimedTrigger file="FX_Triggers_GuidedMissile.ftsxml"/>', '<StateMachine file="MISSLE_STATE_01.fsmxml"/>'] + [f'<AnimGraph file="{g}.dge"/>' for g in
+                ("START_RUN_LAUNCH", "DEATH_A_GRAPH", "IDLE_A_GRAPH", "RUNNING_LOOP_GRAPH", "DEATH_FINAL_A_GRAPH", "ATTACK_A_GRAPH")])
+    t, n = re.subn(r"(?:[ \t]*<Animation [^>]*/>\r?\n)+", lambda m: anim, t); t, k = re.subn(r"(?:[ \t]*<(?:TimedTrigger|StateMachine|AnimGraph) [^>]*/>\r?\n)+", lambda m: motor, t)
+    t, h = re.subn(r"<BoneUsage>.*?</BoneUsage>", f'<BoneUsage>{nl}\t\t<Bone name="bone_BODY"/>{nl}\t\t<Bone name="WORLD_center"/>{nl}\t</BoneUsage>', t, flags=re.S); assert n == k == h == 1, (n, k, h)
+    return t
 # Modelos que un mod trae pero no usa: (nombre, art define cuya animacion/escala se copia, ficheros a copiar, .fxsxml)
 REUSE = [
     ("LEOPARD2_REAL", "ART_DEF_UNIT_LEOPARD2A5_BATTLETANK", ["Units/Art/Leopard2.fxsxml", "Units/Art/Leopard2.gr2", "Units/Art/Leopard2.dds"], "Leopard2.fxsxml"),
@@ -524,6 +571,8 @@ def main():
             art, src_member = clone_art(rows, src_art, name, f"{name}.fxsxml")
             if ex.get("member_scale"):                    # tamaño en el juego distinto del de la plantilla
                 art["ArtDefine_UnitMemberInfos"] = [re.sub(r"<Scale>[^<]*</Scale>", f"<Scale>{ex['member_scale']}</Scale>", r) for r in art["ArtDefine_UnitMemberInfos"]]
+            if ex.get("strategic"):                       # ficha de la vista estrategica distinta de la de la plantilla
+                art["ArtDefine_StrategicView"] = [re.sub(r"<Asset>[^<]*</Asset>", f"<Asset>{ex['strategic']}</Asset>", r) for r in art.get("ArtDefine_StrategicView") or [f"<Row> <StrategicViewType>ART_DEF_UNIT_{name}</StrategicViewType> <TileType>Unit</TileType> <Asset></Asset> </Row>"]]      # la plantilla puede no tener ficha
         else:                     # arte definido por SQL en el mod de origen: se copian esas sentencias (ver mas abajo)
             art, src_member = {}, None
         fx_path = os.path.join(ex.get("src", MOD), ex["fx"]) if ex.get("fx") else mod_file(model_of(rows, src_member))
@@ -534,6 +583,7 @@ def main():
         # En Civ V la textura va grabada dentro del .gr2: se crea un .gr2 propio cuyo material apunta a una
         # textura con nombre exclusivo de la misma longitud (tools/gr2_retexture.py), y el .fxsxml apunta a ambos.
         fxs = open(fx_path, encoding="utf-8", errors="ignore", newline="").read()
+        if ex.get("fxs"): fxs = ex["fxs"](fxs)            # retoques del .fxsxml de la plantilla
         mesh = re.search(r'<Mesh file="([^"]+)"', fxs).group(1)
         gr2_src = find(os.path.basename(mesh))
         if PROBE: tex = probe(tex.size)
@@ -552,10 +602,10 @@ def main():
         if ex.get("ship") and not PROBE:                  # modelo generado: malla y textura nuevas
             import importlib
             mod_name, k, yc = ex["ship"]; ship_mod = importlib.import_module(mod_name)
-            s = ship_mod.build()
-            verts, tris, charts, dens = sg.build_uv(s, 2048)
+            s = ship_mod.build(); lado = ex.get("ship_tex", 2048)
+            verts, tris, charts, dens = sg.build_uv(s, lado)
             if hasattr(ship_mod, "normales"): ship_mod.normales(verts)      # luz suave en las piezas curvas (aviones)
-            tex = sg.paint(s, charts, dens, 2048, extra=ship_mod.extra, colours=getattr(ship_mod, "COLOURS", None),
+            tex = sg.paint(s, charts, dens, lado, extra=ship_mod.extra, colours=getattr(ship_mod, "COLOURS", None),
                            plain=getattr(ship_mod, "PLAIN", None), grime=getattr(ship_mod, "GRIME", 1.0))
             if ex.get("ship_scale"):                      # tamaño en el juego: escala alrededor del centro de la eslora y de z0
                 ks, z0s = ex["ship_scale"]
@@ -582,6 +632,7 @@ def main():
                 if "huey" in copia:
                     fxt = re.sub(r'[ \t]*<trigger [^>]*bone="fx_MachineGun\.002"/>\r?\n', "", fxt)           # el Huey lleva dos ametralladoras: sobra una
                     fxt = re.sub(r'bone="(fx_MachineGun|fx_PROJECTILE_0\d|Box02)(?:[A-Z]|\.\d+)?"', r'bone="\1"', fxt)  # nombres del archivo de serie
+                if hasattr(ship_mod, "efectos"): fxt = ship_mod.efectos(fxt)      # el modelo cambia el arma de la plantilla (cañon por misil)
                 for hueso, h in ship_mod.HUESOS.items():      # (hueso sustituido, gemelo,) padre, punto, media vuelta
                     viejo, gemelo, padre, p, vuelta = h if len(h) == 5 else (hueso[:-1], hueso[:-1]) + h
                     x, y, z = ship_mod.Q(*p); pts.append((hueso, gemelo, padre, (x, y, z) if zc is None else (x, z, zc - y), vuelta))
@@ -590,6 +641,10 @@ def main():
                 gb.add_bones(out_gr2, out_gr2, pts)
                 assert old_fx in fxs; fxs = fxs.replace(old_fx, new_fx)
                 open(os.path.join(OUT, new_fx), "w", encoding="utf-8", newline="").write(fxt); files.append(new_fx)
+            if ex.get("fx_edit"):                         # efectos de la plantilla repartidos entre otros puntos
+                old_fx, copia, cambios = ex["fx_edit"]; new_fx = f"FX_{name}.ftsxml"; fxt = open(mod_file(copia), encoding="utf-8", errors="ignore", newline="").read()
+                for v, n_ in cambios: assert v in fxt, v; fxt = fxt.replace(v, n_)
+                assert old_fx in fxs; fxs = fxs.replace(old_fx, new_fx); open(os.path.join(OUT, new_fx), "w", encoding="utf-8", newline="").write(fxt); files.append(new_fx)
             for mesh_name in ex.get("ship_hide") or []:   # piezas sobrantes de la plantilla: un triangulo diminuto dentro del casco
                 hidden = [dict(pos=(0.01 * k, 10.0, 0.01 * (k == 2)), normal=(0, 1, 0), uv=(0, 0)) for k in range(3)]
                 gb.replace_mesh(out_gr2, out_gr2, hidden, [(0, 1, 2)], mesh=mesh_name)
@@ -600,7 +655,7 @@ def main():
                 save_dds_rgba(damaged(tex), os.path.join(OUT, dds_d)); files.append(dds_d)
                 fxs, nd = re.subn(r'(?<![\w\-.])' + re.escape(dmg) + r'(?![\w])', dds_d, fxs, flags=re.I)
                 if not nd: fxs = fxs.replace(f'<Mesh file="{mesh}"/>', f'<Mesh file="{mesh}"/>\n\t<Texture file="{dds_d}"/>', 1)
-            print(f"    {name}: modelo generado ({len(tris)} triangulos, textura 2048)")
+            print(f"    {name}: modelo generado ({len(tris)} triangulos, textura {lado})")
         save_dds_rgba(tex, os.path.join(OUT, dds))
         for old2, make in (ex.get("also") or {}).items():    # otras texturas del material (p. ej. el SREF)
             inner2 = next(n for n in names if n.lower() == old2.lower())
@@ -626,10 +681,21 @@ def main():
             if ex.get("member_scale"):                    # tamaño en el juego: la escala copiada de la unidad base pasa a ser un número fijo
                 n_ = [re.subn(r"(INSERT INTO ArtDefine_UnitMemberInfos\b.*?SELECT\s+'[^']+',\s*)Scale\b", rf"\g<1>{ex['member_scale']}", q, flags=re.S) for q in stm]
                 assert sum(k for _, k in n_) == 1, (name, "Scale"); stm = [q for q, _ in n_]
-            sql_name = f"{name}_Art.sql"
-            open(os.path.join(OUT, sql_name), "w", encoding="utf-8").write("-- Generado por tools/repaint_units.py a partir de " + sql_src + "\n" + ";\n\n".join(stm) + ";\n")
+            if ex.get("sql_base"):                        # las mismas sentencias, pero copiando otra unidad del juego base, con su ficha de la vista estrategica
+                b = ex["sql_base"]; stm = [re.sub(r"'(ART_DEF_\w+)'", lambda m: f"'{b.get(m[1], m[1])}'", q) for q in stm]; info = next(v for v in b.values() if "_MEMBER_" not in v); assert all(any(f"'{v}'" in q for q in stm) for v in b.values())
+                stm.append(f"INSERT INTO ArtDefine_StrategicView\n\t\t(StrategicViewType, TileType, Asset)\nSELECT\t'ART_DEF_UNIT_{name}', TileType, Asset\nFROM ArtDefine_StrategicView WHERE StrategicViewType = '{info}'")
+            sql_name = f"{name}_Art.sql"; de = " y ".join(ex["sql_base"].values()) + " (juego base)" if ex.get("sql_base") else sql_src
+            open(os.path.join(OUT, sql_name), "w", encoding="utf-8").write("-- Generado por tools/repaint_units.py a partir de " + de + "\n" + ";\n\n".join(stm) + ";\n")
             sqls.append(sql_name)
         print(f"  {name}: {os.path.basename(gr2_src)} [{inner}] -> {name}.gr2 [{dds}]")
+        if ex.get("tropa"):                               # unidad mixta: se añaden soldados con el modelo de otra unidad de esta lista
+            otra, cuantos, esc = ex["tropa"]; viejo, nuevo = f">ART_DEF_UNIT_MEMBER_{otra}<", f">ART_DEF_UNIT_MEMBER_{name}_TROPA<"
+            for tb in ("ArtDefine_UnitMemberInfos", "ArtDefine_UnitMemberCombats", "ArtDefine_UnitMemberCombatWeapons"):
+                rs = [r.replace(viejo, nuevo) for r in tables[tb] if viejo in r]; assert rs, (name, tb)
+                if tb == "ArtDefine_UnitMemberInfos": rs = [re.sub(r"<Scale>[^<]*</Scale>", f"<Scale>{esc}</Scale>", r) for r in rs]
+                art[tb] = art[tb] + rs
+            tb = "ArtDefine_UnitInfoMemberInfos"
+            art[tb] = art[tb] + [f"<Row> <UnitInfoType>ART_DEF_UNIT_{name}</UnitInfoType> <UnitMemberInfoType{nuevo}/UnitMemberInfoType> <NumMembers>{cuantos}</NumMembers> </Row>"]
         for tb, rs in art.items(): tables.setdefault(tb, []).extend(rs)
     for name, src_art, srcs, fx in REUSE:
         for s in srcs:

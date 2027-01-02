@@ -8,19 +8,19 @@
 			<Civilopedia>TXT_KEY_LEADER_ROUSSEFF_PEDIA</Civilopedia>
 			<CivilopediaTag>TXT_KEY_CIVILOPEDIA_LEADERS_ROUSSEFF</CivilopediaTag>
 			<ArtDefineTag>Rousseff_Scene.xml</ArtDefineTag>
-			<VictoryCompetitiveness>5</VictoryCompetitiveness>
+			<VictoryCompetitiveness>4</VictoryCompetitiveness>
 			<WonderCompetitiveness>5</WonderCompetitiveness>
-			<MinorCivCompetitiveness>5</MinorCivCompetitiveness>
-			<Boldness>5</Boldness>
-			<DiploBalance>4</DiploBalance>
-			<WarmongerHate>5</WarmongerHate>
+			<MinorCivCompetitiveness>6</MinorCivCompetitiveness>
+			<Boldness>4</Boldness>
+			<DiploBalance>7</DiploBalance>
+			<WarmongerHate>7</WarmongerHate>
 			<DenounceWillingness>5</DenounceWillingness>
-			<DoFWillingness>5</DoFWillingness>
+			<DoFWillingness>7</DoFWillingness>
 			<Loyalty>5</Loyalty>
-			<Neediness>6</Neediness>
-			<Forgiveness>5</Forgiveness>
-			<Chattiness>5</Chattiness>
-			<Meanness>5</Meanness>
+			<Neediness>5</Neediness>
+			<Forgiveness>7</Forgiveness>
+			<Chattiness>7</Chattiness>
+			<Meanness>2</Meanness>
 			<PortraitIndex>2</PortraitIndex>
 			<IconAtlas>EARTH2027_LEADER_ATLAS</IconAtlas>
 		</Row>
@@ -29,37 +29,37 @@
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_WAR</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>2</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_HOSTILE</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>3</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_DECEPTIVE</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>2</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_GUARDED</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>4</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_AFRAID</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>4</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_FRIENDLY</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>7</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
 			<MajorCivApproachType>MAJOR_CIV_APPROACH_NEUTRAL</MajorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>8</Bias>
 		</Row>
 	</Leader_MajorCivApproachBiases>
 	<Leader_MinorCivApproachBiases>
@@ -71,7 +71,7 @@
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
 			<MinorCivApproachType>MINOR_CIV_APPROACH_FRIENDLY</MinorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>7</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
@@ -81,19 +81,19 @@
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
 			<MinorCivApproachType>MINOR_CIV_APPROACH_CONQUEST</MinorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>2</Bias>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
 			<MinorCivApproachType>MINOR_CIV_APPROACH_BULLY</MinorCivApproachType>
-			<Bias>5</Bias>
+			<Bias>2</Bias>
 		</Row>
 	</Leader_MinorCivApproachBiases>
 	<Leader_Flavors>
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
 			<FlavorType>FLAVOR_OFFENSE</FlavorType>
-			<Flavor>5</Flavor>
+			<Flavor>2</Flavor>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
@@ -188,7 +188,7 @@
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
 			<FlavorType>FLAVOR_CULTURE</FlavorType>
-			<Flavor>5</Flavor>
+			<Flavor>6</Flavor>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
@@ -213,7 +213,7 @@
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
 			<FlavorType>FLAVOR_DIPLOMACY</FlavorType>
-			<Flavor>5</Flavor>
+			<Flavor>7</Flavor>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
@@ -228,12 +228,12 @@
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
 			<FlavorType>FLAVOR_NUKE</FlavorType>
-			<Flavor>5</Flavor>
+			<Flavor>1</Flavor>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>
 			<FlavorType>FLAVOR_USE_NUKE</FlavorType>
-			<Flavor>5</Flavor>
+			<Flavor>1</Flavor>
 		</Row>
 		<Row>
 			<LeaderType>LEADER_ROUSSEFF</LeaderType>

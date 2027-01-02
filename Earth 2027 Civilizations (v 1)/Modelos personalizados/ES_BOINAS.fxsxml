@@ -5,7 +5,7 @@
 	<TimedTrigger file="FX_Triggers_Paratrooper.ftsxml"/>
 
 	<Texture file="WAWUU_USA_SpecialForces.dds"/>
-	<Texture file="Paratrooper_SREF.dds"/>
+	<Texture file="ESBOINAS_tex0000.dds"/>
 
 	<Animation file="Paratrooper_IdleA.gr2" ec="1000"/>
 	<Animation file="Paratrooper_FidgetA.gr2" ec="1040"/>

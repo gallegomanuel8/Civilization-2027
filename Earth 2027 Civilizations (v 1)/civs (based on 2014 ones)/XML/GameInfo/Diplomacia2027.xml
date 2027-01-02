@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Earth 2027: ajustes generales de la diplomacia. Para volver al comportamiento del juego, quita la linea UpdateDatabase de este fichero en el .modinfo -->
+<GameData>
+	<Defines>
+		<!-- Azar que se suma cada turno a la actitud hacia los demas (juego: 15) -->
+		<Update>
+			<Where Name="APPROACH_RANDOM_PERCENT"/>
+			<Set>
+				<Value>5</Value>
+			</Set>
+		</Update>
+		<!-- Cuanto se desvia al azar cada rasgo de un lider al empezar la partida (juego: 2) -->
+		<Update>
+			<Where Name="FLAVOR_RANDOMIZATION_RANGE"/>
+			<Set>
+				<Value>1</Value>
+			</Set>
+		</Update>
+		<!-- Turnos en los que una paz firmada frena otra guerra con el mismo rival (juego: 25) -->
+		<Update>
+			<Where Name="TURNS_SINCE_PEACE_WEIGHT_DAMPENER"/>
+			<Set>
+				<Value>40</Value>
+			</Set>
+		</Update>
+		<!-- Ganas de guerra que quedan durante esos turnos, en % (juego: 65) -->
+		<Update>
+			<Where Name="APPROACH_WAR_HAS_MADE_PEACE_BEFORE_PERCENT"/>
+			<Set>
+				<Value>50</Value>
+			</Set>
+		</Update>
+	</Defines>
+</GameData>

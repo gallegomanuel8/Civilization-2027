@@ -9,7 +9,7 @@
 	<Animation file="Fighter_DeathB.gr2" ec="2200"/>
 	<Animation file="Fighter_DeathB_Idle.gr2" ec="2220"/>
 	<Texture file="ESS.dds"/>
-	<Texture file="UAV_SREF.dds"/>
+	<Texture file="ESSCANEA.dds"/>
 	<Texture file="Unit_Environment_Dull.dds"/>
 	<Texture file="Unit_Environment_Sharp.dds"/>
 	<Texture file="Unit_Irradiance.dds"/>

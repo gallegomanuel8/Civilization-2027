@@ -1,4 +1,4 @@
-# Earth 2027 Civilizations
+# Earth 2027 Civilizations V2
 
 Mod para **Sid Meier's Civilization V** con las civilizaciones y los líderes actuales del mundo, unidades propias por país y una civilización de **España** liderada por Alberto Núñez Feijóo.
 
@@ -7,22 +7,28 @@ Parte de *Earth 2021 Civilizations* e incorpora las unidades de *Earth 2022 (v2)
 ## Contenido
 
 - **Líderes actualizados** con nombres y fotografías actuales.
+- **Personalidad propia para cada líder** y ajustes para que la diplomacia sea más estable (en `XML/GameInfo/Diplomacia2027.xml`).
 - **España (Feijóo)**, con unidades propias y modelos 3D repintados con marcas españolas:
   - **Armada:**
     - Fragata F-110 *Bonifaz* (F-111).
     - Fragata F-100 *Álvaro de Bazán* (F-101).
     - Fragata F-75 *Extremadura* (clase Baleares).
     - LHD *Juan Carlos I* (L-61).
-    - Portaaviones *Príncipe de Asturias*.
+    - Portaaviones *Príncipe de Asturias* (R-11).
+    - Portaaviones *Dédalo* (R-01), su antecesor.
+    - Portaaviones *Princesa Leonor* (R-21), futuro e imaginado.
     - Submarino S-81 *Isaac Peral*.
-  - **Aire:** F-35B, Eurofighter, Harrier, EF-18 y dron MQ-9A Predator B.
-  - **Tierra:** Leopardo 2E, M60A3 TTS, VCI Pizarro, VRC-105 Centauro, VCR 8x8 Dragón, obús M109A5E, lanzador Patriot y helicópteros Tigre HAD-E y NH90 Caimán (modelos propios) y Boinas Verdes (MOE).
+    - Submarino S-90 (S-91), su sucesor, con lanzadores de misiles.
+  - **Aire:** F-35B, FCAS, Eurofighter, Harrier, EF-18, drones MQ-9A Predator B y ScanEagle y misil de crucero Taurus.
+  - **Tierra:** Leopardo 2E y su versión modernizada Leopardo 2EM2+, M60A3 TTS, Renault FT-17, VCI Pizarro, VRC-105 Centauro, VAMTAC ST5 con misil Spike, VCR 8x8 Dragón, obús M109A5E, lanzacohetes Teruel, lanzador Patriot y helicópteros Tigre HAD-E y NH90 Caimán (modelos propios) y cuatro soldados animados del juego con equipo, fusil y uniforme propios: Boinas Verdes del MOE, Infantería de Marina, paracaidistas de la BRIPAC y La Legión.
+  - **Edificios propios:** el *Parador*, que sustituye al hotel, y el *Astillero de Navantia*, que sustituye al puerto marítimo.
+  - **Como nación:** empieza junto al mar, tiene frases diplomáticas propias, el rasgo *Marca España* (turismo, plantaciones, comercio y ciudades-estado) y cada barco sale con su nombre (*Blas de Lezo*, *Roger de Lauria*, *Narciso Monturiol*…).
 - **Nuevas civilizaciones:** Ucrania, Sudáfrica, Argelia y Palestina.
 - **Unidades de Earth 2022** asignadas a cada país.
 
 ## Modelos 3D propios
 
-Estos seis barcos, los carros Leopardo 2E y M60A3 TTS, el VCI Pizarro, el VRC-105 Centauro, el VCR 8x8 Dragón, el obús M109A5E, el lanzador Patriot, los aviones AV-8B+, EF-18M, Eurofighter C.16 y F-35B, el dron MQ-9A Predator B y los helicópteros Tigre HAD-E y NH90 Caimán tienen modelos 3D generados por código para este mod (`tools/shipgen.py` y `tools/ships/`). Son vistas previas del modelo tal como está en el mod: desde proa, desde popa y de costado. Todos están hechos a partir de fotos, planos y datos publicados de las unidades reales.
+Estos nueve barcos, los carros Leopardo 2E, M60A3 TTS y Renault FT-17, el VCI Pizarro, el VRC-105 Centauro, el VAMTAC ST5 con misil Spike, el VCR 8x8 Dragón, el obús M109A5E, el lanzacohetes Teruel, el lanzador Patriot, los aviones AV-8B+, EF-18M, Eurofighter C.16, F-35B y FCAS, los drones MQ-9A Predator B y ScanEagle, el misil Taurus y los helicópteros Tigre HAD-E y NH90 Caimán tienen modelos 3D generados por código para este mod (`tools/shipgen.py` y `tools/ships/`). Son vistas previas del modelo tal como está en el mod: desde proa, desde popa y de costado. Salvo el S-90 y el R-21, que son imaginados, y el FCAS, que imagina cómo sería en servicio el avión de la maqueta de 2019, todos están hechos a partir de fotos, planos y datos publicados de las unidades reales.
 
 ### Fragata F-110 *Bonifaz* (F-111)
 
@@ -44,15 +50,41 @@ Estos seis barcos, los carros Leopardo 2E y M60A3 TTS, el VCI Pizarro, el VRC-10
 
 ![R-11](docs/previews/R-11.png)
 
+### Portaaviones R-01 *Dédalo*
+
+Con el aspecto de junio de 1988. Casco, cubierta, isla, mástiles y marcas están medidos en siete fotos de 1976 a 1988. La obra viva no se ve en ninguna y es aproximada. En España sustituye al portaaviones y se mejora al *Príncipe de Asturias*.
+
+![R-01](docs/previews/R-01.png)
+
+### Portaaviones R-21 *Princesa Leonor*
+
+No existe: es un diseño imaginado del portaaviones que la Armada tiene en estudio. Mide 261 m, con cubierta en ángulo, dos catapultas y dos ascensores, y su torre usa las piezas de la F-110. En España sustituye al superportaaviones, con 6 aeronaves, uranio y aluminio, y el *Juan Carlos I* se mejora a él.
+
+![R-21](docs/previews/R-21.png)
+
 ### Submarino S-81 *Isaac Peral*
 
+Casco, vela y timones están medidos en nueve fotos del submarino real. La hélice es supuesta: en las fotos va tapada.
+
 ![S-81](docs/previews/S-81.png)
+
+### Submarino S-90 (S-91)
+
+Diseño imaginado para el mod, porque del S-90 real no hay planos publicados. Parte del S-81: casco un 18 % más largo, doce lanzadores verticales de misiles a ras de cubierta, vela más baja, timones de proa en el casco y hélice carenada. En España sustituye al submarino nuclear, con una tecnología posterior y con aluminio en vez de uranio.
+
+![S-90](docs/previews/S-90.png)
 
 ### Carro de combate Leopardo 2E
 
 Con la bandera de España en la antena.
 
 ![Leopardo 2E](docs/previews/Leopardo-2E.png)
+
+### Carro de combate Leopardo 2EM2+
+
+Versión futura imaginada para el mod: la misma malla del Leopardo 2E, en negro con camuflaje gris. En España sustituye al robot gigante, con las mismas características que el Leopard 2A7+ alemán.
+
+![Leopardo 2EM2+](docs/previews/Leopardo-2EM2.png)
 
 ### Vehículo de combate Pizarro
 
@@ -66,6 +98,12 @@ Con los colores y las marcas de un VRC-105 del Regimiento «Numancia» n.º 9, c
 
 ![Centauro](docs/previews/Centauro.png)
 
+### VAMTAC ST5 con misil Spike
+
+El 4x4 de Urovesa con el puesto de tiro del misil contracarro Spike LR en el techo, que gira para apuntar. Lleva el distintivo de la Brigada «Guadarrama» XII y la bandera de España en la antena. En España sustituye al cañón contracarro moderno, con sus mismas características.
+
+![VAMTAC Spike](docs/previews/VAMTAC-Spike.png)
+
 ### Vehículo de combate sobre ruedas Dragón
 
 Con los colores y las marcas de los primeros VCR 8x8 de serie, con la torre Guardian 30, su cañón de 30 mm y la bandera de España en la antena.
@@ -78,17 +116,59 @@ Con el 313, el letrero y el emblema de la Infantería de Marina, el último cuer
 
 ![M60](docs/previews/M60.png)
 
+### Carro ligero Renault FT-17
+
+Es el carro que se conserva en la base de El Goloso, como quedó al restaurarlo en 2018: torre redonda de fundición, cañón de 37 mm y verde azulado. Está medido en un dibujo de cuatro vistas y en cinco fotos suyas. La bandera de la torre es un añadido del mod, como en los demás blindados. En España sustituye al tanque, con algo menos de fuerza, y se mejora a la M60. Se dibuja un 25 % más grande de lo que le tocaría al lado de los demás carros, para que se vea en el mapa.
+
+![FT-17](docs/previews/FT-17.png)
+
 ### Obús autopropulsado M109A5E
 
 Con el 14 y el escudo del Grupo de Artillería de Campaña XII, como en el desfile del 12 de octubre de 2022, y la bandera de España en la antena.
 
 ![M109](docs/previews/M109.png)
 
+### Lanzacohetes Teruel
+
+El lanzacohetes múltiple del Regimiento de Astorga hasta 2011, con sus 40 tubos de 140 mm sobre un camión Pegaso 3055 de cabina doble. Está hecho a partir de fotos de tres lanzadores, dos de ellos en los museos de Cartagena y Canarias: en posición de tiro, con los cuatro gatos en el suelo, la matrícula ET-082992 y el escudo del ejemplar de Cartagena, y la bandera de España en la antena. En España sustituye al lanzacohetes genérico, con sus mismas características.
+
+![Teruel](docs/previews/Teruel.png)
+
 ### Lanzador antiaéreo Patriot
 
 Lanzador M901 sobre camión MAN KAT1 8x8, como los del Ejército de Tierra en Incirlik (Turquía): en posición de tiro, con sus cuatro contenedores, la matrícula ET-VE 118658 y la bandera de España en el mástil.
 
 ![Patriot](docs/previews/Patriot.png)
+
+### Boinas Verdes (MOE)
+
+Es el soldado del juego, con su esqueleto y sus animaciones. Son nuevos la boina con su emblema, el fusil G36K con visor y toda la pintura: uniforme pixelado boscoso, chaleco y mochila en Multicam, y la bandera en el brazo izquierdo. La postura de la imagen es la del archivo sin animar; en el juego, las manos y el fusil los mueven las animaciones.
+
+![Boinas Verdes](docs/previews/Boinas-Verdes.png)
+
+### Infantería de Marina
+
+El mismo soldado animado, con el equipo de la Brigada «Tercio de Armada» en 2026: casco Fe-Águila con auriculares y bandera, fusil HK416A5 con visor y aumento, pistolera, chaleco marrón coyote y uniforme boscoso pixelado. En España sustituye al marine, con sus mismas características. La postura de la imagen también es la del archivo sin animar.
+
+![Infantería de Marina](docs/previews/Infanteria-de-Marina.png)
+
+### BRIPAC
+
+El mismo soldado animado, con el equipo de la Brigada «Almogávares» VI de Paracaidistas en 2026: casco con red de hojas, fusil G36KV con visor, mochila con esterilla y uniforme, chaleco y bolsillos en boscoso pixelado. En España sustituye al paracaidista, con sus mismas características. La postura de la imagen también es la del archivo sin animar.
+
+![BRIPAC](docs/previews/BRIPAC.png)
+
+### BRIPAC mecanizada
+
+Mejora de la BRIPAC en Globalización. Junta en la misma unidad tres Pizarro y diez paracaidistas, como los contratistas del mod. Es una unidad imaginada: la brigada no tiene Pizarro. Los vehículos llevan el escudo de la BRIPAC y el número del Regimiento «Zaragoza» 5; los soldados son los de la BRIPAC de arriba.
+
+![BRIPAC mecanizada](docs/previews/BRIPAC-mecanizada.png)
+
+### La Legión
+
+El mismo soldado animado, con el uniforme de desfile de 2026: chapiri con borla y barboquejo, camisa verde remangada, correaje de cuero negro con cartucheras y fusil G36E con machete. En España sustituye a la infantería, con sus mismas características. La postura de la imagen también es la del archivo sin animar.
+
+![La Legión](docs/previews/La-Legion.png)
 
 ### Avión AV-8B+ *Harrier II Plus*
 
@@ -100,19 +180,39 @@ Lanzador M901 sobre camión MAN KAT1 8x8, como los del Ejército de Tierra en In
 
 ### Avión Eurofighter *Typhoon* C.16
 
+Es la policía aérea de España: intercepta dos veces por turno y pelea mejor contra otras aeronaves. Se mejora al FCAS.
+
 ![C-16](docs/previews/C-16.png)
 
 ### Avión F-35B *Lightning II*
 
-España no tiene este avión: los colores y las marcas de la Armada son hipotéticos.
+España no tiene este avión: los colores y las marcas de la Armada son hipotéticos. En el mod releva al Harrier y, como España no tiene bombarderos, pega más fuerte a ciudades y unidades terrestres.
 
 ![F-35B](docs/previews/F-35B.png)
+
+### Caza FCAS
+
+No existe todavía. La planta y la cola en V son las de la maqueta a tamaño real del NGF que se enseñó en Le Bourget en 2019. Lo demás está imaginado a partir de los cazas furtivos de hoy: toberas planas y cristal dorado del F-22, puntas de ala giratorias del J-50 y ventanas de sensores del F-35 y del J-36. En el mod releva al Eurofighter.
+
+![FCAS](docs/previews/FCAS.png)
 
 ### Dron MQ-9A *Predator B*
 
 Con el 233-01 y la matrícula NR.05-01 del 233 Escuadrón, Ala 23, en Talavera la Real. Va sin armas, como los del Ejército del Aire y del Espacio.
 
 ![Predator B](docs/previews/Predator-B.png)
+
+### Dron *ScanEagle*
+
+De la 11.ª Escuadrilla de Aeronaves de la Armada, con el letrero ARMADA y escarapela en las dos alas. Va sin armas, como el real. En el juego se ve casi tan grande como el Predator B, aunque solo mide 3,11 m de envergadura.
+
+![ScanEagle](docs/previews/ScanEagle.png)
+
+### Misil de crucero Taurus KEPD 350
+
+El de los EF-18 del Ala 12, en vuelo, con las alas abiertas y la banda amarilla de los misiles de combate. En España sustituye al misil guiado, con sus mismas características.
+
+![Taurus](docs/previews/Taurus.png)
 
 ### Helicóptero Tigre HAD-E
 
@@ -150,7 +250,7 @@ Con los colores y las marcas del ET-805 de las FAMET, la puerta derecha abierta 
 
    Debe quedar así: `MODS/Earth 2027 Civilizations (v 1)/Earth 2027 Civilizations (v 1).modinfo`.
 3. Abre el juego y entra en **Mods**.
-4. Activa **Earth 2027 Civilizations**.
+4. Activa **Earth 2027 Civilizations V2** (el juego añade «v. 2», su número interno de versión).
 5. **Desactiva** *Earth 2021 Civilizations* y *Earth 2022* si los tienes instalados. Comparten civilizaciones y unidades y entran en conflicto con este mod.
 6. Pulsa **Siguiente → Partida individual → Configurar partida** y elige la civilización.
 

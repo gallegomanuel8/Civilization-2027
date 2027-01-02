@@ -1,0 +1,1129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<Language_en_US>
+		<Row Tag="TXT_KEY_CIV_MODERN_SPAIN_DESC">
+			<Text>Kingdom of Spain</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_SPAIN_SHORT_DESC">
+			<Text>Spain</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_SPAIN_ADJECTIVE">
+			<Text>Spanish</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_MODERN_SPAIN_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_MODERN_SPAIN_TEXT_1">
+			<Text>Modern Spain was born from the transition to democracy that followed the death of Francisco Franco in 1975. The Constitution of 1978 established a parliamentary monarchy and a decentralised State of Autonomies made up of seventeen autonomous communities and two autonomous cities. Spain joined NATO in 1982 and the European Communities in 1986, and was among the founding members of the euro in 1999. Driven by tourism, industry, infrastructure and services, it became the fourth largest economy of the eurozone. Today Spain is a key member of the European Union, maintains deep cultural ties with Latin America and is one of the most visited countries in the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAWN_MODERN_SPAIN_TEXT">
+			<Text>President Feijóo, the Kingdom of Spain turns to you. Heir to an empire on which the sun never set, Spain rebuilt itself after the Transition as a modern democracy, a European power and a bridge to Latin America and the Mediterranean. Its people have given the world Cervantes, Velázquez and Picasso, and its coasts welcome tens of millions of visitors every year. Now, in 2027, after the ruin left by the years of Perro Sánchez, a new right-wing Spain begins to rise again: a country that wants to recover its unity, its prosperity and its weight in the world, and to put the corrupt figures of the left behind bars. Can you lead Spain to that revival? Can you build a nation that will stand the test of time?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_FEIJOO">
+			<Text>Alberto Núñez Feijóo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_FEIJOO_PEDIA">
+			<Text>Alberto Núñez Feijóo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_FEIJOO_NAME">
+			<Text>Alberto Núñez Feijóo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_FEIJOO_SUBTITLE">
+			<Text>President of the Government of Spain</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_FEIJOO_LIVED">
+			<Text>1961 - </Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_FEIJOO_TITLES_1">
+			<Text>President of the Government of Spain</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_FEIJOO_HEADING_1">
+			<Text>History</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_FEIJOO_TEXT_1">
+			<Text>Alberto Núñez Feijóo was born in 1961 in Os Peares, a small village in the province of Ourense, Galicia. After studying law at the University of Santiago de Compostela he joined the Galician civil service, and went on to manage the national health institute INSALUD and the state postal company Correos. Returning to Galicia, he became leader of the Galician People's Party and in 2009 was elected President of the Xunta de Galicia, winning four consecutive absolute majorities. In 2022 he was elected president of the People's Party. In this scenario, Feijóo reaches the Moncloa in 2027 after the years of Perro Sánchez, which left Spain divided, indebted and disillusioned. At the head of a new right-wing majority, he sets out to make Spain rise again: to restore its unity, its economic growth, respect for its institutions and its weight in Europe and the world, and to put the corrupt figures of the left behind bars, so that a new Spain can begin to emerge from the ruins of the previous government.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_FEIJOO_FIRSTGREETING_1">
+			<Text>Welcome. I am Alberto Núñez Feijóo, President of the Government of Spain. Spain is a reliable partner, and I hope we can work together with seriousness and good sense.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_FEIJOO_DEFEATED_1">
+			<Text>You have defeated us, but Spain has risen from worse moments. History will judge what you have done here.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_MODERN_SPAIN_SHORT">
+			<Text>Marca España</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_MODERN_SPAIN">
+			<Text>+50% [ICON_TOURISM] Tourism during Golden Ages. Plantations (olive groves, vineyards and orchards) provide +1 [ICON_GOLD] Gold and +1 [ICON_CULTURE] Culture. +2 [ICON_GOLD] Gold per different trading partner. Influence with city-states falls 25% more slowly, and your units may cross their territory without offending them.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_0">
+			<Text>Madrid</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_1">
+			<Text>Barcelona</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_2">
+			<Text>Valencia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_3">
+			<Text>Sevilla</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_4">
+			<Text>Zaragoza</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_5">
+			<Text>Málaga</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_6">
+			<Text>Murcia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_7">
+			<Text>Palma</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_8">
+			<Text>Las Palmas de Gran Canaria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_9">
+			<Text>Bilbao</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_10">
+			<Text>Alicante</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_11">
+			<Text>Córdoba</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_12">
+			<Text>Valladolid</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_13">
+			<Text>Vigo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_14">
+			<Text>Gijón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_15">
+			<Text>A Coruña</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_16">
+			<Text>Vitoria-Gasteiz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_17">
+			<Text>Granada</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_18">
+			<Text>Elche</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_19">
+			<Text>Oviedo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_20">
+			<Text>Santa Cruz de Tenerife</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_21">
+			<Text>Pamplona</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_22">
+			<Text>Almería</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_23">
+			<Text>San Sebastián</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_24">
+			<Text>Burgos</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_25">
+			<Text>Santander</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_26">
+			<Text>Castellón de la Plana</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_27">
+			<Text>Albacete</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_28">
+			<Text>Logroño</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_29">
+			<Text>Badajoz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_30">
+			<Text>Salamanca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_31">
+			<Text>Huelva</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_32">
+			<Text>Lleida</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_33">
+			<Text>Tarragona</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_34">
+			<Text>León</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_35">
+			<Text>Cádiz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_36">
+			<Text>Jaén</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_37">
+			<Text>Ourense</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_38">
+			<Text>Girona</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_39">
+			<Text>Lugo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_40">
+			<Text>Cáceres</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_41">
+			<Text>Santiago de Compostela</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_42">
+			<Text>Melilla</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_43">
+			<Text>Ceuta</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_44">
+			<Text>Guadalajara</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_45">
+			<Text>Toledo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_46">
+			<Text>Pontevedra</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_47">
+			<Text>Palencia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_48">
+			<Text>Ciudad Real</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_49">
+			<Text>Zamora</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_50">
+			<Text>Ávila</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_51">
+			<Text>Cuenca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_52">
+			<Text>Huesca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_53">
+			<Text>Segovia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_54">
+			<Text>Soria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_55">
+			<Text>Teruel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_56">
+			<Text>Mérida</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_0">
+			<Text>Carmen</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_1">
+			<Text>Javier</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_2">
+			<Text>Lucía</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_3">
+			<Text>Alejandro</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_4">
+			<Text>Marta</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_5">
+			<Text>Pablo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_6">
+			<Text>Elena</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_7">
+			<Text>Sergio</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_8">
+			<Text>Laura</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_9">
+			<Text>Diego</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_AMIGO_X1">
+			<Text>It is always a pleasure to receive you. The doors of Spain are open.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_AMIGO_X2">
+			<Text>Welcome back. Among friends, things are discussed calmly.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_NEUTRAL_X1">
+			<Text>Good day. Spain is listening.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_NEUTRAL_X2">
+			<Text>Come in. What matter brings you here?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_HOSTIL_X1">
+			<Text>Say what you came to say. Spain has other matters to attend to.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_HOSTIL_X2">
+			<Text>We were not expecting your visit. Be brief.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_ALIADO_X1">
+			<Text>Our friendship is good for both countries. How can we help each other?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_GUERRA_QUIERE_PAZ_X1">
+			<Text>This war has already cost too much. Spain is willing to talk about peace.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_GUERRA_SIN_PAZ_X1">
+			<Text>While we remain at war, there is little to talk about.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_TRAS_DENUNCIARLE_X1">
+			<Text>Spain has already said in public what it thinks of your conduct. Nothing has changed since.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_DENUNCIADOS_X1">
+			<Text>You denounced Spain before the world. Do not expect a warm welcome.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_NORMAL_X1">
+			<Text>Spain has exhausted the path of dialogue. As of today, we are at war.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_NORMAL_X2">
+			<Text>It is not an easy decision, but it has been made: Spain declares war on you.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_TIERRA_X1">
+			<Text>These lands are not enough for both of us. Spain will defend its place by force of arms.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_CONQUISTA_X1">
+			<Text>Spain looks beyond its borders once more, and your country stands in the way.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_OCASION_X1">
+			<Text>You have neglected your defences, and Spain will not let the chance go by.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_DESESPERADA_X1">
+			<Text>We know you are stronger. Even so, Spain has no other way out.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_TRAICION_X1">
+			<Text>Our good relations end today. The interests of Spain lie elsewhere.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_TRAICION_DEBIL_X1">
+			<Text>Perhaps you expected something else from us. Spain cannot go on living in your shadow.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_PESAR_X1">
+			<Text>We would have preferred another ending. Spain goes to war with regret, but without doubts.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_RECHAZO_X1">
+			<Text>You refused a reasonable request. Now the armies will speak.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_NORMAL_X1">
+			<Text>We saw it coming. Spain is ready and will respond.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_FLOJA_X1">
+			<Text>You may have more troops, but this country does not give up easily.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_FUERTE_X1">
+			<Text>You have chosen the wrong opponent. The Navy is already putting to sea.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_CON_GANAS_X1">
+			<Text>You wanted war? You shall have it.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_PENA_X1">
+			<Text>We do not understand this aggression. Spain thought it had a good neighbour in you.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_TRAICION_X1">
+			<Text>You shook our hand and now you attack us. Spain will not forget this betrayal.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_PROMESA_X1">
+			<Text>You assured us those troops were no threat. Your word is worth nothing in Spain any more.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_OFRECE_X1">
+			<Text>Let us put an end to this war. Spain offers you peace.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_CONDICIONES_X1">
+			<Text>Spain wants peace, but not at any price. What do you offer?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_FIRMADA_X1">
+			<Text>May it be a lasting peace. Now it is time to rebuild.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_RECHAZADA_X1">
+			<Text>No. As long as the situation does not change, Spain will keep fighting.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_PRONTO_X1">
+			<Text>It is too soon to talk about peace. The wounds are still open.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_COMERCIO_LUJO_X1">
+			<Text>We have goods that would be very popular in your country. Shall we trade?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_COMERCIO_LUJO_X2">
+			<Text>Good trade makes good neighbours. Spain proposes this deal.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_FRONTERAS_MUTUAS_X1">
+			<Text>Let us open our borders: travellers, trade and ideas in both directions.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_FRONTERAS_OFERTA_X1">
+			<Text>Spain is interested in an open borders agreement. Shall we look into it?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_EMBAJADAS_MUTUAS_X1">
+			<Text>Let us exchange embassies. It is the first step towards understanding each other.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_EMBAJADAS_OFERTA_X1">
+			<Text>Spain is interested in an agreement on embassies. What do you think?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_INVESTIGACION_X1">
+			<Text>Our universities will go further if they work together. Shall we sign?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_RENOVAR_X1">
+			<Text>Our deal is ending, and it has worked well. Shall we renew it?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PIDE_AYUDA_X1">
+			<Text>Spain needs the help of a friend. Can we count on you?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_EXIGE_X1">
+			<Text>Spain expects you to meet this request. You would do well to think it over.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_GENEROSO_X1">
+			<Text>That is a very generous offer. Spain thanks you.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_ACEPTADO_X1">
+			<Text>It seems a fair deal to us. Agreed.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_NO_X1">
+			<Text>We cannot accept it like this. Improve the offer a little.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_OFENSIVO_X1">
+			<Text>That proposal is not serious. Spain expects better.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_IMPOSIBLE_X1">
+			<Text>Right now we do not see a possible deal.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_OFRECE_X1">
+			<Text>Spain wishes to declare its friendship with you before the world. Do you accept?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_SI_X1">
+			<Text>With great pleasure. From today, your country and Spain are friends.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_NO_X1">
+			<Text>We thank you, but the time has not come yet.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ELOGIO_X1">
+			<Text>Your country is making progress, and Spain is glad to see it.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_FIN_X1">
+			<Text>Our declaration of friendship ends here. Each country will go its own way.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_FALLIDA_X1">
+			<Text>Friendship is proven when it is needed. Spain expected more from you.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DENUNCIA_X1">
+			<Text>Today Spain denounces your conduct before the world. Other countries should know.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DENUNCIA_AMIGO_X1">
+			<Text>We trusted you and we were wrong. That friendship is over, and Spain is making it public.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DENUNCIADA_X1">
+			<Text>Your accusations are unfair. Spain takes note.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ENEMISTAD_X1">
+			<Text>After what has happened, Spain can no longer see you as a friendly country.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_BELICISTA_X1">
+			<Text>The world is beginning to fear your wars, and so is Spain.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AVISO_TROPAS_X1">
+			<Text>Your troops are very close to our borders. Should we be worried?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AVISO_TROPAS_DURO_X1">
+			<Text>You have an army next to our border. Explain yourself, and soon.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AVISO_CIUDADES_X1">
+			<Text>You are founding cities too close to Spain. We ask you to stop.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_PARADOR">
+			<Text>Parador</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_PARADOR_HELP">
+			<Text>+50% [ICON_TOURISM] Tourism output from Great Works in the City. 50% of the [ICON_CULTURE] Culture from Wonders and Improvements in the City is added to its [ICON_TOURISM] Tourism output.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_PARADOR_STRATEGY">
+			<Text>The Parador is a Spanish unique building that replaces the Hotel. It does everything the Hotel does, costs less to build and also provides [ICON_CULTURE] Culture and [ICON_GOLD] Gold. Build it first in the Cities with the most Wonders and Great Works.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_PARADOR_PEDIA">
+			<Text>Paradores is the state-owned hotel chain of Spain. The first one opened in 1928 in the Gredos mountains, and today there are about a hundred. Many of them occupy castles, convents and palaces, which are preserved by staying in use; others stand in remarkable natural settings. The one shown here, in Cardona, sits inside a fortress founded in the 9th century.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_NAVANTIA">
+			<Text>Navantia Shipyard</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_NAVANTIA_HELP">
+			<Text>+25% [ICON_PRODUCTION] Production when building Naval Units. Naval Units built in this City start with 10 Experience. +1 [ICON_PRODUCTION] Production and +1 [ICON_GOLD] Gold from each Sea Resource worked by the City.[NEWLINE][NEWLINE]The City must be on the coast and have a Harbor.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_NAVANTIA_STRATEGY">
+			<Text>The Navantia Shipyard is a Spanish unique building that replaces the Seaport. It builds ships faster, adds [ICON_PRODUCTION] Production to the City and gives every new ship enough Experience for its first promotion. Build it in the coastal City where you produce your fleet.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_NAVANTIA_PEDIA">
+			<Text>Navantia is Spain's state-owned shipbuilding company. It was created in 2005, but its shipyards are much older: they descend from the arsenals that the Navy built in the 18th century at La Carraca (Cádiz), Cartagena and Ferrol.[NEWLINE][NEWLINE]Cartagena builds the S-80 submarines, and Ferrol built the F-100 frigates and the Juan Carlos I and is now building the F-110 frigates. The picture shows the San Fernando yard, in the Bay of Cádiz.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_LEOPARDO_2E">
+			<Text>Leopardo 2E</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_LEOPARDO_2E">
+			<Text>Spanish main battle tank, a version of the Leopard 2A6 built in Spain by Santa Bárbara Sistemas. Slightly stronger than the standard Leopard 2.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_LEOPARDO_2E_TEXT">
+			<Text>The Leopardo 2E is the most advanced main battle tank of the Spanish Army. Derived from the German Leopard 2A6, it incorporates improved armour and Spanish systems, and most of the 219 units were assembled in Seville. It equips the heavy brigades of the Spanish Army.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_LEOPARDO_2EM2">
+			<Text>Leopardo 2EM2+</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_LEOPARDO_2EM2">
+			<Text>Modernized Leopardo 2E, with the same capabilities as the German Leopard 2A7+. Replaces the Giant Death Robot and needs iron, oil and aluminum, but no uranium.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_LEOPARDO_2EM2_TEXT">
+			<Text>The Leopardo 2EM2+ is an imagined future version of the Leopardo 2E created for this mod: no real vehicle bears this name. It keeps the hull, turret and 120 mm L/55 gun of the Spanish tank, with modernized protection and electronics, and wears a black and grey camouflage.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_PIZARRO">
+			<Text>Pizarro IFV</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_PIZARRO">
+			<Text>Spanish tracked infantry fighting vehicle (ASCOD family). Slightly stronger than the standard mechanized infantry of other nations.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_PIZARRO_TEXT">
+			<Text>The Pizarro is a tracked infantry fighting vehicle developed jointly by Spain and Austria within the ASCOD programme. Armed with a 30 mm cannon, it carries an infantry squad and accompanies the Leopardo 2E tanks in the armoured and mechanized brigades.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_DRAGON">
+			<Text>Dragon 8x8</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_DRAGON">
+			<Text>Spanish 8x8 wheeled combat vehicle, the new backbone of the Spanish Army. Stronger than the standard modern infantry vehicle.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_DRAGON_TEXT">
+			<Text>The Dragón is the new 8x8 wheeled combat vehicle of the Spanish Army, based on the Piranha V and built in Spain by a consortium of Indra, Santa Bárbara, Escribano and Sapa. With a remotely operated 30 mm turret and high mobility, it is replacing the veteran BMR vehicles.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_CENTAURO">
+			<Text>VRC-105 Centauro</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_CENTAURO">
+			<Text>Wheeled tank destroyer of the Spanish cavalry. Slightly more resistant than the Italian Centauro.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_CENTAURO_TEXT">
+			<Text>The VRC-105 Centauro is the wheeled reconnaissance and combat vehicle of the Spanish cavalry. Armed with a 105 mm gun, it combines firepower with the speed of an 8x8 chassis, ideal for reconnaissance and rapid intervention missions.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_M109A5E">
+			<Text>M109A5E</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_M109A5E">
+			<Text>Self-propelled howitzer of the Spanish field artillery. Slightly more powerful than the standard M109.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_M109A5E_TEXT">
+			<Text>The M109A5E is the Spanish modernised version of the American M109 self-propelled howitzer. Its 155 mm gun provides fire support to the heavy brigades of the Spanish Army.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_FT17">
+			<Text>Renault FT-17</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_FT17">
+			<Text>First tank of the Spanish Army. Replaces the Tank, with slightly lower Combat Strength. Upgrades to the M60.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_FT17_TEXT">
+			<Text>The Renault FT-17 was the first production tank with a fully rotating turret. Spain bought its first ones from France and sent them to Morocco: in March 1922 they sailed from Málaga to Melilla, and on 8 September 1925 a company of them took part in the Alhucemas landing. More tanks of this type, armed with a 37 mm gun, arrived during the Civil War.[NEWLINE][NEWLINE]The one in this mod is the tank kept at the El Goloso base, near Madrid, which the Army restored and got running again in 2018.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_TERUEL">
+			<Text>Teruel MLRS</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_TERUEL">
+			<Text>Spanish multiple rocket launcher. Replaces the Rocket Artillery, with the same capabilities: it can attack at long range without setting up and move afterwards. Needs oil and aluminum.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_TERUEL_TEXT">
+			<Text>The Teruel was the multiple rocket launcher of the Spanish Army, developed entirely by Spanish industry. Mounted on a six-wheel-drive Pegaso 3055 truck with a double cab, it carries two packs of twenty 140 mm tubes and can empty all forty in less than half a minute. Its first rockets reached about 18 km, and the later ones 25 km. Four hydraulic jacks steady the truck before firing.[NEWLINE][NEWLINE]It served with the rocket artillery regiment in Astorga, León, until it was retired in 2011. The Spanish Army has had no rocket artillery since then.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_MOE">
+			<Text>MOE Green Berets</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_MOE">
+			<Text>Special forces of the Spanish Army Special Operations Command. Stronger than standard special forces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_MOE_TEXT">
+			<Text>The Special Operations Command (MOE), whose members are known as the Green Berets, is the elite unit of the Spanish Army. Based in Alicante, its special operations groups carry out reconnaissance, direct action and military assistance missions all over the world.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_INFMARINA">
+			<Text>Spanish Marine Infantry</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_INFMARINA">
+			<Text>Spanish naval infantry, specialized in amphibious landings. Replaces the Marine, with the same characteristics.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_INFMARINA_TEXT">
+			<Text>Created in 1537 under Charles I, the Spanish Marine Infantry is regarded as the oldest marine corps in the world. Its landing force is the Tercio de Armada Brigade, based in San Fernando (Cádiz), which operates from ships such as the Juan Carlos I with its own vehicles and artillery.[NEWLINE][NEWLINE]The marine in this mod wears the equipment of 2026: coyote brown helmet and vest, HK416A5 rifle and woodland pixelated uniform.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_BRIPAC">
+			<Text>BRIPAC Paratrooper</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_BRIPAC">
+			<Text>Paratroopers of the Spanish Army. Replaces the Paratrooper, with the same characteristics.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_BRIPAC_TEXT">
+			<Text>The 6th Paratrooper Brigade "Almogávares" (BRIPAC) is the airborne force of the Spanish Army. The Spanish Army founded its paratrooper forces on 23 February 1954, and the brigade is based at Príncipe Base, in Paracuellos de Jarama (Madrid). Its motto is "Triunfar o morir": triumph or die.[NEWLINE][NEWLINE]The paratrooper in this mod wears the equipment of 2026: helmet with a leaf camouflage net, G36KV rifle with a telescopic sight and woodland pixelated uniform.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_LEGION">
+			<Text>La Legión</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_LEGION">
+			<Text>Legionnaires of the Spanish Army. Replaces the Infantry, with the same characteristics.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_LEGION_TEXT">
+			<Text>La Legión is an infantry force of the Spanish Army. It was created in 1920 as the Tercio de Extranjeros (Foreigners Regiment) and today it has four tercios: 1st "Gran Capitán" in Melilla, 2nd "Duque de Alba" in Ceuta, 3rd "Don Juan de Austria" in Viator (Almería) and 4th "Alejandro Farnesio" in Ronda (Málaga). Its soldiers are known for the chapiri, the cap with a red tassel, and for the green shirt with rolled-up sleeves. A goat, their mascot, goes with them on parade.[NEWLINE][NEWLINE]The legionnaire in this mod wears the parade uniform of 2026: chapiri with its chinstrap, green shirt, black leather belt and straps, and G36E rifle with fixed bayonet.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_SPIKE">
+			<Text>VAMTAC Spike</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_SPIKE">
+			<Text>Spanish 4x4 vehicle with an anti-tank missile launcher. Replaces the Modern AT Gun, with the same characteristics.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_SPIKE_TEXT">
+			<Text>The VAMTAC is a 4x4 vehicle built by Urovesa in Santiago de Compostela, and the ST5 is its most recent version. The Spanish Army and the Marines use it for many jobs. One of them is to carry the Spike missile on the roof.[NEWLINE][NEWLINE]The Spike LR is a guided anti-tank missile with a range of 4 km. Spain chose it in 2007 and bought 260 launchers and 2,630 missiles. Its replacement, the Spike LR2, reaches 5.5 km.[NEWLINE][NEWLINE]The one in this mod has the markings of the "Guadarrama" XII Brigade.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_TAURUS">
+			<Text>Taurus Missile</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_TAURUS">
+			<Text>Long-range cruise missile of the Spanish Air and Space Force. Replaces the Guided Missile, with the same characteristics.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_TAURUS_TEXT">
+			<Text>The Taurus KEPD 350 is a cruise missile made in Germany and Sweden. It is 5.1 meters long, weighs 1,400 kg and flies close to the ground for more than 500 km. Its 480 kg warhead goes through several floors of a bunker before it explodes.[NEWLINE][NEWLINE]Spain ordered 43 missiles, and the last ones arrived in August 2010. The EF-18 carries them, and the Eurofighter will carry them too.[NEWLINE][NEWLINE]The one in this mod is painted like the live missiles of Wing 12: light gray, with a yellow band that marks a real warhead.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_EUROFIGHTER">
+			<Text>Eurofighter C.16</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_EUROFIGHTER">
+			<Text>Air policing fighter of the Spanish Air and Space Force. Intercepts twice per turn and is better at interceptions, air sweeps and fighting other aircraft. Slightly stronger than the standard Eurofighter. Upgrades to the FCAS.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_EUROFIGHTER_TEXT">
+			<Text>The Eurofighter Typhoon, designated C.16 in Spain, is the most advanced fighter of the Spanish Air and Space Force. Spain is one of the four partner nations of the programme, and its aircraft are assembled at the Getafe plant near Madrid.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_EF18">
+			<Text>EF-18M Hornet</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_EF18">
+			<Text>Additional Spanish multirole fighter, available alongside the Eurofighter. Only Spain can build it.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_EF18_TEXT">
+			<Text>The EF-18 Hornet, designated C.15 in Spain, has been the backbone of Spanish combat aviation since the 1980s. Modernised to the EF-18M standard, it remains in service at the Zaragoza and Torrejón air bases alongside the Eurofighter.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_HARRIER">
+			<Text>AV-8B+ Harrier II</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_HARRIER">
+			<Text>Vertical take-off naval attack aircraft of the Spanish Navy, operating from its aircraft carriers. Bonus against armored units and a small bonus against cities. Slightly stronger than the standard Harrier. Upgrades to the F-35B.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_HARRIER_TEXT">
+			<Text>The AV-8B+ Harrier II is the fixed-wing combat aircraft of the Spanish Navy's air arm. Thanks to its vertical take-off and landing capability, it operates from the deck of the amphibious assault ship Juan Carlos I.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_TIGRE">
+			<Text>Tiger HAD-E</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_TIGRE">
+			<Text>Attack helicopter of the Spanish Army Airmobile Forces. Slightly stronger than the standard Tiger.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_TIGRE_TEXT">
+			<Text>The Tiger HAD-E is the Spanish attack helicopter, a version of the Eurocopter Tiger assembled at Albacete. Armed with a 30 mm cannon, Spike anti-tank missiles and Mistral air-to-air missiles, it has served in Afghanistan and Mali.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_NH90">
+			<Text>NH90 Caiman</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_NH90">
+			<Text>Tactical transport helicopter of the Spanish Armed Forces. It can operate from aircraft carriers, sees submarines and has a large bonus against them. Needs no resources.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_NH90_TEXT">
+			<Text>The NH90, known in Spain as the Caimán, is the new tactical transport helicopter of the Spanish Armed Forces. Assembled at Albacete, it can carry around twenty soldiers and is used by the Army, the Navy and the Air and Space Force.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_PREDATOR_B">
+			<Text>MQ-9A Predator B</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_PREDATOR_B">
+			<Text>Long-endurance surveillance and attack drone of the Spanish Air and Space Force.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_PREDATOR_B_TEXT">
+			<Text>The MQ-9A Predator B is the long-endurance unmanned aircraft of the Spanish Air and Space Force, based at Talavera la Real. It provides intelligence, surveillance and reconnaissance for Spanish forces at home and abroad.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_F100">
+			<Text>F-100 Frigate</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_F100">
+			<Text>Spanish Aegis frigate specialised in land attack, air defence and shore bombardment: +100% against land units, +40% against cities, +33% against aircraft and the strongest interceptions. Carries 4 missiles, no aircraft.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F100_TEXT">
+			<Text>The Álvaro de Bazán class frigates (F-100) are the air-defence backbone of the Spanish Navy. Built by Navantia in Ferrol and equipped with the Aegis combat system and SPY-1D radar, they protect the fleet against aircraft and missiles and can strike targets ashore.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_F110">
+			<Text>F-110 Frigate</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_F110">
+			<Text>Spanish frigate, the same kind of ship as the F-100 (ranged, carries missiles), specialised in anti-submarine and anti-ship warfare: +100% to +133% against submarines, +45% against naval units, extra sight from its helicopter, sees submarines. Carries 2 missiles.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F110_TEXT">
+			<Text>The Bonifaz class frigates (F-110) are the new generation of escorts of the Spanish Navy, built by Navantia in Ferrol. With the SPY-7 radar, an integrated mast and advanced sonar systems, they are designed above all for anti-submarine and anti-surface warfare, replacing the Santa María class.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_F75">
+			<Text>F-70 Frigate</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_F75">
+			<Text>Spanish frigate that replaces the Destroyer. Same strength as the Destroyer, with extra bonus against submarines.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F75_TEXT">
+			<Text>The Baleares class frigates (F-71 to F-75) were built by Bazán in Ferrol from the American Knox design and served the Spanish Navy from 1973 to 2006. The Extremadura (F-75), the last of the five, carried a 127 mm gun, ASROC anti-submarine rockets, Standard SM-1 surface-to-air missiles and Harpoon anti-ship missiles.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_S81">
+			<Text>S-80 Submarine</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_S81">
+			<Text>Spanish air-independent propulsion (AIP) submarine. Based on the Soryu: faster and more powerful than the Scorpene, it can stay submerged for weeks.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_S81_TEXT">
+			<Text>The S-81 Isaac Peral is the first of the S-80 Plus class, the first submarines designed entirely in Spain. Built by Navantia in Cartagena and commissioned in 2023, it will be fitted with the BEST air-independent propulsion system, which lets it stay submerged for weeks.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_S90">
+			<Text>S-90 Submarine</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_S90">
+			<Text>Spanish next-generation submarine. Replaces the Nuclear Submarine: it arrives later, but is stronger and needs aluminum and iron instead of uranium. Carries up to two missiles.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_S90_TEXT">
+			<Text>The S-90 is the submarine the Spanish Navy hopes will succeed the S-80. No design has been published yet, so the one in this mod is imagined.[NEWLINE][NEWLINE]It starts from the hull of the S-80, made longer and wider, and adds twelve vertical missile launchers, flush with the deck behind the sail, and a shrouded propeller. Its propulsion is conventional, so it needs no uranium.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_PRINCESA_LEONOR">
+			<Text>Princesa Leonor Carrier</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_PRINCESA_LEONOR">
+			<Text>Imagined future aircraft carrier of the Spanish Navy. Replaces the Supercarrier, with room for 6 aircraft instead of 4, and needs uranium and aluminum. Carries the F-35B, Harriers, NH90 helicopters and ScanEagle drones.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_PRINCESA_LEONOR_STRATEGY">
+			<Text>The Princesa Leonor carries the F-35B, Harriers, NH90 helicopters and ScanEagle drones. It cannot attack by itself: its strength lies in the aircraft on board. Escort it with frigates and submarines.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_PRINCESA_LEONOR_TEXT">
+			<Text>The Princesa Leonor (R-21) does not exist: it is a ship imagined for this mod. In 2025 the Spanish Navy asked Navantia to study whether Spain could build a conventional aircraft carrier, larger than the Juan Carlos I, and this design imagines how it could look.[NEWLINE][NEWLINE]It is 261 m long, with an angled flight deck, two catapults and two deck-edge elevators. The island follows the style of the F-110 frigates, with flat radar panels on its mast. In this mod it is nuclear-powered.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_JUAN_CARLOS_I">
+			<Text>LHD Juan Carlos I</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_JUAN_CARLOS_I">
+			<Text>Spanish amphibious assault ship and the flagship of the Spanish Navy. Carries Harriers, F-35B, NH90 helicopters and ScanEagle drones.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_JUAN_CARLOS_I_TEXT">
+			<Text>The Juan Carlos I (L-61) is the largest warship ever built for the Spanish Navy. Built by Navantia in Ferrol, this strategic projection ship works both as an amphibious assault ship and as a carrier for Harrier aircraft, helicopters and drones, and its ski-jump deck is ready to operate the F-35B. Its design has been exported to Australia and Turkey.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_DEDALO">
+			<Text>Dédalo Carrier</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_DEDALO">
+			<Text>First aircraft carrier of the modern Spanish Navy. Replaces the Carrier, with the same characteristics. Upgrades to the Príncipe de Asturias.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_DEDALO_TEXT">
+			<Text>The Dédalo (R-01) began its life as the light aircraft carrier USS Cabot, which served with the United States Navy in the Pacific during the Second World War. It was loaned to Spain in 1967, which bought it some years later, and it served in the Spanish Navy until 1989, first with helicopters and later also with AV-8S Matador aircraft. The Príncipe de Asturias took its place.[NEWLINE][NEWLINE]The ship in this mod looks as it did in June 1988.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_PRINCIPE_ASTURIAS">
+			<Text>Principe de Asturias Carrier</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_PRINCIPE_ASTURIAS">
+			<Text>Small Spanish aircraft carrier of the Atomic Era. Carries Harriers and helicopters. Upgrades to the LHD Juan Carlos I.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_PRINCIPE_ASTURIAS_TEXT">
+			<Text>The Príncipe de Asturias (R-11) was the flagship of the Spanish Navy from 1988 to 2013. Built by Bazán in Ferrol, this light aircraft carrier with a ski-jump ramp operated AV-8B Harrier II aircraft and helicopters, and was eventually replaced by the Juan Carlos I.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_SCANEAGLE">
+			<Text>ScanEagle Naval Drone</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_SCANEAGLE">
+			<Text>Light reconnaissance drone of the Spanish Navy. It can operate from aircraft carriers, sees submarines and has a bonus against ships. Needs no resources. Only Spain can build it.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_SCANEAGLE_TEXT">
+			<Text>The ScanEagle is a light unmanned aircraft operated by the Spanish Navy from its ships, including the Juan Carlos I. Launched by catapult and recovered with a hook system, it provides long-endurance surveillance and reconnaissance at sea.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_F35B">
+			<Text>F-35B Lightning II</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_F35B">
+			<Text>Stealth fighter with short take-off and vertical landing, replacing the Harrier on board Spanish aircraft carriers. Bonus against cities and land units, above all armored ones: Spain has no bombers, and this aircraft takes over part of their work.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F35B_TEXT">
+			<Text>The F-35B Lightning II is the short take-off and vertical landing version of the American stealth fighter. In this scenario Spain acquires it to replace the AV-8B Harrier II aboard the Juan Carlos I, whose ski-jump deck was designed with this aircraft in mind.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_1">
+			<Text>Álvaro de Bazán</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_2">
+			<Text>Almirante Juan de Borbón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_3">
+			<Text>Blas de Lezo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_4">
+			<Text>Méndez Núñez</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_5">
+			<Text>Cristóbal Colón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_6">
+			<Text>Santa María</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_7">
+			<Text>Victoria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_8">
+			<Text>Numancia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_9">
+			<Text>Reina Sofía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_10">
+			<Text>Navarra</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_11">
+			<Text>Canarias</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_1">
+			<Text>Bonifaz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_2">
+			<Text>Roger de Lauria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_3">
+			<Text>Menéndez de Avilés</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_4">
+			<Text>Luis de Córdova</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_5">
+			<Text>Barceló</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_6">
+			<Text>Churruca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_7">
+			<Text>Gravina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_8">
+			<Text>Alcalá Galiano</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_9">
+			<Text>Jorge Juan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_10">
+			<Text>Lepanto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_11">
+			<Text>Almirante Valdés</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_1">
+			<Text>Extremadura</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_2">
+			<Text>Baleares</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_3">
+			<Text>Andalucía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_4">
+			<Text>Cataluña</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_5">
+			<Text>Asturias</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_6">
+			<Text>Descubierta</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_7">
+			<Text>Diana</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_8">
+			<Text>Infanta Elena</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_9">
+			<Text>Infanta Cristina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_10">
+			<Text>Cazadora</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_11">
+			<Text>Vencedora</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_1">
+			<Text>Isaac Peral</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_2">
+			<Text>Narciso Monturiol</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_3">
+			<Text>Cosme García</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_4">
+			<Text>Mateo García de los Reyes</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_5">
+			<Text>Galerna</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_6">
+			<Text>Siroco</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_7">
+			<Text>Mistral</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_8">
+			<Text>Tramontana</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_9">
+			<Text>Delfín</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_10">
+			<Text>Tonina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_11">
+			<Text>Marsopa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_12">
+			<Text>Narval</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_1">
+			<Text>Jerónimo de Ayanz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_2">
+			<Text>Antonio Sanjurjo Badía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_3">
+			<Text>Tiburón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_4">
+			<Text>Foca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_5">
+			<Text>Orca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_6">
+			<Text>Marrajo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_1">
+			<Text>Galicia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_2">
+			<Text>Castilla</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_3">
+			<Text>Hernán Cortés</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_4">
+			<Text>Velasco</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_5">
+			<Text>Martín Álvarez</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_PORTA_1">
+			<Text>Princesa de Asturias</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_AERONAVES_2">
+			<Text>Carries up to 2 aircraft</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_AERONAVES_3">
+			<Text>Carries up to 3 aircraft</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_AERONAVES_4">
+			<Text>Carries up to 4 aircraft</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_AERONAVES_6">
+			<Text>Carries up to 6 aircraft</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_R21_1">
+			<Text>Santísima Trinidad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_R21_2">
+			<Text>Real Felipe</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_R21_3">
+			<Text>San Juan Nepomuceno</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_DEDALO_1">
+			<Text>Emperador Carlos V</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_DEDALO_2">
+			<Text>Almirante Cervera</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_DEDALO_3">
+			<Text>Miguel de Cervantes</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_OBUS">
+			<Text>Howitzer</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_BRIPAC_BLINDADA">
+			<Text>Mechanized BRIPAC</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_BRIPAC_BLINDADA">
+			<Text>Spanish paratroopers with Pizarro armored vehicles. Replaces the Airborne IFV, with the same characteristics, but needs no resources.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_BRIPAC_BLINDADA_STRATEGY">
+			<Text>The Mechanized BRIPAC can parachute up to 9 tiles away from friendly territory. Use it to seize weakly defended positions behind the front line, or to reinforce a distant one.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_BRIPAC_BLINDADA_TEXT">
+			<Text>The Mechanized BRIPAC is a unit imagined for this mod: soldiers of the "Almogávares" Paratrooper Brigade who fight next to their Pizarro infantry fighting vehicles and parachute with them.[NEWLINE][NEWLINE]The real brigade moves on wheels. Its "Zaragoza" Regiment No. 5, in Javalí Nuevo (Murcia), is the one assigned armored vehicles, and the Pizarros in this mod carry its number and the badge of the brigade.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_FCAS">
+			<Text>FCAS Fighter</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_FCAS">
+			<Text>Sixth-generation fighter of the Spanish Air and Space Force. It keeps the air policing bonuses of the Eurofighter, with more strength and range, and is also slightly better against land units and cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_FCAS_STRATEGY">
+			<Text>The FCAS is the best Spanish aircraft to control the skies: leave some of them on interception duty. Since Spain has no bombers, it can also support attacks on land units and cities, a job that the F-35B does better.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_FCAS_TEXT">
+			<Text>The Future Combat Air System (FCAS) was a programme of France, Germany and Spain to develop a sixth-generation fighter and the drones that would fly with it. France and Germany cancelled it in June 2026.[NEWLINE][NEWLINE]In this mod the aircraft does enter service and replaces the Eurofighter. Its layout is that of the full-scale mock-up shown at Le Bourget in 2019: twin engines, V-tail and no horizontal tail. Everything that would turn it into a service aircraft (canopy, flat nozzles, sensors, swivelling wingtips) is imagined after the stealth fighters flying today, and so are its Spanish markings.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_POLICIA_AEREA">
+			<Text>Air Policing</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_POLICIA_AEREA_HELP">
+			<Text>+33% [ICON_STRENGTH] Combat Strength when intercepting and in air sweeps, +25% against aircraft and helicopters, and 1 additional interception per turn.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_APOYO_CERCANO">
+			<Text>Close Air Support</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_APOYO_CERCANO_HELP">
+			<Text>+33% [ICON_STRENGTH] Combat Strength against armored units and +15% against cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_ATAQUE_PRECISION">
+			<Text>Precision Strike</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_ATAQUE_PRECISION_HELP">
+			<Text>+33% [ICON_STRENGTH] Combat Strength against cities, +25% against land units and another +25% against armored units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_MULTIMISION">
+			<Text>Multirole</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_MULTIMISION_HELP">
+			<Text>+15% [ICON_STRENGTH] Combat Strength against land units and cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_ANTISUBMARINA">
+			<Text>Anti-Submarine Warfare</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_ANTISUBMARINA_HELP">
+			<Text>+100% [ICON_STRENGTH] Combat Strength against submarines.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_PEDIA_PROMOTION_AIRBORNE">
+			<Text>May paradrop up to 18 tiles away.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_PROMOTION_AIRBORNE">
+			<Text>Airborne</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_PROMOTION_AIRBORNE_HELP">
+			<Text>May paradrop up to 18 tiles away.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_PROMOTION_ANTI_AIR_1">
+			<Text>Anti-Air I</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_PROMOTION_ANTI_AIR_1_HELP">
+			<Text>Provides +33% extra strength vs air units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_PROMOTION_BONUS_VS_BOMBERS">
+			<Text>Bonus vs Bombers</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_PROMOTION_BONUS_VS_BOMBERS_HELP">
+			<Text>Provides +50% extra strength vs bomber units.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_SPECIALUNIT_UTILITYHELICOPTER">
+			<Text>Naval aircraft</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_ADVANCED_JET_FIGHTER">
+			<Text>Advanced Jet Fighter</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_AIRBORNE_IFV">
+			<Text>Airborne IFV</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_ARV">
+			<Text>Armoured Reconnaissance Vehicle</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_DIESELSUB">
+			<Text>Diesel-Electric Submarine</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_E22_MODERN_SPAIN_MBT">
+			<Text>M60</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_E22_MODERN_SPAIN_MOBILE_SAM">
+			<Text>MIM-104 Patriot</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_EXTRA_JET_FIGHTER">
+			<Text>Multirole Fighter</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_EXTRA_NAVAL_FIGHTER">
+			<Text>Naval Drone</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_FLEET_CARRIER">
+			<Text>Fleet Carrier</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_FLEET_CARRIER_STRATEGY">
+			<Text>A light aircraft carrier for Harriers, helicopters, drones and F-35Bs. It is weak on defense and should be escorted by frigates and submarines.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_HELICOPTER_CARRIER">
+			<Text>Helicopter Carrier</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_HELP_BATTLESHIP">
+			<Text>Most powerful Naval Unit of its era, able to ward off enemy aircraft and hunt down enemy Submarines. Can hold 3 Missiles.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_HELP_HOWITZER">
+			<Text>Relatively cheap 3 tile Ranged Siege unit that requires set-up prior to firing.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_HELP_M60">
+			<Text>Main battle tank available before the Leopardo 2E.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_HELP_PATRIOT">
+			<Text>Will intercept enemy aircraft which try to bomb nearby units. Replaces the Mobile SAM.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_HOWITZER">
+			<Text>Howitzer</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_JET_BOMBER_STRATEGY">
+			<Text>Aircraft for scouting and light strikes. It can be based in cities or aboard the Juan Carlos I and the Príncipe de Asturias.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_MBT">
+			<Text>Main Battle Tank</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_MISSILE_DESTROYER">
+			<Text>Missile Destroyer</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_MISSILE_DESTROYER_STRATEGY">
+			<Text>The Missile Destroyer is a fast naval melee attack unit designed to hunt down submarines and to provide anti-aircraft support. It often operates as an escort to embarked units, Battleships and Carriers when in range of enemy planes and subs.  It is quick, having a good chance to withdraw to the rear before an enemy naval melee attack can occur.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_MODERN_AT_GUN">
+			<Text>Modern AT Gun</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_MODERN_INFANTRY">
+			<Text>Modern Infantry</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_NAVAL_FIGHTER">
+			<Text>Naval Fighter</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_SPECIALFORCES">
+			<Text>Special Forces</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_SPECIALFORCES_STRATEGY">
+			<Text>Combines the abilities of Paratroopers and Marines with added mobility. Can be used on or behind the front lines.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_STEALTH_FIGHTER">
+			<Text>Stealth Fighter</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_SUPERCARRIER">
+			<Text>Supercarrier</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_UAV">
+			<Text>UAV</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_UAV_STRATEGY">
+			<Text>The UAV is a modern scouting unit that can traverse all land terrain types and is capable of launching a weak ranged attack against nearby units and cities. Relatively cheap, the UAV is an essential component of any modern army that needs to roll back the fog of war and deal death from above.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_UTILITY_HELICOPTER">
+			<Text>Utility Helicopter</Text>
+		</Row>
+	</Language_en_US>
+</GameData>

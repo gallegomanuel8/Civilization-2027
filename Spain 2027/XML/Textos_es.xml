@@ -1,0 +1,1129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<Language_es_ES>
+		<Row Tag="TXT_KEY_CIV_MODERN_SPAIN_DESC">
+			<Text>Reino de España</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_SPAIN_SHORT_DESC">
+			<Text>España</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV_MODERN_SPAIN_ADJECTIVE">
+			<Text>Español</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_MODERN_SPAIN_HEADING_1">
+			<Text>Historia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_MODERN_SPAIN_TEXT_1">
+			<Text>La España moderna nació de la Transición a la democracia que siguió a la muerte de Francisco Franco en 1975. La Constitución de 1978 estableció una monarquía parlamentaria y un Estado de las Autonomías formado por diecisiete comunidades autónomas y dos ciudades autónomas. España ingresó en la OTAN en 1982 y en las Comunidades Europeas en 1986, y fue miembro fundador del euro en 1999. Impulsada por el turismo, la industria, las infraestructuras y los servicios, se convirtió en la cuarta economía de la eurozona. Hoy España es un miembro clave de la Unión Europea, mantiene profundos lazos culturales con Hispanoamérica y es uno de los países más visitados del mundo.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIV5_DAWN_MODERN_SPAIN_TEXT">
+			<Text>Presidente Feijóo, el Reino de España se vuelve hacia usted. Heredera de un imperio en el que nunca se ponía el sol, España se reconstruyó tras la Transición como una democracia moderna, una potencia europea y un puente hacia Hispanoamérica y el Mediterráneo. Su pueblo ha dado al mundo a Cervantes, Velázquez y Picasso, y sus costas reciben cada año a decenas de millones de visitantes. Ahora, en 2027, tras la ruina que dejaron los años de Perro Sánchez, una nueva España de derechas empieza a resurgir: un país que quiere recuperar su unidad, su prosperidad y su peso en el mundo, y encarcelar a los corruptos de la izquierda. ¿Sabrá llevar a España hacia ese resurgir? ¿Construirá una nación capaz de resistir el paso del tiempo?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_FEIJOO">
+			<Text>Alberto Núñez Feijóo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_FEIJOO_PEDIA">
+			<Text>Alberto Núñez Feijóo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_FEIJOO_NAME">
+			<Text>Alberto Núñez Feijóo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_FEIJOO_SUBTITLE">
+			<Text>Presidente del Gobierno de España</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_FEIJOO_LIVED">
+			<Text>1961 - </Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_FEIJOO_TITLES_1">
+			<Text>Presidente del Gobierno de España</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_FEIJOO_HEADING_1">
+			<Text>Historia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_LEADERS_FEIJOO_TEXT_1">
+			<Text>Alberto Núñez Feijóo nació en 1961 en Os Peares, una pequeña aldea de la provincia de Ourense, en Galicia. Tras estudiar Derecho en la Universidad de Santiago de Compostela, ingresó en la Administración gallega y llegó a dirigir el INSALUD y la empresa pública Correos. De vuelta en Galicia, se convirtió en líder del Partido Popular de Galicia y en 2009 fue elegido presidente de la Xunta, cargo en el que obtuvo cuatro mayorías absolutas consecutivas. En 2022 fue elegido presidente del Partido Popular. En este escenario, Feijóo llega a la Moncloa en 2027 tras los años de Perro Sánchez, que dejaron a España dividida, endeudada y desencantada. Al frente de una nueva mayoría de derechas, se propone hacer resurgir el país: recuperar la unidad, el crecimiento económico, el respeto a las instituciones y el peso de España en Europa y en el mundo, y encarcelar a los corruptos de la izquierda, para que de la ruina que dejó el anterior Gobierno empiece a surgir una nueva España.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_FEIJOO_FIRSTGREETING_1">
+			<Text>Bienvenido. Soy Alberto Núñez Feijóo, presidente del Gobierno de España. España es un socio fiable y espero que podamos trabajar juntos con seriedad y sentido común.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_LEADER_FEIJOO_DEFEATED_1">
+			<Text>Nos ha derrotado, pero España se ha levantado de momentos peores. La historia juzgará lo que ha hecho aquí.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_MODERN_SPAIN_SHORT">
+			<Text>Marca España</Text>
+		</Row>
+		<Row Tag="TXT_KEY_TRAIT_MODERN_SPAIN">
+			<Text>+50% de [ICON_TOURISM] Turismo durante las Edades de Oro. Las plantaciones (olivares, viñedos y huertas) proporcionan +1 de [ICON_GOLD] Oro y +1 de [ICON_CULTURE] Cultura. +2 de [ICON_GOLD] Oro por cada socio comercial distinto. La influencia en las ciudades-estado baja un 25% más despacio y las unidades cruzan su territorio sin ofenderlas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_0">
+			<Text>Madrid</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_1">
+			<Text>Barcelona</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_2">
+			<Text>Valencia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_3">
+			<Text>Sevilla</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_4">
+			<Text>Zaragoza</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_5">
+			<Text>Málaga</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_6">
+			<Text>Murcia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_7">
+			<Text>Palma</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_8">
+			<Text>Las Palmas de Gran Canaria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_9">
+			<Text>Bilbao</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_10">
+			<Text>Alicante</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_11">
+			<Text>Córdoba</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_12">
+			<Text>Valladolid</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_13">
+			<Text>Vigo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_14">
+			<Text>Gijón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_15">
+			<Text>A Coruña</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_16">
+			<Text>Vitoria-Gasteiz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_17">
+			<Text>Granada</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_18">
+			<Text>Elche</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_19">
+			<Text>Oviedo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_20">
+			<Text>Santa Cruz de Tenerife</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_21">
+			<Text>Pamplona</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_22">
+			<Text>Almería</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_23">
+			<Text>San Sebastián</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_24">
+			<Text>Burgos</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_25">
+			<Text>Santander</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_26">
+			<Text>Castellón de la Plana</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_27">
+			<Text>Albacete</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_28">
+			<Text>Logroño</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_29">
+			<Text>Badajoz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_30">
+			<Text>Salamanca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_31">
+			<Text>Huelva</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_32">
+			<Text>Lleida</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_33">
+			<Text>Tarragona</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_34">
+			<Text>León</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_35">
+			<Text>Cádiz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_36">
+			<Text>Jaén</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_37">
+			<Text>Ourense</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_38">
+			<Text>Girona</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_39">
+			<Text>Lugo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_40">
+			<Text>Cáceres</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_41">
+			<Text>Santiago de Compostela</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_42">
+			<Text>Melilla</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_43">
+			<Text>Ceuta</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_44">
+			<Text>Guadalajara</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_45">
+			<Text>Toledo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_46">
+			<Text>Pontevedra</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_47">
+			<Text>Palencia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_48">
+			<Text>Ciudad Real</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_49">
+			<Text>Zamora</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_50">
+			<Text>Ávila</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_51">
+			<Text>Cuenca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_52">
+			<Text>Huesca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_53">
+			<Text>Segovia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_54">
+			<Text>Soria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_55">
+			<Text>Teruel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CITY_NAME_MODERN_SPAIN_56">
+			<Text>Mérida</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_0">
+			<Text>Carmen</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_1">
+			<Text>Javier</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_2">
+			<Text>Lucía</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_3">
+			<Text>Alejandro</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_4">
+			<Text>Marta</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_5">
+			<Text>Pablo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_6">
+			<Text>Elena</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_7">
+			<Text>Sergio</Text>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_8">
+			<Text>Laura</Text>
+			<Gender>feminine</Gender>
+		</Row>
+		<Row Tag="TXT_KEY_SPY_NAME_MODERN_SPAIN_9">
+			<Text>Diego</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_AMIGO_X1">
+			<Text>Siempre es un placer recibirle. Las puertas de España están abiertas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_AMIGO_X2">
+			<Text>Bienvenido de nuevo. Con los amigos las cosas se hablan con calma.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_NEUTRAL_X1">
+			<Text>Buenos días. España le escucha.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_NEUTRAL_X2">
+			<Text>Adelante. ¿Qué asunto le trae hasta aquí?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_HOSTIL_X1">
+			<Text>Diga lo que haya venido a decir. España tiene otros asuntos que atender.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_HOSTIL_X2">
+			<Text>No esperábamos su visita. Sea breve.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_ALIADO_X1">
+			<Text>Nuestra amistad es buena para los dos países. ¿En qué podemos ayudarnos?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_GUERRA_QUIERE_PAZ_X1">
+			<Text>Esta guerra ya ha costado demasiado. España está dispuesta a hablar de paz.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_GUERRA_SIN_PAZ_X1">
+			<Text>Mientras sigamos en guerra, hay poco de que hablar.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_TRAS_DENUNCIARLE_X1">
+			<Text>España ya dijo en público lo que piensa de su conducta. Nada ha cambiado desde entonces.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_HOLA_DENUNCIADOS_X1">
+			<Text>Denunció a España ante el mundo. No espere un recibimiento cordial.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_NORMAL_X1">
+			<Text>España ha agotado la vía del diálogo. Desde hoy estamos en guerra.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_NORMAL_X2">
+			<Text>No es una decisión fácil, pero está tomada: España le declara la guerra.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_TIERRA_X1">
+			<Text>Estas tierras no dan para los dos. España defenderá su sitio por las armas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_CONQUISTA_X1">
+			<Text>España vuelve a mirar más allá de sus fronteras, y su país está en el camino.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_OCASION_X1">
+			<Text>Ha descuidado sus defensas, y España no va a dejar pasar la ocasión.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_DESESPERADA_X1">
+			<Text>Sabemos que son más fuertes. Aun así, a España no le queda otra salida.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_TRAICION_X1">
+			<Text>Nuestra buena relación termina hoy. Los intereses de España son otros.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_TRAICION_DEBIL_X1">
+			<Text>Quizá esperaba otra cosa de nosotros. España no puede seguir viviendo a su sombra.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_PESAR_X1">
+			<Text>Habríamos preferido otro final. España entra en guerra con pesar, pero sin dudas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DECLARA_RECHAZO_X1">
+			<Text>Rechazó una petición razonable. Ahora hablarán los ejércitos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_NORMAL_X1">
+			<Text>Se veía venir. España está preparada y responderá.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_FLOJA_X1">
+			<Text>Puede que tenga más tropas, pero este país no se rinde a la primera.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_FUERTE_X1">
+			<Text>Ha elegido mal a su adversario. La Armada ya se hace a la mar.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_CON_GANAS_X1">
+			<Text>¿Quería guerra? La tendrá.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_PENA_X1">
+			<Text>No entendemos esta agresión. España creía tener en ustedes a un buen vecino.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_TRAICION_X1">
+			<Text>Nos dio la mano y ahora nos ataca. España no olvidará esta traición.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ATACADA_PROMESA_X1">
+			<Text>Nos aseguró que esas tropas no eran una amenaza. Su palabra ya no vale nada en España.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_OFRECE_X1">
+			<Text>Pongamos fin a esta guerra. España le propone la paz.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_CONDICIONES_X1">
+			<Text>España quiere la paz, pero no a cualquier precio. ¿Qué ofrece?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_FIRMADA_X1">
+			<Text>Que sea una paz duradera. Ahora toca reconstruir.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_RECHAZADA_X1">
+			<Text>No. Mientras la situación no cambie, España seguirá luchando.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PAZ_PRONTO_X1">
+			<Text>Es demasiado pronto para hablar de paz. Las heridas siguen abiertas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_COMERCIO_LUJO_X1">
+			<Text>Tenemos productos que en su país gustarían mucho. ¿Hacemos un intercambio?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_COMERCIO_LUJO_X2">
+			<Text>El buen comercio hace buenos vecinos. España le propone este trato.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_FRONTERAS_MUTUAS_X1">
+			<Text>Abramos las fronteras: viajeros, comercio e ideas en las dos direcciones.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_FRONTERAS_OFERTA_X1">
+			<Text>A España le interesa un acuerdo de fronteras abiertas. ¿Lo estudiamos?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_EMBAJADAS_MUTUAS_X1">
+			<Text>Intercambiemos embajadas. Es el primer paso para entendernos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_EMBAJADAS_OFERTA_X1">
+			<Text>A España le interesa un acuerdo sobre embajadas. ¿Qué le parece?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_INVESTIGACION_X1">
+			<Text>Nuestras universidades llegarán más lejos si trabajan juntas. ¿Firmamos?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_RENOVAR_X1">
+			<Text>Nuestro acuerdo termina, y ha funcionado bien. ¿Lo renovamos?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_PIDE_AYUDA_X1">
+			<Text>España necesita la ayuda de un amigo. ¿Podemos contar con ustedes?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_EXIGE_X1">
+			<Text>España espera que atienda esta petición. Le conviene pensarlo bien.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_GENEROSO_X1">
+			<Text>Es una oferta muy generosa. España se lo agradece.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_ACEPTADO_X1">
+			<Text>Nos parece un trato justo. De acuerdo.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_NO_X1">
+			<Text>Así no podemos aceptarlo. Mejore un poco la oferta.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_OFENSIVO_X1">
+			<Text>Esa propuesta no es seria. España espera otro trato.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_TRATO_IMPOSIBLE_X1">
+			<Text>Ahora mismo no vemos un acuerdo posible.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_OFRECE_X1">
+			<Text>España quiere declarar su amistad con ustedes ante el mundo. ¿Acepta?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_SI_X1">
+			<Text>Con mucho gusto. Desde hoy, su país y España son amigos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_NO_X1">
+			<Text>Se lo agradecemos, pero todavía no es el momento.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ELOGIO_X1">
+			<Text>Su país progresa, y en España lo vemos con buenos ojos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_FIN_X1">
+			<Text>Nuestra declaración de amistad termina aquí. Cada país seguirá su camino.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AMISTAD_FALLIDA_X1">
+			<Text>La amistad se demuestra cuando hace falta. España esperaba más de ustedes.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DENUNCIA_X1">
+			<Text>España denuncia hoy su conducta ante el mundo. Los demás países deben saberlo.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DENUNCIA_AMIGO_X1">
+			<Text>Confiamos en ustedes y nos equivocamos. Esa amistad ha terminado, y España lo hace público.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_DENUNCIADA_X1">
+			<Text>Sus acusaciones son injustas. España toma nota.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_ENEMISTAD_X1">
+			<Text>Después de lo ocurrido, España ya no puede verles como un país amigo.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_BELICISTA_X1">
+			<Text>El mundo empieza a temer sus guerras, y España también.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AVISO_TROPAS_X1">
+			<Text>Sus tropas están muy cerca de nuestras fronteras. ¿Debemos preocuparnos?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AVISO_TROPAS_DURO_X1">
+			<Text>Tiene un ejército junto a nuestra frontera. Explíquese, y que sea pronto.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_DIPLO_AVISO_CIUDADES_X1">
+			<Text>Está fundando ciudades demasiado cerca de España. Le pedimos que pare.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_PARADOR">
+			<Text>Parador</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_PARADOR_HELP">
+			<Text>+50% de [ICON_TOURISM] Turismo por las Grandes Obras de la ciudad. El 50% de la [ICON_CULTURE] Cultura de las maravillas y las mejoras de la ciudad se suma a su [ICON_TOURISM] Turismo.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_PARADOR_STRATEGY">
+			<Text>El parador es un edificio propio de España que sustituye al hotel. Hace lo mismo que el hotel, cuesta menos y además da [ICON_CULTURE] Cultura y [ICON_GOLD] Oro. Constrúyelo primero en las ciudades con más maravillas y Grandes Obras.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_PARADOR_PEDIA">
+			<Text>Paradores es la cadena hotelera del Estado español. El primero abrió en 1928 en la sierra de Gredos y hoy son alrededor de cien. Muchos ocupan castillos, conventos y palacios, que así se conservan en uso; otros están en parajes naturales singulares. El de la imagen, en Cardona, está dentro de una fortaleza fundada en el siglo IX.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_NAVANTIA">
+			<Text>Astillero de Navantia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_NAVANTIA_HELP">
+			<Text>+25% de [ICON_PRODUCTION] Producción al construir unidades navales. Las unidades navales construidas en esta ciudad empiezan con 10 de experiencia. +1 de [ICON_PRODUCTION] Producción y +1 de [ICON_GOLD] Oro por cada recurso marino que explote la ciudad.[NEWLINE][NEWLINE]La ciudad debe estar en la costa y tener un puerto.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_NAVANTIA_STRATEGY">
+			<Text>El Astillero de Navantia es un edificio propio de España que sustituye al puerto marítimo. Construye barcos más deprisa, añade [ICON_PRODUCTION] Producción a la ciudad y da a cada barco nuevo la experiencia justa para su primer ascenso. Constrúyelo en la ciudad costera donde produzcas tu flota.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_BUILDING_ES_NAVANTIA_PEDIA">
+			<Text>Navantia es la empresa pública española de construcción naval. Se creó en 2005, pero sus astilleros son mucho más antiguos: vienen de los arsenales que la Armada levantó en el siglo XVIII en La Carraca (Cádiz), Cartagena y Ferrol.[NEWLINE][NEWLINE]En Cartagena se construyen los submarinos S-80. En Ferrol se hicieron las fragatas F-100 y el Juan Carlos I, y ahora se hacen las F-110. La imagen es del astillero de San Fernando, en la bahía de Cádiz.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_LEOPARDO_2E">
+			<Text>Leopardo 2E</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_LEOPARDO_2E">
+			<Text>Carro de combate principal español, versión del Leopard 2A6 fabricada en España por Santa Bárbara Sistemas. Algo más fuerte que el Leopard 2 estándar.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_LEOPARDO_2E_TEXT">
+			<Text>El Leopardo 2E es el carro de combate más avanzado del Ejército de Tierra. Derivado del Leopard 2A6 alemán, incorpora un blindaje mejorado y sistemas españoles, y la mayor parte de sus 219 unidades se montó en Sevilla. Equipa a las brigadas pesadas del Ejército.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_LEOPARDO_2EM2">
+			<Text>Leopardo 2EM2+</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_LEOPARDO_2EM2">
+			<Text>Leopardo 2E modernizado, con las mismas prestaciones que el Leopard 2A7+ alemán. Sustituye al robot gigante y necesita hierro, petróleo y aluminio, pero no uranio.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_LEOPARDO_2EM2_TEXT">
+			<Text>El Leopardo 2EM2+ es una versión futura del Leopardo 2E imaginada para este mod: no existe un carro real con este nombre. Conserva la barcaza, la torre y el cañón de 120 mm L/55 del carro español, con protección y electrónica modernizadas, y lleva un camuflaje negro y gris.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_PIZARRO">
+			<Text>VCI Pizarro</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_PIZARRO">
+			<Text>Vehículo de combate de infantería de cadenas español (familia ASCOD). Algo más fuerte que la infantería mecanizada de otras naciones.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_PIZARRO_TEXT">
+			<Text>El Pizarro es un vehículo de combate de infantería de cadenas desarrollado conjuntamente por España y Austria dentro del programa ASCOD. Armado con un cañón de 30 mm, transporta un pelotón de infantería y acompaña a los carros Leopardo 2E en las brigadas acorazadas y mecanizadas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_DRAGON">
+			<Text>VCR 8x8 Dragón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_DRAGON">
+			<Text>Vehículo de combate sobre ruedas 8x8 español, la nueva columna vertebral del Ejército de Tierra. Más fuerte que el vehículo de infantería moderno estándar.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_DRAGON_TEXT">
+			<Text>El Dragón es el nuevo vehículo de combate sobre ruedas 8x8 del Ejército de Tierra, basado en el Piranha V y fabricado en España por un consorcio formado por Indra, Santa Bárbara, Escribano y Sapa. Con una torre de 30 mm operada a distancia y una gran movilidad, está sustituyendo a los veteranos BMR.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_CENTAURO">
+			<Text>VRC-105 Centauro</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_CENTAURO">
+			<Text>Cazacarros sobre ruedas de la caballería española. Algo más resistente que el Centauro italiano.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_CENTAURO_TEXT">
+			<Text>El VRC-105 Centauro es el vehículo de reconocimiento y combate sobre ruedas de la caballería española. Armado con un cañón de 105 mm, combina la potencia de fuego con la velocidad de un chasis 8x8, ideal para misiones de reconocimiento e intervención rápida.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_M109A5E">
+			<Text>ATP M109A5E</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_M109A5E">
+			<Text>Obús autopropulsado de la artillería de campaña española. Algo más potente que el M109 estándar.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_M109A5E_TEXT">
+			<Text>El M109A5E es la versión española modernizada del obús autopropulsado estadounidense M109. Su pieza de 155 mm proporciona apoyo de fuego a las brigadas pesadas del Ejército de Tierra.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_FT17">
+			<Text>Renault FT-17</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_FT17">
+			<Text>Primer carro de combate del Ejército de Tierra. Sustituye al tanque, con algo menos de fuerza de combate. Se mejora a la M60.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_FT17_TEXT">
+			<Text>El Renault FT-17 fue el primer carro de combate fabricado en serie con una torre que giraba por completo. España compró los primeros a Francia y los mandó a Marruecos: en marzo de 1922 embarcaron en Málaga rumbo a Melilla, y el 8 de septiembre de 1925 una compañía participó en el desembarco de Alhucemas. Durante la Guerra Civil llegaron más, armados con un cañón de 37 mm.[NEWLINE][NEWLINE]El de este mod es el carro que se conserva en la base de El Goloso, cerca de Madrid, que el Ejército restauró y volvió a poner en marcha en 2018.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_TERUEL">
+			<Text>Lanzacohetes Teruel</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_TERUEL">
+			<Text>Lanzacohetes múltiple español. Sustituye al lanzacohetes genérico con sus mismas prestaciones: ataca a larga distancia sin desplegarse y puede moverse después. Necesita petróleo y aluminio.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_TERUEL_TEXT">
+			<Text>El Teruel fue el lanzacohetes múltiple del Ejército de Tierra, desarrollado por completo por la industria española. Va montado en un camión Pegaso 3055 de cabina doble y seis ruedas motrices, lleva dos contenedores de veinte tubos de 140 mm y puede vaciar los cuarenta en menos de medio minuto. Sus primeros cohetes alcanzaban unos 18 km y los últimos, 25 km. Cuatro gatos hidráulicos estabilizan el camión antes de disparar.[NEWLINE][NEWLINE]Sirvió en el regimiento de artillería lanzacohetes de Astorga (León) hasta su retirada en 2011. Desde entonces el Ejército de Tierra no tiene artillería cohete.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_MOE">
+			<Text>Boinas Verdes (MOE)</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_MOE">
+			<Text>Fuerzas especiales del Mando de Operaciones Especiales del Ejército de Tierra. Más fuertes que las fuerzas especiales estándar.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_MOE_TEXT">
+			<Text>El Mando de Operaciones Especiales (MOE), cuyos miembros son conocidos como Boinas Verdes, es la unidad de élite del Ejército de Tierra. Con base en Alicante, sus grupos de operaciones especiales realizan misiones de reconocimiento, acción directa y asistencia militar en todo el mundo.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_INFMARINA">
+			<Text>Infantería de Marina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_INFMARINA">
+			<Text>Infantería naval española, especializada en desembarcos. Sustituye al marine, con sus mismas características.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_INFMARINA_TEXT">
+			<Text>Creada en 1537, con Carlos I, la Infantería de Marina española está considerada la más antigua del mundo. Su fuerza de desembarco es la Brigada «Tercio de Armada», con base en San Fernando (Cádiz), que actúa desde buques como el Juan Carlos I con sus propios vehículos y su artillería.[NEWLINE][NEWLINE]El infante de este mod lleva el equipo de 2026: casco y chaleco marrón coyote, fusil HK416A5 y uniforme boscoso pixelado.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_BRIPAC">
+			<Text>Paracaidista de la BRIPAC</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_BRIPAC">
+			<Text>Paracaidistas del Ejército de Tierra. Sustituye al paracaidista, con sus mismas características.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_BRIPAC_TEXT">
+			<Text>La Brigada «Almogávares» VI de Paracaidistas (BRIPAC) es la fuerza aerotransportada del Ejército de Tierra. Cada 23 de febrero celebra la fundación de las fuerzas paracaidistas, en 1954, y tiene su casa en la Base Príncipe, en Paracuellos de Jarama (Madrid). Su lema es «Triunfar o morir».[NEWLINE][NEWLINE]El paracaidista de este mod lleva el equipo de 2026: casco con red de hojas, fusil G36KV con visor y uniforme boscoso pixelado.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_LEGION">
+			<Text>La Legión</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_LEGION">
+			<Text>Legionarios del Ejército de Tierra. Sustituye a la infantería, con sus mismas características.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_LEGION_TEXT">
+			<Text>La Legión es una fuerza de infantería del Ejército de Tierra. Nació en 1920 como Tercio de Extranjeros y hoy tiene cuatro tercios: el 1.º «Gran Capitán», en Melilla; el 2.º «Duque de Alba», en Ceuta; el 3.º «Don Juan de Austria», en Viator (Almería), y el 4.º «Alejandro Farnesio», en Ronda (Málaga). A sus soldados se les reconoce por el chapiri, el gorro con la borla roja, y por la camisa verde remangada. En los desfiles los acompaña una cabra, su mascota.[NEWLINE][NEWLINE]El legionario de este mod lleva el uniforme de desfile de 2026: chapiri con barboquejo, camisa verde, correaje de cuero negro y fusil G36E con el machete calado.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_SPIKE">
+			<Text>VAMTAC Spike</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_SPIKE">
+			<Text>Vehículo 4x4 español con un lanzador de misiles contracarro. Sustituye al cañón contracarro moderno, con sus mismas características.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_SPIKE_TEXT">
+			<Text>El VAMTAC es un vehículo 4x4 que fabrica Urovesa en Santiago de Compostela, y el ST5 es su versión más reciente. El Ejército de Tierra y la Infantería de Marina lo usan para muchas tareas. Una de ellas es llevar en el techo el misil Spike.[NEWLINE][NEWLINE]El Spike LR es un misil contracarro guiado con un alcance de 4 km. España lo eligió en 2007 y compró 260 puestos de tiro y 2.630 misiles. Su relevo, el Spike LR2, llega a 5,5 km.[NEWLINE][NEWLINE]El de este mod lleva las marcas de la Brigada «Guadarrama» XII.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_TAURUS">
+			<Text>Misil Taurus</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_TAURUS">
+			<Text>Misil de crucero de largo alcance del Ejército del Aire y del Espacio. Sustituye al misil guiado, con sus mismas características.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_TAURUS_TEXT">
+			<Text>El Taurus KEPD 350 es un misil de crucero fabricado entre Alemania y Suecia. Mide 5,1 metros, pesa 1.400 kg y vuela pegado al suelo durante más de 500 km. Su cabeza de guerra, de 480 kg, atraviesa varias plantas de un búnker antes de explotar.[NEWLINE][NEWLINE]España encargó 43 misiles, y los últimos llegaron en agosto de 2010. Los lleva el EF-18, y está previsto que los lleve también el Eurofighter.[NEWLINE][NEWLINE]El de este mod va pintado como los misiles de combate del Ala 12: gris claro, con una banda amarilla que indica que la cabeza de guerra es real.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_EUROFIGHTER">
+			<Text>Eurofighter C.16</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_EUROFIGHTER">
+			<Text>Caza de policía aérea del Ejército del Aire y del Espacio. Intercepta dos veces por turno y es mejor en interceptaciones, barridos aéreos y combate contra aeronaves. Algo más fuerte que el Eurofighter estándar. Se mejora al FCAS.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_EUROFIGHTER_TEXT">
+			<Text>El Eurofighter Typhoon, denominado C.16 en España, es el caza más avanzado del Ejército del Aire y del Espacio. España es una de las cuatro naciones socias del programa y sus aviones se ensamblan en la planta de Getafe, junto a Madrid.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_EF18">
+			<Text>EF-18M Hornet</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_EF18">
+			<Text>Caza polivalente español adicional, disponible junto al Eurofighter. Solo España puede construirlo.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_EF18_TEXT">
+			<Text>El EF-18 Hornet, denominado C.15 en España, ha sido la columna vertebral de la aviación de combate española desde los años ochenta. Modernizado al estándar EF-18M, sigue en servicio en las bases aéreas de Zaragoza y Torrejón junto al Eurofighter.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_HARRIER">
+			<Text>AV-8B+ Harrier II</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_HARRIER">
+			<Text>Avión de ataque naval de despegue vertical de la Armada, que opera desde sus portaaviones. Mejor contra unidades blindadas y un poco mejor contra ciudades. Algo más fuerte que el Harrier estándar. Se mejora al F-35B.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_HARRIER_TEXT">
+			<Text>El AV-8B+ Harrier II es el avión de combate de ala fija de la Flotilla de Aeronaves de la Armada. Gracias a su capacidad de despegue y aterrizaje vertical, opera desde la cubierta del buque de proyección estratégica Juan Carlos I.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_TIGRE">
+			<Text>Tigre HAD-E</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_TIGRE">
+			<Text>Helicóptero de ataque de las Fuerzas Aeromóviles del Ejército de Tierra. Algo más fuerte que el Tigre estándar.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_TIGRE_TEXT">
+			<Text>El Tigre HAD-E es el helicóptero de ataque español, una versión del Eurocopter Tigre ensamblada en Albacete. Armado con un cañón de 30 mm, misiles contracarro Spike y misiles aire-aire Mistral, ha servido en Afganistán y Mali.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_NH90">
+			<Text>NH90 Caimán</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_NH90">
+			<Text>Helicóptero de transporte táctico de las Fuerzas Armadas españolas. Puede operar desde los portaaviones, detecta submarinos y es mucho mejor contra ellos. No gasta recursos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_NH90_TEXT">
+			<Text>El NH90, conocido en España como Caimán, es el nuevo helicóptero de transporte táctico de las Fuerzas Armadas. Ensamblado en Albacete, puede transportar a unos veinte soldados y lo utilizan el Ejército de Tierra, la Armada y el Ejército del Aire y del Espacio.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_PREDATOR_B">
+			<Text>MQ-9A Predator B</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_PREDATOR_B">
+			<Text>Dron de vigilancia y ataque de largo alcance del Ejército del Aire y del Espacio.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_PREDATOR_B_TEXT">
+			<Text>El MQ-9A Predator B es el avión no tripulado de largo alcance del Ejército del Aire y del Espacio, con base en Talavera la Real. Proporciona inteligencia, vigilancia y reconocimiento a las fuerzas españolas dentro y fuera del país.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_F100">
+			<Text>Fragata F-100</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_F100">
+			<Text>Fragata española con sistema Aegis especializada en ataque a tierra, defensa aérea y bombardeo de costa: +100% contra unidades terrestres, +40% contra ciudades, +33% contra aviones y las intercepciones más potentes. Lleva 4 misiles y ninguna aeronave.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F100_TEXT">
+			<Text>Las fragatas de la clase Álvaro de Bazán (F-100) son la columna vertebral de la defensa aérea de la Armada. Construidas por Navantia en Ferrol y equipadas con el sistema de combate Aegis y el radar SPY-1D, protegen a la flota frente a aviones y misiles y pueden atacar objetivos en tierra.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_F110">
+			<Text>Fragata F-110</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_F110">
+			<Text>Fragata española del mismo tipo que la F-100 (ataque a distancia, lleva misiles), especializada en guerra antisubmarina y antibuque: de +100% a +133% contra submarinos, +45% contra unidades navales, más visión gracias a su helicóptero y detecta submarinos. Lleva 2 misiles.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F110_TEXT">
+			<Text>Las fragatas de la clase Bonifaz (F-110) son la nueva generación de escoltas de la Armada, construidas por Navantia en Ferrol. Con el radar SPY-7, un mástil integrado y sistemas de sonar avanzados, están pensadas sobre todo para la guerra antisubmarina y antisuperficie, y sustituyen a las fragatas de la clase Santa María.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_F75">
+			<Text>Fragata F-70</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_F75">
+			<Text>Fragata española que sustituye al destructor. Misma fuerza que el destructor, con bonificación adicional contra submarinos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F75_TEXT">
+			<Text>Las fragatas de la clase Baleares (F-71 a F-75) se construyeron en la Bazán de Ferrol a partir del diseño estadounidense Knox y sirvieron en la Armada de 1973 a 2006. La Extremadura (F-75), la última de las cinco, llevaba un cañón de 127 mm, cohetes antisubmarinos ASROC, misiles antiaéreos Standard SM-1 y misiles antibuque Harpoon.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_S81">
+			<Text>Submarino S-80</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_S81">
+			<Text>Submarino español con propulsión independiente del aire (AIP). Basado en el Soryu: más rápido y potente que el Scorpène, puede permanecer sumergido durante semanas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_S81_TEXT">
+			<Text>El S-81 Isaac Peral es el primero de la clase S-80 Plus, los primeros submarinos diseñados íntegramente en España. Construido por Navantia en Cartagena y entregado en 2023, incorporará el sistema de propulsión independiente del aire BEST, que le permite permanecer sumergido durante semanas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_S90">
+			<Text>Submarino S-90</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_S90">
+			<Text>Submarino español de nueva generación. Sustituye al submarino nuclear: llega más tarde, pero es más fuerte y necesita aluminio y hierro en vez de uranio. Lleva hasta dos misiles.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_S90_TEXT">
+			<Text>El S-90 es el submarino con el que la Armada espera suceder al S-80. Todavía no hay un diseño publicado, así que el de este mod es imaginado.[NEWLINE][NEWLINE]Parte del casco del S-80, más largo y más ancho, y añade doce lanzadores verticales de misiles a ras de cubierta, detrás de la vela, y una hélice carenada. Su propulsión es convencional, por eso no necesita uranio.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_PRINCESA_LEONOR">
+			<Text>Portaaviones Princesa Leonor</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_PRINCESA_LEONOR">
+			<Text>Futuro portaaviones imaginado de la Armada. Sustituye al superportaaviones, con sitio para 6 aeronaves en lugar de 4, y necesita uranio y aluminio. Lleva F-35B, Harriers, helicópteros NH90 y drones ScanEagle.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_PRINCESA_LEONOR_STRATEGY">
+			<Text>El Princesa Leonor lleva F-35B, Harriers, helicópteros NH90 y drones ScanEagle. No puede atacar por sí mismo: su fuerza está en las aeronaves que embarca. Conviene escoltarlo con fragatas y submarinos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_PRINCESA_LEONOR_TEXT">
+			<Text>El Princesa Leonor (R-21) no existe: es un barco imaginado para este mod. En 2025 la Armada pidió a Navantia que estudiase si España podría construir un portaaviones convencional, mayor que el Juan Carlos I, y este diseño imagina cómo podría ser.[NEWLINE][NEWLINE]Mide 261 m, con cubierta de vuelo en ángulo, dos catapultas y dos ascensores en la banda. La isla sigue el estilo de las fragatas F-110, con radares planos en el palo. En este mod es de propulsión nuclear.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_JUAN_CARLOS_I">
+			<Text>LHD Juan Carlos I</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_JUAN_CARLOS_I">
+			<Text>Buque de proyección estratégica y buque insignia de la Armada. Transporta Harriers, F-35B, helicópteros NH90 y drones ScanEagle.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_JUAN_CARLOS_I_TEXT">
+			<Text>El Juan Carlos I (L-61) es el mayor buque de guerra construido nunca para la Armada. Construido por Navantia en Ferrol, este buque de proyección estratégica funciona a la vez como buque de asalto anfibio y como portaaviones de Harriers, helicópteros y drones, y su cubierta con rampa está preparada para operar el F-35B. Su diseño se ha exportado a Australia y Turquía.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_DEDALO">
+			<Text>Portaaviones Dédalo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_DEDALO">
+			<Text>Primer portaaviones de la Armada moderna. Sustituye al portaaviones, con sus mismas características. Se mejora al Príncipe de Asturias.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_DEDALO_TEXT">
+			<Text>El Dédalo (R-01) empezó su vida como el portaaviones ligero USS Cabot, que sirvió con la Marina de Estados Unidos en el Pacífico durante la Segunda Guerra Mundial. Fue cedido a España en 1967, que lo compró unos años después, y sirvió en la Armada hasta 1989, primero con helicópteros y más tarde también con aviones AV-8S Matador. El Príncipe de Asturias ocupó su lugar.[NEWLINE][NEWLINE]El barco de este mod tiene el aspecto que tenía en junio de 1988.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_PRINCIPE_ASTURIAS">
+			<Text>Portaaviones Príncipe de Asturias</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_PRINCIPE_ASTURIAS">
+			<Text>Pequeño portaaviones español de la Era Atómica. Transporta Harriers y helicópteros. Se mejora al LHD Juan Carlos I.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_PRINCIPE_ASTURIAS_TEXT">
+			<Text>El Príncipe de Asturias (R-11) fue el buque insignia de la Armada entre 1988 y 2013. Construido por Bazán en Ferrol, este portaaviones ligero con rampa de despegue operaba aviones AV-8B Harrier II y helicópteros, y fue finalmente sustituido por el Juan Carlos I.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_SCANEAGLE">
+			<Text>Dron naval ScanEagle</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_SCANEAGLE">
+			<Text>Dron ligero de reconocimiento de la Armada. Puede operar desde los portaaviones, detecta submarinos y es mejor contra buques. No gasta recursos. Solo España puede construirlo.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_SCANEAGLE_TEXT">
+			<Text>El ScanEagle es un avión no tripulado ligero que la Armada opera desde sus buques, incluido el Juan Carlos I. Se lanza con catapulta y se recupera con un sistema de gancho, y proporciona vigilancia y reconocimiento de larga duración en el mar.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_F35B">
+			<Text>F-35B Lightning II</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_F35B">
+			<Text>Caza furtivo de despegue corto y aterrizaje vertical, sustituto del Harrier en los portaaviones españoles. Mejor contra ciudades y unidades terrestres, sobre todo blindadas: España no tiene bombarderos y este avión hace parte de su trabajo.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_F35B_TEXT">
+			<Text>El F-35B Lightning II es la versión de despegue corto y aterrizaje vertical del caza furtivo estadounidense. En este escenario España lo adquiere para sustituir al AV-8B Harrier II a bordo del Juan Carlos I, cuya cubierta con rampa se diseñó pensando en este avión.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_1">
+			<Text>Álvaro de Bazán</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_2">
+			<Text>Almirante Juan de Borbón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_3">
+			<Text>Blas de Lezo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_4">
+			<Text>Méndez Núñez</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_5">
+			<Text>Cristóbal Colón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_6">
+			<Text>Santa María</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_7">
+			<Text>Victoria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_8">
+			<Text>Numancia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_9">
+			<Text>Reina Sofía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_10">
+			<Text>Navarra</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F100_11">
+			<Text>Canarias</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_1">
+			<Text>Bonifaz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_2">
+			<Text>Roger de Lauria</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_3">
+			<Text>Menéndez de Avilés</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_4">
+			<Text>Luis de Córdova</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_5">
+			<Text>Barceló</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_6">
+			<Text>Churruca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_7">
+			<Text>Gravina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_8">
+			<Text>Alcalá Galiano</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_9">
+			<Text>Jorge Juan</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_10">
+			<Text>Lepanto</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F110_11">
+			<Text>Almirante Valdés</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_1">
+			<Text>Extremadura</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_2">
+			<Text>Baleares</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_3">
+			<Text>Andalucía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_4">
+			<Text>Cataluña</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_5">
+			<Text>Asturias</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_6">
+			<Text>Descubierta</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_7">
+			<Text>Diana</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_8">
+			<Text>Infanta Elena</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_9">
+			<Text>Infanta Cristina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_10">
+			<Text>Cazadora</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_F70_11">
+			<Text>Vencedora</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_1">
+			<Text>Isaac Peral</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_2">
+			<Text>Narciso Monturiol</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_3">
+			<Text>Cosme García</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_4">
+			<Text>Mateo García de los Reyes</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_5">
+			<Text>Galerna</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_6">
+			<Text>Siroco</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_7">
+			<Text>Mistral</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_8">
+			<Text>Tramontana</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_9">
+			<Text>Delfín</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_10">
+			<Text>Tonina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_11">
+			<Text>Marsopa</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S80_12">
+			<Text>Narval</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_1">
+			<Text>Jerónimo de Ayanz</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_2">
+			<Text>Antonio Sanjurjo Badía</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_3">
+			<Text>Tiburón</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_4">
+			<Text>Foca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_5">
+			<Text>Orca</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_S90_6">
+			<Text>Marrajo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_1">
+			<Text>Galicia</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_2">
+			<Text>Castilla</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_3">
+			<Text>Hernán Cortés</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_4">
+			<Text>Velasco</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_LHD_5">
+			<Text>Martín Álvarez</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_PORTA_1">
+			<Text>Princesa de Asturias</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_AERONAVES_2">
+			<Text>Lleva hasta 2 aeronaves</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_AERONAVES_3">
+			<Text>Lleva hasta 3 aeronaves</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_AERONAVES_4">
+			<Text>Lleva hasta 4 aeronaves</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_AERONAVES_6">
+			<Text>Lleva hasta 6 aeronaves</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_R21_1">
+			<Text>Santísima Trinidad</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_R21_2">
+			<Text>Real Felipe</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_R21_3">
+			<Text>San Juan Nepomuceno</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_DEDALO_1">
+			<Text>Emperador Carlos V</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_DEDALO_2">
+			<Text>Almirante Cervera</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES_BARCO_DEDALO_3">
+			<Text>Miguel de Cervantes</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_OBUS">
+			<Text>Obús</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_BRIPAC_BLINDADA">
+			<Text>BRIPAC mecanizada</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_BRIPAC_BLINDADA">
+			<Text>Paracaidistas españoles con blindados Pizarro. Sustituye al blindado aerotransportado, con sus mismas características, pero no gasta recursos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_BRIPAC_BLINDADA_STRATEGY">
+			<Text>La BRIPAC mecanizada puede lanzarse en paracaídas a una distancia de hasta 9 casillas desde territorio amigo. Sirve para ocupar posiciones poco defendidas detrás del frente o para reforzar una lejana.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_BRIPAC_BLINDADA_TEXT">
+			<Text>La BRIPAC mecanizada es una unidad imaginada para este mod: soldados de la Brigada «Almogávares» de Paracaidistas que combaten junto a sus vehículos Pizarro y se lanzan en paracaídas con ellos.[NEWLINE][NEWLINE]La brigada real se mueve sobre ruedas. Su Regimiento «Zaragoza» 5, en Javalí Nuevo (Murcia), es el que tiene asignados los blindados, y los Pizarro de este mod llevan su número y el escudo de la brigada.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_FCAS">
+			<Text>Caza FCAS</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_HELP_ES_FCAS">
+			<Text>Caza de sexta generación del Ejército del Aire y del Espacio. Conserva las ventajas de policía aérea del Eurofighter, con más fuerza y alcance, y además es un poco mejor contra unidades terrestres y ciudades.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_ES_FCAS_STRATEGY">
+			<Text>El FCAS es el mejor avión español para dominar el cielo: conviene dejar algunos en misión de interceptación. Como España no tiene bombarderos, también puede apoyar los ataques a unidades terrestres y ciudades, aunque eso lo hace mejor el F-35B.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CIVILOPEDIA_UNITS_ES_FCAS_TEXT">
+			<Text>El Futuro Sistema Aéreo de Combate (FCAS) fue un programa de Francia, Alemania y España para desarrollar un caza de sexta generación y los drones que volarían con él. Francia y Alemania lo cancelaron en junio de 2026.[NEWLINE][NEWLINE]En este mod el avión sí llega a entrar en servicio y sustituye al Eurofighter. Su forma general es la de la maqueta a tamaño real que se enseñó en Le Bourget en 2019: dos motores, cola en V y sin planos horizontales. Lo que la convierte en un avión de serie (cabina, toberas planas, sensores, puntas de ala giratorias) está imaginado a partir de los cazas furtivos que vuelan hoy, igual que las marcas españolas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_POLICIA_AEREA">
+			<Text>Policía aérea</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_POLICIA_AEREA_HELP">
+			<Text>+33% de [ICON_STRENGTH] fuerza de combate al interceptar y en barridos aéreos, +25% contra aeronaves y helicópteros y 1 interceptación adicional por turno.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_APOYO_CERCANO">
+			<Text>Apoyo aéreo cercano</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_APOYO_CERCANO_HELP">
+			<Text>+33% de [ICON_STRENGTH] fuerza de combate contra unidades blindadas y +15% contra ciudades.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_ATAQUE_PRECISION">
+			<Text>Ataque de precisión</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_ATAQUE_PRECISION_HELP">
+			<Text>+33% de [ICON_STRENGTH] fuerza de combate contra ciudades, +25% contra unidades terrestres y otro +25% contra unidades blindadas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_MULTIMISION">
+			<Text>Multimisión</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_MULTIMISION_HELP">
+			<Text>+15% de [ICON_STRENGTH] fuerza de combate contra unidades terrestres y ciudades.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_ANTISUBMARINA">
+			<Text>Guerra antisubmarina</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_ES_ANTISUBMARINA_HELP">
+			<Text>+100% de [ICON_STRENGTH] fuerza de combate contra submarinos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_PEDIA_PROMOTION_AIRBORNE">
+			<Text>Puede lanzarse en paracaídas hasta a 18 casillas de distancia.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_PROMOTION_AIRBORNE">
+			<Text>Aerotransportada</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_PROMOTION_AIRBORNE_HELP">
+			<Text>Puede lanzarse en paracaídas hasta a 18 casillas de distancia.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_PROMOTION_ANTI_AIR_1">
+			<Text>Antiaérea I</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_PROMOTION_ANTI_AIR_1_HELP">
+			<Text>+33% de fuerza contra unidades aéreas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_PROMOTION_BONUS_VS_BOMBERS">
+			<Text>Bonificación contra bombarderos</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_PROMOTION_BONUS_VS_BOMBERS_HELP">
+			<Text>+50% de fuerza contra bombarderos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_SPECIALUNIT_UTILITYHELICOPTER">
+			<Text>Aeronave embarcada</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_ADVANCED_JET_FIGHTER">
+			<Text>Caza avanzado</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_AIRBORNE_IFV">
+			<Text>Blindado aerotransportado</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_ARV">
+			<Text>Vehículo de reconocimiento blindado</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_DIESELSUB">
+			<Text>Submarino diésel-eléctrico</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_E22_MODERN_SPAIN_MBT">
+			<Text>M60</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_E22_MODERN_SPAIN_MOBILE_SAM">
+			<Text>MIM-104 Patriot</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_EXTRA_JET_FIGHTER">
+			<Text>Caza polivalente</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_EXTRA_NAVAL_FIGHTER">
+			<Text>Dron naval</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_FLEET_CARRIER">
+			<Text>Portaaviones de flota</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_FLEET_CARRIER_STRATEGY">
+			<Text>Portaaviones ligero para Harrier, helicópteros, drones y F-35B. Se defiende mal: conviene escoltarlo con fragatas y submarinos.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_HELICOPTER_CARRIER">
+			<Text>Portahelicópteros</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_HELP_BATTLESHIP">
+			<Text>La unidad naval más poderosa de su época, capaz de ahuyentar a los aviones enemigos y de cazar submarinos. Puede llevar 3 misiles.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_HELP_HOWITZER">
+			<Text>Unidad de asedio relativamente barata, con 3 casillas de alcance. Hay que emplazarla antes de disparar.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_HELP_M60">
+			<Text>Carro de combate disponible antes que el Leopardo 2E.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_HELP_PATRIOT">
+			<Text>Intercepta a los aviones enemigos que intentan bombardear a las unidades cercanas. Sustituye al SAM móvil.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_HOWITZER">
+			<Text>Obús</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_JET_BOMBER_STRATEGY">
+			<Text>Aeronave de exploración y ataque ligero. Puede tener su base en ciudades o a bordo del Juan Carlos I y del Príncipe de Asturias.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_MBT">
+			<Text>Carro de combate</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_MISSILE_DESTROYER">
+			<Text>Destructor de misiles</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_MISSILE_DESTROYER_STRATEGY">
+			<Text>El destructor de misiles es un buque rápido de ataque cuerpo a cuerpo, pensado para cazar submarinos y dar apoyo antiaéreo. Suele escoltar a unidades embarcadas, acorazados y portaaviones cuando hay aviones o submarinos enemigos cerca.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_MODERN_AT_GUN">
+			<Text>Contracarro moderno</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_MODERN_INFANTRY">
+			<Text>Infantería moderna</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_NAVAL_FIGHTER">
+			<Text>Caza naval</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_SPECIALFORCES">
+			<Text>Fuerzas especiales</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_SPECIALFORCES_STRATEGY">
+			<Text>Reúne las capacidades de los paracaidistas y de los marines, con más movilidad. Puede actuar en el frente o detrás de las líneas enemigas.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_STEALTH_FIGHTER">
+			<Text>Caza furtivo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_SUPERCARRIER">
+			<Text>Superportaaviones</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_UAV">
+			<Text>Dron</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_UAV_STRATEGY">
+			<Text>El dron es una unidad moderna de exploración que cruza todo tipo de terreno y puede lanzar un ataque a distancia débil contra unidades y ciudades cercanas. Es relativamente barato y resulta esencial para despejar la niebla de guerra.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_ES27_UNIT_UTILITY_HELICOPTER">
+			<Text>Helicóptero utilitario</Text>
+		</Row>
+	</Language_es_ES>
+</GameData>

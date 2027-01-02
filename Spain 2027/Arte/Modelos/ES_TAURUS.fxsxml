@@ -1,0 +1,27 @@
+<Asset>
+	<Mesh file="ES_TAURUS.gr2"/>
+	<Animation file="JetFighter_Run.gr2" ec="1400"/>
+	<Animation file="JetFighter_Run.gr2" ec="1420"/>
+	<Animation file="JetFighter_Idle.gr2" ec="1000"/>
+	<Animation file="JetFighter_Run.gr2" ec="1100"/>
+	<Animation file="JetFighter_DeathA.gr2" ec="1200"/>
+	<Animation file="JetFighter_DeathA_Idle.gr2" ec="1220"/>
+	<Texture file="ESTAURUS_.dds"/>
+	<Texture file="ESTAURUS1.dds"/>
+	<Texture file="Unit_Environment_Dull.dds"/>
+	<Texture file="Unit_Environment_Sharp.dds"/>
+	<Texture file="Unit_Irradiance.dds"/>
+	<TimedTrigger file="FX_Triggers_GuidedMissile.ftsxml"/>
+	<StateMachine file="MISSLE_STATE_01.fsmxml"/>
+	<AnimGraph file="START_RUN_LAUNCH.dge"/>
+	<AnimGraph file="DEATH_A_GRAPH.dge"/>
+	<AnimGraph file="IDLE_A_GRAPH.dge"/>
+	<AnimGraph file="RUNNING_LOOP_GRAPH.dge"/>
+	<AnimGraph file="DEATH_FINAL_A_GRAPH.dge"/>
+	<AnimGraph file="ATTACK_A_GRAPH.dge"/>
+	<BoneUsage>
+		<Bone name="bone_BODY"/>
+		<Bone name="WORLD_center"/>
+	</BoneUsage>
+</Asset>
+
